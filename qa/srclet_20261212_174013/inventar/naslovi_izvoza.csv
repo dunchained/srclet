@@ -1,0 +1,85 @@
+﻿Metoda,Jezik,Naslov,Prijedlog,Status,Datoteka
+ahs,ba,Hargreaves–Samani (AHS) [mm/month],Hargreaves–Samani (AHS) [mm/mjesec],FAIL,izvozi/metode_ba/ahs.csv
+ahs,en,Hargreaves–Samani (AHS) [mm/month],Hargreaves–Samani (AHS) [mm/month],PASS,izvozi/metode_en/ahs.csv
+ahs,fr,Hargreaves–Samani (AHS) [mm/month],Hargreaves–Samani (AHS) [mm/mois],FAIL,izvozi/metode_fr/ahs.csv
+atraj,ba,Trajković (ATRAJ) [mm/month],Trajković (ATRAJ) [mm/mjesec],FAIL,izvozi/metode_ba/atraj.csv
+atraj,en,Trajković (ATRAJ) [mm/month],Trajković (ATRAJ) [mm/month],PASS,izvozi/metode_en/atraj.csv
+atraj,fr,Trajković (ATRAJ) [mm/month],Trajković (ATRAJ) [mm/mois],FAIL,izvozi/metode_fr/atraj.csv
+fao56,ba,FAO-56 Penman–Monteith [mm/month],FAO-56 Penman–Monteith [mm/mjesec],FAIL,izvozi/metode_ba/fao56.csv
+fao56,en,FAO-56 Penman–Monteith [mm/month],FAO-56 Penman–Monteith [mm/month],PASS,izvozi/metode_en/fao56.csv
+fao56,fr,FAO-56 Penman–Monteith [mm/month],FAO-56 Penman–Monteith [mm/mois],FAIL,izvozi/metode_fr/fao56.csv
+hs,ba,Hargreaves–Samani (1985) [mm/month],Hargreaves–Samani (1985) [mm/mjesec],FAIL,izvozi/metode_ba/hs.csv
+hs,en,Hargreaves–Samani (1985) [mm/month],Hargreaves–Samani (1985) [mm/month],PASS,izvozi/metode_en/hs.csv
+hs,fr,Hargreaves–Samani (1985) [mm/month],Hargreaves–Samani (1985) [mm/mois],FAIL,izvozi/metode_fr/hs.csv
+thor,ba,Thornthwaite (1948) · PET [mm/month],Thornthwaite (1948) · potencijalna ET [mm/mjesec],FAIL,izvozi/metode_ba/thor.csv
+thor,en,Thornthwaite (1948) · PET [mm/month],Thornthwaite (1948) · PET [mm/month],PASS,izvozi/metode_en/thor.csv
+thor,fr,Thornthwaite (1948) · PET [mm/month],Thornthwaite (1948) · ET potentielle [mm/mois],FAIL,izvozi/metode_fr/thor.csv
+thor_printed,ba,Thornthwaite · equation 24 as printed [mm/month],Thornthwaite · štampana jednačina 24 [mm/mjesec],FAIL,izvozi/metode_ba/thor_printed.csv
+thor_printed,en,Thornthwaite · equation 24 as printed [mm/month],Thornthwaite · equation 24 as printed [mm/month],PASS,izvozi/metode_en/thor_printed.csv
+thor_printed,fr,Thornthwaite · equation 24 as printed [mm/month],Thornthwaite · équation 24 imprimée [mm/mois],FAIL,izvozi/metode_fr/thor_printed.csv
+traj,ba,Trajković (2007) [mm/month],Trajković (2007) [mm/mjesec],FAIL,izvozi/metode_ba/traj.csv
+traj,en,Trajković (2007) [mm/month],Trajković (2007) [mm/month],PASS,izvozi/metode_en/traj.csv
+traj,fr,Trajković (2007) [mm/month],Trajković (2007) [mm/mois],FAIL,izvozi/metode_fr/traj.csv
+turc,ba,Turc (1961) [mm/month],Turc (1961) [mm/mjesec],FAIL,izvozi/metode_ba/turc.csv
+turc,en,Turc (1961) [mm/month],Turc (1961) [mm/month],PASS,izvozi/metode_en/turc.csv
+turc,fr,Turc (1961) [mm/month],Turc (1961) [mm/mois],FAIL,izvozi/metode_fr/turc.csv
+adamowski,ba,Adamowski (1981) [mm/month],Adamowski (1981) [mm/mjesec],FAIL,izvozi/metode_ba/adamowski.csv
+adamowski,en,Adamowski (1981) [mm/month],Adamowski (1981) [mm/month],PASS,izvozi/metode_en/adamowski.csv
+adamowski,fr,Adamowski (1981) [mm/month],Adamowski (1981) [mm/mois],FAIL,izvozi/metode_fr/adamowski.csv
+california,ba,California (1923) [mm/month],California (1923) [mm/mjesec],FAIL,izvozi/metode_ba/california.csv
+california,en,California (1923) [mm/month],California (1923) [mm/month],PASS,izvozi/metode_en/california.csv
+california,fr,California (1923) [mm/month],California (1923) [mm/mois],FAIL,izvozi/metode_fr/california.csv
+cunnane,ba,Cunnane (1978) [mm/month],Cunnane (1978) [mm/mjesec],FAIL,izvozi/metode_ba/cunnane.csv
+cunnane,en,Cunnane (1978) [mm/month],Cunnane (1978) [mm/month],PASS,izvozi/metode_en/cunnane.csv
+cunnane,fr,Cunnane (1978) [mm/month],Cunnane (1978) [mm/mois],FAIL,izvozi/metode_fr/cunnane.csv
+ea_tmin,ba,Vapour pressure from minimum temperature [kPa],Pritisak vodene pare iz minimalne temperature [kPa],FAIL,izvozi/metode_ba/ea_tmin.csv
+ea_tmin,en,Vapour pressure from minimum temperature [kPa],Vapour pressure from minimum temperature [kPa],PASS,izvozi/metode_en/ea_tmin.csv
+ea_tmin,fr,Vapour pressure from minimum temperature [kPa],Pression de vapeur à partir de la température minimale [kPa],FAIL,izvozi/metode_fr/ea_tmin.csv
+hazen,ba,Hazen (1930) [mm/month],Hazen (1930) [mm/mjesec],FAIL,izvozi/metode_ba/hazen.csv
+hazen,en,Hazen (1930) [mm/month],Hazen (1930) [mm/month],PASS,izvozi/metode_en/hazen.csv
+hazen,fr,Hazen (1930) [mm/month],Hazen (1930) [mm/mois],FAIL,izvozi/metode_fr/hazen.csv
+mae,ba,MAE [mm/day],MAE [mm/dan],FAIL,izvozi/metode_ba/mae.csv
+mae,en,MAE [mm/day],MAE [mm/day],PASS,izvozi/metode_en/mae.csv
+mae,fr,MAE [mm/day],MAE [mm/jour],FAIL,izvozi/metode_fr/mae.csv
+mbe,ba,MBE [mm/day],MBE [mm/dan],FAIL,izvozi/metode_ba/mbe.csv
+mbe,en,MBE [mm/day],MBE [mm/day],PASS,izvozi/metode_en/mbe.csv
+mbe,fr,MBE [mm/day],MBE [mm/jour],FAIL,izvozi/metode_fr/mbe.csv
+q24,ba,Irrigation hydromodule [L/s/ha],Hidromodul navodnjavanja [L/s/ha],FAIL,izvozi/metode_ba/q24.csv
+q24,en,Irrigation hydromodule [L/s/ha],Irrigation hydromodule [L/s/ha],PASS,izvozi/metode_en/q24.csv
+q24,fr,Irrigation hydromodule [L/s/ha],Débit spécifique d’irrigation [L/s/ha],FAIL,izvozi/metode_fr/q24.csv
+q_daily,ba,Daily irrigation hydromodule [L/s/ha],Dnevni hidromodul navodnjavanja [L/s/ha],FAIL,izvozi/metode_ba/q_daily.csv
+q_daily,en,Daily irrigation hydromodule [L/s/ha],Daily irrigation hydromodule [L/s/ha],PASS,izvozi/metode_en/q_daily.csv
+q_daily,fr,Daily irrigation hydromodule [L/s/ha],Débit spécifique journalier d’irrigation [L/s/ha],FAIL,izvozi/metode_fr/q_daily.csv
+r2,ba,R² [1],R² [1],PASS,izvozi/metode_ba/r2.csv
+r2,en,R² [1],R² [1],PASS,izvozi/metode_en/r2.csv
+r2,fr,R² [1],R² [1],PASS,izvozi/metode_fr/r2.csv
+rmse,ba,RMSE [mm/day],RMSE [mm/dan],FAIL,izvozi/metode_ba/rmse.csv
+rmse,en,RMSE [mm/day],RMSE [mm/day],PASS,izvozi/metode_en/rmse.csv
+rmse,fr,RMSE [mm/day],RMSE [mm/jour],FAIL,izvozi/metode_fr/rmse.csv
+rs_est,ba,Solar radiation from temperature range [MJ/m²/day],Sunčevo zračenje iz temperaturne amplitude [MJ/m²/dan],FAIL,izvozi/metode_ba/rs_est.csv
+rs_est,en,Solar radiation from temperature range [MJ/m²/day],Solar radiation from temperature range [MJ/m²/day],PASS,izvozi/metode_en/rs_est.csv
+rs_est,fr,Solar radiation from temperature range [MJ/m²/day],Rayonnement solaire à partir de l’amplitude thermique [MJ/m²/jour],FAIL,izvozi/metode_fr/rs_est.csv
+sd2,ba,sd² [(mm/day)²],sd² [(mm/dan)²],FAIL,izvozi/metode_ba/sd2.csv
+sd2,en,sd² [(mm/day)²],sd² [(mm/day)²],PASS,izvozi/metode_en/sd2.csv
+sd2,fr,sd² [(mm/day)²],sd² [(mm/jour)²],FAIL,izvozi/metode_fr/sd2.csv
+sevruk,ba,Sevruk–Geiger (1981) [mm/month],Sevruk–Geiger (1981) [mm/mjesec],FAIL,izvozi/metode_ba/sevruk.csv
+sevruk,en,Sevruk–Geiger (1981) [mm/month],Sevruk–Geiger (1981) [mm/month],PASS,izvozi/metode_en/sevruk.csv
+sevruk,fr,Sevruk–Geiger (1981) [mm/month],Sevruk–Geiger (1981) [mm/mois],FAIL,izvozi/metode_fr/sevruk.csv
+weibull_normal,ba,Weibull (1939) [mm/month],Weibull (1939) [mm/mjesec],FAIL,izvozi/metode_ba/weibull_normal.csv
+weibull_normal,en,Weibull (1939) [mm/month],Weibull (1939) [mm/month],PASS,izvozi/metode_en/weibull_normal.csv
+weibull_normal,fr,Weibull (1939) [mm/month],Weibull (1939) [mm/mois],FAIL,izvozi/metode_fr/weibull_normal.csv
+alley,ba,Alley (1984) [mm/month],Alley (1984) [mm/mjesec],FAIL,izvozi/metode_ba/alley.csv
+alley,en,Alley (1984) [mm/month],Alley (1984) [mm/month],PASS,izvozi/metode_en/alley.csv
+alley,fr,Alley (1984) [mm/month],Alley (1984) [mm/mois],FAIL,izvozi/metode_fr/alley.csv
+dingman,ba,Dingman (2002) [mm/month],Dingman (2002) [mm/mjesec],FAIL,izvozi/metode_ba/dingman.csv
+dingman,en,Dingman (2002) [mm/month],Dingman (2002) [mm/month],PASS,izvozi/metode_en/dingman.csv
+dingman,fr,Dingman (2002) [mm/month],Dingman (2002) [mm/mois],FAIL,izvozi/metode_fr/dingman.csv
+mccabe2007,ba,McCabe–Markstrom (2007) [mm/month],McCabe–Markstrom (2007) [mm/mjesec],FAIL,izvozi/metode_ba/mccabe2007.csv
+mccabe2007,en,McCabe–Markstrom (2007) [mm/month],McCabe–Markstrom (2007) [mm/month],PASS,izvozi/metode_en/mccabe2007.csv
+mccabe2007,fr,McCabe–Markstrom (2007) [mm/month],McCabe–Markstrom (2007) [mm/mois],FAIL,izvozi/metode_fr/mccabe2007.csv
+palmer,ba,Palmer (1965) [mm/month],Palmer (1965) [mm/mjesec],FAIL,izvozi/metode_ba/palmer.csv
+palmer,en,Palmer (1965) [mm/month],Palmer (1965) [mm/month],PASS,izvozi/metode_en/palmer.csv
+palmer,fr,Palmer (1965) [mm/month],Palmer (1965) [mm/mois],FAIL,izvozi/metode_fr/palmer.csv
+thor_wb,ba,Thornthwaite (1948) · WB [mm/month],Thornthwaite (1948) · vodni bilans [mm/mjesec],FAIL,izvozi/metode_ba/thor_wb.csv
+thor_wb,en,Thornthwaite (1948) · WB [mm/month],Thornthwaite (1948) · WB [mm/month],PASS,izvozi/metode_en/thor_wb.csv
+thor_wb,fr,Thornthwaite (1948) · WB [mm/month],Thornthwaite (1948) · bilan hydrique [mm/mois],FAIL,izvozi/metode_fr/thor_wb.csv

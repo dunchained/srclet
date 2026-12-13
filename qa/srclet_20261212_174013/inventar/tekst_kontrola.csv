@@ -1,0 +1,388 @@
+﻿Lokacija,Jezik,Ključ,Rječnik,Prikaz,Pojave,Slaže se,Dokaz
+AboutWindow → QLabel,ba,1.0,1.0,1.0,21,PASS,snimci/velicina_1920_ba/o-programu-fiksno.png
+AboutWindow → QLabel,en,1.0,1.0,1.0,21,PASS,snimci/velicina_1920_en/o-programu-fiksno.png
+AboutWindow → QLabel,fr,1.0,1.0,1.0,23,PASS,snimci/velicina_1920_fr/o-programu-fiksno.png
+DataEditor → QPushButton,ba,Add column,Dodaj kolonu,Dodaj kolonu,56,PASS,snimci/vlastite_ba/rucno.png
+DataEditor → QPushButton,en,Add column,Add column,Add column,56,PASS,snimci/vlastite_en/rucno.png
+DataEditor → QPushButton,fr,Add column,Ajouter une colonne,Ajouter une colonne,64,PASS,snimci/vlastite_fr/rucno.png
+MethodCatalog → QPushButton,ba,Add formula step,Dodaj korak formule,Dodaj korak formule,177,PASS,snimci/zastita_brisanja_metoda_ba/odabir.png
+MethodCatalog → QPushButton,en,Add formula step,Add formula step,Add formula step,175,PASS,snimci/zastita_brisanja_metoda_en/odabir.png
+MethodCatalog → QPushButton,fr,Add formula step,Ajouter une étape de calcul,Ajouter une étape de calcul,176,PASS,snimci/zastita_brisanja_metoda_fr/odabir.png
+DataEditor → QPushButton,ba,Add row,Dodaj red,Dodaj red,56,PASS,snimci/vlastite_ba/rucno.png
+MethodCatalog → QPushButton,ba,Add row,Dodaj red,Dodaj red,169,PASS,snimci/vlastite_ba/novi-koeficijent.png
+DataEditor → QPushButton,en,Add row,Add row,Add row,56,PASS,snimci/vlastite_en/rucno.png
+MethodCatalog → QPushButton,en,Add row,Add row,Add row,169,PASS,snimci/vlastite_en/novi-koeficijent.png
+DataEditor → QPushButton,fr,Add row,Ajouter une ligne,Ajouter une ligne,64,PASS,snimci/vlastite_fr/rucno.png
+MethodCatalog → QPushButton,fr,Add row,Ajouter une ligne,Ajouter une ligne,173,PASS,snimci/vlastite_fr/novi-koeficijent.png
+AboutWindow → QLabel,ba,All rights reserved.,Sva prava zadržana.,Sva prava zadržana.,14,PASS,snimci/komande_ba/o-programu-2.png
+AboutWindow → QLabel,en,All rights reserved.,All rights reserved.,All rights reserved.,14,PASS,snimci/komande_en/o-programu-2.png
+AboutWindow → QLabel,fr,All rights reserved.,Tous droits réservés.,Tous droits réservés.,16,PASS,snimci/stabilna_proba/cijeli-o-programu-2.png
+AboutWindow → QLabel,ba,Applications for such permission should be addressed to the softwere developer Mirza Uzunović by e-mail meet.jeanmonnet@gmail.com,Za dozvolu se obratite programeru Mirzi Uzunoviću na meet.jeanmonnet@gmail.com.,Za dozvolu se obratite programeru Mirzi Uzunoviću na meet.jeanmonnet@gmail.com.,14,PASS,snimci/komande_ba/o-programu-2.png
+AboutWindow → QLabel,en,Applications for such permission should be addressed to the softwere developer Mirza Uzunović by e-mail meet.jeanmonnet@gmail.com,Applications for such permission should be addressed to the software developer Mirza Uzunović by e-mail meet.jeanmonnet@gmail.com,Applications for such permission should be addressed to the software developer Mirza Uzunović by e-mail meet.jeanmonnet@gmail.com,14,PASS,snimci/komande_en/o-programu-2.png
+AboutWindow → QLabel,fr,Applications for such permission should be addressed to the softwere developer Mirza Uzunović by e-mail meet.jeanmonnet@gmail.com,Les demandes d’autorisation doivent être adressées au développeur Mirza Uzunović à meet.jeanmonnet@gmail.com.,Les demandes d’autorisation doivent être adressées au développeur Mirza Uzunović à meet.jeanmonnet@gmail.com.,16,PASS,snimci/stabilna_proba/cijeli-o-programu-2.png
+FormulaEditor → QPushButton,ba,Apply,Primijeni,Primijeni,88,PASS,snimci/velicina_1920_ba/formula-dvoklik.png
+QDialog → QPushButton,ba,Apply,Primijeni,Primijeni,97,PASS,snimci/vlastite_ba/bez-objave.png
+FormulaEditor → QPushButton,en,Apply,Apply,Apply,76,PASS,snimci/velicina_1920_en/formula-dvoklik.png
+QDialog → QPushButton,en,Apply,Apply,Apply,97,PASS,snimci/vlastite_en/bez-objave.png
+FormulaEditor → QPushButton,fr,Apply,Appliquer,Appliquer,77,PASS,snimci/velicina_1920_fr/formula-dvoklik.png
+QDialog → QPushButton,fr,Apply,Appliquer,Appliquer,100,PASS,snimci/vlastite_fr/bez-objave.png
+AboutWindow → QLabel,ba,Authors [2022],Autori [2022],Autori [2022],14,PASS,snimci/komande_ba/o-programu-2.png
+AboutWindow → QLabel,en,Authors [2022],Authors [2022],Authors [2022],14,PASS,snimci/komande_en/o-programu-2.png
+AboutWindow → QLabel,fr,Authors [2022],Auteurs [2022],Auteurs [2022],16,PASS,snimci/stabilna_proba/cijeli-o-programu-2.png
+AboutWindow → QLabel,ba,"Authors also declines any responsibility for updating the data and assumes no responsibility for errors and omissions in the data provided. Users are, however, kindly asked to report any errors or deficiencies at: meet.jeanmonnet@gmail.com.",Autori ne preuzimaju obavezu ažuriranja podataka niti odgovornost za njihove greške ili propuste. Molimo da ih prijavite na meet.jeanmonnet@gmail.com.,Autori ne preuzimaju obavezu ažuriranja podataka niti odgovornost za njihove greške ili propuste. Molimo da ih prijavite na meet.jeanmonnet@gmail.com.,14,PASS,snimci/komande_ba/o-programu-3.png
+AboutWindow → QLabel,en,"Authors also declines any responsibility for updating the data and assumes no responsibility for errors and omissions in the data provided. Users are, however, kindly asked to report any errors or deficiencies at: meet.jeanmonnet@gmail.com.","The authors also decline any responsibility for updating the data and assume no responsibility for errors and omissions in the data provided. Users are, however, kindly asked to report any errors or deficiencies at: meet.jeanmonnet@gmail.com.","The authors also decline any responsibility for updating the data and assume no responsibility for errors and omissions in the data provided. Users are, however, kindly asked to report any errors or deficiencies at: meet.jeanmonnet@gmail.com.",14,PASS,snimci/komande_en/o-programu-3.png
+AboutWindow → QLabel,fr,"Authors also declines any responsibility for updating the data and assumes no responsibility for errors and omissions in the data provided. Users are, however, kindly asked to report any errors or deficiencies at: meet.jeanmonnet@gmail.com.",Les auteurs ne s’engagent pas à mettre les données à jour et déclinent toute responsabilité pour les erreurs ou omissions. Merci de les signaler à meet.jeanmonnet@gmail.com.,Les auteurs ne s’engagent pas à mettre les données à jour et déclinent toute responsabilité pour les erreurs ou omissions. Merci de les signaler à meet.jeanmonnet@gmail.com.,16,PASS,snimci/stabilna_proba/cijeli-o-programu-3.png
+AboutWindow → QLabel,ba,Authors decline all responsibility for errors or deficiencies in the database or in the files and documents that come with the SRCLET softwere.,"Autori ne preuzimaju odgovornost za greške ili nedostatke u bazi podataka, datotekama ili dokumentaciji priloženoj uz SRCLET.","Autori ne preuzimaju odgovornost za greške ili nedostatke u bazi podataka, datotekama ili dokumentaciji priloženoj uz SRCLET.",14,PASS,snimci/komande_ba/o-programu-3.png
+AboutWindow → QLabel,en,Authors decline all responsibility for errors or deficiencies in the database or in the files and documents that come with the SRCLET softwere.,Authors decline all responsibility for errors or deficiencies in the database or in the files and documents that come with the SRCLET software.,Authors decline all responsibility for errors or deficiencies in the database or in the files and documents that come with the SRCLET software.,14,PASS,snimci/komande_en/o-programu-3.png
+AboutWindow → QLabel,fr,Authors decline all responsibility for errors or deficiencies in the database or in the files and documents that come with the SRCLET softwere.,"Les auteurs déclinent toute responsabilité pour les erreurs ou lacunes de la base de données, des fichiers ou des documents fournis avec SRCLET.","Les auteurs déclinent toute responsabilité pour les erreurs ou lacunes de la base de données, des fichiers ou des documents fournis avec SRCLET.",16,PASS,snimci/stabilna_proba/cijeli-o-programu-3.png
+AboutWindow → QLabel,ba,"Authors: Sabrija Čadro and Mirza Uzunović, University of Sarajevo (https://www.unsa.ba/), Faculty of Agriculture and Food scenes (https://www.ppf.unsa.ba/), Bosnia and Herzegovina","Autori su Sabrija Čadro i Mirza Uzunović, Univerzitet u Sarajevu (https://www.unsa.ba/), Poljoprivredno-prehrambeni fakultet (https://www.ppf.unsa.ba/), Bosna i Hercegovina.","Autori su Sabrija Čadro i Mirza Uzunović, Univerzitet u Sarajevu (https://www.unsa.ba/), Poljoprivredno-prehrambeni fakultet (https://www.ppf.unsa.ba/), Bosna i Hercegovina.",20,PASS,snimci/uzivo_fr/about-3.png
+AboutWindow → QLabel,en,"Authors: Sabrija Čadro and Mirza Uzunović, University of Sarajevo (https://www.unsa.ba/), Faculty of Agriculture and Food scenes (https://www.ppf.unsa.ba/), Bosnia and Herzegovina","Authors: Sabrija Čadro and Mirza Uzunović, University of Sarajevo (https://www.unsa.ba/), Faculty of Agriculture and Food Sciences (https://www.ppf.unsa.ba/), Bosnia and Herzegovina","Authors: Sabrija Čadro and Mirza Uzunović, University of Sarajevo (https://www.unsa.ba/), Faculty of Agriculture and Food Sciences (https://www.ppf.unsa.ba/), Bosnia and Herzegovina",17,PASS,snimci/uzivo_fr/about-1.png
+AboutWindow → QLabel,fr,"Authors: Sabrija Čadro and Mirza Uzunović, University of Sarajevo (https://www.unsa.ba/), Faculty of Agriculture and Food scenes (https://www.ppf.unsa.ba/), Bosnia and Herzegovina","Auteurs : Sabrija Čadro et Mirza Uzunović, Université de Sarajevo (https://www.unsa.ba/), Faculté d’agriculture et des sciences de l’alimentation (https://www.ppf.unsa.ba/), Bosnie-Herzégovine.","Auteurs : Sabrija Čadro et Mirza Uzunović, Université de Sarajevo (https://www.unsa.ba/), Faculté d’agriculture et des sciences de l’alimentation (https://www.ppf.unsa.ba/), Bosnie-Herzégovine.",19,PASS,snimci/uzivo_fr/about-2.png
+ProjectImport → QPushButton,ba,Back,Nazad,Nazad,137,PASS,snimci/wizard_ba/ime-izvan-ekrana.png
+ProjectImport → QPushButton,en,Back,Back,Back,119,PASS,snimci/wizard_en/ime-izvan-ekrana.png
+ProjectImport → QPushButton,fr,Back,Précédent,Précédent,120,PASS,snimci/wizard_fr/ime-izvan-ekrana.png
+FormulaEditor → QPushButton,ba,Braces,Vitičaste zagrade,Vitičaste zagrade,88,PASS,snimci/velicina_1920_ba/formula-dvoklik.png
+FormulaEditor → QPushButton,en,Braces,Braces,Braces,76,PASS,snimci/velicina_1920_en/formula-dvoklik.png
+FormulaEditor → QPushButton,fr,Braces,Accolades,Accolades,77,PASS,snimci/velicina_1920_fr/formula-dvoklik.png
+ProjectImport → QPushButton,ba,Browse…,Pregledaj…,Pregledaj…,39,PASS,snimci/wizard_ba/novi-x.png
+ProjectImport → QPushButton,en,Browse…,Browse…,Browse…,39,PASS,snimci/wizard_en/novi-x.png
+ProjectImport → QPushButton,fr,Browse…,Parcourir…,Parcourir…,44,PASS,snimci/wizard_fr/novi-x.png
+ProjectWindow → QPushButton,ba,Calculate and save,Izračunaj i sačuvaj,Izračunaj i sačuvaj,178,PASS,snimci/wizard_ba/dva-projekta.png
+ProjectWindow → QPushButton,en,Calculate and save,Calculate and save,Calculate and save,171,PASS,snimci/wizard_en/dva-projekta.png
+ProjectWindow → QPushButton,fr,Calculate and save,Calculer et enregistrer,Calculer et enregistrer,173,PASS,snimci/wizard_fr/dva-projekta.png
+FormulaEditor → QPushButton,ba,Cancel,Odustani,Odustani,88,PASS,snimci/velicina_1920_ba/formula-dvoklik.png
+OpenProjectWindow → QPushButton,ba,Cancel,Odustani,Odustani,47,PASS,snimci/wizard_ba/opis.png
+ProjectImport → QPushButton,ba,Cancel,Odustani,Odustani,176,PASS,snimci/wizard_ba/novi-x.png
+FormulaEditor → QPushButton,en,Cancel,Cancel,Cancel,76,PASS,snimci/velicina_1920_en/formula-dvoklik.png
+OpenProjectWindow → QPushButton,en,Cancel,Cancel,Cancel,44,PASS,snimci/wizard_en/opis.png
+ProjectImport → QPushButton,en,Cancel,Cancel,Cancel,158,PASS,snimci/wizard_en/novi-x.png
+FormulaEditor → QPushButton,fr,Cancel,Annuler,Annuler,77,PASS,snimci/velicina_1920_fr/formula-dvoklik.png
+OpenProjectWindow → QPushButton,fr,Cancel,Annuler,Annuler,45,PASS,snimci/wizard_fr/opis.png
+ProjectImport → QPushButton,fr,Cancel,Annuler,Annuler,164,PASS,snimci/wizard_fr/novi-x.png
+FormulaEditor → QPushButton,ba,Cases,Uslovi,Uslovi,88,PASS,snimci/velicina_1920_ba/formula-dvoklik.png
+FormulaEditor → QPushButton,en,Cases,Cases,Cases,76,PASS,snimci/velicina_1920_en/formula-dvoklik.png
+FormulaEditor → QPushButton,fr,Cases,Cas,Cas,77,PASS,snimci/velicina_1920_fr/formula-dvoklik.png
+ParameterCatalog → QLabel,ba,Category,Kategorija,Kategorija,153,PASS,snimci/zastita_brisanja_osnovni_ba/odabir.png
+ParameterCatalog → QLabel,en,Category,Category,Category,149,PASS,snimci/zastita_brisanja_osnovni_en/odabir.png
+ParameterCatalog → QLabel,fr,Category,Catégorie,Catégorie,149,PASS,snimci/zastita_brisanja_osnovni_fr/odabir.png
+ProjectImport → QPushButton,ba,Choose data file…,Izaberi datoteku…,Izaberi datoteku…,137,PASS,snimci/wizard_ba/ime-izvan-ekrana.png
+ProjectImport → QPushButton,en,Choose data file…,Choose data file…,Choose data file…,119,PASS,snimci/wizard_en/ime-izvan-ekrana.png
+ProjectImport → QPushButton,fr,Choose data file…,Choisir un fichier…,Choisir un fichier…,120,PASS,snimci/wizard_fr/ime-izvan-ekrana.png
+MethodCatalog → QPushButton,ba,Close,Zatvori,Zatvori,400,PASS,snimci/zastita_brisanja_metoda_ba/odabir.png
+ParameterCatalog → QPushButton,ba,Close,Zatvori,Zatvori,153,PASS,snimci/zastita_brisanja_osnovni_ba/odabir.png
+SettingsWindow → QPushButton,ba,Close,Zatvori,Zatvori,24,PASS,snimci/velicina_1920_ba/postavke-dvoklik.png
+MethodCatalog → QPushButton,en,Close,Close,Close,398,PASS,snimci/zastita_brisanja_metoda_en/odabir.png
+ParameterCatalog → QPushButton,en,Close,Close,Close,149,PASS,snimci/zastita_brisanja_osnovni_en/odabir.png
+SettingsWindow → QPushButton,en,Close,Close,Close,24,PASS,snimci/velicina_1920_en/postavke-dvoklik.png
+MethodCatalog → QPushButton,fr,Close,Fermer,Fermer,405,PASS,snimci/zastita_brisanja_metoda_fr/odabir.png
+ParameterCatalog → QPushButton,fr,Close,Fermer,Fermer,149,PASS,snimci/zastita_brisanja_osnovni_fr/odabir.png
+SettingsWindow → QPushButton,fr,Close,Fermer,Fermer,25,PASS,snimci/velicina_1920_fr/postavke-dvoklik.png
+AboutWindow → QLabel,ba,Contact:,Kontakt,Kontakt,21,PASS,snimci/velicina_1920_ba/o-programu-fiksno.png
+AboutWindow → QLabel,en,Contact:,Contact:,Contact:,21,PASS,snimci/velicina_1920_en/o-programu-fiksno.png
+AboutWindow → QLabel,fr,Contact:,Contact,Contact,23,PASS,snimci/velicina_1920_fr/o-programu-fiksno.png
+ProjectImport → QLabel,ba,Country,Država,Država,39,PASS,snimci/wizard_ba/novi-x.png
+ProjectImport → QLabel,en,Country,Country,Country,39,PASS,snimci/wizard_en/novi-x.png
+ProjectImport → QLabel,fr,Country,Pays,Pays,44,PASS,snimci/wizard_fr/novi-x.png
+QDialog → QLabel,ba,Critical month,Kritični mjesec,Kritični mjesec,59,PASS,snimci/vlastite_ba/param-QAFREQ.png
+QDialog → QLabel,en,Critical month,Critical month,Critical month,59,PASS,snimci/vlastite_en/param-QAFREQ.png
+QDialog → QLabel,fr,Critical month,Mois critique,Mois critique,60,PASS,snimci/vlastite_fr/param-QAFREQ.png
+ProjectImport → QLabel,ba,Decimal,Decimalni znak,Decimalni znak,137,PASS,snimci/wizard_ba/ime-izvan-ekrana.png
+ProjectImport → QLabel,en,Decimal,Decimal,Decimal,119,PASS,snimci/wizard_en/ime-izvan-ekrana.png
+ProjectImport → QLabel,fr,Decimal,Séparateur décimal,Séparateur décimal,120,PASS,snimci/wizard_fr/ime-izvan-ekrana.png
+ParameterCatalog → QLabel,ba,Default value,Početna vrijednost,Početna vrijednost,64,PASS,snimci/zastita_brisanja_koef_ba/odabir.png
+ParameterCatalog → QLabel,en,Default value,Default value,Default value,65,PASS,snimci/zastita_brisanja_koef_en/odabir.png
+ParameterCatalog → QLabel,fr,Default value,Valeur par défaut,Valeur par défaut,65,PASS,snimci/zastita_brisanja_koef_fr/odabir.png
+MethodCatalog → QPushButton,ba,Delete selected method,Obriši odabranu metodu,Obriši odabranu metodu,400,PASS,snimci/zastita_brisanja_metoda_ba/odabir.png
+MethodCatalog → QPushButton,en,Delete selected method,Delete selected method,Delete selected method,398,PASS,snimci/zastita_brisanja_metoda_en/odabir.png
+MethodCatalog → QPushButton,fr,Delete selected method,Supprimer la méthode sélectionnée,Supprimer la méthode sélectionnée,405,PASS,snimci/zastita_brisanja_metoda_fr/odabir.png
+ParameterCatalog → QPushButton,ba,Delete selected parameter,Obriši odabrani parametar,Obriši odabrani parametar,153,PASS,snimci/zastita_brisanja_osnovni_ba/odabir.png
+ParameterCatalog → QPushButton,en,Delete selected parameter,Delete selected parameter,Delete selected parameter,149,PASS,snimci/zastita_brisanja_osnovni_en/odabir.png
+ParameterCatalog → QPushButton,fr,Delete selected parameter,Supprimer le paramètre sélectionné,Supprimer le paramètre sélectionné,149,PASS,snimci/zastita_brisanja_osnovni_fr/odabir.png
+OpenProjectWindow → QPushButton,ba,Delete selected project...,Obriši projekat,Obriši projekat,47,PASS,snimci/wizard_ba/opis.png
+OpenProjectWindow → QPushButton,en,Delete selected project...,Delete selected project...,Delete selected project...,44,PASS,snimci/wizard_en/opis.png
+OpenProjectWindow → QPushButton,fr,Delete selected project...,Supprimer le projet,Supprimer le projet,45,PASS,snimci/wizard_fr/opis.png
+ProjectImport → QLabel,ba,Delimiter,Razdjelnik kolona,Razdjelnik kolona,137,PASS,snimci/wizard_ba/ime-izvan-ekrana.png
+ProjectImport → QLabel,en,Delimiter,Delimiter,Delimiter,119,PASS,snimci/wizard_en/ime-izvan-ekrana.png
+ProjectImport → QLabel,fr,Delimiter,Séparateur,Séparateur,120,PASS,snimci/wizard_fr/ime-izvan-ekrana.png
+MethodCatalog → QLabel,ba,Description,Opis,Opis,400,PASS,snimci/zastita_brisanja_metoda_ba/odabir.png
+ParameterCatalog → QLabel,ba,Description,Opis,Opis,153,PASS,snimci/zastita_brisanja_osnovni_ba/odabir.png
+ProjectImport → QLabel,ba,Description,Opis,Opis,39,PASS,snimci/wizard_ba/novi-x.png
+MethodCatalog → QLabel,en,Description,Description,Description,398,PASS,snimci/zastita_brisanja_metoda_en/odabir.png
+ParameterCatalog → QLabel,en,Description,Description,Description,149,PASS,snimci/zastita_brisanja_osnovni_en/odabir.png
+ProjectImport → QLabel,en,Description,Description,Description,39,PASS,snimci/wizard_en/novi-x.png
+MethodCatalog → QLabel,fr,Description,Description,Description,405,PASS,snimci/zastita_brisanja_metoda_fr/odabir.png
+ParameterCatalog → QLabel,fr,Description,Description,Description,149,PASS,snimci/zastita_brisanja_osnovni_fr/odabir.png
+ProjectImport → QLabel,fr,Description,Description,Description,44,PASS,snimci/wizard_fr/novi-x.png
+AboutWindow → QLabel,ba,Developed by:,Autori,Autori,21,PASS,snimci/velicina_1920_ba/o-programu-fiksno.png
+AboutWindow → QLabel,en,Developed by:,Developed by:,Developed by:,21,PASS,snimci/velicina_1920_en/o-programu-fiksno.png
+AboutWindow → QLabel,fr,Developed by:,Développé par,Développé par,23,PASS,snimci/velicina_1920_fr/o-programu-fiksno.png
+QDialog → QLabel,ba,Direct runoff fraction,Koeficijent direktnog oticaja,Koeficijent direktnog oticaja,12,PASS,snimci/odabir_ba/kapacitet-greska.png
+QDialog → QLabel,en,Direct runoff fraction,Direct runoff fraction,Direct runoff fraction,12,PASS,snimci/odabir_en/kapacitet-greska.png
+QDialog → QLabel,fr,Direct runoff fraction,Fraction de ruissellement direct,Fraction de ruissellement direct,13,PASS,snimci/stabilna_proba/koeficijenti.png
+MethodCatalog → QLabel,ba,Distribution,Raspodjela,Raspodjela,400,PASS,snimci/zastita_brisanja_metoda_ba/odabir.png
+QDialog → QLabel,ba,Distribution,Raspodjela,Raspodjela,59,PASS,snimci/vlastite_ba/param-QAFREQ.png
+MethodCatalog → QLabel,en,Distribution,Distribution,Distribution,398,PASS,snimci/zastita_brisanja_metoda_en/odabir.png
+QDialog → QLabel,en,Distribution,Distribution,Distribution,59,PASS,snimci/vlastite_en/param-QAFREQ.png
+MethodCatalog → QLabel,fr,Distribution,Distribution,Distribution,405,PASS,snimci/zastita_brisanja_metoda_fr/odabir.png
+QDialog → QLabel,fr,Distribution,Distribution,Distribution,60,PASS,snimci/vlastite_fr/param-QAFREQ.png
+OpenProjectWindow → QGroupBox,ba,Do something with selected project...,Rad s projektom,Rad s projektom,47,PASS,snimci/wizard_ba/opis.png
+OpenProjectWindow → QGroupBox,en,Do something with selected project...,Do something with selected project...,Do something with selected project...,44,PASS,snimci/wizard_en/opis.png
+OpenProjectWindow → QGroupBox,fr,Do something with selected project...,Actions,Actions,45,PASS,snimci/wizard_fr/opis.png
+MethodCatalog → QPushButton,ba,Duplicate method,Kopiraj metodu,Kopiraj metodu,400,PASS,snimci/zastita_brisanja_metoda_ba/odabir.png
+MethodCatalog → QPushButton,en,Duplicate method,Duplicate method,Duplicate method,398,PASS,snimci/zastita_brisanja_metoda_en/odabir.png
+MethodCatalog → QPushButton,fr,Duplicate method,Dupliquer la méthode,Dupliquer la méthode,405,PASS,snimci/zastita_brisanja_metoda_fr/odabir.png
+MethodCatalog → QPushButton,ba,Edit formula…,Uredi formulu…,Uredi formulu…,177,PASS,snimci/zastita_brisanja_metoda_ba/odabir.png
+QDialog → QPushButton,ba,Edit formula…,Uredi formulu…,Uredi formulu…,19,PASS,snimci/vlastite_ba/bez-objave.png
+MethodCatalog → QPushButton,en,Edit formula…,Edit formula…,Edit formula…,175,PASS,snimci/zastita_brisanja_metoda_en/odabir.png
+QDialog → QPushButton,en,Edit formula…,Edit formula…,Edit formula…,19,PASS,snimci/vlastite_en/bez-objave.png
+MethodCatalog → QPushButton,fr,Edit formula…,Modifier la formule…,Modifier la formule…,176,PASS,snimci/zastita_brisanja_metoda_fr/odabir.png
+QDialog → QPushButton,fr,Edit formula…,Modifier la formule…,Modifier la formule…,20,PASS,snimci/vlastite_fr/bez-objave.png
+ProjectWindow → QPushButton,ba,Edit project data,Uredi podatke projekta,Uredi podatke projekta,178,PASS,snimci/wizard_ba/dva-projekta.png
+ProjectWindow → QPushButton,en,Edit project data,Edit project data,Edit project data,171,PASS,snimci/wizard_en/dva-projekta.png
+ProjectWindow → QPushButton,fr,Edit project data,Modifier les données du projet,Modifier les données du projet,173,PASS,snimci/wizard_fr/dva-projekta.png
+MethodCatalog → QPushButton,ba,Edit step,Uredi korak,Uredi korak,177,PASS,snimci/zastita_brisanja_metoda_ba/odabir.png
+MethodCatalog → QPushButton,en,Edit step,Edit step,Edit step,175,PASS,snimci/zastita_brisanja_metoda_en/odabir.png
+MethodCatalog → QPushButton,fr,Edit step,Modifier l’étape,Modifier l’étape,176,PASS,snimci/zastita_brisanja_metoda_fr/odabir.png
+DataEditor → QLabel,ba,Elevation (m),Nadmorska visina (m),Nadmorska visina (m),22,PASS,snimci/radnje_ba/dodaj.png
+ProjectImport → QLabel,ba,Elevation (m),Nadmorska visina (m),Nadmorska visina (m),39,PASS,snimci/wizard_ba/novi-x.png
+DataEditor → QLabel,en,Elevation (m),Elevation (m),Elevation (m),22,PASS,snimci/radnje_en/dodaj.png
+ProjectImport → QLabel,en,Elevation (m),Elevation (m),Elevation (m),39,PASS,snimci/wizard_en/novi-x.png
+DataEditor → QLabel,fr,Elevation (m),Altitude (m),Altitude (m),26,PASS,snimci/stabilna_proba/cijeli-uredi.png
+ProjectImport → QLabel,fr,Elevation (m),Altitude (m),Altitude (m),44,PASS,snimci/wizard_fr/novi-x.png
+ProjectImport → QPushButton,ba,Enter data manually,Ručni unos podataka,Ručni unos podataka,137,PASS,snimci/wizard_ba/ime-izvan-ekrana.png
+ProjectImport → QPushButton,en,Enter data manually,Enter data manually,Enter data manually,119,PASS,snimci/wizard_en/ime-izvan-ekrana.png
+ProjectImport → QPushButton,fr,Enter data manually,Saisir les données,Saisir les données,120,PASS,snimci/wizard_fr/ime-izvan-ekrana.png
+MethodCatalog → QPushButton,ba,Export example data…,Izvezi primjer podataka…,Izvezi primjer podataka…,400,PASS,snimci/zastita_brisanja_metoda_ba/odabir.png
+MethodCatalog → QPushButton,en,Export example data…,Export example data…,Export example data…,398,PASS,snimci/zastita_brisanja_metoda_en/odabir.png
+MethodCatalog → QPushButton,fr,Export example data…,Exporter les données d’exemple…,Exporter les données d’exemple…,405,PASS,snimci/zastita_brisanja_metoda_fr/odabir.png
+ProjectWindow → QPushButton,ba,Export…,Izvezi…,Izvezi…,312,PASS,snimci/vlastite_ba/rezultat-metoda-nova-1-QAET.png
+ProjectWindow → QPushButton,en,Export…,Export…,Export…,305,PASS,snimci/vlastite_en/rezultat-metoda-nova-1-QAET.png
+ProjectWindow → QPushButton,fr,Export…,Exporter…,Exporter…,306,PASS,snimci/vlastite_fr/rezultat-metoda-nova-1-QAET.png
+ProjectImport → QLabel,ba,Folder,Folder,Folder,39,PASS,snimci/wizard_ba/novi-x.png
+ProjectImport → QLabel,en,Folder,Folder,Folder,39,PASS,snimci/wizard_en/novi-x.png
+ProjectImport → QLabel,fr,Folder,Dossier,Dossier,44,PASS,snimci/wizard_fr/novi-x.png
+QDialog → QLabel,ba,Formula,Formula,Formula,19,PASS,snimci/vlastite_ba/bez-objave.png
+QDialog → QLabel,en,Formula,Formula,Formula,19,PASS,snimci/vlastite_en/bez-objave.png
+QDialog → QLabel,fr,Formula,Formule,Formule,20,PASS,snimci/vlastite_fr/bez-objave.png
+FormulaEditor → QPushButton,ba,Fraction,Razlomak,Razlomak,88,PASS,snimci/velicina_1920_ba/formula-dvoklik.png
+FormulaEditor → QPushButton,en,Fraction,Fraction,Fraction,76,PASS,snimci/velicina_1920_en/formula-dvoklik.png
+FormulaEditor → QPushButton,fr,Fraction,Fraction,Fraction,77,PASS,snimci/velicina_1920_fr/formula-dvoklik.png
+ProjectWindow → QLabel,ba,From month,Od mjeseca,Od mjeseca,178,PASS,snimci/wizard_ba/dva-projekta.png
+ProjectWindow → QLabel,en,From month,From month,From month,171,PASS,snimci/wizard_en/dva-projekta.png
+ProjectWindow → QLabel,fr,From month,Du mois,Du mois,173,PASS,snimci/wizard_fr/dva-projekta.png
+SettingsWindow → QLabel,ba,Icon size,Veličina ikona,Veličina ikona,24,PASS,snimci/velicina_1920_ba/postavke-dvoklik.png
+SettingsWindow → QLabel,en,Icon size,Icon size,Icon size,24,PASS,snimci/velicina_1920_en/postavke-dvoklik.png
+SettingsWindow → QLabel,fr,Icon size,Taille des icônes,Taille des icônes,25,PASS,snimci/velicina_1920_fr/postavke-dvoklik.png
+QDialog → QLabel,ba,Initial soil water (mm),Početna zaliha vode (mm),Početna zaliha vode (mm),12,PASS,snimci/odabir_ba/kapacitet-greska.png
+QDialog → QLabel,en,Initial soil water (mm),Initial soil water (mm),Initial soil water (mm),12,PASS,snimci/odabir_en/kapacitet-greska.png
+QDialog → QLabel,fr,Initial soil water (mm),Réserve initiale (mm),Réserve initiale (mm),13,PASS,snimci/stabilna_proba/koeficijenti.png
+SettingsWindow → QLabel,ba,Input font size,Veličina slova u poljima za unos,Veličina slova u poljima za unos,24,PASS,snimci/velicina_1920_ba/postavke-dvoklik.png
+SettingsWindow → QLabel,en,Input font size,Input font size,Input font size,24,PASS,snimci/velicina_1920_en/postavke-dvoklik.png
+SettingsWindow → QLabel,fr,Input font size,Taille du texte des champs,Taille du texte des champs,25,PASS,snimci/velicina_1920_fr/postavke-dvoklik.png
+MethodCatalog → QLabel,ba,Input preparation,Priprema podataka,Priprema podataka,400,PASS,snimci/zastita_brisanja_metoda_ba/odabir.png
+MethodCatalog → QLabel,en,Input preparation,Input preparation,Input preparation,398,PASS,snimci/zastita_brisanja_metoda_en/odabir.png
+MethodCatalog → QLabel,fr,Input preparation,Préparation des données,Préparation des données,405,PASS,snimci/zastita_brisanja_metoda_fr/odabir.png
+FormulaEditor → QPushButton,ba,Insert symbol,Umetni simbol,Umetni simbol,88,PASS,snimci/velicina_1920_ba/formula-dvoklik.png
+FormulaEditor → QPushButton,en,Insert symbol,Insert symbol,Insert symbol,76,PASS,snimci/velicina_1920_en/formula-dvoklik.png
+FormulaEditor → QPushButton,fr,Insert symbol,Insérer un symbole,Insérer un symbole,77,PASS,snimci/velicina_1920_fr/formula-dvoklik.png
+SettingsWindow → QLabel,ba,Language,Jezik,Jezik,24,PASS,snimci/velicina_1920_ba/postavke-dvoklik.png
+SettingsWindow → QLabel,en,Language,Language,Language,24,PASS,snimci/velicina_1920_en/postavke-dvoklik.png
+SettingsWindow → QLabel,fr,Language,Langue,Langue,25,PASS,snimci/velicina_1920_fr/postavke-dvoklik.png
+DataEditor → QLabel,ba,Latitude (°),Geografska širina (°),Geografska širina (°),22,PASS,snimci/radnje_ba/dodaj.png
+ProjectImport → QLabel,ba,Latitude (°),Geografska širina (°),Geografska širina (°),39,PASS,snimci/wizard_ba/novi-x.png
+DataEditor → QLabel,en,Latitude (°),Latitude (°),Latitude (°),22,PASS,snimci/radnje_en/dodaj.png
+ProjectImport → QLabel,en,Latitude (°),Latitude (°),Latitude (°),39,PASS,snimci/wizard_en/novi-x.png
+DataEditor → QLabel,fr,Latitude (°),Latitude (°),Latitude (°),26,PASS,snimci/stabilna_proba/cijeli-uredi.png
+ProjectImport → QLabel,fr,Latitude (°),Latitude (°),Latitude (°),44,PASS,snimci/wizard_fr/novi-x.png
+ProjectImport → QLabel,ba,Longitude (°),Geografska dužina (°),Geografska dužina (°),39,PASS,snimci/wizard_ba/novi-x.png
+ProjectImport → QLabel,en,Longitude (°),Longitude (°),Longitude (°),39,PASS,snimci/wizard_en/novi-x.png
+ProjectImport → QLabel,fr,Longitude (°),Longitude (°),Longitude (°),44,PASS,snimci/wizard_fr/novi-x.png
+QDialog → QLabel,ba,Maximum melt fraction,Najveći udio topljenja snijega,Najveći udio topljenja snijega,12,PASS,snimci/odabir_ba/kapacitet-greska.png
+QDialog → QLabel,en,Maximum melt fraction,Maximum melt fraction,Maximum melt fraction,12,PASS,snimci/odabir_en/kapacitet-greska.png
+QDialog → QLabel,fr,Maximum melt fraction,Fraction de fonte maximale,Fraction de fonte maximale,13,PASS,snimci/stabilna_proba/koeficijenti.png
+SettingsWindow → QLabel,ba,Menu font size,Veličina slova u menijima,Veličina slova u menijima,24,PASS,snimci/velicina_1920_ba/postavke-dvoklik.png
+SettingsWindow → QLabel,en,Menu font size,Menu font size,Menu font size,24,PASS,snimci/velicina_1920_en/postavke-dvoklik.png
+SettingsWindow → QLabel,fr,Menu font size,Taille du texte des menus,Taille du texte des menus,25,PASS,snimci/velicina_1920_fr/postavke-dvoklik.png
+ProjectWindow → QPushButton,ba,Method catalog,Katalog metoda,Katalog metoda,178,PASS,snimci/wizard_ba/dva-projekta.png
+ProjectWindow → QPushButton,en,Method catalog,Method catalog,Method catalog,171,PASS,snimci/wizard_en/dva-projekta.png
+ProjectWindow → QPushButton,fr,Method catalog,Catalogue des méthodes,Catalogue des méthodes,173,PASS,snimci/wizard_fr/dva-projekta.png
+MethodCatalog → QLabel,ba,Method group,Grupa metoda,Grupa metoda,400,PASS,snimci/zastita_brisanja_metoda_ba/odabir.png
+MethodCatalog → QLabel,en,Method group,Method group,Method group,398,PASS,snimci/zastita_brisanja_metoda_en/odabir.png
+MethodCatalog → QLabel,fr,Method group,Famille de méthodes,Famille de méthodes,405,PASS,snimci/zastita_brisanja_metoda_fr/odabir.png
+ProjectWindow → QPushButton,ba,Method parameters,Koeficijenti metode,Koeficijenti metode,178,PASS,snimci/wizard_ba/dva-projekta.png
+ProjectWindow → QPushButton,en,Method parameters,Method parameters,Method parameters,171,PASS,snimci/wizard_en/dva-projekta.png
+ProjectWindow → QPushButton,fr,Method parameters,Paramètres de la méthode,Paramètres de la méthode,173,PASS,snimci/wizard_fr/dva-projekta.png
+MethodCatalog → QLabel,ba,Name,Naziv,Naziv,400,PASS,snimci/zastita_brisanja_metoda_ba/odabir.png
+ParameterCatalog → QLabel,ba,Name,Naziv,Naziv,153,PASS,snimci/zastita_brisanja_osnovni_ba/odabir.png
+ProjectImport → QLabel,ba,Name,Naziv,Naziv,39,PASS,snimci/wizard_ba/novi-x.png
+MethodCatalog → QLabel,en,Name,Name,Name,398,PASS,snimci/zastita_brisanja_metoda_en/odabir.png
+ParameterCatalog → QLabel,en,Name,Name,Name,149,PASS,snimci/zastita_brisanja_osnovni_en/odabir.png
+ProjectImport → QLabel,en,Name,Name,Name,39,PASS,snimci/wizard_en/novi-x.png
+MethodCatalog → QLabel,fr,Name,Nom,Nom,405,PASS,snimci/zastita_brisanja_metoda_fr/odabir.png
+ParameterCatalog → QLabel,fr,Name,Nom,Nom,149,PASS,snimci/zastita_brisanja_osnovni_fr/odabir.png
+ProjectImport → QLabel,fr,Name,Nom,Nom,44,PASS,snimci/wizard_fr/novi-x.png
+MethodCatalog → QPushButton,ba,New method,Nova metoda,Nova metoda,400,PASS,snimci/zastita_brisanja_metoda_ba/odabir.png
+MethodCatalog → QPushButton,en,New method,New method,New method,398,PASS,snimci/zastita_brisanja_metoda_en/odabir.png
+MethodCatalog → QPushButton,fr,New method,Nouvelle méthode,Nouvelle méthode,405,PASS,snimci/zastita_brisanja_metoda_fr/odabir.png
+ParameterCatalog → QPushButton,ba,New parameter,Novi parametar,Novi parametar,153,PASS,snimci/zastita_brisanja_osnovni_ba/odabir.png
+ParameterCatalog → QPushButton,en,New parameter,New parameter,New parameter,149,PASS,snimci/zastita_brisanja_osnovni_en/odabir.png
+ParameterCatalog → QPushButton,fr,New parameter,Nouveau paramètre,Nouveau paramètre,149,PASS,snimci/zastita_brisanja_osnovni_fr/odabir.png
+ProjectImport → QPushButton,ba,Next,Dalje,Dalje,39,PASS,snimci/wizard_ba/novi-x.png
+ProjectImport → QPushButton,en,Next,Next,Next,39,PASS,snimci/wizard_en/novi-x.png
+ProjectImport → QPushButton,fr,Next,Suivant,Suivant,44,PASS,snimci/wizard_fr/novi-x.png
+QMessageBox → QPushButton,ba,No,Ne,Ne,26,PASS,snimci/slojevi_ba/dijalog.png
+QMessageBox → QPushButton,en,No,No,No,26,PASS,snimci/slojevi_en/dijalog.png
+QMessageBox → QPushButton,fr,No,Non,Non,27,PASS,snimci/stabilna_proba/brisanje.png
+AboutWindow → QLabel,ba,October 2022,Oktobar 2022.,Oktobar 2022.,21,PASS,snimci/velicina_1920_ba/o-programu-fiksno.png
+AboutWindow → QLabel,en,October 2022,October 2022,October 2022,21,PASS,snimci/velicina_1920_en/o-programu-fiksno.png
+AboutWindow → QLabel,fr,October 2022,Octobre 2022,Octobre 2022,23,PASS,snimci/velicina_1920_fr/o-programu-fiksno.png
+OpenProjectWindow → QPushButton,ba,Open folder…,Otvori folder…,Otvori folder…,47,PASS,snimci/wizard_ba/opis.png
+OpenProjectWindow → QPushButton,en,Open folder…,Open folder…,Open folder…,44,PASS,snimci/wizard_en/opis.png
+OpenProjectWindow → QPushButton,fr,Open folder…,Ouvrir un dossier…,Ouvrir un dossier…,45,PASS,snimci/wizard_fr/opis.png
+OpenProjectWindow → QPushButton,ba,Open selected project...,Otvori projekat,Otvori projekat,47,PASS,snimci/wizard_ba/opis.png
+OpenProjectWindow → QPushButton,en,Open selected project...,Open selected project...,Open selected project...,44,PASS,snimci/wizard_en/opis.png
+OpenProjectWindow → QPushButton,fr,Open selected project...,Ouvrir le projet,Ouvrir le projet,45,PASS,snimci/wizard_fr/opis.png
+MethodCatalog → QLabel,ba,Output,Izlazna veličina,Izlazna veličina,400,PASS,snimci/zastita_brisanja_metoda_ba/odabir.png
+MethodCatalog → QLabel,en,Output,Output,Output,398,PASS,snimci/zastita_brisanja_metoda_en/odabir.png
+MethodCatalog → QLabel,fr,Output,Variable de sortie,Variable de sortie,405,PASS,snimci/zastita_brisanja_metoda_fr/odabir.png
+FormulaEditor → QPushButton,ba,Power,Stepen,Stepen,88,PASS,snimci/velicina_1920_ba/formula-dvoklik.png
+FormulaEditor → QPushButton,en,Power,Power,Power,76,PASS,snimci/velicina_1920_en/formula-dvoklik.png
+FormulaEditor → QPushButton,fr,Power,Puissance,Puissance,77,PASS,snimci/velicina_1920_fr/formula-dvoklik.png
+AboutWindow → QLabel,ba,"Procedures, methods, algorithms and documentation were developed and/or tested by Mirza Uzunović, Sabrija Čadro, Ognjen Žurovec, Monika Marković and Milan Gocić.","Procedure, metode, algoritme i dokumentaciju razvili su ili testirali Mirza Uzunović, Sabrija Čadro, Ognjen Žurovec, Monika Marković i Milan Gocić.","Procedure, metode, algoritme i dokumentaciju razvili su ili testirali Mirza Uzunović, Sabrija Čadro, Ognjen Žurovec, Monika Marković i Milan Gocić.",20,PASS,snimci/uzivo_fr/about-3.png
+AboutWindow → QLabel,en,"Procedures, methods, algorithms and documentation were developed and/or tested by Mirza Uzunović, Sabrija Čadro, Ognjen Žurovec, Monika Marković and Milan Gocić.","Procedures, methods, algorithms and documentation were developed and/or tested by Mirza Uzunović, Sabrija Čadro, Ognjen Žurovec, Monika Marković and Milan Gocić.","Procedures, methods, algorithms and documentation were developed and/or tested by Mirza Uzunović, Sabrija Čadro, Ognjen Žurovec, Monika Marković and Milan Gocić.",17,PASS,snimci/uzivo_fr/about-1.png
+AboutWindow → QLabel,fr,"Procedures, methods, algorithms and documentation were developed and/or tested by Mirza Uzunović, Sabrija Čadro, Ognjen Žurovec, Monika Marković and Milan Gocić.","Les procédures, méthodes, algorithmes et documents ont été développés ou testés par Mirza Uzunović, Sabrija Čadro, Ognjen Žurovec, Monika Marković et Milan Gocić.","Les procédures, méthodes, algorithmes et documents ont été développés ou testés par Mirza Uzunović, Sabrija Čadro, Ognjen Žurovec, Monika Marković et Milan Gocić.",19,PASS,snimci/uzivo_fr/about-2.png
+QDialog → QCheckBox,ba,Publish as a result,Ponudi kao rezultat,Ponudi kao rezultat,19,PASS,snimci/vlastite_ba/bez-objave.png
+QDialog → QCheckBox,en,Publish as a result,Publish as a result,Publish as a result,19,PASS,snimci/vlastite_en/bez-objave.png
+QDialog → QCheckBox,fr,Publish as a result,Rendre disponible en sortie,Rendre disponible en sortie,20,PASS,snimci/vlastite_fr/bez-objave.png
+QDialog → QLabel,ba,Rain temperature (°C),Temperatura kiše (°C),Temperatura kiše (°C),12,PASS,snimci/odabir_ba/kapacitet-greska.png
+QDialog → QLabel,en,Rain temperature (°C),Rain temperature (°C),Rain temperature (°C),12,PASS,snimci/odabir_en/kapacitet-greska.png
+QDialog → QLabel,fr,Rain temperature (°C),Température de pluie (°C),Température de pluie (°C),13,PASS,snimci/stabilna_proba/koeficijenti.png
+AboutWindow → QLabel,ba,Released:,Datum izdanja,Datum izdanja,21,PASS,snimci/velicina_1920_ba/o-programu-fiksno.png
+AboutWindow → QLabel,en,Released:,Released:,Released:,21,PASS,snimci/velicina_1920_en/o-programu-fiksno.png
+AboutWindow → QLabel,fr,Released:,Date de publication,Date de publication,23,PASS,snimci/velicina_1920_fr/o-programu-fiksno.png
+ProjectWindow → QPushButton,ba,Remove last method,Ukloni posljednju metodu,Ukloni posljednju metodu,178,PASS,snimci/wizard_ba/dva-projekta.png
+ProjectWindow → QPushButton,en,Remove last method,Remove last method,Remove last method,171,PASS,snimci/wizard_en/dva-projekta.png
+ProjectWindow → QPushButton,fr,Remove last method,Retirer la dernière méthode,Retirer la dernière méthode,173,PASS,snimci/wizard_fr/dva-projekta.png
+DataEditor → QPushButton,ba,Remove row,Ukloni red,Ukloni red,56,PASS,snimci/vlastite_ba/rucno.png
+MethodCatalog → QPushButton,ba,Remove row,Ukloni red,Ukloni red,346,PASS,snimci/zastita_brisanja_metoda_ba/odabir.png
+DataEditor → QPushButton,en,Remove row,Remove row,Remove row,56,PASS,snimci/vlastite_en/rucno.png
+MethodCatalog → QPushButton,en,Remove row,Remove row,Remove row,344,PASS,snimci/zastita_brisanja_metoda_en/odabir.png
+DataEditor → QPushButton,fr,Remove row,Supprimer la ligne,Supprimer la ligne,64,PASS,snimci/vlastite_fr/rucno.png
+MethodCatalog → QPushButton,fr,Remove row,Supprimer la ligne,Supprimer la ligne,349,PASS,snimci/zastita_brisanja_metoda_fr/odabir.png
+AboutWindow → QLabel,ba,"Reproduction and dissemination of material related to this computer software for educational, research or other non-commercial purposes are authorized without any prior written permission from the copyright holders provided the source is fully acknowledged.","Umnožavanje i širenje materijala ovog softvera u obrazovne, istraživačke i druge nekomercijalne svrhe dozvoljeno je bez prethodne pisane dozvole nosilaca prava uz potpuno navođenje izvora.","Umnožavanje i širenje materijala ovog softvera u obrazovne, istraživačke i druge nekomercijalne svrhe dozvoljeno je bez prethodne pisane dozvole nosilaca prava uz potpuno navođenje izvora.",14,PASS,snimci/komande_ba/o-programu-2.png
+AboutWindow → QLabel,en,"Reproduction and dissemination of material related to this computer software for educational, research or other non-commercial purposes are authorized without any prior written permission from the copyright holders provided the source is fully acknowledged.","Reproduction and dissemination of material related to this computer software for educational, research or other non-commercial purposes are authorized without any prior written permission from the copyright holders provided the source is fully acknowledged.","Reproduction and dissemination of material related to this computer software for educational, research or other non-commercial purposes are authorized without any prior written permission from the copyright holders provided the source is fully acknowledged.",14,PASS,snimci/komande_en/o-programu-2.png
+AboutWindow → QLabel,fr,"Reproduction and dissemination of material related to this computer software for educational, research or other non-commercial purposes are authorized without any prior written permission from the copyright holders provided the source is fully acknowledged.","La reproduction et la diffusion des documents de ce logiciel à des fins pédagogiques, scientifiques ou non commerciales sont autorisées sans accord écrit préalable des titulaires des droits, sous réserve de citer intégralement la source.","La reproduction et la diffusion des documents de ce logiciel à des fins pédagogiques, scientifiques ou non commerciales sont autorisées sans accord écrit préalable des titulaires des droits, sous réserve de citer intégralement la source.",16,PASS,snimci/stabilna_proba/cijeli-o-programu-2.png
+AboutWindow → QLabel,ba,Reproduction of material in this information product for resale or other commercial purposes is prohibited without written permission of the copyright holders.,Za umnožavanje materijala radi preprodaje ili druge komercijalne upotrebe potrebna je pisana dozvola nosilaca prava.,Za umnožavanje materijala radi preprodaje ili druge komercijalne upotrebe potrebna je pisana dozvola nosilaca prava.,14,PASS,snimci/komande_ba/o-programu-2.png
+AboutWindow → QLabel,en,Reproduction of material in this information product for resale or other commercial purposes is prohibited without written permission of the copyright holders.,Reproduction of material in this information product for resale or other commercial purposes is prohibited without written permission of the copyright holders.,Reproduction of material in this information product for resale or other commercial purposes is prohibited without written permission of the copyright holders.,14,PASS,snimci/komande_en/o-programu-2.png
+AboutWindow → QLabel,fr,Reproduction of material in this information product for resale or other commercial purposes is prohibited without written permission of the copyright holders.,La reproduction de ce contenu pour la revente ou à toute autre fin commerciale nécessite l’autorisation écrite des titulaires des droits.,La reproduction de ce contenu pour la revente ou à toute autre fin commerciale nécessite l’autorisation écrite des titulaires des droits.,16,PASS,snimci/stabilna_proba/cijeli-o-programu-2.png
+QDialog → QLabel,ba,Return period (years),Povratni period (godine),Povratni period (godine),59,PASS,snimci/vlastite_ba/param-QAFREQ.png
+QDialog → QLabel,en,Return period (years),Return period (years),Return period (years),59,PASS,snimci/vlastite_en/param-QAFREQ.png
+QDialog → QLabel,fr,Return period (years),Période de retour (ans),Période de retour (ans),60,PASS,snimci/vlastite_fr/param-QAFREQ.png
+FormulaEditor → QPushButton,ba,Root,Korijen,Korijen,88,PASS,snimci/velicina_1920_ba/formula-dvoklik.png
+FormulaEditor → QPushButton,en,Root,Root,Root,76,PASS,snimci/velicina_1920_en/formula-dvoklik.png
+FormulaEditor → QPushButton,fr,Root,Racine,Racine,77,PASS,snimci/velicina_1920_fr/formula-dvoklik.png
+AboutWindow → QLabel,ba,SRCLET 1.0 was developed as part of Jean Monnet project Modern techniques to ensure environmental sustainability in Eastern Europe - MEET (Project Reference: 621118-EPP-1-2020-1-BA-EPPJMO-MODULE) with the support of the Erasmus+ Programme of the European Union.,"SRCLET 1.0 razvijen je u okviru projekta Jean Monnet „Savremene tehnike za okolišnu održivost u istočnoj Evropi – MEET“ (621118-EPP-1-2020-1-BA-EPPJMO-MODULE), uz podršku programa Erasmus+ Evropske unije.","SRCLET 1.0 razvijen je u okviru projekta Jean Monnet „Savremene tehnike za okolišnu održivost u istočnoj Evropi – MEET“ (621118-EPP-1-2020-1-BA-EPPJMO-MODULE), uz podršku programa Erasmus+ Evropske unije.",20,PASS,snimci/uzivo_fr/about-3.png
+AboutWindow → QLabel,en,SRCLET 1.0 was developed as part of Jean Monnet project Modern techniques to ensure environmental sustainability in Eastern Europe - MEET (Project Reference: 621118-EPP-1-2020-1-BA-EPPJMO-MODULE) with the support of the Erasmus+ Programme of the European Union.,SRCLET 1.0 was developed as part of Jean Monnet project Modern techniques to ensure environmental sustainability in Eastern Europe - MEET (Project Reference: 621118-EPP-1-2020-1-BA-EPPJMO-MODULE) with the support of the Erasmus+ Programme of the European Union.,SRCLET 1.0 was developed as part of Jean Monnet project Modern techniques to ensure environmental sustainability in Eastern Europe - MEET (Project Reference: 621118-EPP-1-2020-1-BA-EPPJMO-MODULE) with the support of the Erasmus+ Programme of the European Union.,17,PASS,snimci/uzivo_fr/about-1.png
+AboutWindow → QLabel,fr,SRCLET 1.0 was developed as part of Jean Monnet project Modern techniques to ensure environmental sustainability in Eastern Europe - MEET (Project Reference: 621118-EPP-1-2020-1-BA-EPPJMO-MODULE) with the support of the Erasmus+ Programme of the European Union.,"SRCLET 1.0 a été développé dans le cadre du projet Jean Monnet « Techniques modernes pour la durabilité environnementale en Europe de l’Est – MEET » (621118-EPP-1-2020-1-BA-EPPJMO-MODULE), avec le soutien du programme Erasmus+ de l’Union européenne.","SRCLET 1.0 a été développé dans le cadre du projet Jean Monnet « Techniques modernes pour la durabilité environnementale en Europe de l’Est – MEET » (621118-EPP-1-2020-1-BA-EPPJMO-MODULE), avec le soutien du programme Erasmus+ de l’Union européenne.",19,PASS,snimci/uzivo_fr/about-2.png
+AboutWindow → QLabel,ba,"Sabrija Čadro, Mirza Uzunović","Sabrija Čadro, Mirza Uzunović","Sabrija Čadro, Mirza Uzunović",21,PASS,snimci/velicina_1920_ba/o-programu-fiksno.png
+AboutWindow → QLabel,en,"Sabrija Čadro, Mirza Uzunović","Sabrija Čadro, Mirza Uzunović","Sabrija Čadro, Mirza Uzunović",21,PASS,snimci/velicina_1920_en/o-programu-fiksno.png
+AboutWindow → QLabel,fr,"Sabrija Čadro, Mirza Uzunović","Sabrija Čadro, Mirza Uzunović","Sabrija Čadro, Mirza Uzunović",23,PASS,snimci/velicina_1920_fr/o-programu-fiksno.png
+ProjectImport → QPushButton,ba,Save and close,Sačuvaj i zatvori,Sačuvaj i zatvori,137,PASS,snimci/wizard_ba/ime-izvan-ekrana.png
+ProjectImport → QPushButton,en,Save and close,Save and close,Save and close,119,PASS,snimci/wizard_en/ime-izvan-ekrana.png
+ProjectImport → QPushButton,fr,Save and close,Enregistrer et fermer,Enregistrer et fermer,120,PASS,snimci/wizard_fr/ime-izvan-ekrana.png
+ProjectImport → QPushButton,ba,Save and open,Sačuvaj i otvori,Sačuvaj i otvori,137,PASS,snimci/wizard_ba/ime-izvan-ekrana.png
+ProjectImport → QPushButton,en,Save and open,Save and open,Save and open,119,PASS,snimci/wizard_en/ime-izvan-ekrana.png
+ProjectImport → QPushButton,fr,Save and open,Enregistrer et ouvrir,Enregistrer et ouvrir,120,PASS,snimci/wizard_fr/ime-izvan-ekrana.png
+MethodCatalog → QPushButton,ba,Save changes,Sačuvaj izmjene,Sačuvaj izmjene,400,PASS,snimci/zastita_brisanja_metoda_ba/odabir.png
+ParameterCatalog → QPushButton,ba,Save changes,Sačuvaj izmjene,Sačuvaj izmjene,153,PASS,snimci/zastita_brisanja_osnovni_ba/odabir.png
+MethodCatalog → QPushButton,en,Save changes,Save changes,Save changes,398,PASS,snimci/zastita_brisanja_metoda_en/odabir.png
+ParameterCatalog → QPushButton,en,Save changes,Save changes,Save changes,149,PASS,snimci/zastita_brisanja_osnovni_en/odabir.png
+MethodCatalog → QPushButton,fr,Save changes,Enregistrer les modifications,Enregistrer les modifications,405,PASS,snimci/zastita_brisanja_metoda_fr/odabir.png
+ParameterCatalog → QPushButton,fr,Save changes,Enregistrer les modifications,Enregistrer les modifications,149,PASS,snimci/zastita_brisanja_osnovni_fr/odabir.png
+DataEditor → QPushButton,ba,Save data,Sačuvaj podatke,Sačuvaj podatke,56,PASS,snimci/vlastite_ba/rucno.png
+DataEditor → QPushButton,en,Save data,Save data,Save data,56,PASS,snimci/vlastite_en/rucno.png
+DataEditor → QPushButton,fr,Save data,Enregistrer les données,Enregistrer les données,64,PASS,snimci/vlastite_fr/rucno.png
+ProjectWindow → QLabel,ba,Saved results,Sačuvani rezultati,Sačuvani rezultati,312,PASS,snimci/vlastite_ba/rezultat-metoda-nova-1-QAET.png
+ProjectWindow → QLabel,en,Saved results,Saved results,Saved results,305,PASS,snimci/vlastite_en/rezultat-metoda-nova-1-QAET.png
+ProjectWindow → QLabel,fr,Saved results,Résultats enregistrés,Résultats enregistrés,306,PASS,snimci/vlastite_fr/rezultat-metoda-nova-1-QAET.png
+ProjectWindow → QPushButton,ba,Select method,Odaberi metodu,Odaberi metodu,178,PASS,snimci/wizard_ba/dva-projekta.png
+ProjectWindow → QPushButton,en,Select method,Select method,Select method,171,PASS,snimci/wizard_en/dva-projekta.png
+ProjectWindow → QPushButton,fr,Select method,Sélectionner la méthode,Sélectionner la méthode,173,PASS,snimci/wizard_fr/dva-projekta.png
+OpenProjectWindow → QGroupBox,ba,Select project from the list:,Izaberite projekat s liste,Izaberite projekat s liste,47,PASS,snimci/wizard_ba/opis.png
+OpenProjectWindow → QGroupBox,en,Select project from the list:,Select project from the list:,Select project from the list:,44,PASS,snimci/wizard_en/opis.png
+OpenProjectWindow → QGroupBox,fr,Select project from the list:,Sélectionner un projet,Sélectionner un projet,45,PASS,snimci/wizard_fr/opis.png
+ProjectWindow → QLabel,ba,Selected calculation sequence,Redoslijed odabranih metoda,Redoslijed odabranih metoda,178,PASS,snimci/wizard_ba/dva-projekta.png
+ProjectWindow → QLabel,en,Selected calculation sequence,Selected calculation sequence,Selected calculation sequence,171,PASS,snimci/wizard_en/dva-projekta.png
+ProjectWindow → QLabel,fr,Selected calculation sequence,Séquence de calcul choisie,Séquence de calcul choisie,173,PASS,snimci/wizard_fr/dva-projekta.png
+ProjectWindow → QLabel,ba,Series for frequency analysis,Niz za analizu učestalosti,Niz za analizu učestalosti,178,PASS,snimci/wizard_ba/dva-projekta.png
+ProjectWindow → QLabel,en,Series for frequency analysis,Series for frequency analysis,Series for frequency analysis,171,PASS,snimci/wizard_en/dva-projekta.png
+ProjectWindow → QLabel,fr,Series for frequency analysis,Série pour l’analyse fréquentielle,Série pour l’analyse fréquentielle,173,PASS,snimci/wizard_fr/dva-projekta.png
+OpenProjectWindow → QGroupBox,ba,Short project description:,Opis projekta,Opis projekta,47,PASS,snimci/wizard_ba/opis.png
+OpenProjectWindow → QGroupBox,en,Short project description:,Short project description:,Short project description:,44,PASS,snimci/wizard_en/opis.png
+OpenProjectWindow → QGroupBox,fr,Short project description:,Description du projet,Description du projet,45,PASS,snimci/wizard_fr/opis.png
+QDialog → QLabel,ba,Snow temperature (°C),Temperatura snijega (°C),Temperatura snijega (°C),12,PASS,snimci/odabir_ba/kapacitet-greska.png
+QDialog → QLabel,en,Snow temperature (°C),Snow temperature (°C),Snow temperature (°C),12,PASS,snimci/odabir_en/kapacitet-greska.png
+QDialog → QLabel,fr,Snow temperature (°C),Température de neige (°C),Température de neige (°C),13,PASS,snimci/stabilna_proba/koeficijenti.png
+QDialog → QLabel,ba,Soil capacity (mm),Kapacitet tla (mm),Kapacitet tla (mm),12,PASS,snimci/odabir_ba/kapacitet-greska.png
+QDialog → QLabel,en,Soil capacity (mm),Soil capacity (mm),Soil capacity (mm),12,PASS,snimci/odabir_en/kapacitet-greska.png
+QDialog → QLabel,fr,Soil capacity (mm),Capacité du sol (mm),Capacité du sol (mm),13,PASS,snimci/stabilna_proba/koeficijenti.png
+ProjectImport → QLabel,ba,Station,Stanica,Stanica,39,PASS,snimci/wizard_ba/novi-x.png
+ProjectImport → QLabel,en,Station,Station,Station,39,PASS,snimci/wizard_en/novi-x.png
+ProjectImport → QLabel,fr,Station,Station,Station,44,PASS,snimci/wizard_fr/novi-x.png
+FormulaEditor → QPushButton,ba,Subscript,Indeks,Indeks,88,PASS,snimci/velicina_1920_ba/formula-dvoklik.png
+FormulaEditor → QPushButton,en,Subscript,Subscript,Subscript,76,PASS,snimci/velicina_1920_en/formula-dvoklik.png
+FormulaEditor → QPushButton,fr,Subscript,Indice,Indice,77,PASS,snimci/velicina_1920_fr/formula-dvoklik.png
+QDialog → QLabel,ba,Surplus runoff fraction,Koeficijent oticanja viška,Koeficijent oticanja viška,12,PASS,snimci/odabir_ba/kapacitet-greska.png
+QDialog → QLabel,en,Surplus runoff fraction,Surplus runoff fraction,Surplus runoff fraction,12,PASS,snimci/odabir_en/kapacitet-greska.png
+QDialog → QLabel,fr,Surplus runoff fraction,Fraction d’écoulement de l’excédent,Fraction d’écoulement de l’excédent,13,PASS,snimci/stabilna_proba/koeficijenti.png
+MethodCatalog → QLabel,ba,Symbol,Oznaka,Oznaka,400,PASS,snimci/zastita_brisanja_metoda_ba/odabir.png
+ParameterCatalog → QLabel,ba,Symbol,Oznaka,Oznaka,153,PASS,snimci/zastita_brisanja_osnovni_ba/odabir.png
+QDialog → QLabel,ba,Symbol,Oznaka,Oznaka,19,PASS,snimci/vlastite_ba/bez-objave.png
+MethodCatalog → QLabel,en,Symbol,Symbol,Symbol,398,PASS,snimci/zastita_brisanja_metoda_en/odabir.png
+ParameterCatalog → QLabel,en,Symbol,Symbol,Symbol,149,PASS,snimci/zastita_brisanja_osnovni_en/odabir.png
+QDialog → QLabel,en,Symbol,Symbol,Symbol,19,PASS,snimci/vlastite_en/bez-objave.png
+MethodCatalog → QLabel,fr,Symbol,Symbole,Symbole,405,PASS,snimci/zastita_brisanja_metoda_fr/odabir.png
+ParameterCatalog → QLabel,fr,Symbol,Symbole,Symbole,149,PASS,snimci/zastita_brisanja_osnovni_fr/odabir.png
+QDialog → QLabel,fr,Symbol,Symbole,Symbole,20,PASS,snimci/vlastite_fr/bez-objave.png
+FormulaEditor → QPushButton,ba,Test formula,Isprobaj formulu,Isprobaj formulu,88,PASS,snimci/velicina_1920_ba/formula-dvoklik.png
+FormulaEditor → QPushButton,en,Test formula,Test formula,Test formula,76,PASS,snimci/velicina_1920_en/formula-dvoklik.png
+FormulaEditor → QPushButton,fr,Test formula,Tester la formule,Tester la formule,77,PASS,snimci/velicina_1920_fr/formula-dvoklik.png
+SettingsWindow → QLabel,ba,Text font size,Veličina teksta,Veličina teksta,24,PASS,snimci/velicina_1920_ba/postavke-dvoklik.png
+SettingsWindow → QLabel,en,Text font size,Text font size,Text font size,24,PASS,snimci/velicina_1920_en/postavke-dvoklik.png
+SettingsWindow → QLabel,fr,Text font size,Taille du texte,Taille du texte,25,PASS,snimci/velicina_1920_fr/postavke-dvoklik.png
+AboutWindow → QLabel,ba,"The European Commission support for the production of this prodact does not constitute an endorsement of the contents which reflects the views only of the authors, and the Commission cannot be held responsible for any use which may be made of the information contained therein.",Podrška Evropske komisije izradi ovog proizvoda ne podrazumijeva odobravanje sadržaja. Sadržaj odražava stavove autora. Komisija ne odgovara za upotrebu navedenih informacija.,Podrška Evropske komisije izradi ovog proizvoda ne podrazumijeva odobravanje sadržaja. Sadržaj odražava stavove autora. Komisija ne odgovara za upotrebu navedenih informacija.,14,PASS,snimci/komande_ba/o-programu-3.png
+AboutWindow → QLabel,en,"The European Commission support for the production of this prodact does not constitute an endorsement of the contents which reflects the views only of the authors, and the Commission cannot be held responsible for any use which may be made of the information contained therein.","The European Commission support for the production of this product does not constitute an endorsement of the contents which reflects the views only of the authors, and the Commission cannot be held responsible for any use which may be made of the information contained therein.","The European Commission support for the production of this product does not constitute an endorsement of the contents which reflects the views only of the authors, and the Commission cannot be held responsible for any use which may be made of the information contained therein.",14,PASS,snimci/komande_en/o-programu-3.png
+AboutWindow → QLabel,fr,"The European Commission support for the production of this prodact does not constitute an endorsement of the contents which reflects the views only of the authors, and the Commission cannot be held responsible for any use which may be made of the information contained therein.","Le soutien de la Commission européenne à la réalisation de ce produit ne vaut pas approbation de son contenu, qui reflète le point de vue des auteurs. La Commission ne peut être tenue responsable de l’utilisation des informations qu’il contient.","Le soutien de la Commission européenne à la réalisation de ce produit ne vaut pas approbation de son contenu, qui reflète le point de vue des auteurs. La Commission ne peut être tenue responsable de l’utilisation des informations qu’il contient.",16,PASS,snimci/stabilna_proba/cijeli-o-programu-3.png
+AboutWindow → QLabel,ba,"The authors hope that this software tool, with God's help, will be useful to all people.","Autori se nadaju da će, uz Božiju pomoć, ovaj program koristiti svim ljudima.","Autori se nadaju da će, uz Božiju pomoć, ovaj program koristiti svim ljudima.",14,PASS,snimci/komande_ba/o-programu-2.png
+AboutWindow → QLabel,en,"The authors hope that this software tool, with God's help, will be useful to all people.","The authors hope that this software tool, with God's help, will be useful to all people.","The authors hope that this software tool, with God's help, will be useful to all people.",14,PASS,snimci/komande_en/o-programu-2.png
+AboutWindow → QLabel,fr,"The authors hope that this software tool, with God's help, will be useful to all people.",Les auteurs espèrent qu’avec l’aide de Dieu ce logiciel sera utile à tous.,Les auteurs espèrent qu’avec l’aide de Dieu ce logiciel sera utile à tous.,16,PASS,snimci/stabilna_proba/cijeli-o-programu-2.png
+ProjectWindow → QLabel,ba,To month,Do mjeseca,Do mjeseca,178,PASS,snimci/wizard_ba/dva-projekta.png
+ProjectWindow → QLabel,en,To month,To month,To month,171,PASS,snimci/wizard_en/dva-projekta.png
+ProjectWindow → QLabel,fr,To month,Au mois,Au mois,173,PASS,snimci/wizard_fr/dva-projekta.png
+MethodCatalog → QLabel,ba,Unit,Jedinica,Jedinica,400,PASS,snimci/zastita_brisanja_metoda_ba/odabir.png
+ParameterCatalog → QLabel,ba,Unit,Jedinica,Jedinica,153,PASS,snimci/zastita_brisanja_osnovni_ba/odabir.png
+MethodCatalog → QLabel,en,Unit,Unit,Unit,398,PASS,snimci/zastita_brisanja_metoda_en/odabir.png
+ParameterCatalog → QLabel,en,Unit,Unit,Unit,149,PASS,snimci/zastita_brisanja_osnovni_en/odabir.png
+MethodCatalog → QLabel,fr,Unit,Unité,Unité,405,PASS,snimci/zastita_brisanja_metoda_fr/odabir.png
+ParameterCatalog → QLabel,fr,Unit,Unité,Unité,149,PASS,snimci/zastita_brisanja_osnovni_fr/odabir.png
+MethodCatalog → QPushButton,ba,Use catalog coefficient,Preuzmi koeficijent iz kataloga,Preuzmi koeficijent iz kataloga,109,PASS,snimci/vlastite_ba/novi-koeficijent.png
+MethodCatalog → QPushButton,en,Use catalog coefficient,Use catalog coefficient,Use catalog coefficient,109,PASS,snimci/vlastite_en/novi-koeficijent.png
+MethodCatalog → QPushButton,fr,Use catalog coefficient,Utiliser le coefficient du catalogue,Utiliser le coefficient du catalogue,111,PASS,snimci/vlastite_fr/novi-koeficijent.png
+AboutWindow → QLabel,ba,Version:,Verzija,Verzija,21,PASS,snimci/velicina_1920_ba/o-programu-fiksno.png
+AboutWindow → QLabel,en,Version:,Version:,Version:,21,PASS,snimci/velicina_1920_en/o-programu-fiksno.png
+AboutWindow → QLabel,fr,Version:,Version,Version,23,PASS,snimci/velicina_1920_fr/o-programu-fiksno.png
+AboutWindow → QLabel,ba,Web:,Web-stranica,Web-stranica,21,PASS,snimci/velicina_1920_ba/o-programu-fiksno.png
+AboutWindow → QLabel,en,Web:,Web:,Web:,21,PASS,snimci/velicina_1920_en/o-programu-fiksno.png
+AboutWindow → QLabel,fr,Web:,Site web,Site web,23,PASS,snimci/velicina_1920_fr/o-programu-fiksno.png
+ProjectWindow → QLabel,ba,Working data,Radni podaci,Radni podaci,178,PASS,snimci/wizard_ba/dva-projekta.png
+ProjectWindow → QLabel,en,Working data,Working data,Working data,171,PASS,snimci/wizard_en/dva-projekta.png
+ProjectWindow → QLabel,fr,Working data,Données de travail,Données de travail,173,PASS,snimci/wizard_fr/dva-projekta.png
+QMessageBox → QPushButton,ba,Yes,Da,Da,26,PASS,snimci/slojevi_ba/dijalog.png
+QMessageBox → QPushButton,en,Yes,Yes,Yes,26,PASS,snimci/slojevi_en/dijalog.png
+QMessageBox → QPushButton,fr,Yes,Oui,Oui,27,PASS,snimci/stabilna_proba/brisanje.png
+AboutWindow → QLabel,ba,https://meet.motherlandia.org/srclet/,https://meet.motherlandia.org/srclet/,https://meet.motherlandia.org/srclet/,21,PASS,snimci/velicina_1920_ba/o-programu-fiksno.png
+AboutWindow → QLabel,en,https://meet.motherlandia.org/srclet/,https://meet.motherlandia.org/srclet/,https://meet.motherlandia.org/srclet/,21,PASS,snimci/velicina_1920_en/o-programu-fiksno.png
+AboutWindow → QLabel,fr,https://meet.motherlandia.org/srclet/,https://meet.motherlandia.org/srclet/,https://meet.motherlandia.org/srclet/,23,PASS,snimci/velicina_1920_fr/o-programu-fiksno.png
+AboutWindow → QLabel,ba,meet.jeanmonnet@gmail.com,meet.jeanmonnet@gmail.com,meet.jeanmonnet@gmail.com,21,PASS,snimci/velicina_1920_ba/o-programu-fiksno.png
+AboutWindow → QLabel,en,meet.jeanmonnet@gmail.com,meet.jeanmonnet@gmail.com,meet.jeanmonnet@gmail.com,21,PASS,snimci/velicina_1920_en/o-programu-fiksno.png
+AboutWindow → QLabel,fr,meet.jeanmonnet@gmail.com,meet.jeanmonnet@gmail.com,meet.jeanmonnet@gmail.com,23,PASS,snimci/velicina_1920_fr/o-programu-fiksno.png

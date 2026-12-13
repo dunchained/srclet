@@ -1,0 +1,115 @@
+{
+  "format_version": 1,
+  "timestamp": "2026-12-12T19:47:40+00:00",
+  "method": {
+    "group": "others",
+    "name": "QA2",
+    "symbol": "QAMOVE",
+    "source": "Sintetički izraz · čćžšđ, été",
+    "unit": "mm",
+    "output": "QAizlaz",
+    "latex": "2 * D",
+    "expression": [
+      "Multiply",
+      2,
+      "D"
+    ],
+    "version": 1,
+    "parameters": {},
+    "state": {},
+    "prepare": "",
+    "inputs": [],
+    "id": "cec21f2f1a4f416793164171712e1614",
+    "type": "a",
+    "description": "Sintetički izraz · čćžšđ, été",
+    "method_conditions": "",
+    "formula_math": [
+      "Multiply",
+      2,
+      "D"
+    ],
+    "method_formula": "2 * D",
+    "basic_parameters": "D",
+    "changable_parameters": "",
+    "other_methods": "",
+    "eto_methods": "",
+    "category": "other"
+  },
+  "formula_revision": "bfc19fb260f3664cf6eb2651c4c158e9f27de29ad820cf4b7e9f8fb68513709b",
+  "rows": [
+    {
+      "year": 2023,
+      "month": 2,
+      "inputs": {
+        "D": 24.192
+      },
+      "value": 48.384,
+      "missing": []
+    },
+    {
+      "year": 2024,
+      "month": 2,
+      "inputs": {
+        "D": 25.056
+      },
+      "value": 50.112,
+      "missing": []
+    },
+    {
+      "year": 2024,
+      "month": 4,
+      "inputs": {
+        "D": 25.92
+      },
+      "value": 51.84,
+      "missing": []
+    },
+    {
+      "year": 2024,
+      "month": 7,
+      "inputs": {
+        "D": 26.784
+      },
+      "value": 53.568,
+      "missing": []
+    }
+  ],
+  "input_period": [
+    "2023-02",
+    "2024-07"
+  ],
+  "input_result": "",
+  "station_metadata": {
+    "weather_station": "",
+    "weather_station_country": "",
+    "weather_station_latitude": "",
+    "weather_station_longitude": "",
+    "weather_station_elevation": "",
+    "project_description": "",
+    "skip_rows": "1",
+    "source_file": "hidro.csv",
+    "import_columns": [
+      {
+        "header": "Year",
+        "id": "Year"
+      },
+      {
+        "header": "Month",
+        "id": "Month"
+      },
+      {
+        "header": "Deficit",
+        "id": "Deficit"
+      }
+    ],
+    "decimal": ".",
+    "delimiter": "auto",
+    "format_version": 2,
+    "columns": [
+      "Year",
+      "Month",
+      "Deficit"
+    ]
+  },
+  "station": ""
+}

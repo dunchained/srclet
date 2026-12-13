@@ -1,0 +1,22 @@
+Moduli 29 cwd /var/tmp/srcletQA-a47zrg0m/ime_uredi_ba_y47d2yok/srclet profil /var/tmp/srcletQA-a47zrg0m/ime_uredi_ba_y47d2yok/profil
+Mreža Inter-|   Receive                                                |  Transmit
+ face |bytes    packets errs drop fifo frame compressed multicast|bytes    packets errs drop fifo colls carrier compressed
+    lo:       0       0    0    0    0     0          0         0        0       0    0    0    0     0       0          0
+
+Traceback (most recent call last):
+  File "/var/tmp/srcletQA-a47zrg0m/ime_uredi_ba_y47d2yok/srclet/windows/project/method_selection.py", line 373, in open_data
+    if DataEditor(self.panel.project, self).exec():
+       ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/var/tmp/srcletQA-a47zrg0m/ime_uredi_ba_y47d2yok/srclet/windows/project/data_editor.py", line 24, in __init__
+    load_project(project) if project else ({}, ["Year", "Month"], [{}])
+    ~~~~~~~~~~~~^^^^^^^^^
+  File "/var/tmp/srcletQA-a47zrg0m/ime_uredi_ba_y47d2yok/srclet/plambas/monthly_data.py", line 157, in load_project
+    meta = json.loads((path / "data.json").read_text(encoding="utf-8-sig"))
+                      ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib64/python3.14/pathlib/__init__.py", line 787, in read_text
+    with self.open(mode='r', encoding=encoding, errors=errors, newline=newline) as f:
+         ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib64/python3.14/pathlib/__init__.py", line 771, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/var/tmp/srcletQA-a47zrg0m/ime_uredi_ba_y47d2yok/srclet/projects/QA Isti naziv/data.json'

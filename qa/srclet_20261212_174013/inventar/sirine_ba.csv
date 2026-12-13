@@ -1,0 +1,139 @@
+﻿Katalog,Oznaka,Jezik,Polje,Tekst,Font px,Polje px,Kursor,Širina,Snimak
+basic,Deficit,ba,name,Manjak vode,114,278,11,Unutar procjene,snimci/dodatni_1920_ba/parametar-basic-Deficit.png
+basic,Deficit,ba,description,Manjak vode,114,278,11,Unutar procjene,snimci/dodatni_1920_ba/parametar-basic-Deficit.png
+basic,Deficit,ba,unit,mm/month,102,278,8,Unutar procjene,snimci/dodatni_1920_ba/parametar-basic-Deficit.png
+basic,ET0,ba,name,Referentna ET,125,278,13,Unutar procjene,snimci/dodatni_1920_ba/parametar-basic-ET0.png
+basic,ET0,ba,description,Referentna ET,125,278,13,Unutar procjene,snimci/dodatni_1920_ba/parametar-basic-ET0.png
+basic,ET0,ba,unit,mm/month,102,278,8,Unutar procjene,snimci/dodatni_1920_ba/parametar-basic-ET0.png
+basic,EstimateET,ba,name,Procijenjena ET,136,278,15,Unutar procjene,snimci/dodatni_1920_ba/parametar-basic-EstimateET.png
+basic,EstimateET,ba,description,Procijenjena ET,136,278,15,Unutar procjene,snimci/dodatni_1920_ba/parametar-basic-EstimateET.png
+basic,EstimateET,ba,unit,mm/month,102,278,8,Unutar procjene,snimci/dodatni_1920_ba/parametar-basic-EstimateET.png
+basic,FAOPM,ba,name,Referentna FAO-56 ET,194,278,20,Unutar procjene,snimci/dodatni_1920_ba/parametar-basic-FAOPM.png
+basic,FAOPM,ba,description,Referentna FAO-56 ET,194,278,20,Unutar procjene,snimci/dodatni_1920_ba/parametar-basic-FAOPM.png
+basic,FAOPM,ba,unit,mm/month,102,278,8,Unutar procjene,snimci/dodatni_1920_ba/parametar-basic-FAOPM.png
+basic,G,ba,name,Toplotni tok u tlu,151,278,18,Unutar procjene,snimci/dodatni_1920_ba/parametar-basic-G.png
+basic,G,ba,description,Toplotni tok u tlu,151,278,18,Unutar procjene,snimci/dodatni_1920_ba/parametar-basic-G.png
+basic,G,ba,unit,MJ/m²/day,93,278,9,Unutar procjene,snimci/dodatni_1920_ba/parametar-basic-G.png
+basic,M,ba,name,Mjesec,62,278,6,Unutar procjene,snimci/dodatni_1920_ba/parametar-basic-M.png
+basic,M,ba,description,Redni broj mjeseca za koji se vrši proračun.,382,278,44,Šire,snimci/dodatni_1920_ba/parametar-basic-M.png
+basic,M,ba,unit,,0,278,0,Unutar procjene,snimci/dodatni_1920_ba/parametar-basic-M.png
+basic,PRCP,ba,name,Padavine,81,278,8,Unutar procjene,snimci/dodatni_1920_ba/parametar-basic-PRCP.png
+basic,PRCP,ba,description,Suma mjesečnih padavina.,238,278,24,Unutar procjene,snimci/dodatni_1920_ba/parametar-basic-PRCP.png
+basic,PRCP,ba,unit,mm,36,278,2,Unutar procjene,snimci/dodatni_1920_ba/parametar-basic-PRCP.png
+basic,RHmax,ba,name,Maksimalna relativna vlažnost zraka,321,278,35,Šire,snimci/dodatni_1920_ba/parametar-basic-RHmax.png
+basic,RHmax,ba,description,Maksimalna mjesečna relativna vlažnost zraka u procentima.,540,278,58,Šire,snimci/dodatni_1920_ba/parametar-basic-RHmax.png
+basic,RHmax,ba,unit,%,16,278,1,Unutar procjene,snimci/dodatni_1920_ba/parametar-basic-RHmax.png
+basic,RHmean,ba,name,Srednja relativna vlažnost zraka,281,278,32,Šire,snimci/dodatni_1920_ba/parametar-basic-RHmean.png
+basic,RHmean,ba,description,Srednja mjesečna relativna vlažnost zraka u procentima.,500,278,55,Šire,snimci/dodatni_1920_ba/parametar-basic-RHmean.png
+basic,RHmean,ba,unit,%,16,278,1,Unutar procjene,snimci/dodatni_1920_ba/parametar-basic-RHmean.png
+basic,RHmin,ba,name,Minimalna relativna vlažnost zraka,308,278,34,Šire,snimci/dodatni_1920_ba/parametar-basic-RHmin.png
+basic,RHmin,ba,description,Minimalna mjesečna relativna vlažnost zraka u procentima.,526,278,57,Šire,snimci/dodatni_1920_ba/parametar-basic-RHmin.png
+basic,RHmin,ba,unit,%,16,278,1,Unutar procjene,snimci/dodatni_1920_ba/parametar-basic-RHmin.png
+basic,Ra,ba,name,Ekstraterestričko zračenje,229,278,26,Unutar procjene,snimci/dodatni_1920_ba/parametar-basic-Ra.png
+basic,Ra,ba,description,Ekstraterestričko zračenje,229,278,26,Unutar procjene,snimci/dodatni_1920_ba/parametar-basic-Ra.png
+basic,Ra,ba,unit,MJ/m²/day,93,278,9,Unutar procjene,snimci/dodatni_1920_ba/parametar-basic-Ra.png
+basic,Rn,ba,name,Neto zračenje,123,278,13,Unutar procjene,snimci/dodatni_1920_ba/parametar-basic-Rn.png
+basic,Rn,ba,description,Neto zračenje,123,278,13,Unutar procjene,snimci/dodatni_1920_ba/parametar-basic-Rn.png
+basic,Rn,ba,unit,MJ/m²/day,93,278,9,Unutar procjene,snimci/dodatni_1920_ba/parametar-basic-Rn.png
+basic,Rs,ba,name,Sunčevo zračenje,154,278,16,Unutar procjene,snimci/dodatni_1920_ba/parametar-basic-Rs.png
+basic,Rs,ba,description,Dnevno globalno kratkotalasno sunčevo zračenje.,442,278,47,Šire,snimci/dodatni_1920_ba/parametar-basic-Rs.png
+basic,Rs,ba,unit,MJ/㎡/day,88,278,8,Unutar procjene,snimci/dodatni_1920_ba/parametar-basic-Rs.png
+basic,Tdew,ba,name,Temperatura rosišta,179,278,19,Unutar procjene,snimci/dodatni_1920_ba/parametar-basic-Tdew.png
+basic,Tdew,ba,description,Temperatura tačke rose u °C.,258,278,28,Unutar procjene,snimci/dodatni_1920_ba/parametar-basic-Tdew.png
+basic,Tdew,ba,unit,°C,20,278,2,Unutar procjene,snimci/dodatni_1920_ba/parametar-basic-Tdew.png
+basic,Tmax,ba,name,Maksimalna temperatura,225,278,22,Unutar procjene,snimci/dodatni_1920_ba/parametar-basic-Tmax.png
+basic,Tmax,ba,description,Srednja mjesečna maksimalna temperatura zraka u °C.,487,278,51,Šire,snimci/dodatni_1920_ba/parametar-basic-Tmax.png
+basic,Tmax,ba,unit,°C,20,278,2,Unutar procjene,snimci/dodatni_1920_ba/parametar-basic-Tmax.png
+basic,Tmean,ba,name,Srednja temperatura,185,278,19,Unutar procjene,snimci/dodatni_1920_ba/parametar-basic-Tmean.png
+basic,Tmean,ba,description,Srednja mjesečna temperatura zraka u °C.,374,278,40,Šire,snimci/dodatni_1920_ba/parametar-basic-Tmean.png
+basic,Tmean,ba,unit,°C,20,278,2,Unutar procjene,snimci/dodatni_1920_ba/parametar-basic-Tmean.png
+basic,Tmin,ba,name,Minimalna temperatura,212,278,21,Unutar procjene,snimci/dodatni_1920_ba/parametar-basic-Tmin.png
+basic,Tmin,ba,description,Srednja mjesečna minimalna temperatura zraka u °C.,474,278,50,Šire,snimci/dodatni_1920_ba/parametar-basic-Tmin.png
+basic,Tmin,ba,unit,°C,20,278,2,Unutar procjene,snimci/dodatni_1920_ba/parametar-basic-Tmin.png
+basic,Y,ba,name,Godina,64,278,6,Unutar procjene,snimci/dodatni_1920_ba/parametar-basic-Y.png
+basic,Y,ba,description,Kalendarska godina za koju se vrši proračun.,397,278,44,Šire,snimci/dodatni_1920_ba/parametar-basic-Y.png
+basic,Y,ba,unit,,0,278,0,Unutar procjene,snimci/dodatni_1920_ba/parametar-basic-Y.png
+basic,dailyDepth,ba,name,Dnevna potrošnja vode,207,278,21,Unutar procjene,snimci/dodatni_1920_ba/parametar-basic-dailyDepth.png
+basic,dailyDepth,ba,description,Dnevna potrošnja vode,207,278,21,Unutar procjene,snimci/dodatni_1920_ba/parametar-basic-dailyDepth.png
+basic,dailyDepth,ba,unit,mm/day,75,278,6,Unutar procjene,snimci/dodatni_1920_ba/parametar-basic-dailyDepth.png
+basic,ea,ba,name,Stvarni pritisak vodene pare,249,278,28,Unutar procjene,snimci/dodatni_1920_ba/parametar-basic-ea.png
+basic,ea,ba,description,Stvarni pritisak vodene pare,249,278,28,Unutar procjene,snimci/dodatni_1920_ba/parametar-basic-ea.png
+basic,ea,ba,unit,kPa,32,278,3,Unutar procjene,snimci/dodatni_1920_ba/parametar-basic-ea.png
+basic,heatIndex,ba,name,Godišnji toplotni indeks,210,278,24,Unutar procjene,snimci/dodatni_1920_ba/parametar-basic-heatIndex.png
+basic,heatIndex,ba,description,Godišnji toplotni indeks,210,278,24,Unutar procjene,snimci/dodatni_1920_ba/parametar-basic-heatIndex.png
+basic,heatIndex,ba,unit,,0,278,0,Unutar procjene,snimci/dodatni_1920_ba/parametar-basic-heatIndex.png
+basic,kRs,ba,name,Koeficijent zračenja za stanicu,266,278,31,Unutar procjene,snimci/dodatni_1920_ba/parametar-basic-kRs.png
+basic,kRs,ba,description,Koeficijent zračenja za stanicu,266,278,31,Unutar procjene,snimci/dodatni_1920_ba/parametar-basic-kRs.png
+basic,kRs,ba,unit,°C⁻⁰·⁵,45,278,6,Unutar procjene,snimci/dodatni_1920_ba/parametar-basic-kRs.png
+basic,n,ba,name,Trajanje sijanja sunca,190,278,22,Unutar procjene,snimci/dodatni_1920_ba/parametar-basic-n.png
+basic,n,ba,description,Stvarno trajanje sijanja sunca u satima dnevno.,419,278,47,Šire,snimci/dodatni_1920_ba/parametar-basic-n.png
+basic,n,ba,unit,h/day,51,278,5,Unutar procjene,snimci/dodatni_1920_ba/parametar-basic-n.png
+basic,offset,ba,name,Temperaturni koeficijent za stanicu,312,278,35,Šire,snimci/dodatni_1920_ba/parametar-basic-offset.png
+basic,offset,ba,description,Temperaturni koeficijent za stanicu,312,278,35,Šire,snimci/dodatni_1920_ba/parametar-basic-offset.png
+basic,offset,ba,unit,°C,20,278,2,Unutar procjene,snimci/dodatni_1920_ba/parametar-basic-offset.png
+basic,u2,ba,name,Brzina vjetra na 2 m,177,278,20,Unutar procjene,snimci/dodatni_1920_ba/parametar-basic-u2.png
+basic,u2,ba,description,Brzina vjetra na 2 m,177,278,20,Unutar procjene,snimci/dodatni_1920_ba/parametar-basic-u2.png
+basic,u2,ba,unit,m/s,34,278,3,Unutar procjene,snimci/dodatni_1920_ba/parametar-basic-u2.png
+basic,uz,ba,name,Brzina vjetra,112,278,13,Unutar procjene,snimci/dodatni_1920_ba/parametar-basic-uz.png
+basic,uz,ba,description, Srednja dnevna brzina vjetra na mjernoj visini u m/s.,471,278,54,Šire,snimci/dodatni_1920_ba/parametar-basic-uz.png
+basic,uz,ba,unit,m/s,34,278,3,Unutar procjene,snimci/dodatni_1920_ba/parametar-basic-uz.png
+basic,z,ba,name,Nadmorska visina,160,278,16,Unutar procjene,snimci/dodatni_1920_ba/parametar-basic-z.png
+basic,z,ba,description,Nadmorska visina u metrima.,263,278,27,Unutar procjene,snimci/dodatni_1920_ba/parametar-basic-z.png
+basic,z,ba,unit,m,18,278,1,Unutar procjene,snimci/dodatni_1920_ba/parametar-basic-z.png
+basic,Φ,ba,name,Geografska širina,156,278,17,Unutar procjene,snimci/dodatni_1920_ba/parametar-basic-Φ.png
+basic,Φ,ba,description,"Geografska širina u decimalnim stepenima. Sjeverna je pozitivna, a južna negativna.",745,278,83,Šire,snimci/dodatni_1920_ba/parametar-basic-Φ.png
+basic,Φ,ba,unit,decimal degrees,147,278,15,Unutar procjene,snimci/dodatni_1920_ba/parametar-basic-Φ.png
+changable,as,ba,name,Ångström aₛ,110,196,11,Unutar procjene,snimci/dodatni_1920_ba/parametar-changable-as.png
+changable,as,ba,description,Ångström aₛ,110,196,11,Unutar procjene,snimci/dodatni_1920_ba/parametar-changable-as.png
+changable,as,ba,unit,,0,196,0,Unutar procjene,snimci/dodatni_1920_ba/parametar-changable-as.png
+changable,bs,ba,name,Ångström bₛ,111,196,11,Unutar procjene,snimci/dodatni_1920_ba/parametar-changable-bs.png
+changable,bs,ba,description,Ångström bₛ,111,196,11,Unutar procjene,snimci/dodatni_1920_ba/parametar-changable-bs.png
+changable,bs,ba,unit,,0,196,0,Unutar procjene,snimci/dodatni_1920_ba/parametar-changable-bs.png
+changable,capacity,ba,name,Kapacitet tla (mm),162,196,18,Unutar procjene,snimci/dodatni_1920_ba/parametar-changable-capacity.png
+changable,capacity,ba,description,Kapacitet tla (mm),162,196,18,Unutar procjene,snimci/dodatni_1920_ba/parametar-changable-capacity.png
+changable,capacity,ba,unit,mm,36,196,2,Unutar procjene,snimci/dodatni_1920_ba/parametar-changable-capacity.png
+changable,direct,ba,name,Koeficijent direktnog oticaja,249,196,29,Šire,snimci/dodatni_1920_ba/parametar-changable-direct.png
+changable,direct,ba,description,Koeficijent direktnog oticaja,249,196,29,Šire,snimci/dodatni_1920_ba/parametar-changable-direct.png
+changable,direct,ba,unit,,0,196,0,Unutar procjene,snimci/dodatni_1920_ba/parametar-changable-direct.png
+changable,initial,ba,name,Početna zaliha vode (mm),229,196,24,Šire,snimci/dodatni_1920_ba/parametar-changable-initial.png
+changable,initial,ba,description,Početna zaliha vode (mm),229,196,24,Šire,snimci/dodatni_1920_ba/parametar-changable-initial.png
+changable,initial,ba,unit,mm,36,196,2,Unutar procjene,snimci/dodatni_1920_ba/parametar-changable-initial.png
+changable,kRs,ba,name,Koeficijent zračenja,173,196,20,Unutar procjene,snimci/dodatni_1920_ba/parametar-changable-kRs.png
+changable,kRs,ba,description,Koeficijent zračenja,173,196,20,Unutar procjene,snimci/dodatni_1920_ba/parametar-changable-kRs.png
+changable,kRs,ba,unit,°C⁻⁰·⁵,45,196,6,Unutar procjene,snimci/dodatni_1920_ba/parametar-changable-kRs.png
+changable,latent,ba,name,Latentna toplota isparavanja,255,196,28,Šire,snimci/dodatni_1920_ba/parametar-changable-latent.png
+changable,latent,ba,description,Latentna toplota isparavanja,255,196,28,Šire,snimci/dodatni_1920_ba/parametar-changable-latent.png
+changable,latent,ba,unit,MJ/kg,51,196,5,Unutar procjene,snimci/dodatni_1920_ba/parametar-changable-latent.png
+changable,lower,ba,name,Kapacitet donjeg sloja tla,224,196,26,Šire,snimci/dodatni_1920_ba/parametar-changable-lower.png
+changable,lower,ba,description,Kapacitet donjeg sloja tla,224,196,26,Šire,snimci/dodatni_1920_ba/parametar-changable-lower.png
+changable,lower,ba,unit,mm,36,196,2,Unutar procjene,snimci/dodatni_1920_ba/parametar-changable-lower.png
+changable,melt,ba,name,Najveći udio topljenja snijega,260,196,30,Šire,snimci/dodatni_1920_ba/parametar-changable-melt.png
+changable,melt,ba,description,Najveći udio topljenja snijega,260,196,30,Šire,snimci/dodatni_1920_ba/parametar-changable-melt.png
+changable,melt,ba,unit,,0,196,0,Unutar procjene,snimci/dodatni_1920_ba/parametar-changable-melt.png
+changable,month,ba,name,Kritični mjesec,129,196,15,Unutar procjene,snimci/dodatni_1920_ba/parametar-changable-month.png
+changable,month,ba,description,Kritični mjesec,129,196,15,Unutar procjene,snimci/dodatni_1920_ba/parametar-changable-month.png
+changable,month,ba,unit,,0,196,0,Unutar procjene,snimci/dodatni_1920_ba/parametar-changable-month.png
+changable,offset,ba,name,Temperaturni pomak,188,196,18,Unutar procjene,snimci/dodatni_1920_ba/parametar-changable-offset.png
+changable,offset,ba,description,Temperaturni pomak,188,196,18,Unutar procjene,snimci/dodatni_1920_ba/parametar-changable-offset.png
+changable,offset,ba,unit,°C,20,196,2,Unutar procjene,snimci/dodatni_1920_ba/parametar-changable-offset.png
+changable,rain_temp,ba,name,Temperatura kiše (°C),191,196,21,Unutar procjene,snimci/dodatni_1920_ba/parametar-changable-rain_temp.png
+changable,rain_temp,ba,description,Temperatura kiše (°C),191,196,21,Unutar procjene,snimci/dodatni_1920_ba/parametar-changable-rain_temp.png
+changable,rain_temp,ba,unit,,0,196,0,Unutar procjene,snimci/dodatni_1920_ba/parametar-changable-rain_temp.png
+changable,runoff,ba,name,Koeficijent oticanja viška,218,196,26,Šire,snimci/dodatni_1920_ba/parametar-changable-runoff.png
+changable,runoff,ba,description,Koeficijent oticanja viška,218,196,26,Šire,snimci/dodatni_1920_ba/parametar-changable-runoff.png
+changable,runoff,ba,unit,,0,196,0,Unutar procjene,snimci/dodatni_1920_ba/parametar-changable-runoff.png
+changable,seconds,ba,name,Dnevno vrijeme rada,186,196,19,Unutar procjene,snimci/dodatni_1920_ba/parametar-changable-seconds.png
+changable,seconds,ba,description,Dnevno vrijeme rada,186,196,19,Unutar procjene,snimci/dodatni_1920_ba/parametar-changable-seconds.png
+changable,seconds,ba,unit,s/day,48,196,5,Unutar procjene,snimci/dodatni_1920_ba/parametar-changable-seconds.png
+changable,snow_temp,ba,name,Temperatura snijega (°C),220,196,24,Šire,snimci/dodatni_1920_ba/parametar-changable-snow_temp.png
+changable,snow_temp,ba,description,Temperatura snijega (°C),220,196,24,Šire,snimci/dodatni_1920_ba/parametar-changable-snow_temp.png
+changable,snow_temp,ba,unit,,0,196,0,Unutar procjene,snimci/dodatni_1920_ba/parametar-changable-snow_temp.png
+changable,surface,ba,name,Kapacitet površinskog sloja tla,270,196,31,Šire,snimci/dodatni_1920_ba/parametar-changable-surface.png
+changable,surface,ba,description,Kapacitet površinskog sloja tla,270,196,31,Šire,snimci/dodatni_1920_ba/parametar-changable-surface.png
+changable,surface,ba,unit,mm,36,196,2,Unutar procjene,snimci/dodatni_1920_ba/parametar-changable-surface.png
+changable,wind_height,ba,name,Visina mjerenja vjetra (m),226,196,26,Šire,snimci/dodatni_1920_ba/parametar-changable-wind_height.png
+changable,wind_height,ba,description,Visina mjerenja vjetra (m),226,196,26,Šire,snimci/dodatni_1920_ba/parametar-changable-wind_height.png
+changable,wind_height,ba,unit,,0,196,0,Unutar procjene,snimci/dodatni_1920_ba/parametar-changable-wind_height.png
+changable,years,ba,name,Povratni period (godine),216,196,24,Šire,snimci/dodatni_1920_ba/parametar-changable-years.png
+changable,years,ba,description,Povratni period (godine),216,196,24,Šire,snimci/dodatni_1920_ba/parametar-changable-years.png
+changable,years,ba,unit,,0,196,0,Unutar procjene,snimci/dodatni_1920_ba/parametar-changable-years.png

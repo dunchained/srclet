@@ -1,0 +1,148 @@
+{
+  "format_version": 1,
+  "timestamp": "2026-12-12T17:26:15+00:00",
+  "method": {
+    "id": "q24",
+    "name": "Irrigation hydromodule",
+    "symbol": "q24",
+    "unit": "L/s/ha",
+    "group": "hydro",
+    "output": "q24",
+    "parameters": {},
+    "source": "Čadro (2019), §5.1.2.3, (37)",
+    "expression": [
+      "Divide",
+      [
+        "Multiply",
+        10000,
+        "D"
+      ],
+      [
+        "Multiply",
+        86400,
+        "d"
+      ]
+    ],
+    "latex": "\\frac{\\left(10000\\cdot D\\right)}{\\left(86400\\cdot d\\right)}",
+    "version": 1,
+    "order": 0,
+    "type": "a",
+    "description": "Čadro (2019), §5.1.2.3, (37)",
+    "method_conditions": "",
+    "method_formula": "\\frac{\\left(10000\\cdot D\\right)}{\\left(86400\\cdot d\\right)}",
+    "formula_math": [
+      "Divide",
+      [
+        "Multiply",
+        10000,
+        "D"
+      ],
+      [
+        "Multiply",
+        86400,
+        "d"
+      ]
+    ],
+    "basic_parameters": "D, d",
+    "changable_parameters": "",
+    "other_methods": "",
+    "eto_methods": "",
+    "category": "other"
+  },
+  "formula_revision": "c3ba48e57f92b62a58d6f66e185f1ae6a93d0389b14931ed54253ee2f55a24dd",
+  "rows": [
+    {
+      "year": 2023,
+      "month": 12,
+      "inputs": {
+        "d": 31,
+        "D": 5.0
+      },
+      "value": 0.018667861409796895,
+      "missing": []
+    },
+    {
+      "year": 2024,
+      "month": 1,
+      "inputs": {
+        "d": 31,
+        "D": 50.0
+      },
+      "value": 0.18667861409796893,
+      "missing": []
+    },
+    {
+      "year": 2024,
+      "month": 2,
+      "inputs": {
+        "d": 29,
+        "D": 0.0
+      },
+      "value": 0.0,
+      "missing": []
+    },
+    {
+      "year": 2024,
+      "month": 3,
+      "inputs": {
+        "d": 31,
+        "D": 20.0
+      },
+      "value": 0.07467144563918758,
+      "missing": []
+    }
+  ],
+  "input_period": [
+    "2023-12",
+    "2024-03"
+  ],
+  "input_result": "9134e736515c45848073f5c9fc2b528c.json",
+  "station_metadata": {
+    "weather_station": "",
+    "weather_station_country": "",
+    "weather_station_latitude": "",
+    "weather_station_longitude": "",
+    "weather_station_elevation": "",
+    "project_description": "",
+    "skip_rows": "1",
+    "source_file": "poznati.csv",
+    "import_columns": [
+      {
+        "header": "Year",
+        "id": "Year"
+      },
+      {
+        "header": "Month",
+        "id": "Month"
+      },
+      {
+        "header": "Xqa",
+        "id": "Xqa"
+      },
+      {
+        "header": "PRCP",
+        "id": "PRCP"
+      },
+      {
+        "header": "ET0",
+        "id": "ET0"
+      },
+      {
+        "header": "Deficit",
+        "id": "Deficit"
+      }
+    ],
+    "decimal": ".",
+    "delimiter": "auto",
+    "format_version": 2,
+    "columns": [
+      "Year",
+      "Month",
+      "Xqa",
+      "PRCP",
+      "ET0",
+      "Deficit"
+    ]
+  },
+  "station": ""
+}

@@ -1,0 +1,47 @@
+﻿Putanja,Katalog,Oznaka,Naziv,Jedinica,Vrijednost,Opis,Kategorija,GUI,Uvoz
+parameters/basic/Deficit.json,basic,Deficit,Water deficit,mm/month,,Water deficit,rain,True,True
+parameters/basic/ET0.json,basic,ET0,Reference ET,mm/month,,Reference ET,ET0,True,True
+parameters/basic/EstimateET.json,basic,EstimateET,Estimated ET,mm/month,,Estimated ET,ET0,True,True
+parameters/basic/FAOPM.json,basic,FAOPM,Reference FAO-56 ET,mm/month,,Reference FAO-56 ET,ET0,True,True
+parameters/basic/G.json,basic,G,Soil heat flux,MJ/m²/day,,Soil heat flux,radiation,True,True
+parameters/basic/Ra.json,basic,Ra,Extraterrestrial radiation,MJ/m²/day,,Extraterrestrial radiation,radiation,True,True
+parameters/basic/Rn.json,basic,Rn,Net radiation,MJ/m²/day,,Net radiation,radiation,True,True
+parameters/basic/bp_c0o0x5j6.json,basic,Φ,Latitude,decimal degrees,,"Latitude in decimal degrees. Positive for northern latitude, and negative for southern.",radiation,True,True
+parameters/basic/bp_c1k5s3s2.json,basic,Tmax,Maximum temperature,°C,,Average monthly maximum air temperature in degree Celsious,temperature,True,True
+parameters/basic/bp_c7d5c6h7.json,basic,uz,Wind speed,m/s,," Mean daily wind speed at ""zu"" height in meters per second",wind,True,True
+parameters/basic/bp_d2k3p2i5.json,basic,RHmean,Mean reletive air humidity,%,,Average monthly reletive air humidity in procentages,humidity,True,True
+parameters/basic/bp_e4c4o0e2.json,basic,RHmax,Maximum relative air humidity,%,,Maximum monthly relative air humidity in procentage,humidity,True,True
+parameters/basic/bp_e4m8b4x3.json,basic,Rs,Solar radiation,MJ/㎡/day,,Daily global solar radiation (shortwave),radiation,True,True
+parameters/basic/bp_f3f4u4k0.json,basic,n,Insolation,h/day,,Actual sunshine duration in hours per day,radiation,True,True
+parameters/basic/bp_f6u8u7b5.json,basic,Y,Year,,,Ordinal number of the year for which the calculation is performed.,other,True,True
+parameters/basic/bp_g8e7p5r5.json,basic,Tmin,Minimum temperature,°C,,Average minimum monthly air temperature in degree Celsious,temperature,True,True
+parameters/basic/bp_h7r0v4u3.json,basic,RHmin,Minimum relative air humidity,%,,Minimum monthly relative air humidity in procentages,humidity,True,True
+parameters/basic/bp_l8e8a0l5.json,basic,Tdew,Dew point temperature,°C,,Dew point temperature in degrees Celsious,temperature,True,True
+parameters/basic/bp_n5d5w4o0.json,basic,z,Elevation,m,,Elevation above sea level in meters,other,True,True
+parameters/basic/bp_q1b6o4t5.json,basic,Tmean,Mean temperature,°C,,Mean monthly air temperature in degree Celsious,temperature,True,True
+parameters/basic/bp_t2s8j3f1.json,basic,PRCP,Precipitation,mm,,Sum of monthly precipitation,rain,True,True
+parameters/basic/bp_z4n3f4b1.json,basic,M,Month,,,Ordinal number of the month for which the calculation is performed.,other,True,True
+parameters/basic/dailyDepth.json,basic,dailyDepth,Daily irrigation depth,mm/day,,Daily irrigation depth,rain,True,True
+parameters/basic/ea.json,basic,ea,Actual vapour pressure,kPa,,Actual vapour pressure,humidity,True,True
+parameters/basic/heatIndex.json,basic,heatIndex,Annual heat index,,,Annual heat index,temperature,True,True
+parameters/basic/kRs.json,basic,kRs,Station radiation coefficient,°C⁻⁰·⁵,,Station radiation coefficient,radiation,True,True
+parameters/basic/offset.json,basic,offset,Station temperature offset,°C,,Station temperature offset,temperature,True,True
+parameters/basic/u2.json,basic,u2,Wind speed at 2 m,m/s,,Wind speed at 2 m,wind,True,True
+parameters/changable/as.json,changable,as,Ångström aₛ,,0.25,Ångström aₛ,et,True,—
+parameters/changable/bs.json,changable,bs,Ångström bₛ,,0.5,Ångström bₛ,et,True,—
+parameters/changable/capacity.json,changable,capacity,Soil capacity (mm),mm,100.0,Soil capacity (mm),wb,True,—
+parameters/changable/direct.json,changable,direct,Direct runoff fraction,,0.076,Direct runoff fraction,wb,True,—
+parameters/changable/initial.json,changable,initial,Initial soil water (mm),mm,100.0,Initial soil water (mm),wb,True,—
+parameters/changable/kRs.json,changable,kRs,Radiation coefficient,°C⁻⁰·⁵,0.17,Radiation coefficient,et,True,—
+parameters/changable/latent.json,changable,latent,Latent heat of vaporisation,MJ/kg,2.45,Latent heat of vaporisation,et,True,—
+parameters/changable/lower.json,changable,lower,Lower soil capacity,mm,74.6,Lower soil capacity,wb,True,—
+parameters/changable/melt.json,changable,melt,Maximum melt fraction,,0.5,Maximum melt fraction,wb,True,—
+parameters/changable/month.json,changable,month,Critical month,,8,Critical month,other,True,—
+parameters/changable/offset.json,changable,offset,Temperature offset,°C,17.8,Temperature offset,et,True,—
+parameters/changable/rain_temp.json,changable,rain_temp,Rain temperature (°C),,3.3,Rain temperature (°C),wb,True,—
+parameters/changable/runoff.json,changable,runoff,Surplus runoff fraction,,0.61,Surplus runoff fraction,wb,True,—
+parameters/changable/seconds.json,changable,seconds,Daily operating time,s/day,86400,Daily operating time,other,True,—
+parameters/changable/snow_temp.json,changable,snow_temp,Snow temperature (°C),,-10.0,Snow temperature (°C),wb,True,—
+parameters/changable/surface.json,changable,surface,Surface soil capacity,mm,25.4,Surface soil capacity,wb,True,—
+parameters/changable/wind_height.json,changable,wind_height,Wind measurement height (m),,2.0,Wind measurement height (m),et,True,—
+parameters/changable/years.json,changable,years,Return period (years),,10,Return period (years),other,True,—

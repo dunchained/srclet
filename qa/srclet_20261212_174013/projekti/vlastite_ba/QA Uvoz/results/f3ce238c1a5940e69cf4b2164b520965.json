@@ -1,0 +1,132 @@
+{
+  "format_version": 1,
+  "timestamp": "2026-12-12T17:25:58+00:00",
+  "method": {
+    "group": "wb",
+    "name": "QA QAWB · Račun čćžšđ",
+    "symbol": "QAWB",
+    "source": "Sintetički izraz · čćžšđ, été",
+    "unit": "mm",
+    "output": "Deficit",
+    "latex": "max(0, ET0 - PRCP)",
+    "expression": [
+      "Max",
+      0,
+      [
+        "Subtract",
+        "ET0",
+        "PRCP"
+      ]
+    ],
+    "version": 1,
+    "parameters": {},
+    "state": {},
+    "prepare": "",
+    "inputs": [],
+    "id": "e16f3a3f79f54227a1acb27ebd335e4a",
+    "type": "a",
+    "description": "Sintetički izraz · čćžšđ, été",
+    "method_conditions": "",
+    "formula_math": [
+      "Max",
+      0,
+      [
+        "Subtract",
+        "ET0",
+        "PRCP"
+      ]
+    ],
+    "method_formula": "max(0, ET0 - PRCP)",
+    "basic_parameters": "ET0, PRCP",
+    "changable_parameters": "",
+    "other_methods": "",
+    "eto_methods": "",
+    "category": "other"
+  },
+  "formula_revision": "a1ee6b2d188bf61c2dbdbcb310c658fd54dff67fc5cb2f9eb503deaa84c979bd",
+  "rows": [
+    {
+      "year": 2023,
+      "month": 12,
+      "inputs": {
+        "ET0": 40.0,
+        "PRCP": 35.0
+      },
+      "value": 5.0,
+      "missing": []
+    },
+    {
+      "year": 2024,
+      "month": 1,
+      "inputs": {
+        "ET0": 80.0,
+        "PRCP": 30.0
+      },
+      "value": 50.0,
+      "missing": []
+    },
+    {
+      "year": 2024,
+      "month": 2,
+      "inputs": {
+        "ET0": 60.0,
+        "PRCP": 90.0
+      },
+      "value": 0.0,
+      "missing": []
+    },
+    {
+      "year": 2024,
+      "month": 3,
+      "inputs": {
+        "ET0": 20.0,
+        "PRCP": 0.0
+      },
+      "value": 20.0,
+      "missing": []
+    }
+  ],
+  "input_period": [
+    "2023-12",
+    "2024-03"
+  ],
+  "input_result": "f0bde625c3d740f2a717450d86a248c7.json",
+  "station_metadata": {
+    "weather_station": "QA planina · čćžšđ",
+    "weather_station_country": "",
+    "weather_station_latitude": "",
+    "weather_station_longitude": "",
+    "weather_station_elevation": "",
+    "project_description": "",
+    "skip_rows": "1",
+    "source_file": "unos.csv",
+    "import_columns": [
+      {
+        "header": "Year",
+        "id": "Year"
+      },
+      {
+        "header": "Month",
+        "id": "Month"
+      },
+      {
+        "header": "Xqa",
+        "id": "Xqa"
+      },
+      {
+        "header": "PRCP",
+        "id": "PRCP"
+      }
+    ],
+    "decimal": ".",
+    "delimiter": "auto",
+    "format_version": 2,
+    "columns": [
+      "Year",
+      "Month",
+      "Xqa",
+      "PRCP"
+    ]
+  },
+  "station": "QA planina · čćžšđ"
+}

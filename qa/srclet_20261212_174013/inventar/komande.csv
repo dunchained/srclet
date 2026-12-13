@@ -1,0 +1,232 @@
+﻿ID,Vrsta,Uloga,Stanje,Jezik,Izvornik,Tekst,Prečica,Klikovi po ključu ukupno,Status,Testovi,Snimak
+A01,QAction,glavni,meni-datoteka-0,ba,Settings,Postavke,Ctrl+S,32,PASS,UI-ba-key-Ctrl+S UI-ba-project-Ctrl+S UI-ba-text-Ctrl+S,snimci/ekran_1920_100_ba/meni-datoteka-0.png
+A01,QAction,glavni,meni-datoteka-0,en,Settings,Settings,Ctrl+S,39,PASS,UI-en-key-Ctrl+S UI-en-project-Ctrl+S UI-en-text-Ctrl+S,snimci/ekran_1920_100_en/meni-datoteka-0.png
+A01,QAction,glavni,meni-datoteka-0,fr,Settings,Paramètres,Ctrl+S,31,PASS,UI-fr-key-Ctrl+S UI-fr-project-Ctrl+S UI-fr-text-Ctrl+S,snimci/ekran_1920_100_fr/meni-datoteka-0.png
+A02,QAction,glavni,meni-datoteka-0,ba,Exit,Izlaz,Ctrl+Q,4,PASS,UI-ba-key-Ctrl+Q UI-ba-project-Ctrl+Q UI-ba-text-Ctrl+Q,snimci/ekran_1920_100_ba/meni-datoteka-0.png
+A02,QAction,glavni,meni-datoteka-0,en,Exit,Exit,Ctrl+Q,4,PASS,UI-en-key-Ctrl+Q UI-en-project-Ctrl+Q UI-en-text-Ctrl+Q,snimci/ekran_1920_100_en/meni-datoteka-0.png
+A02,QAction,glavni,meni-datoteka-0,fr,Exit,Quitter,Ctrl+Q,4,PASS,UI-fr-key-Ctrl+Q UI-fr-project-Ctrl+Q UI-fr-text-Ctrl+Q,snimci/ekran_1920_100_fr/meni-datoteka-0.png
+A03,QAction,glavni,meni-projekat-0,ba,New project,Novi projekat,Ctrl+N,191,PASS,UI-ba-key-Ctrl+N UI-ba-project-Ctrl+N UI-ba-text-Ctrl+N,snimci/ekran_1920_100_ba/meni-projekat-0.png
+A03,QAction,glavni,meni-projekat-0,en,New project,New project,Ctrl+N,174,PASS,UI-en-key-Ctrl+N UI-en-project-Ctrl+N UI-en-text-Ctrl+N,snimci/ekran_1920_100_en/meni-projekat-0.png
+A03,QAction,glavni,meni-projekat-0,fr,New project,Nouveau projet,Ctrl+N,171,PASS,UI-fr-key-Ctrl+N UI-fr-project-Ctrl+N UI-fr-text-Ctrl+N,snimci/ekran_1920_100_fr/meni-projekat-0.png
+A04,QAction,glavni,meni-projekat-0,ba,Open existing project,Otvori postojeći projekat,Ctrl+O,96,PASS,UI-ba-key-Ctrl+O UI-ba-project-Ctrl+O UI-ba-text-Ctrl+O,snimci/ekran_1920_100_ba/meni-projekat-0.png
+A04,QAction,glavni,meni-projekat-0,en,Open existing project,Open existing project,Ctrl+O,90,PASS,UI-en-key-Ctrl+O UI-en-project-Ctrl+O UI-en-text-Ctrl+O,snimci/ekran_1920_100_en/meni-projekat-0.png
+A04,QAction,glavni,meni-projekat-0,fr,Open existing project,Ouvrir un projet,Ctrl+O,92,PASS,UI-fr-key-Ctrl+O UI-fr-project-Ctrl+O UI-fr-text-Ctrl+O,snimci/ekran_1920_100_fr/meni-projekat-0.png
+A05,QAction,glavni,meni-osnovni-1,ba,Basic parameters,Osnovni parametri,Ctrl+B,26,PASS,UI-ba-key-Ctrl+B UI-ba-project-Ctrl+B UI-ba-text-Ctrl+B,snimci/ekran_1920_100_ba/meni-osnovni-1.png
+A05,QAction,glavni,meni-osnovni-1,en,Basic parameters,Basic parameters,Ctrl+B,27,PASS,UI-en-key-Ctrl+B UI-en-project-Ctrl+B UI-en-text-Ctrl+B,snimci/ekran_1920_100_en/meni-osnovni-1.png
+A05,QAction,glavni,meni-osnovni-1,fr,Basic parameters,Paramètres de base,Ctrl+B,30,PASS,UI-fr-key-Ctrl+B UI-fr-project-Ctrl+B UI-fr-text-Ctrl+B,snimci/ekran_1920_100_fr/meni-osnovni-1.png
+A06,QAction,glavni,meni-osnovni-1,ba,Changable parameters,Promjenjivi parametri,Ctrl+R,23,PASS,UI-ba-key-Ctrl+R UI-ba-project-Ctrl+R UI-ba-text-Ctrl+R,snimci/ekran_1920_100_ba/meni-osnovni-1.png
+A06,QAction,glavni,meni-osnovni-1,en,Changable parameters,Adjustable parameters,Ctrl+R,24,PASS,UI-en-key-Ctrl+R UI-en-project-Ctrl+R UI-en-text-Ctrl+R,snimci/ekran_1920_100_en/meni-osnovni-1.png
+A06,QAction,glavni,meni-osnovni-1,fr,Changable parameters,Paramètres modifiables,Ctrl+R,24,PASS,UI-fr-key-Ctrl+R UI-fr-project-Ctrl+R UI-fr-text-Ctrl+R,snimci/ekran_1920_100_fr/meni-osnovni-1.png
+A07,QAction,glavni,meni-metode-1,ba,Evapotranspiration methods,Metode evapotranspiracije,Ctrl+E,1,PASS,UI-ba-key-Ctrl+E UI-ba-project-Ctrl+E UI-ba-text-Ctrl+E CAT-ba-meni-eto,snimci/ekran_1920_100_ba/meni-metode-1.png
+A07,QAction,glavni,meni-metode-1,en,Evapotranspiration methods,Evapotranspiration methods,Ctrl+E,1,PASS,UI-en-key-Ctrl+E UI-en-project-Ctrl+E UI-en-text-Ctrl+E CAT-en-meni-eto,snimci/ekran_1920_100_en/meni-metode-1.png
+A07,QAction,glavni,meni-metode-1,fr,Evapotranspiration methods,Méthodes d’évapotranspiration,Ctrl+E,1,PASS,UI-fr-key-Ctrl+E UI-fr-project-Ctrl+E UI-fr-text-Ctrl+E CAT-fr-meni-eto,snimci/ekran_1920_100_fr/meni-metode-1.png
+A08,QAction,glavni,meni-metode-1,ba,Water balance methods,Metode vodnog bilansa,Ctrl+W,1,PASS,UI-ba-key-Ctrl+W UI-ba-project-Ctrl+W UI-ba-text-Ctrl+W CAT-ba-meni-wb,snimci/ekran_1920_100_ba/meni-metode-1.png
+A08,QAction,glavni,meni-metode-1,en,Water balance methods,Water balance methods,Ctrl+W,1,PASS,UI-en-key-Ctrl+W UI-en-project-Ctrl+W UI-en-text-Ctrl+W CAT-en-meni-wb,snimci/ekran_1920_100_en/meni-metode-1.png
+A08,QAction,glavni,meni-metode-1,fr,Water balance methods,Méthodes de bilan hydrique,Ctrl+W,1,PASS,UI-fr-key-Ctrl+W UI-fr-project-Ctrl+W UI-fr-text-Ctrl+W CAT-fr-meni-wb,snimci/ekran_1920_100_fr/meni-metode-1.png
+A09,QAction,glavni,meni-metode-1,ba,Other methods,Ostale metode,Ctrl+T,86,FAIL,UI-ba-key-Ctrl+T UI-ba-project-Ctrl+T UI-ba-text-Ctrl+T CAT-ba-meni-others,snimci/ekran_1920_100_ba/meni-metode-1.png
+A09,QAction,glavni,meni-metode-1,en,Other methods,Other methods,Ctrl+T,61,FAIL,UI-en-key-Ctrl+T UI-en-project-Ctrl+T UI-en-text-Ctrl+T CAT-en-meni-others,snimci/ekran_1920_100_en/meni-metode-1.png
+A09,QAction,glavni,meni-metode-1,fr,Other methods,Autres méthodes,Ctrl+T,61,FAIL,UI-fr-key-Ctrl+T UI-fr-project-Ctrl+T UI-fr-text-Ctrl+T CAT-fr-meni-others,snimci/ekran_1920_100_fr/meni-metode-1.png
+A10,QAction,glavni,meni-pomoc-0,ba,About,O programu,Ctrl+A,15,PASS,UI-ba-key-Ctrl+A UI-ba-project-Ctrl+A UI-ba-text-Ctrl+A,snimci/ekran_1920_100_ba/meni-pomoc-0.png
+A10,QAction,glavni,meni-pomoc-0,en,About,About,Ctrl+A,12,PASS,UI-en-key-Ctrl+A UI-en-project-Ctrl+A UI-en-text-Ctrl+A,snimci/ekran_1920_100_en/meni-pomoc-0.png
+A10,QAction,glavni,meni-pomoc-0,fr,About,À propos,Ctrl+A,13,PASS,UI-fr-key-Ctrl+A UI-fr-project-Ctrl+A UI-fr-text-Ctrl+A,snimci/ekran_1920_100_fr/meni-pomoc-0.png
+A11,QAction,glavni,meni-pomoc-0,ba,Manual,Uputstvo,F1,15,PASS,UI-ba-key-F1 UI-ba-project-F1 UI-ba-text-F1,snimci/ekran_1920_100_ba/meni-pomoc-0.png
+A11,QAction,glavni,meni-pomoc-0,en,Manual,Manual,F1,15,PASS,UI-en-key-F1 UI-en-project-F1 UI-en-text-F1,snimci/ekran_1920_100_en/meni-pomoc-0.png
+A11,QAction,glavni,meni-pomoc-0,fr,Manual,Manuel,F1,16,PASS,UI-fr-key-F1 UI-fr-project-F1 UI-fr-text-F1,snimci/ekran_1920_100_fr/meni-pomoc-0.png
+A12,QAction,projekat,+meni-zatvori-0,ba,Close,Zatvori,Ctrl+Q,175,PASS,UI-ba-project-Ctrl+Q,snimci/dodatni_1920_ba/meni-zatvori-0.png
+A12,QAction,projekat,+meni-zatvori-0,en,Close,Close,Ctrl+Q,166,PASS,UI-en-project-Ctrl+Q,snimci/dodatni_1920_en/meni-zatvori-0.png
+A12,QAction,projekat,+meni-zatvori-0,fr,Close,Fermer,Ctrl+Q,167,PASS,UI-fr-project-Ctrl+Q,snimci/dodatni_1920_fr/meni-zatvori-0.png
+B01,QPushButton,postavke,postavke,ba,Close,Zatvori,,155,PASS,TOK-ba-01 UI-ba-povratak,snimci/ekran_1920_100_ba/postavke.png
+B01,QPushButton,postavke,postavke,en,Close,Close,,134,PASS,TOK-en-01 UI-en-povratak,snimci/ekran_1920_100_en/postavke.png
+B01,QPushButton,postavke,postavke,fr,Close,Fermer,,136,PASS,TOK-fr-01 UI-fr-povratak,snimci/ekran_1920_100_fr/postavke.png
+B02,QPushButton,novi,novi,ba,Browse…,Pregledaj…,,15,PASS,TOK-ba-02 DLG-ba-folder PR-ba-odustani-folder,snimci/ekran_1920_100_ba/novi.png
+B02,QPushButton,novi,novi,en,Browse…,Browse…,,15,PASS,TOK-en-02 DLG-en-folder PR-en-odustani-folder,snimci/ekran_1920_100_en/novi.png
+B02,QPushButton,novi,novi,fr,Browse…,Parcourir…,,16,PASS,TOK-fr-02 DLG-fr-folder PR-fr-odustani-folder,snimci/ekran_1920_100_fr/novi.png
+B03,QPushButton,novi,novi,ba,Next,Dalje,,202,FAIL,PR-ba-ime-prazno PR-ba-koordinate PR-ba-duplo-ime,snimci/ekran_1920_100_ba/novi.png
+B03,QPushButton,novi,novi,en,Next,Next,,182,FAIL,PR-en-ime-prazno PR-en-koordinate PR-en-duplo-ime,snimci/ekran_1920_100_en/novi.png
+B03,QPushButton,novi,novi,fr,Next,Suivant,,179,FAIL,PR-fr-ime-prazno PR-fr-koordinate PR-fr-duplo-ime,snimci/ekran_1920_100_fr/novi.png
+B04,QPushButton,novi,uvoz,ba,Back,Nazad,,8,PASS,PR-ba-nazad DLG-ba-nazad,snimci/ekran_1920_100_ba/uvoz.png
+B04,QPushButton,novi,uvoz,en,Back,Back,,5,PASS,PR-en-nazad DLG-en-nazad,snimci/ekran_1920_100_en/uvoz.png
+B04,QPushButton,novi,uvoz,fr,Back,Précédent,,5,PASS,PR-fr-nazad DLG-fr-nazad,snimci/ekran_1920_100_fr/uvoz.png
+B05,QPushButton,novi,uvoz,ba,Choose data file…,Izaberi datoteku…,,202,PASS,TOK-ba-03 PR-ba-zamjena PR-ba-otkaz-fajl,snimci/ekran_1920_100_ba/uvoz.png
+B05,QPushButton,novi,uvoz,en,Choose data file…,Choose data file…,,180,PASS,TOK-en-03 PR-en-zamjena PR-en-otkaz-fajl,snimci/ekran_1920_100_en/uvoz.png
+B05,QPushButton,novi,uvoz,fr,Choose data file…,Choisir un fichier…,,182,PASS,TOK-fr-03 PR-fr-zamjena PR-fr-otkaz-fajl,snimci/ekran_1920_100_fr/uvoz.png
+B06,QPushButton,novi,uvoz,ba,Enter data manually,Ručni unos podataka,,20,PASS,PR-ba-rucni PR-ba-odustani-rucno RUC-ba-unos,snimci/ekran_1920_100_ba/uvoz.png
+B06,QPushButton,novi,uvoz,en,Enter data manually,Enter data manually,,20,PASS,PR-en-rucni PR-en-odustani-rucno RUC-en-unos,snimci/ekran_1920_100_en/uvoz.png
+B06,QPushButton,novi,uvoz,fr,Enter data manually,Saisir les données,,21,PASS,PR-fr-rucni PR-fr-odustani-rucno RUC-fr-unos,snimci/ekran_1920_100_fr/uvoz.png
+B07,QPushButton,novi,uvoz,ba,Save and close,Sačuvaj i zatvori,,66,FAIL,PR-ba-mapiranje BAD-ba-neg_kisa PR-ba-prazan-folder,snimci/ekran_1920_100_ba/uvoz.png
+B07,QPushButton,novi,uvoz,en,Save and close,Save and close,,50,FAIL,PR-en-mapiranje BAD-en-neg_kisa PR-en-prazan-folder,snimci/ekran_1920_100_en/uvoz.png
+B07,QPushButton,novi,uvoz,fr,Save and close,Enregistrer et fermer,,50,FAIL,PR-fr-mapiranje BAD-fr-neg_kisa PR-fr-prazan-folder,snimci/ekran_1920_100_fr/uvoz.png
+B08,QPushButton,novi,uvoz,ba,Save and open,Sačuvaj i otvori,,125,PASS,TOK-ba-04 DLG-ba-bez-ulaza PR-ba-zamjena,snimci/ekran_1920_100_ba/uvoz.png
+B08,QPushButton,novi,uvoz,en,Save and open,Save and open,,119,PASS,TOK-en-04 DLG-en-bez-ulaza PR-en-zamjena,snimci/ekran_1920_100_en/uvoz.png
+B08,QPushButton,novi,uvoz,fr,Save and open,Enregistrer et ouvrir,,120,PASS,TOK-fr-04 DLG-fr-bez-ulaza PR-fr-zamjena,snimci/ekran_1920_100_fr/uvoz.png
+B09,QPushButton,novi,uvoz,ba,Cancel,Odustani,,97,PASS,PR-ba-otkaz,snimci/ekran_1920_100_ba/uvoz.png
+B09,QPushButton,novi,uvoz,en,Cancel,Cancel,,90,PASS,PR-en-otkaz,snimci/ekran_1920_100_en/uvoz.png
+B09,QPushButton,novi,uvoz,fr,Cancel,Annuler,,96,PASS,PR-fr-otkaz,snimci/ekran_1920_100_fr/uvoz.png
+B10,QPushButton,lista,otvori,ba,Open selected project...,Otvori projekat,,56,FAIL,PR-ba-dva TOK-ba-09 UI-ba-open-empty,snimci/ekran_1920_100_ba/otvori.png
+B10,QPushButton,lista,otvori,en,Open selected project...,Open selected project...,,53,FAIL,PR-en-dva TOK-en-09 UI-en-open-empty,snimci/ekran_1920_100_en/otvori.png
+B10,QPushButton,lista,otvori,fr,Open selected project...,Ouvrir le projet,,53,FAIL,PR-fr-dva TOK-fr-09 UI-fr-open-empty,snimci/ekran_1920_100_fr/otvori.png
+B11,QPushButton,lista,otvori,ba,Open folder…,Otvori folder…,,9,PASS,PR-ba-vanjski PR-ba-bez-xlsx,snimci/ekran_1920_100_ba/otvori.png
+B11,QPushButton,lista,otvori,en,Open folder…,Open folder…,,9,PASS,PR-en-vanjski PR-en-bez-xlsx,snimci/ekran_1920_100_en/otvori.png
+B11,QPushButton,lista,otvori,fr,Open folder…,Ouvrir un dossier…,,9,PASS,PR-fr-vanjski PR-fr-bez-xlsx,snimci/ekran_1920_100_fr/otvori.png
+B12,QPushButton,lista,otvori,ba,Delete selected project...,Obriši projekat,,18,FAIL,X11-ba-potvrda PR-ba-brisanje-B-ok SUK-ba-brisanje POT-ba-enter POT-ba-identitet POT-ba-opis,snimci/ekran_1920_100_ba/otvori.png
+B12,QPushButton,lista,otvori,en,Delete selected project...,Delete selected project...,,18,FAIL,X11-en-potvrda PR-en-brisanje-B-ok SUK-en-brisanje POT-en-enter POT-en-identitet POT-en-opis,snimci/ekran_1920_100_en/otvori.png
+B12,QPushButton,lista,otvori,fr,Delete selected project...,Supprimer le projet,,19,FAIL,X11-fr-potvrda PR-fr-brisanje-B-ok SUK-fr-brisanje POT-fr-enter POT-fr-identitet POT-fr-opis,snimci/ekran_1920_100_fr/otvori.png
+B13,QPushButton,lista,otvori,ba,Cancel,Odustani,,97,PASS,UI-ba-open-empty-safe SUK-ba-lista,snimci/ekran_1920_100_ba/otvori.png
+B13,QPushButton,lista,otvori,en,Cancel,Cancel,,90,PASS,UI-en-open-empty-safe SUK-en-lista,snimci/ekran_1920_100_en/otvori.png
+B13,QPushButton,lista,otvori,fr,Cancel,Annuler,,96,PASS,UI-fr-open-empty-safe SUK-fr-lista,snimci/ekran_1920_100_fr/otvori.png
+B14,QPushButton,rucni,rucni,ba,Add column,Dodaj kolonu,,17,PASS,PR-ba-rucni RUC-ba-knjiga,snimci/ekran_1920_100_ba/rucni.png
+B14,QPushButton,rucni,rucni,en,Add column,Add column,,17,PASS,PR-en-rucni RUC-en-knjiga,snimci/ekran_1920_100_en/rucni.png
+B14,QPushButton,rucni,rucni,fr,Add column,Ajouter une colonne,,17,PASS,PR-fr-rucni RUC-fr-knjiga,snimci/ekran_1920_100_fr/rucni.png
+B15,QPushButton,rucni,rucni,ba,Add row,Dodaj red,,168,PASS,PR-ba-rucni RUC-ba-knjiga,snimci/ekran_1920_100_ba/rucni.png
+B15,QPushButton,rucni,rucni,en,Add row,Add row,,168,PASS,PR-en-rucni RUC-en-knjiga,snimci/ekran_1920_100_en/rucni.png
+B15,QPushButton,rucni,rucni,fr,Add row,Ajouter une ligne,,168,PASS,PR-fr-rucni RUC-fr-knjiga,snimci/ekran_1920_100_fr/rucni.png
+B16,QPushButton,rucni,rucni,ba,Remove row,Ukloni red,,19,PASS,PR-ba-ukloni-red PR-ba-zadnji,snimci/ekran_1920_100_ba/rucni.png
+B16,QPushButton,rucni,rucni,en,Remove row,Remove row,,19,PASS,PR-en-ukloni-red PR-en-zadnji,snimci/ekran_1920_100_en/rucni.png
+B16,QPushButton,rucni,rucni,fr,Remove row,Supprimer la ligne,,19,PASS,PR-fr-ukloni-red PR-fr-zadnji,snimci/ekran_1920_100_fr/rucni.png
+B17,QPushButton,rucni,rucni,ba,Save data,Sačuvaj podatke,,19,FAIL,PR-ba-rucni PR-ba-neispravan SUK-ba-rucno-povratak,snimci/ekran_1920_100_ba/rucni.png
+B17,QPushButton,rucni,rucni,en,Save data,Save data,,19,FAIL,PR-en-rucni PR-en-neispravan SUK-en-rucno-povratak,snimci/ekran_1920_100_en/rucni.png
+B17,QPushButton,rucni,rucni,fr,Save data,Enregistrer les données,,19,FAIL,PR-fr-rucni PR-fr-neispravan SUK-fr-rucno-povratak,snimci/ekran_1920_100_fr/rucni.png
+B18,QPushButton,uredi,uredi,ba,Add column,Dodaj kolonu,,17,PASS,PR-ba-refresh PR-ba-ponovo,snimci/ekran_1920_100_ba/uredi.png
+B18,QPushButton,uredi,uredi,en,Add column,Add column,,17,PASS,PR-en-refresh PR-en-ponovo,snimci/ekran_1920_100_en/uredi.png
+B18,QPushButton,uredi,uredi,fr,Add column,Ajouter une colonne,,17,PASS,PR-fr-refresh PR-fr-ponovo,snimci/ekran_1920_100_fr/uredi.png
+B19,QPushButton,uredi,uredi,ba,Add row,Dodaj red,,168,PASS,AKT-ba-dupli AKT-ba-dodaj AKT-ba-nakon,snimci/ekran_1920_100_ba/uredi.png
+B19,QPushButton,uredi,uredi,en,Add row,Add row,,168,PASS,AKT-en-dupli AKT-en-dodaj AKT-en-nakon,snimci/ekran_1920_100_en/uredi.png
+B19,QPushButton,uredi,uredi,fr,Add row,Ajouter une ligne,,168,PASS,AKT-fr-dupli AKT-fr-dodaj AKT-fr-nakon,snimci/ekran_1920_100_fr/uredi.png
+B20,QPushButton,uredi,uredi,ba,Remove row,Ukloni red,,19,PASS,PR-ba-zadnji,snimci/ekran_1920_100_ba/uredi.png
+B20,QPushButton,uredi,uredi,en,Remove row,Remove row,,19,PASS,PR-en-zadnji,snimci/ekran_1920_100_en/uredi.png
+B20,QPushButton,uredi,uredi,fr,Remove row,Supprimer la ligne,,19,PASS,PR-fr-zadnji,snimci/ekran_1920_100_fr/uredi.png
+B21,QPushButton,uredi,uredi,ba,Save data,Sačuvaj podatke,,19,PASS,PR-ba-ocuvano PR-ba-koordinate-uredi PR-ba-ponovo,snimci/ekran_1920_100_ba/uredi.png
+B21,QPushButton,uredi,uredi,en,Save data,Save data,,19,PASS,PR-en-ocuvano PR-en-koordinate-uredi PR-en-ponovo,snimci/ekran_1920_100_en/uredi.png
+B21,QPushButton,uredi,uredi,fr,Save data,Enregistrer les données,,19,PASS,PR-fr-ocuvano PR-fr-koordinate-uredi PR-fr-ponovo,snimci/ekran_1920_100_fr/uredi.png
+B22,QPushButton,projekat,izbor,ba,Method catalog,Katalog metoda,,2,PASS,CAT-ba-projekta-sve CAT-ba-projekta-frequency,snimci/ekran_1920_100_ba/izbor.png
+B22,QPushButton,projekat,izbor,en,Method catalog,Method catalog,,2,PASS,CAT-en-projekta-sve CAT-en-projekta-frequency,snimci/ekran_1920_100_en/izbor.png
+B22,QPushButton,projekat,izbor,fr,Method catalog,Catalogue des méthodes,,2,PASS,CAT-fr-projekta-sve CAT-fr-projekta-frequency,snimci/ekran_1920_100_fr/izbor.png
+B23,QPushButton,projekat,izbor,ba,Edit project data,Uredi podatke projekta,,18,PASS,PR-ba-ponovo DLG-ba-input,snimci/ekran_1920_100_ba/izbor.png
+B23,QPushButton,projekat,izbor,en,Edit project data,Edit project data,,18,PASS,PR-en-ponovo DLG-en-input,snimci/ekran_1920_100_en/izbor.png
+B23,QPushButton,projekat,izbor,fr,Edit project data,Modifier les données du projet,,19,PASS,PR-fr-ponovo DLG-fr-input,snimci/ekran_1920_100_fr/izbor.png
+B24,QPushButton,projekat,izbor,ba,Method parameters,Koeficijenti metode,,81,FAIL,SEL-ba-jedan-koef SEL-ba-opcija-izvor SEL-ba-kratko DOMGUI-ba-hs DOMGUI-ba-q_daily,snimci/ekran_1920_100_ba/izbor.png
+B24,QPushButton,projekat,izbor,en,Method parameters,Method parameters,,81,FAIL,SEL-en-jedan-koef SEL-en-opcija-izvor SEL-en-kratko DOMGUI-en-hs DOMGUI-en-q_daily,snimci/ekran_1920_100_en/izbor.png
+B24,QPushButton,projekat,izbor,fr,Method parameters,Paramètres de la méthode,,83,FAIL,SEL-fr-jedan-koef SEL-fr-opcija-izvor SEL-fr-kratko DOMGUI-fr-hs DOMGUI-fr-q_daily,snimci/ekran_1920_100_fr/izbor.png
+B25,QPushButton,projekat,izbor,ba,Select method,Odaberi metodu,,457,FAIL,TOK-ba-05-fao56 TOK-ba-05-mccabe2007 TOK-ba-05-q24 SEL-ba-dvoklik PRN-ba-izbor1,snimci/ekran_1920_100_ba/izbor.png
+B25,QPushButton,projekat,izbor,en,Select method,Select method,,444,FAIL,TOK-en-05-fao56 TOK-en-05-mccabe2007 TOK-en-05-q24 SEL-en-dvoklik PRN-en-izbor1,snimci/ekran_1920_100_en/izbor.png
+B25,QPushButton,projekat,izbor,fr,Select method,Sélectionner la méthode,,446,FAIL,TOK-fr-05-fao56 TOK-fr-05-mccabe2007 TOK-fr-05-q24 SEL-fr-dvoklik PRN-fr-izbor1,snimci/ekran_1920_100_fr/izbor.png
+B26,QPushButton,projekat,izbor,ba,Remove last method,Ukloni posljednju metodu,,1,PASS,SEL-ba-ukloni,snimci/ekran_1920_100_ba/izbor.png
+B26,QPushButton,projekat,izbor,en,Remove last method,Remove last method,,1,PASS,SEL-en-ukloni,snimci/ekran_1920_100_en/izbor.png
+B26,QPushButton,projekat,izbor,fr,Remove last method,Retirer la dernière méthode,,1,PASS,SEL-fr-ukloni,snimci/ekran_1920_100_fr/izbor.png
+B27,QPushButton,projekat,izbor,ba,Calculate and save,Izračunaj i sačuvaj,,254,FAIL,TOK-ba-06 TOK-ba-07 NAST-ba-mijesanje KVAR-ba-lazni-izvor PRN-ba-brojevi,snimci/ekran_1920_100_ba/izbor.png
+B27,QPushButton,projekat,izbor,en,Calculate and save,Calculate and save,,247,FAIL,TOK-en-06 TOK-en-07 NAST-en-mijesanje KVAR-en-lazni-izvor PRN-en-brojevi,snimci/ekran_1920_100_en/izbor.png
+B27,QPushButton,projekat,izbor,fr,Calculate and save,Calculer et enregistrer,,248,FAIL,TOK-fr-06 TOK-fr-07 NAST-fr-mijesanje KVAR-fr-lazni-izvor PRN-fr-brojevi,snimci/ekran_1920_100_fr/izbor.png
+B28,QPushButton,projekat,rezultati,ba,Export…,Izvezi…,,300,FAIL,DST-ba-da DST-ba-ne DST-ba-projekt-podaci DST-ba-projekt-rezultat,snimci/ekran_1920_100_ba/rezultati.png
+B28,QPushButton,projekat,rezultati,en,Export…,Export…,,298,FAIL,DST-en-da DST-en-ne DST-en-projekt-podaci DST-en-projekt-rezultat,snimci/ekran_1920_100_en/rezultati.png
+B28,QPushButton,projekat,rezultati,fr,Export…,Exporter…,,299,FAIL,DST-fr-da DST-fr-ne DST-fr-projekt-podaci DST-fr-projekt-rezultat,snimci/ekran_1920_100_fr/rezultati.png
+B29,QPushButton,opcije,raspodjela,ba,Apply,Primijeni,,89,FAIL,SEL-ba-N1 SEL-ba-N DOMGUI-ba-q_daily,snimci/ekran_1920_100_ba/raspodjela.png
+B29,QPushButton,opcije,raspodjela,en,Apply,Apply,,89,FAIL,SEL-en-N1 SEL-en-N DOMGUI-en-q_daily,snimci/ekran_1920_100_en/raspodjela.png
+B29,QPushButton,opcije,raspodjela,fr,Apply,Appliquer,,89,FAIL,SEL-fr-N1 SEL-fr-N DOMGUI-fr-q_daily,snimci/ekran_1920_100_fr/raspodjela.png
+B30,QPushButton,osnovni,osnovni,ba,New parameter,Novi parametar,,23,PASS,OWN-ba-unesi-Xqa,snimci/ekran_1920_100_ba/osnovni.png
+B30,QPushButton,osnovni,osnovni,en,New parameter,New parameter,,23,PASS,OWN-en-unesi-Xqa,snimci/ekran_1920_100_en/osnovni.png
+B30,QPushButton,osnovni,osnovni,fr,New parameter,Nouveau paramètre,,26,PASS,OWN-fr-unesi-Xqa,snimci/ekran_1920_100_fr/osnovni.png
+B31,QPushButton,osnovni,osnovni,ba,Save changes,Sačuvaj izmjene,,101,FAIL,CATNEG-ba-uredi CATNEG-ba-bez-jedinice CATNEG-ba-sudar-metoda,snimci/ekran_1920_100_ba/osnovni.png
+B31,QPushButton,osnovni,osnovni,en,Save changes,Save changes,,101,FAIL,CATNEG-en-uredi CATNEG-en-bez-jedinice CATNEG-en-sudar-metoda,snimci/ekran_1920_100_en/osnovni.png
+B31,QPushButton,osnovni,osnovni,fr,Save changes,Enregistrer les modifications,,101,FAIL,CATNEG-fr-uredi CATNEG-fr-bez-jedinice CATNEG-fr-sudar-metoda,snimci/ekran_1920_100_fr/osnovni.png
+B32,QPushButton,osnovni,osnovni,ba,Delete selected parameter,Obriši odabrani parametar,,9,FAIL,CATNEG-ba-ne-brisi CATNEG-ba-brisi CATNEG-ba-zavisi-param ZBR-ba-osnovni,snimci/ekran_1920_100_ba/osnovni.png
+B32,QPushButton,osnovni,osnovni,en,Delete selected parameter,Delete selected parameter,,9,FAIL,CATNEG-en-ne-brisi CATNEG-en-brisi CATNEG-en-zavisi-param ZBR-en-osnovni,snimci/ekran_1920_100_en/osnovni.png
+B32,QPushButton,osnovni,osnovni,fr,Delete selected parameter,Supprimer le paramètre sélectionné,,9,FAIL,CATNEG-fr-ne-brisi CATNEG-fr-brisi CATNEG-fr-zavisi-param ZBR-fr-osnovni,snimci/ekran_1920_100_fr/osnovni.png
+B33,QPushButton,osnovni,osnovni,ba,Close,Zatvori,,155,PASS,OWN-ba-restart-Xqa,snimci/ekran_1920_100_ba/osnovni.png
+B33,QPushButton,osnovni,osnovni,en,Close,Close,,134,PASS,OWN-en-restart-Xqa,snimci/ekran_1920_100_en/osnovni.png
+B33,QPushButton,osnovni,osnovni,fr,Close,Fermer,,136,PASS,OWN-fr-restart-Xqa,snimci/ekran_1920_100_fr/osnovni.png
+B34,QPushButton,promjenjivi,promjenjivi,ba,New parameter,Novi parametar,,23,PASS,OWN-ba-unesi-Kqa,snimci/ekran_1920_100_ba/promjenjivi.png
+B34,QPushButton,promjenjivi,promjenjivi,en,New parameter,New parameter,,23,PASS,OWN-en-unesi-Kqa,snimci/ekran_1920_100_en/promjenjivi.png
+B34,QPushButton,promjenjivi,promjenjivi,fr,New parameter,Nouveau paramètre,,26,PASS,OWN-fr-unesi-Kqa,snimci/ekran_1920_100_fr/promjenjivi.png
+B35,QPushButton,promjenjivi,promjenjivi,ba,Save changes,Sačuvaj izmjene,,101,FAIL,CATNEG-ba-ispravka-koef CATNEG-ba-sudar-osnovni,snimci/ekran_1920_100_ba/promjenjivi.png
+B35,QPushButton,promjenjivi,promjenjivi,en,Save changes,Save changes,,101,FAIL,CATNEG-en-ispravka-koef CATNEG-en-sudar-osnovni,snimci/ekran_1920_100_en/promjenjivi.png
+B35,QPushButton,promjenjivi,promjenjivi,fr,Save changes,Enregistrer les modifications,,101,FAIL,CATNEG-fr-ispravka-koef CATNEG-fr-sudar-osnovni,snimci/ekran_1920_100_fr/promjenjivi.png
+B36,QPushButton,promjenjivi,promjenjivi,ba,Delete selected parameter,Obriši odabrani parametar,,9,FAIL,AKT-ba-novo AKT-ba-obrisi-koef AKT-ba-ponovo-koef ZBR-ba-koef,snimci/ekran_1920_100_ba/promjenjivi.png
+B36,QPushButton,promjenjivi,promjenjivi,en,Delete selected parameter,Delete selected parameter,,9,FAIL,AKT-en-novo AKT-en-obrisi-koef AKT-en-ponovo-koef ZBR-en-koef,snimci/ekran_1920_100_en/promjenjivi.png
+B36,QPushButton,promjenjivi,promjenjivi,fr,Delete selected parameter,Supprimer le paramètre sélectionné,,9,FAIL,AKT-fr-novo AKT-fr-obrisi-koef AKT-fr-ponovo-koef ZBR-fr-koef,snimci/ekran_1920_100_fr/promjenjivi.png
+B37,QPushButton,promjenjivi,promjenjivi,ba,Close,Zatvori,,155,PASS,OWN-ba-restart-Kqa,snimci/ekran_1920_100_ba/promjenjivi.png
+B37,QPushButton,promjenjivi,promjenjivi,en,Close,Close,,134,PASS,OWN-en-restart-Kqa,snimci/ekran_1920_100_en/promjenjivi.png
+B37,QPushButton,promjenjivi,promjenjivi,fr,Close,Fermer,,136,PASS,OWN-fr-restart-Kqa,snimci/ekran_1920_100_fr/promjenjivi.png
+B38,QPushButton,katalog,katalog,ba,New method,Nova metoda,,52,PASS,OWN-ba-unesi-QAET OWN-ba-unesi-QAWB,snimci/ekran_1920_100_ba/katalog.png
+B38,QPushButton,katalog,katalog,en,New method,New method,,51,PASS,OWN-en-unesi-QAET OWN-en-unesi-QAWB,snimci/ekran_1920_100_en/katalog.png
+B38,QPushButton,katalog,katalog,fr,New method,Nouvelle méthode,,51,PASS,OWN-fr-unesi-QAET OWN-fr-unesi-QAWB,snimci/ekran_1920_100_fr/katalog.png
+B39,QPushButton,katalog,katalog,ba,Duplicate method,Kopiraj metodu,,2,PASS,OWN-ba-kopija OWN-ba-kopija-restart-QACOPY,snimci/ekran_1920_100_ba/katalog.png
+B39,QPushButton,katalog,katalog,en,Duplicate method,Duplicate method,,2,PASS,OWN-en-kopija OWN-en-kopija-restart-QACOPY,snimci/ekran_1920_100_en/katalog.png
+B39,QPushButton,katalog,katalog,fr,Duplicate method,Dupliquer la méthode,,2,PASS,OWN-fr-kopija OWN-fr-kopija-restart-QACOPY,snimci/ekran_1920_100_fr/katalog.png
+B40,QPushButton,katalog,katalog,ba,Delete selected method,Obriši odabranu metodu,,7,FAIL,CATNEG-ba-brisi-metoda CATNEG-ba-zavisi-metoda ZBR-ba-metoda,snimci/ekran_1920_100_ba/katalog.png
+B40,QPushButton,katalog,katalog,en,Delete selected method,Delete selected method,,7,FAIL,CATNEG-en-brisi-metoda CATNEG-en-zavisi-metoda ZBR-en-metoda,snimci/ekran_1920_100_en/katalog.png
+B40,QPushButton,katalog,katalog,fr,Delete selected method,Supprimer la méthode sélectionnée,,7,FAIL,CATNEG-fr-brisi-metoda CATNEG-fr-zavisi-metoda ZBR-fr-metoda,snimci/ekran_1920_100_fr/katalog.png
+B41,QPushButton,katalog,katalog,ba,Edit formula…,Uredi formulu…,,41,FAIL,MATH-ba-ponovo VIS-ba-otkazi RUB-ba-formula-js,snimci/ekran_1920_100_ba/katalog.png
+B41,QPushButton,katalog,katalog,en,Edit formula…,Edit formula…,,37,FAIL,MATH-en-ponovo VIS-en-otkazi RUB-en-formula-js,snimci/ekran_1920_100_en/katalog.png
+B41,QPushButton,katalog,katalog,fr,Edit formula…,Modifier la formule…,,38,FAIL,MATH-fr-ponovo VIS-fr-otkazi RUB-fr-formula-js,snimci/ekran_1920_100_fr/katalog.png
+B42,QPushButton,katalog,katalog,ba,Add formula step,Dodaj korak formule,,22,PASS,MATH-ba-korak CATNEG-ba-step-repair,snimci/ekran_1920_100_ba/katalog.png
+B42,QPushButton,katalog,katalog,en,Add formula step,Add formula step,,22,PASS,MATH-en-korak CATNEG-en-step-repair,snimci/ekran_1920_100_en/katalog.png
+B42,QPushButton,katalog,katalog,fr,Add formula step,Ajouter une étape de calcul,,23,PASS,MATH-fr-korak CATNEG-fr-step-repair,snimci/ekran_1920_100_fr/katalog.png
+B43,QPushButton,katalog,katalog,ba,Edit step,Uredi korak,,5,FAIL,MATH-ba-korak-ponovo CATNEG-ba-step-esc AKT-ba-prazni-koraci,snimci/ekran_1920_100_ba/katalog.png
+B43,QPushButton,katalog,katalog,en,Edit step,Edit step,,5,FAIL,MATH-en-korak-ponovo CATNEG-en-step-esc AKT-en-prazni-koraci,snimci/ekran_1920_100_en/katalog.png
+B43,QPushButton,katalog,katalog,fr,Edit step,Modifier l’étape,,5,FAIL,MATH-fr-korak-ponovo CATNEG-fr-step-esc AKT-fr-prazni-koraci,snimci/ekran_1920_100_fr/katalog.png
+B44,QPushButton,katalog,katalog,ba,Remove row,Ukloni red,,19,FAIL,CATNEG-ba-step-remove DLG-ba-ukloni-korak AKT-ba-prazni-koraci,snimci/ekran_1920_100_ba/katalog.png
+B44,QPushButton,katalog,katalog,en,Remove row,Remove row,,19,FAIL,CATNEG-en-step-remove DLG-en-ukloni-korak AKT-en-prazni-koraci,snimci/ekran_1920_100_en/katalog.png
+B44,QPushButton,katalog,katalog,fr,Remove row,Supprimer la ligne,,19,FAIL,CATNEG-fr-step-remove DLG-fr-ukloni-korak AKT-fr-prazni-koraci,snimci/ekran_1920_100_fr/katalog.png
+B45,QPushButton,katalog,katalog-1,ba,Add row,Dodaj red,,168,PASS,DLG-ba-koef,snimci/ekran_1920_100_ba/katalog-1.png
+B45,QPushButton,katalog,katalog-1,en,Add row,Add row,,168,PASS,DLG-en-koef,snimci/ekran_1920_100_en/katalog-1.png
+B45,QPushButton,katalog,katalog-1,fr,Add row,Ajouter une ligne,,168,PASS,DLG-fr-koef,snimci/ekran_1920_100_fr/katalog-1.png
+B46,QPushButton,katalog,katalog-1,ba,Remove row,Ukloni red,,19,PASS,DLG-ba-koef,snimci/ekran_1920_100_ba/katalog-1.png
+B46,QPushButton,katalog,katalog-1,en,Remove row,Remove row,,19,PASS,DLG-en-koef,snimci/ekran_1920_100_en/katalog-1.png
+B46,QPushButton,katalog,katalog-1,fr,Remove row,Supprimer la ligne,,19,PASS,DLG-fr-koef,snimci/ekran_1920_100_fr/katalog-1.png
+B47,QPushButton,katalog,katalog-1,ba,Use catalog coefficient,Preuzmi koeficijent iz kataloga,,5,PASS,OWN-ba-preuzmi OWN-ba-restart-QAET,snimci/ekran_1920_100_ba/katalog-1.png
+B47,QPushButton,katalog,katalog-1,en,Use catalog coefficient,Use catalog coefficient,,5,PASS,OWN-en-preuzmi OWN-en-restart-QAET,snimci/ekran_1920_100_en/katalog-1.png
+B47,QPushButton,katalog,katalog-1,fr,Use catalog coefficient,Utiliser le coefficient du catalogue,,5,PASS,OWN-fr-preuzmi OWN-fr-restart-QAET,snimci/ekran_1920_100_fr/katalog-1.png
+B48,QPushButton,katalog,katalog-2,ba,Add row,Dodaj red,,168,PASS,DLG-ba-stanje,snimci/ekran_1920_100_ba/katalog-2.png
+B48,QPushButton,katalog,katalog-2,en,Add row,Add row,,168,PASS,DLG-en-stanje,snimci/ekran_1920_100_en/katalog-2.png
+B48,QPushButton,katalog,katalog-2,fr,Add row,Ajouter une ligne,,168,PASS,DLG-fr-stanje,snimci/ekran_1920_100_fr/katalog-2.png
+B49,QPushButton,katalog,katalog-2,ba,Remove row,Ukloni red,,19,PASS,DLG-ba-stanje,snimci/ekran_1920_100_ba/katalog-2.png
+B49,QPushButton,katalog,katalog-2,en,Remove row,Remove row,,19,PASS,DLG-en-stanje,snimci/ekran_1920_100_en/katalog-2.png
+B49,QPushButton,katalog,katalog-2,fr,Remove row,Supprimer la ligne,,19,PASS,DLG-fr-stanje,snimci/ekran_1920_100_fr/katalog-2.png
+B50,QPushButton,katalog,katalog,ba,Export example data…,Izvezi primjer podataka…,,36,FAIL,EX-ba-hs-csv EX-ba-mccabe2007-csv DLG-ba-x-primjer OBR-ba-primjer-zastita OBR-ba-primjer-oporavak OBR-ba-primjer-data.json OBR-ba-primjer-data.xlsx,snimci/ekran_1920_100_ba/katalog.png
+B50,QPushButton,katalog,katalog,en,Export example data…,Export example data…,,36,FAIL,EX-en-hs-csv EX-en-mccabe2007-csv DLG-en-x-primjer OBR-en-primjer-zastita OBR-en-primjer-oporavak OBR-en-primjer-data.json OBR-en-primjer-data.xlsx,snimci/ekran_1920_100_en/katalog.png
+B50,QPushButton,katalog,katalog,fr,Export example data…,Exporter les données d’exemple…,,36,FAIL,EX-fr-hs-csv EX-fr-mccabe2007-csv DLG-fr-x-primjer OBR-fr-primjer-zastita OBR-fr-primjer-oporavak OBR-fr-primjer-data.json OBR-fr-primjer-data.xlsx,snimci/ekran_1920_100_fr/katalog.png
+B51,QPushButton,katalog,katalog,ba,Save changes,Sačuvaj izmjene,,101,FAIL,OWN-ba-restart-QAET CATNEG-ba-redoslijed CATNEG-ba-sudar-parametar KAT2-ba-sukob MJE-ba-unos PRN-ba-upis,snimci/ekran_1920_100_ba/katalog.png
+B51,QPushButton,katalog,katalog,en,Save changes,Save changes,,101,FAIL,OWN-en-restart-QAET CATNEG-en-redoslijed CATNEG-en-sudar-parametar KAT2-en-sukob MJE-en-unos PRN-en-upis,snimci/ekran_1920_100_en/katalog.png
+B51,QPushButton,katalog,katalog,fr,Save changes,Enregistrer les modifications,,101,FAIL,OWN-fr-restart-QAET CATNEG-fr-redoslijed CATNEG-fr-sudar-parametar KAT2-fr-sukob MJE-fr-unos PRN-fr-upis,snimci/ekran_1920_100_fr/katalog.png
+B52,QPushButton,katalog,katalog,ba,Close,Zatvori,,155,FAIL,DLG-ba-otkazi KAT2-ba-instance,snimci/ekran_1920_100_ba/katalog.png
+B52,QPushButton,katalog,katalog,en,Close,Close,,134,FAIL,DLG-en-otkazi KAT2-en-instance,snimci/ekran_1920_100_en/katalog.png
+B52,QPushButton,katalog,katalog,fr,Close,Fermer,,136,FAIL,DLG-fr-otkazi KAT2-fr-instance,snimci/ekran_1920_100_fr/katalog.png
+B53,QPushButton,korak,korak,ba,Edit formula…,Uredi formulu…,,41,PASS,MATH-ba-korak MATH-ba-korak-ponovo,snimci/ekran_1920_100_ba/korak.png
+B53,QPushButton,korak,korak,en,Edit formula…,Edit formula…,,37,PASS,MATH-en-korak MATH-en-korak-ponovo,snimci/ekran_1920_100_en/korak.png
+B53,QPushButton,korak,korak,fr,Edit formula…,Modifier la formule…,,38,PASS,MATH-fr-korak MATH-fr-korak-ponovo,snimci/ekran_1920_100_fr/korak.png
+B54,QCheckBox,korak,korak,ba,Publish as a result,Ponudi kao rezultat,,12,PASS,OWN-ba-stanje-stanje OWN-ba-stanje-QADOUBLE,snimci/ekran_1920_100_ba/korak.png
+B54,QCheckBox,korak,korak,en,Publish as a result,Publish as a result,,12,PASS,OWN-en-stanje-stanje OWN-en-stanje-QADOUBLE,snimci/ekran_1920_100_en/korak.png
+B54,QCheckBox,korak,korak,fr,Publish as a result,Rendre disponible en sortie,,12,PASS,OWN-fr-stanje-stanje OWN-fr-stanje-QADOUBLE,snimci/ekran_1920_100_fr/korak.png
+B55,QPushButton,korak,korak,ba,Apply,Primijeni,,89,PASS,CATNEG-ba-step-sym CATNEG-ba-step-txt CATNEG-ba-step-repair,snimci/ekran_1920_100_ba/korak.png
+B55,QPushButton,korak,korak,en,Apply,Apply,,89,PASS,CATNEG-en-step-sym CATNEG-en-step-txt CATNEG-en-step-repair,snimci/ekran_1920_100_en/korak.png
+B55,QPushButton,korak,korak,fr,Apply,Appliquer,,89,PASS,CATNEG-fr-step-sym CATNEG-fr-step-txt CATNEG-fr-step-repair,snimci/ekran_1920_100_fr/korak.png
+B56,QPushButton,formula,formula,ba,Insert symbol,Umetni simbol,,3,PASS,MATH-ba-slozena MATH-ba-nedostaje,snimci/ekran_1920_100_ba/formula.png
+B56,QPushButton,formula,formula,en,Insert symbol,Insert symbol,,2,PASS,MATH-en-slozena MATH-en-nedostaje,snimci/ekran_1920_100_en/formula.png
+B56,QPushButton,formula,formula,fr,Insert symbol,Insérer un symbole,,2,PASS,MATH-fr-slozena MATH-fr-nedostaje,snimci/ekran_1920_100_fr/formula.png
+B57,QPushButton,formula,formula,ba,Fraction,Razlomak,,5,PASS,MATH-ba-slozena MATH-ba-prazan-razlomak,snimci/ekran_1920_100_ba/formula.png
+B57,QPushButton,formula,formula,en,Fraction,Fraction,,4,PASS,MATH-en-slozena MATH-en-prazan-razlomak,snimci/ekran_1920_100_en/formula.png
+B57,QPushButton,formula,formula,fr,Fraction,Fraction,,4,PASS,MATH-fr-slozena MATH-fr-prazan-razlomak,snimci/ekran_1920_100_fr/formula.png
+B58,QPushButton,formula,formula,ba,Root,Korijen,,4,PASS,MATH-ba-slozena MATH-ba-negativan,snimci/ekran_1920_100_ba/formula.png
+B58,QPushButton,formula,formula,en,Root,Root,,3,PASS,MATH-en-slozena MATH-en-negativan,snimci/ekran_1920_100_en/formula.png
+B58,QPushButton,formula,formula,fr,Root,Racine,,3,PASS,MATH-fr-slozena MATH-fr-negativan,snimci/ekran_1920_100_fr/formula.png
+B59,QPushButton,formula,formula,ba,Power,Stepen,,3,FAIL,MATH-ba-slozena MATH-ba-nedovrsen-stepen,snimci/ekran_1920_100_ba/formula.png
+B59,QPushButton,formula,formula,en,Power,Power,,2,FAIL,MATH-en-slozena MATH-en-nedovrsen-stepen,snimci/ekran_1920_100_en/formula.png
+B59,QPushButton,formula,formula,fr,Power,Puissance,,2,FAIL,MATH-fr-slozena MATH-fr-nedovrsen-stepen,snimci/ekran_1920_100_fr/formula.png
+B60,QPushButton,formula,formula,ba,Subscript,Indeks,,1,PASS,MATH-ba-indeks MATH-ba-indeks-ispravka,snimci/ekran_1920_100_ba/formula.png
+B60,QPushButton,formula,formula,en,Subscript,Subscript,,1,PASS,MATH-en-indeks MATH-en-indeks-ispravka,snimci/ekran_1920_100_en/formula.png
+B60,QPushButton,formula,formula,fr,Subscript,Indice,,1,PASS,MATH-fr-indeks MATH-fr-indeks-ispravka,snimci/ekran_1920_100_fr/formula.png
+B61,QPushButton,formula,formula,ba,Braces,Vitičaste zagrade,,2,PASS,MATH-ba-viticaste,snimci/ekran_1920_100_ba/formula.png
+B61,QPushButton,formula,formula,en,Braces,Braces,,1,PASS,MATH-en-viticaste,snimci/ekran_1920_100_en/formula.png
+B61,QPushButton,formula,formula,fr,Braces,Accolades,,1,PASS,MATH-fr-viticaste,snimci/ekran_1920_100_fr/formula.png
+B62,QPushButton,formula,formula,ba,Cases,Uslovi,,2,PASS,MATH-ba-grana1 MATH-ba-grana2 MATH-ba-grana3,snimci/ekran_1920_100_ba/formula.png
+B62,QPushButton,formula,formula,en,Cases,Cases,,1,PASS,MATH-en-grana1 MATH-en-grana2 MATH-en-grana3,snimci/ekran_1920_100_en/formula.png
+B62,QPushButton,formula,formula,fr,Cases,Cas,,1,PASS,MATH-fr-grana1 MATH-fr-grana2 MATH-fr-grana3,snimci/ekran_1920_100_fr/formula.png
+B63,QPushButton,formula,formula,ba,Test formula,Isprobaj formulu,,42,FAIL,MATH-ba-slozena MATH-ba-nula MATH-ba-negativan MATH-ba-log MATH-ba-nedovrsen-stepen,snimci/ekran_1920_100_ba/formula.png
+B63,QPushButton,formula,formula,en,Test formula,Test formula,,36,FAIL,MATH-en-slozena MATH-en-nula MATH-en-negativan MATH-en-log MATH-en-nedovrsen-stepen,snimci/ekran_1920_100_en/formula.png
+B63,QPushButton,formula,formula,fr,Test formula,Tester la formule,,36,FAIL,MATH-fr-slozena MATH-fr-nula MATH-fr-negativan MATH-fr-log MATH-fr-nedovrsen-stepen,snimci/ekran_1920_100_fr/formula.png
+B64,QPushButton,formula,formula,ba,Apply,Primijeni,,89,FAIL,VIS-ba-potvrda MATH-ba-sacuvaj-nedovrsen-stepen,snimci/ekran_1920_100_ba/formula.png
+B64,QPushButton,formula,formula,en,Apply,Apply,,89,FAIL,VIS-en-potvrda MATH-en-sacuvaj-nedovrsen-stepen,snimci/ekran_1920_100_en/formula.png
+B64,QPushButton,formula,formula,fr,Apply,Appliquer,,89,FAIL,VIS-fr-potvrda MATH-fr-sacuvaj-nedovrsen-stepen,snimci/ekran_1920_100_fr/formula.png
+B65,QPushButton,formula,formula,ba,Cancel,Odustani,,97,PASS,VIS-ba-otkazi,snimci/ekran_1920_100_ba/formula.png
+B65,QPushButton,formula,formula,en,Cancel,Cancel,,90,PASS,VIS-en-otkazi,snimci/ekran_1920_100_en/formula.png
+B65,QPushButton,formula,formula,fr,Cancel,Annuler,,96,PASS,VIS-fr-otkazi,snimci/ekran_1920_100_fr/formula.png

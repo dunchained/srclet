@@ -1,0 +1,6 @@
+["ISO-01", "Radno stablo", "Snimljeno početno stanje", "—", "priprema", "—", "Stanje i sažeci prije pokretanja", "db884c9e8aa504e684ad8699fb589d4cb42e96b5", "PASS", "Integritet", "logovi/prije.json"]
+["ISO-02", "Radna kopija", "Provjera nevezanih datoteka", "—", "priprema", "—", "Isti sadržaj, drugi inode, prazni projekti", "Provjerena kopija i odvojen profil", "PASS", "Integritet", "logovi/kopije.jsonl"]
+["GEN-suha", "Generator", "30 godina", "—", "priprema", "—", "360 raznih mjeseci, barem jedan bez padavina", "Tmin 2.34934, Tmax 44.04303, nula padavina 10", "PASS", "Podaci", "podaci/klima/suha.csv"]
+["GEN-planinska", "Generator", "30 godina", "—", "priprema", "—", "360 raznih mjeseci, barem jedan bez padavina", "Tmin -16.58286, Tmax 25.54119, nula padavina 10", "PASS", "Podaci", "podaci/klima/planinska.csv"]
+["GEN-kontinentalna", "Generator", "30 godina", "—", "priprema", "—", "360 raznih mjeseci, barem jedan bez padavina", "Tmin -7.0305, Tmax 33.56191, nula padavina 10", "PASS", "Podaci", "podaci/klima/kontinentalna.csv"]
+["GEN-popis", "Generator", "Obuhvat ulaza", "—", "priprema", "—", "Po jedan za svaku definiciju", 28, "PASS", "Podaci", "podaci/manifest.csv"]

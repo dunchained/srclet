@@ -1,0 +1,31 @@
+﻿ID,Uloga,Stanje,Jezik,Naziv,Status,Testovi,Snimak
+T01,o-programu,o-programu-0,ba,Verzija,PASS,UI-ba-about-0,snimci/ekran_1920_100_ba/o-programu-0.png
+T02,o-programu,o-programu-1,ba,Razvoj,PASS,UI-ba-about-1,snimci/ekran_1920_100_ba/o-programu-1.png
+T03,o-programu,o-programu-2,ba,Autorska prava,PASS,UI-ba-about-2,snimci/ekran_1920_100_ba/o-programu-2.png
+T04,o-programu,o-programu-3,ba,Napomene,PASS,UI-ba-about-3,snimci/ekran_1920_100_ba/o-programu-3.png
+T05,katalog,katalog,ba,Formula,PASS,EX-ba-fao56-def,snimci/ekran_1920_100_ba/katalog.png
+T06,katalog,katalog-1,ba,Koeficijenti metode,FAIL,EX-ba-fao56-parameters STU-ba-fao56-wind_height STU-ba-dingman-snow_temp STU-ba-mccabe2007-snow_temp,snimci/ekran_1920_100_ba/katalog-1.png
+T07,katalog,katalog-2,ba,Prethodni mjesec,FAIL,EX-ba-mccabe2007-state X11-ba-naslovi,snimci/ekran_1920_100_ba/katalog-2.png
+T08,katalog,katalog-3,ba,Ulazni podaci,PASS,EX-ba-q24-uzorak,snimci/ekran_1920_100_ba/katalog-3.png
+T09,projekat,izbor,ba,Odabir metoda,FAIL,SEL-ba-kartice PRN-ba-izbor1 SAD-ba-izbor-minimum,snimci/ekran_1920_100_ba/izbor.png
+T10,projekat,rezultati,ba,Sačuvani rezultati,FAIL,TOK-ba-pregled-q24 RUP-ba-sredina-prikaz,snimci/ekran_1920_100_ba/rezultati.png
+T01,o-programu,o-programu-0,en,Version,PASS,UI-en-about-0,snimci/ekran_1920_100_en/o-programu-0.png
+T02,o-programu,o-programu-1,en,Development,PASS,UI-en-about-1,snimci/ekran_1920_100_en/o-programu-1.png
+T03,o-programu,o-programu-2,en,Copyright,PASS,UI-en-about-2,snimci/ekran_1920_100_en/o-programu-2.png
+T04,o-programu,o-programu-3,en,Disclaimer,PASS,UI-en-about-3,snimci/ekran_1920_100_en/o-programu-3.png
+T05,katalog,katalog,en,Formula,PASS,EX-en-fao56-def,snimci/ekran_1920_100_en/katalog.png
+T06,katalog,katalog-1,en,Method parameters,FAIL,EX-en-fao56-parameters STU-en-fao56-wind_height STU-en-dingman-snow_temp STU-en-mccabe2007-snow_temp,snimci/ekran_1920_100_en/katalog-1.png
+T07,katalog,katalog-2,en,Previous month,FAIL,EX-en-mccabe2007-state X11-en-naslovi,snimci/ekran_1920_100_en/katalog-2.png
+T08,katalog,katalog-3,en,Input data,PASS,EX-en-q24-uzorak,snimci/ekran_1920_100_en/katalog-3.png
+T09,projekat,izbor,en,Method selection,FAIL,SEL-en-kartice PRN-en-izbor1 SAD-en-izbor-minimum,snimci/ekran_1920_100_en/izbor.png
+T10,projekat,rezultati,en,Saved results,FAIL,TOK-en-pregled-q24 RUP-en-sredina-prikaz,snimci/ekran_1920_100_en/rezultati.png
+T01,o-programu,o-programu-0,fr,Version,PASS,UI-fr-about-0,snimci/ekran_1920_100_fr/o-programu-0.png
+T02,o-programu,o-programu-1,fr,Développement,PASS,UI-fr-about-1,snimci/ekran_1920_100_fr/o-programu-1.png
+T03,o-programu,o-programu-2,fr,Droits d’auteur,PASS,UI-fr-about-2,snimci/ekran_1920_100_fr/o-programu-2.png
+T04,o-programu,o-programu-3,fr,Avertissement,PASS,UI-fr-about-3,snimci/ekran_1920_100_fr/o-programu-3.png
+T05,katalog,katalog,fr,Formule,PASS,EX-fr-fao56-def,snimci/ekran_1920_100_fr/katalog.png
+T06,katalog,katalog-1,fr,Paramètres de la méthode,FAIL,EX-fr-fao56-parameters STU-fr-fao56-wind_height STU-fr-dingman-snow_temp STU-fr-mccabe2007-snow_temp,snimci/ekran_1920_100_fr/katalog-1.png
+T07,katalog,katalog-2,fr,Mois précédent,FAIL,EX-fr-mccabe2007-state X11-fr-naslovi,snimci/ekran_1920_100_fr/katalog-2.png
+T08,katalog,katalog-3,fr,Données d’entrée,PASS,EX-fr-q24-uzorak,snimci/ekran_1920_100_fr/katalog-3.png
+T09,projekat,izbor,fr,Sélection des méthodes,FAIL,SEL-fr-kartice PRN-fr-izbor1 SAD-fr-izbor-minimum,snimci/ekran_1920_100_fr/izbor.png
+T10,projekat,rezultati,fr,Résultats enregistrés,FAIL,TOK-fr-pregled-q24 RUP-fr-sredina-prikaz,snimci/ekran_1920_100_fr/rezultati.png

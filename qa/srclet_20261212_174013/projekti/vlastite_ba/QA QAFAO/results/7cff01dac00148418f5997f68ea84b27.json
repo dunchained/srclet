@@ -1,0 +1,130 @@
+{
+  "format_version": 1,
+  "timestamp": "2026-12-12T17:26:36+00:00",
+  "method": {
+    "group": "others",
+    "name": "QA QAFAO · Račun čćžšđ",
+    "symbol": "QAFAO",
+    "source": "Sintetički izraz · čćžšđ, été",
+    "unit": "kPa",
+    "output": "QAsat",
+    "latex": "es",
+    "expression": "es",
+    "version": 1,
+    "parameters": {
+      "wind_height": 2.0,
+      "as": 0.25,
+      "bs": 0.5
+    },
+    "state": {},
+    "prepare": "fao",
+    "inputs": [],
+    "id": "e8a4a59917464738ac5c231071ea0c8c",
+    "type": "a",
+    "description": "Sintetički izraz · čćžšđ, été",
+    "method_conditions": "",
+    "formula_math": "es",
+    "method_formula": "es",
+    "basic_parameters": "es",
+    "changable_parameters": "wind_height, as, bs",
+    "other_methods": "",
+    "eto_methods": "",
+    "category": "other"
+  },
+  "formula_revision": "158d0287a582de1d82d1af5f6b5622f6ebe1e28262fa4e4fc9d80c835f86da1b",
+  "rows": [
+    {
+      "year": 2001,
+      "month": 3,
+      "inputs": {
+        "es": null
+      },
+      "value": null,
+      "missing": [
+        "es"
+      ]
+    },
+    {
+      "year": 2001,
+      "month": 4,
+      "inputs": {
+        "es": 4.421797805749032
+      },
+      "value": 4.421797805749032,
+      "missing": []
+    }
+  ],
+  "input_period": [
+    "2001-03",
+    "2001-04"
+  ],
+  "input_result": "",
+  "station_metadata": {
+    "weather_station": "",
+    "weather_station_country": "",
+    "weather_station_latitude": "",
+    "weather_station_longitude": "",
+    "weather_station_elevation": "",
+    "project_description": "",
+    "skip_rows": "1",
+    "source_file": "bangkok.csv",
+    "import_columns": [
+      {
+        "header": "Year",
+        "id": "Year"
+      },
+      {
+        "header": "Month",
+        "id": "Month"
+      },
+      {
+        "header": "Tmax",
+        "id": "Tmax"
+      },
+      {
+        "header": "Tmin",
+        "id": "Tmin"
+      },
+      {
+        "header": "Tmean",
+        "id": "Tmean"
+      },
+      {
+        "header": "n",
+        "id": "n"
+      },
+      {
+        "header": "ea",
+        "id": "ea"
+      },
+      {
+        "header": "u2",
+        "id": "u2"
+      },
+      {
+        "header": "z",
+        "id": "z"
+      },
+      {
+        "header": "Φ",
+        "id": "Φ"
+      }
+    ],
+    "decimal": ".",
+    "delimiter": "auto",
+    "format_version": 2,
+    "columns": [
+      "Year",
+      "Month",
+      "Tmax",
+      "Tmin",
+      "Tmean",
+      "n",
+      "ea",
+      "u2",
+      "z",
+      "Φ"
+    ]
+  },
+  "station": ""
+}

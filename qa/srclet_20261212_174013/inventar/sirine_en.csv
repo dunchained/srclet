@@ -1,0 +1,139 @@
+﻿Katalog,Oznaka,Jezik,Polje,Tekst,Font px,Polje px,Kursor,Širina,Snimak
+basic,Deficit,en,name,Water deficit,113,267,13,Unutar procjene,snimci/dodatni_1920_en/parametar-basic-Deficit.png
+basic,Deficit,en,description,Water deficit,113,267,13,Unutar procjene,snimci/dodatni_1920_en/parametar-basic-Deficit.png
+basic,Deficit,en,unit,mm/month,102,267,8,Unutar procjene,snimci/dodatni_1920_en/parametar-basic-Deficit.png
+basic,ET0,en,name,Reference ET,116,267,12,Unutar procjene,snimci/dodatni_1920_en/parametar-basic-ET0.png
+basic,ET0,en,description,Reference ET,116,267,12,Unutar procjene,snimci/dodatni_1920_en/parametar-basic-ET0.png
+basic,ET0,en,unit,mm/month,102,267,8,Unutar procjene,snimci/dodatni_1920_en/parametar-basic-ET0.png
+basic,EstimateET,en,name,Estimated ET,115,267,12,Unutar procjene,snimci/dodatni_1920_en/parametar-basic-EstimateET.png
+basic,EstimateET,en,description,Estimated ET,115,267,12,Unutar procjene,snimci/dodatni_1920_en/parametar-basic-EstimateET.png
+basic,EstimateET,en,unit,mm/month,102,267,8,Unutar procjene,snimci/dodatni_1920_en/parametar-basic-EstimateET.png
+basic,FAOPM,en,name,Reference FAO-56 ET,184,267,19,Unutar procjene,snimci/dodatni_1920_en/parametar-basic-FAOPM.png
+basic,FAOPM,en,description,Reference FAO-56 ET,184,267,19,Unutar procjene,snimci/dodatni_1920_en/parametar-basic-FAOPM.png
+basic,FAOPM,en,unit,mm/month,102,267,8,Unutar procjene,snimci/dodatni_1920_en/parametar-basic-FAOPM.png
+basic,G,en,name,Soil heat flux,115,267,14,Unutar procjene,snimci/dodatni_1920_en/parametar-basic-G.png
+basic,G,en,description,Soil heat flux,115,267,14,Unutar procjene,snimci/dodatni_1920_en/parametar-basic-G.png
+basic,G,en,unit,MJ/m²/day,93,267,9,Unutar procjene,snimci/dodatni_1920_en/parametar-basic-G.png
+basic,M,en,name,Month,59,267,5,Unutar procjene,snimci/dodatni_1920_en/parametar-basic-M.png
+basic,M,en,description,Ordinal number of the month for which the calculation is performed.,613,267,67,Šire,snimci/dodatni_1920_en/parametar-basic-M.png
+basic,M,en,unit,,0,267,0,Unutar procjene,snimci/dodatni_1920_en/parametar-basic-M.png
+basic,PRCP,en,name,Precipitation,113,267,13,Unutar procjene,snimci/dodatni_1920_en/parametar-basic-PRCP.png
+basic,PRCP,en,description,Sum of monthly precipitation,260,267,28,Unutar procjene,snimci/dodatni_1920_en/parametar-basic-PRCP.png
+basic,PRCP,en,unit,mm,36,267,2,Unutar procjene,snimci/dodatni_1920_en/parametar-basic-PRCP.png
+basic,RHmax,en,name,Maximum relative air humidity,273,267,29,Šire,snimci/dodatni_1920_en/parametar-basic-RHmax.png
+basic,RHmax,en,description,Maximum monthly relative air humidity in percent,447,267,48,Šire,snimci/dodatni_1920_en/parametar-basic-RHmax.png
+basic,RHmax,en,unit,%,16,267,1,Unutar procjene,snimci/dodatni_1920_en/parametar-basic-RHmax.png
+basic,RHmean,en,name,Mean relative air humidity,234,267,26,Unutar procjene,snimci/dodatni_1920_en/parametar-basic-RHmean.png
+basic,RHmean,en,description,Average monthly relative air humidity in percent,430,267,48,Šire,snimci/dodatni_1920_en/parametar-basic-RHmean.png
+basic,RHmean,en,unit,%,16,267,1,Unutar procjene,snimci/dodatni_1920_en/parametar-basic-RHmean.png
+basic,RHmin,en,name,Minimum relative air humidity,269,267,29,Šire,snimci/dodatni_1920_en/parametar-basic-RHmin.png
+basic,RHmin,en,description,Minimum monthly relative air humidity in percent,443,267,48,Šire,snimci/dodatni_1920_en/parametar-basic-RHmin.png
+basic,RHmin,en,unit,%,16,267,1,Unutar procjene,snimci/dodatni_1920_en/parametar-basic-RHmin.png
+basic,Ra,en,name,Extraterrestrial radiation,219,267,26,Unutar procjene,snimci/dodatni_1920_en/parametar-basic-Ra.png
+basic,Ra,en,description,Extraterrestrial radiation,219,267,26,Unutar procjene,snimci/dodatni_1920_en/parametar-basic-Ra.png
+basic,Ra,en,unit,MJ/m²/day,93,267,9,Unutar procjene,snimci/dodatni_1920_en/parametar-basic-Ra.png
+basic,Rn,en,name,Net radiation,117,267,13,Unutar procjene,snimci/dodatni_1920_en/parametar-basic-Rn.png
+basic,Rn,en,description,Net radiation,117,267,13,Unutar procjene,snimci/dodatni_1920_en/parametar-basic-Rn.png
+basic,Rn,en,unit,MJ/m²/day,93,267,9,Unutar procjene,snimci/dodatni_1920_en/parametar-basic-Rn.png
+basic,Rs,en,name,Solar radiation,131,267,15,Unutar procjene,snimci/dodatni_1920_en/parametar-basic-Rs.png
+basic,Rs,en,description,Daily global solar radiation (shortwave),348,267,40,Šire,snimci/dodatni_1920_en/parametar-basic-Rs.png
+basic,Rs,en,unit,MJ/㎡/day,88,267,8,Unutar procjene,snimci/dodatni_1920_en/parametar-basic-Rs.png
+basic,Tdew,en,name,Dew point temperature,208,267,21,Unutar procjene,snimci/dodatni_1920_en/parametar-basic-Tdew.png
+basic,Tdew,en,description,Dew point temperature in degrees Celsius,374,267,40,Šire,snimci/dodatni_1920_en/parametar-basic-Tdew.png
+basic,Tdew,en,unit,°C,20,267,2,Unutar procjene,snimci/dodatni_1920_en/parametar-basic-Tdew.png
+basic,Tmax,en,name,Maximum temperature,208,267,19,Unutar procjene,snimci/dodatni_1920_en/parametar-basic-Tmax.png
+basic,Tmax,en,description,Average monthly maximum air temperature in degree Celsius,550,267,57,Šire,snimci/dodatni_1920_en/parametar-basic-Tmax.png
+basic,Tmax,en,unit,°C,20,267,2,Unutar procjene,snimci/dodatni_1920_en/parametar-basic-Tmax.png
+basic,Tmean,en,name,Mean temperature,168,267,16,Unutar procjene,snimci/dodatni_1920_en/parametar-basic-Tmean.png
+basic,Tmean,en,description,Mean monthly air temperature in degree Celsius,432,267,46,Šire,snimci/dodatni_1920_en/parametar-basic-Tmean.png
+basic,Tmean,en,unit,°C,20,267,2,Unutar procjene,snimci/dodatni_1920_en/parametar-basic-Tmean.png
+basic,Tmin,en,name,Minimum temperature,203,267,19,Unutar procjene,snimci/dodatni_1920_en/parametar-basic-Tmin.png
+basic,Tmin,en,description,Average minimum monthly air temperature in degree Celsius,546,267,57,Šire,snimci/dodatni_1920_en/parametar-basic-Tmin.png
+basic,Tmin,en,unit,°C,20,267,2,Unutar procjene,snimci/dodatni_1920_en/parametar-basic-Tmin.png
+basic,Y,en,name,Year,39,267,4,Unutar procjene,snimci/dodatni_1920_en/parametar-basic-Y.png
+basic,Y,en,description,Ordinal number of the year for which the calculation is performed.,592,267,66,Šire,snimci/dodatni_1920_en/parametar-basic-Y.png
+basic,Y,en,unit,,0,267,0,Unutar procjene,snimci/dodatni_1920_en/parametar-basic-Y.png
+basic,dailyDepth,en,name,Daily irrigation depth,189,267,22,Unutar procjene,snimci/dodatni_1920_en/parametar-basic-dailyDepth.png
+basic,dailyDepth,en,description,Daily irrigation depth,189,267,22,Unutar procjene,snimci/dodatni_1920_en/parametar-basic-dailyDepth.png
+basic,dailyDepth,en,unit,mm/day,75,267,6,Unutar procjene,snimci/dodatni_1920_en/parametar-basic-dailyDepth.png
+basic,ea,en,name,Actual vapour pressure,206,267,22,Unutar procjene,snimci/dodatni_1920_en/parametar-basic-ea.png
+basic,ea,en,description,Actual vapour pressure,206,267,22,Unutar procjene,snimci/dodatni_1920_en/parametar-basic-ea.png
+basic,ea,en,unit,kPa,32,267,3,Unutar procjene,snimci/dodatni_1920_en/parametar-basic-ea.png
+basic,heatIndex,en,name,Annual heat index,161,267,17,Unutar procjene,snimci/dodatni_1920_en/parametar-basic-heatIndex.png
+basic,heatIndex,en,description,Annual heat index,161,267,17,Unutar procjene,snimci/dodatni_1920_en/parametar-basic-heatIndex.png
+basic,heatIndex,en,unit,,0,267,0,Unutar procjene,snimci/dodatni_1920_en/parametar-basic-heatIndex.png
+basic,kRs,en,name,Station radiation coefficient,246,267,29,Unutar procjene,snimci/dodatni_1920_en/parametar-basic-kRs.png
+basic,kRs,en,description,Station radiation coefficient,246,267,29,Unutar procjene,snimci/dodatni_1920_en/parametar-basic-kRs.png
+basic,kRs,en,unit,°C⁻⁰·⁵,45,267,6,Unutar procjene,snimci/dodatni_1920_en/parametar-basic-kRs.png
+basic,n,en,name,Insolation,89,267,10,Unutar procjene,snimci/dodatni_1920_en/parametar-basic-n.png
+basic,n,en,description,Actual sunshine duration in hours per day,373,267,41,Šire,snimci/dodatni_1920_en/parametar-basic-n.png
+basic,n,en,unit,h/day,51,267,5,Unutar procjene,snimci/dodatni_1920_en/parametar-basic-n.png
+basic,offset,en,name,Station temperature offset,236,267,26,Unutar procjene,snimci/dodatni_1920_en/parametar-basic-offset.png
+basic,offset,en,description,Station temperature offset,236,267,26,Unutar procjene,snimci/dodatni_1920_en/parametar-basic-offset.png
+basic,offset,en,unit,°C,20,267,2,Unutar procjene,snimci/dodatni_1920_en/parametar-basic-offset.png
+basic,u2,en,name,Wind speed at 2 m,166,267,17,Unutar procjene,snimci/dodatni_1920_en/parametar-basic-u2.png
+basic,u2,en,description,Wind speed at 2 m,166,267,17,Unutar procjene,snimci/dodatni_1920_en/parametar-basic-u2.png
+basic,u2,en,unit,m/s,34,267,3,Unutar procjene,snimci/dodatni_1920_en/parametar-basic-u2.png
+basic,uz,en,name,Wind speed,105,267,10,Unutar procjene,snimci/dodatni_1920_en/parametar-basic-uz.png
+basic,uz,en,description," Mean daily wind speed at ""zu"" height in meters per second",528,267,58,Šire,snimci/dodatni_1920_en/parametar-basic-uz.png
+basic,uz,en,unit,m/s,34,267,3,Unutar procjene,snimci/dodatni_1920_en/parametar-basic-uz.png
+basic,z,en,name,Elevation,81,267,9,Unutar procjene,snimci/dodatni_1920_en/parametar-basic-z.png
+basic,z,en,description,Elevation above sea level in meters,310,267,35,Šire,snimci/dodatni_1920_en/parametar-basic-z.png
+basic,z,en,unit,m,18,267,1,Unutar procjene,snimci/dodatni_1920_en/parametar-basic-z.png
+basic,Φ,en,name,Latitude,73,267,8,Unutar procjene,snimci/dodatni_1920_en/parametar-basic-Φ.png
+basic,Φ,en,description,"Latitude in decimal degrees. Positive for northern latitude, and negative for southern.",762,267,87,Šire,snimci/dodatni_1920_en/parametar-basic-Φ.png
+basic,Φ,en,unit,decimal degrees,147,267,15,Unutar procjene,snimci/dodatni_1920_en/parametar-basic-Φ.png
+changable,as,en,name,Ångström aₛ,110,249,11,Unutar procjene,snimci/dodatni_1920_en/parametar-changable-as.png
+changable,as,en,description,Ångström aₛ,110,249,11,Unutar procjene,snimci/dodatni_1920_en/parametar-changable-as.png
+changable,as,en,unit,,0,249,0,Unutar procjene,snimci/dodatni_1920_en/parametar-changable-as.png
+changable,bs,en,name,Ångström bₛ,111,249,11,Unutar procjene,snimci/dodatni_1920_en/parametar-changable-bs.png
+changable,bs,en,description,Ångström bₛ,111,249,11,Unutar procjene,snimci/dodatni_1920_en/parametar-changable-bs.png
+changable,bs,en,unit,,0,249,0,Unutar procjene,snimci/dodatni_1920_en/parametar-changable-bs.png
+changable,capacity,en,name,Soil capacity (mm),161,249,18,Unutar procjene,snimci/dodatni_1920_en/parametar-changable-capacity.png
+changable,capacity,en,description,Soil capacity (mm),161,249,18,Unutar procjene,snimci/dodatni_1920_en/parametar-changable-capacity.png
+changable,capacity,en,unit,mm,36,249,2,Unutar procjene,snimci/dodatni_1920_en/parametar-changable-capacity.png
+changable,direct,en,name,Direct runoff fraction,187,249,22,Unutar procjene,snimci/dodatni_1920_en/parametar-changable-direct.png
+changable,direct,en,description,Direct runoff fraction,187,249,22,Unutar procjene,snimci/dodatni_1920_en/parametar-changable-direct.png
+changable,direct,en,unit,,0,249,0,Unutar procjene,snimci/dodatni_1920_en/parametar-changable-direct.png
+changable,initial,en,name,Initial soil water (mm),193,249,23,Unutar procjene,snimci/dodatni_1920_en/parametar-changable-initial.png
+changable,initial,en,description,Initial soil water (mm),193,249,23,Unutar procjene,snimci/dodatni_1920_en/parametar-changable-initial.png
+changable,initial,en,unit,mm,36,249,2,Unutar procjene,snimci/dodatni_1920_en/parametar-changable-initial.png
+changable,kRs,en,name,Radiation coefficient,182,249,21,Unutar procjene,snimci/dodatni_1920_en/parametar-changable-kRs.png
+changable,kRs,en,description,Radiation coefficient,182,249,21,Unutar procjene,snimci/dodatni_1920_en/parametar-changable-kRs.png
+changable,kRs,en,unit,°C⁻⁰·⁵,45,249,6,Unutar procjene,snimci/dodatni_1920_en/parametar-changable-kRs.png
+changable,latent,en,name,Latent heat of vaporisation,240,249,27,Unutar procjene,snimci/dodatni_1920_en/parametar-changable-latent.png
+changable,latent,en,description,Latent heat of vaporisation,240,249,27,Unutar procjene,snimci/dodatni_1920_en/parametar-changable-latent.png
+changable,latent,en,unit,MJ/kg,51,249,5,Unutar procjene,snimci/dodatni_1920_en/parametar-changable-latent.png
+changable,lower,en,name,Lower soil capacity,167,249,19,Unutar procjene,snimci/dodatni_1920_en/parametar-changable-lower.png
+changable,lower,en,description,Lower soil capacity,167,249,19,Unutar procjene,snimci/dodatni_1920_en/parametar-changable-lower.png
+changable,lower,en,unit,mm,36,249,2,Unutar procjene,snimci/dodatni_1920_en/parametar-changable-lower.png
+changable,melt,en,name,Maximum melt fraction,209,249,21,Unutar procjene,snimci/dodatni_1920_en/parametar-changable-melt.png
+changable,melt,en,description,Maximum melt fraction,209,249,21,Unutar procjene,snimci/dodatni_1920_en/parametar-changable-melt.png
+changable,melt,en,unit,,0,249,0,Unutar procjene,snimci/dodatni_1920_en/parametar-changable-melt.png
+changable,month,en,name,Critical month,126,249,14,Unutar procjene,snimci/dodatni_1920_en/parametar-changable-month.png
+changable,month,en,description,Critical month,126,249,14,Unutar procjene,snimci/dodatni_1920_en/parametar-changable-month.png
+changable,month,en,unit,,0,249,0,Unutar procjene,snimci/dodatni_1920_en/parametar-changable-month.png
+changable,offset,en,name,Temperature offset,171,249,18,Unutar procjene,snimci/dodatni_1920_en/parametar-changable-offset.png
+changable,offset,en,description,Temperature offset,171,249,18,Unutar procjene,snimci/dodatni_1920_en/parametar-changable-offset.png
+changable,offset,en,unit,°C,20,249,2,Unutar procjene,snimci/dodatni_1920_en/parametar-changable-offset.png
+changable,rain_temp,en,name,Rain temperature (°C),193,249,21,Unutar procjene,snimci/dodatni_1920_en/parametar-changable-rain_temp.png
+changable,rain_temp,en,description,Rain temperature (°C),193,249,21,Unutar procjene,snimci/dodatni_1920_en/parametar-changable-rain_temp.png
+changable,rain_temp,en,unit,,0,249,0,Unutar procjene,snimci/dodatni_1920_en/parametar-changable-rain_temp.png
+changable,runoff,en,name,Surplus runoff fraction,202,249,23,Unutar procjene,snimci/dodatni_1920_en/parametar-changable-runoff.png
+changable,runoff,en,description,Surplus runoff fraction,202,249,23,Unutar procjene,snimci/dodatni_1920_en/parametar-changable-runoff.png
+changable,runoff,en,unit,,0,249,0,Unutar procjene,snimci/dodatni_1920_en/parametar-changable-runoff.png
+changable,seconds,en,name,Daily operating time,181,249,20,Unutar procjene,snimci/dodatni_1920_en/parametar-changable-seconds.png
+changable,seconds,en,description,Daily operating time,181,249,20,Unutar procjene,snimci/dodatni_1920_en/parametar-changable-seconds.png
+changable,seconds,en,unit,s/day,48,249,5,Unutar procjene,snimci/dodatni_1920_en/parametar-changable-seconds.png
+changable,snow_temp,en,name,Snow temperature (°C),202,249,21,Unutar procjene,snimci/dodatni_1920_en/parametar-changable-snow_temp.png
+changable,snow_temp,en,description,Snow temperature (°C),202,249,21,Unutar procjene,snimci/dodatni_1920_en/parametar-changable-snow_temp.png
+changable,snow_temp,en,unit,,0,249,0,Unutar procjene,snimci/dodatni_1920_en/parametar-changable-snow_temp.png
+changable,surface,en,name,Surface soil capacity,180,249,21,Unutar procjene,snimci/dodatni_1920_en/parametar-changable-surface.png
+changable,surface,en,description,Surface soil capacity,180,249,21,Unutar procjene,snimci/dodatni_1920_en/parametar-changable-surface.png
+changable,surface,en,unit,mm,36,249,2,Unutar procjene,snimci/dodatni_1920_en/parametar-changable-surface.png
+changable,wind_height,en,name,Wind measurement height (m),273,249,27,Šire,snimci/dodatni_1920_en/parametar-changable-wind_height.png
+changable,wind_height,en,description,Wind measurement height (m),273,249,27,Šire,snimci/dodatni_1920_en/parametar-changable-wind_height.png
+changable,wind_height,en,unit,,0,249,0,Unutar procjene,snimci/dodatni_1920_en/parametar-changable-wind_height.png
+changable,years,en,name,Return period (years),188,249,21,Unutar procjene,snimci/dodatni_1920_en/parametar-changable-years.png
+changable,years,en,description,Return period (years),188,249,21,Unutar procjene,snimci/dodatni_1920_en/parametar-changable-years.png
+changable,years,en,unit,,0,249,0,Unutar procjene,snimci/dodatni_1920_en/parametar-changable-years.png

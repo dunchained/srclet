@@ -1,0 +1,97 @@
+﻿Proba,Metoda,Poređenja,Greške,Period u opisu,SHA u opisu,Formula u opisu,Roditelj u opisu,Niz u opisu,Izvor u opisu,Jedinica u opisu,Odstupanje,Qt tabela,Disk
+tok_ba,q24,725,0,False,False,False,False,False,True,True,[],logovi/tok_ba_q24_tabela.json,projekti/tok_ba/QA Tok ba/results/7748db3b6a4b4c17ae78fd5a385b1e3c.json
+tok_ba,mccabe2007,2165,0,False,False,False,False,False,True,True,[],logovi/tok_ba_mccabe2007_tabela.json,projekti/tok_ba/QA Tok ba/results/92e29cb78d2c4306a8e1c1c395530a8e.json
+tok_ba,fao56,725,0,False,False,False,False,False,True,True,[],logovi/tok_ba_fao56_tabela.json,projekti/tok_ba/QA Tok ba/results/efb675049f8142a29cfc606a027a18fa.json
+tok_ba,weibull_normal,12,0,False,False,False,False,True,True,True,[],logovi/tok_ba_nastavak_weibull_normal_tabela.json,projekti/tok_ba/QA Tok ba/results/fd9f509089f74b138adea4a9fd23af78.json
+metode_ba,adamowski,12,0,False,False,False,False,True,True,True,[],logovi/primjeri_ba_adamowski_tabela.json,projekti/metode_ba/Primjer adamowski/results/592a39dd31644873a5e622936fb05fa2.json
+metode_ba,ahs,65,0,False,False,False,False,False,True,True,[],logovi/primjeri_ba_ahs_tabela.json,projekti/metode_ba/Primjer ahs/results/fa95393cf57a4030855215c11c3579df.json
+metode_ba,alley,149,0,False,False,False,False,False,True,True,[],logovi/primjeri_ba_alley_tabela.json,projekti/metode_ba/Primjer alley/results/338f65fa6a4247d9b1cdf2aebabbae3f.json
+metode_ba,atraj,65,0,False,False,False,False,False,True,True,[],logovi/primjeri_ba_atraj_tabela.json,projekti/metode_ba/Primjer atraj/results/80a48a0fcf0b40ecb1550fc52c6b4bc8.json
+metode_ba,california,12,0,False,False,False,False,True,True,True,[],logovi/primjeri_ba_california_tabela.json,projekti/metode_ba/Primjer california/results/d9bfabbca40a49b7adb4a354b965ec93.json
+metode_ba,cunnane,12,0,False,False,False,False,True,True,True,[],logovi/primjeri_ba_cunnane_tabela.json,projekti/metode_ba/Primjer cunnane/results/f20e3d51579a4fdf9f9f7c88a8051aef.json
+metode_ba,dingman,161,0,False,False,False,False,False,True,True,[],logovi/primjeri_ba_dingman_tabela.json,projekti/metode_ba/Primjer dingman/results/dfafdc1bb0164901a1af40d3708491ce.json
+metode_ba,ea_tmin,65,0,False,False,False,False,False,True,True,[],logovi/primjeri_ba_ea_tmin_tabela.json,projekti/metode_ba/Primjer ea_tmin/results/f01a1b5dcaa54eb6b91b01fb475b1c9d.json
+metode_ba,fao56,65,0,False,False,False,False,False,True,True,[],logovi/primjeri_ba_fao56_tabela.json,projekti/metode_ba/Primjer fao56/results/157b4b7f6f2c4edc90d09999c7537777.json
+metode_ba,hazen,12,0,False,False,False,False,True,True,True,[],logovi/primjeri_ba_hazen_tabela.json,projekti/metode_ba/Primjer hazen/results/8005bbc3eca840d6b8dff3cea0b0dbb8.json
+metode_ba,hs,65,0,False,False,False,False,False,True,True,[],logovi/primjeri_ba_hs_tabela.json,projekti/metode_ba/Primjer hs/results/3d61f3b6cb8046759f70dd988e4707f3.json
+metode_ba,mae,10,0,False,False,False,False,False,True,True,[],logovi/primjeri_ba_mae_tabela.json,projekti/metode_ba/Primjer mae/results/e2a9b635c75e454bafc48179cd583763.json
+metode_ba,mbe,10,0,False,False,False,False,False,True,True,[],logovi/primjeri_ba_mbe_tabela.json,projekti/metode_ba/Primjer mbe/results/cf73d75808d84380b007baaf56e38fcf.json
+metode_ba,mccabe2007,185,0,False,False,False,False,False,True,True,[],logovi/primjeri_ba_mccabe2007_tabela.json,projekti/metode_ba/Primjer mccabe2007/results/b9541f57b2b7496e866c61c956a93d37.json
+metode_ba,palmer,125,0,False,False,False,False,False,True,True,[],logovi/primjeri_ba_palmer_tabela.json,projekti/metode_ba/Primjer palmer/results/9e4644358d224381be7b854cdf7400ef.json
+metode_ba,q24,65,0,False,False,False,False,False,True,True,[],logovi/primjeri_ba_q24_tabela.json,projekti/metode_ba/Primjer q24/results/9463008c1e074e91b4c3851f087c4572.json
+metode_ba,q_daily,65,0,False,False,False,False,False,True,True,[],logovi/primjeri_ba_q_daily_tabela.json,projekti/metode_ba/Primjer q_daily/results/f2e36942d1c64ff0a7957c96aaffe222.json
+metode_ba,r2,10,0,False,False,False,False,False,True,True,[],logovi/primjeri_ba_r2_tabela.json,projekti/metode_ba/Primjer r2/results/e13cce64d5294ef6ad6e8039c6956743.json
+metode_ba,rmse,10,0,False,False,False,False,False,True,True,[],logovi/primjeri_ba_rmse_tabela.json,projekti/metode_ba/Primjer rmse/results/0134d90c45bb47ab933dba5e11fc2b7c.json
+metode_ba,rs_est,65,0,False,False,False,False,False,True,True,[],logovi/primjeri_ba_rs_est_tabela.json,projekti/metode_ba/Primjer rs_est/results/efc60c8cb3d54d62bb2949694548e907.json
+metode_ba,sd2,10,0,False,False,False,False,False,True,True,[],logovi/primjeri_ba_sd2_tabela.json,projekti/metode_ba/Primjer sd2/results/6ad8151dcfca4834b9767c395f3a41e9.json
+metode_ba,sevruk,12,0,False,False,False,False,True,True,True,[],logovi/primjeri_ba_sevruk_tabela.json,projekti/metode_ba/Primjer sevruk/results/4af6546c2cd84b459c886916a8101c25.json
+metode_ba,thor,65,0,False,False,False,False,False,True,True,[],logovi/primjeri_ba_thor_tabela.json,projekti/metode_ba/Primjer thor/results/57eed7988f42430dba4307c8eca9c78c.json
+metode_ba,thor_printed,65,0,False,False,False,False,False,True,True,[],logovi/primjeri_ba_thor_printed_tabela.json,projekti/metode_ba/Primjer thor_printed/results/0fa564679e8a40a9967b8fcb52190da2.json
+metode_ba,thor_wb,125,0,False,False,False,False,False,True,True,[],logovi/primjeri_ba_thor_wb_tabela.json,projekti/metode_ba/Primjer thor_wb/results/6a68398049d54ac089d1624109fa78db.json
+metode_ba,traj,65,0,False,False,False,False,False,True,True,[],logovi/primjeri_ba_traj_tabela.json,projekti/metode_ba/Primjer traj/results/dd3eb207d1af4215969c2f590a9f6d71.json
+metode_ba,turc,65,0,False,False,False,False,False,True,True,[],logovi/primjeri_ba_turc_tabela.json,projekti/metode_ba/Primjer turc/results/d6623c28595143e1a315bb2c12394297.json
+metode_ba,weibull_normal,12,0,False,False,False,False,True,True,True,[],logovi/primjeri_ba_weibull_normal_tabela.json,projekti/metode_ba/Primjer weibull_normal/results/ad610bb621b046aca0fd5e579872b983.json
+tok_en,mccabe2007,2165,0,False,False,False,False,False,True,True,[],logovi/tok_en_mccabe2007_tabela.json,projekti/tok_en/QA Tok en/results/0ed1d6d7d2614e23ae6e21325392ce5e.json
+tok_en,q24,725,0,False,False,False,False,False,True,True,[],logovi/tok_en_q24_tabela.json,projekti/tok_en/QA Tok en/results/482d3ab33e9c4eec81f8503d061f9597.json
+tok_en,fao56,725,0,False,False,False,False,False,True,True,[],logovi/tok_en_fao56_tabela.json,projekti/tok_en/QA Tok en/results/52f4a1502fef45e5af63868b2255bad2.json
+tok_en,weibull_normal,12,0,False,False,False,False,True,True,True,[],logovi/tok_en_nastavak_weibull_normal_tabela.json,projekti/tok_en/QA Tok en/results/d58ce5691de34318abeba305f0b98e65.json
+metode_en,adamowski,12,0,False,False,False,False,True,True,True,[],logovi/primjeri_en_adamowski_tabela.json,projekti/metode_en/Primjer adamowski/results/ded169e4ea8b4626a35d3de97ae7f28e.json
+metode_en,ahs,65,0,False,False,False,False,False,True,True,[],logovi/primjeri_en_ahs_tabela.json,projekti/metode_en/Primjer ahs/results/e2901b7d6a824c3796edc6c20aa65e82.json
+metode_en,alley,149,0,False,False,False,False,False,True,True,[],logovi/primjeri_en_alley_tabela.json,projekti/metode_en/Primjer alley/results/377679e95a4043cc91459890a27cfd7b.json
+metode_en,atraj,65,0,False,False,False,False,False,True,True,[],logovi/primjeri_en_atraj_tabela.json,projekti/metode_en/Primjer atraj/results/7ec83c74676a4f0f86fbc113bdf8b59a.json
+metode_en,california,12,0,False,False,False,False,True,True,True,[],logovi/primjeri_en_california_tabela.json,projekti/metode_en/Primjer california/results/9e41a5031d7e4493bb6d38014cf46802.json
+metode_en,cunnane,12,0,False,False,False,False,True,True,True,[],logovi/primjeri_en_cunnane_tabela.json,projekti/metode_en/Primjer cunnane/results/92c8217278564c23b84fad5fd82c515b.json
+metode_en,dingman,161,0,False,False,False,False,False,True,True,[],logovi/primjeri_en_dingman_tabela.json,projekti/metode_en/Primjer dingman/results/64322783eac046c5b280cbd496fd1ef0.json
+metode_en,ea_tmin,65,0,False,False,False,False,False,True,True,[],logovi/primjeri_en_ea_tmin_tabela.json,projekti/metode_en/Primjer ea_tmin/results/35b117c444c44adc98e4f8cd92c2dfbb.json
+metode_en,fao56,65,0,False,False,False,False,False,True,True,[],logovi/primjeri_en_fao56_tabela.json,projekti/metode_en/Primjer fao56/results/e8e7bd0ff072490e8fb95f99faddd417.json
+metode_en,hazen,12,0,False,False,False,False,True,True,True,[],logovi/primjeri_en_hazen_tabela.json,projekti/metode_en/Primjer hazen/results/8a18843d002e4020aa3043af83f44f74.json
+metode_en,hs,65,0,False,False,False,False,False,True,True,[],logovi/primjeri_en_hs_tabela.json,projekti/metode_en/Primjer hs/results/b9b2ff008f5d45669a118e992c6adb13.json
+metode_en,mae,10,0,False,False,False,False,False,True,True,[],logovi/primjeri_en_mae_tabela.json,projekti/metode_en/Primjer mae/results/fd96da2559f1437da23b867f7ac3db64.json
+metode_en,mbe,10,0,False,False,False,False,False,True,True,[],logovi/primjeri_en_mbe_tabela.json,projekti/metode_en/Primjer mbe/results/605c1d8bfada4d5b8a63df074f2f5314.json
+metode_en,mccabe2007,185,0,False,False,False,False,False,True,True,[],logovi/primjeri_en_mccabe2007_tabela.json,projekti/metode_en/Primjer mccabe2007/results/7dc7c1870b744f25852895255e2c1f76.json
+metode_en,palmer,125,0,False,False,False,False,False,True,True,[],logovi/primjeri_en_palmer_tabela.json,projekti/metode_en/Primjer palmer/results/db0e53cb11f14acb822f87e0bcc969b0.json
+metode_en,q24,65,0,False,False,False,False,False,True,True,[],logovi/primjeri_en_q24_tabela.json,projekti/metode_en/Primjer q24/results/ccc75b86eb6d4cea96c175609d3479ee.json
+metode_en,q_daily,65,0,False,False,False,False,False,True,True,[],logovi/primjeri_en_q_daily_tabela.json,projekti/metode_en/Primjer q_daily/results/5e7549f3ddd34013bc71370c1498ebc7.json
+metode_en,r2,10,0,False,False,False,False,False,True,True,[],logovi/primjeri_en_r2_tabela.json,projekti/metode_en/Primjer r2/results/fd58d8561c7849b1abf03fc29773d7d7.json
+metode_en,rmse,10,0,False,False,False,False,False,True,True,[],logovi/primjeri_en_rmse_tabela.json,projekti/metode_en/Primjer rmse/results/79758388e5f24835b02b4b3243e7480f.json
+metode_en,rs_est,65,0,False,False,False,False,False,True,True,[],logovi/primjeri_en_rs_est_tabela.json,projekti/metode_en/Primjer rs_est/results/cf3883af24ae4dbdab27e3d4fd4ae867.json
+metode_en,sd2,10,0,False,False,False,False,False,True,True,[],logovi/primjeri_en_sd2_tabela.json,projekti/metode_en/Primjer sd2/results/91cbaa80945e496687d2c7296d113a28.json
+metode_en,sevruk,12,0,False,False,False,False,True,True,True,[],logovi/primjeri_en_sevruk_tabela.json,projekti/metode_en/Primjer sevruk/results/ccd3d4835f4442c8a480a6bb207fc931.json
+metode_en,thor,65,0,False,False,False,False,False,True,True,[],logovi/primjeri_en_thor_tabela.json,projekti/metode_en/Primjer thor/results/eb50e56676af44a2b73add6dc704e51e.json
+metode_en,thor_printed,65,0,False,False,False,False,False,True,True,[],logovi/primjeri_en_thor_printed_tabela.json,projekti/metode_en/Primjer thor_printed/results/6f40a2176ecd4a39bc29a7a32b2fe0c0.json
+metode_en,thor_wb,125,0,False,False,False,False,False,True,True,[],logovi/primjeri_en_thor_wb_tabela.json,projekti/metode_en/Primjer thor_wb/results/609f7cb39e9046f4b0bb132cfccca001.json
+metode_en,traj,65,0,False,False,False,False,False,True,True,[],logovi/primjeri_en_traj_tabela.json,projekti/metode_en/Primjer traj/results/224931f26a054ed1aef1f1a979534fcc.json
+metode_en,turc,65,0,False,False,False,False,False,True,True,[],logovi/primjeri_en_turc_tabela.json,projekti/metode_en/Primjer turc/results/e6a9835a2caa448bb86b848e0d8f32cd.json
+metode_en,weibull_normal,12,0,False,False,False,False,True,True,True,[],logovi/primjeri_en_weibull_normal_tabela.json,projekti/metode_en/Primjer weibull_normal/results/ae1e533d02294cf2a0a45fc70b2a10c1.json
+tok_fr,q24,725,0,False,False,False,False,False,True,True,[],logovi/tok_fr_q24_tabela.json,projekti/tok_fr/QA Tok fr/results/2669ab1f41f64fd0b7010e41b406b9aa.json
+tok_fr,weibull_normal,12,0,False,False,False,False,True,True,True,[],logovi/tok_fr_nastavak_weibull_normal_tabela.json,projekti/tok_fr/QA Tok fr/results/467fa09e8ec548e19ebfaf42373142d9.json
+tok_fr,fao56,725,0,False,False,False,False,False,True,True,[],logovi/tok_fr_fao56_tabela.json,projekti/tok_fr/QA Tok fr/results/6f5520e12b21476e9b8bddd1d8bdcc87.json
+tok_fr,mccabe2007,2165,0,False,False,False,False,False,True,True,[],logovi/tok_fr_mccabe2007_tabela.json,projekti/tok_fr/QA Tok fr/results/9e1e2e3e499e409db3634f735798d1d5.json
+metode_fr,adamowski,12,0,False,False,False,False,True,True,True,[],logovi/primjeri_fr_adamowski_tabela.json,projekti/metode_fr/Primjer adamowski/results/09d3257cc3674b6eb8a413bfc7c4bf8c.json
+metode_fr,ahs,65,0,False,False,False,False,False,True,True,[],logovi/primjeri_fr_ahs_tabela.json,projekti/metode_fr/Primjer ahs/results/3ef64da52113458db224f4faf1bfd2aa.json
+metode_fr,alley,149,0,False,False,False,False,False,True,True,[],logovi/primjeri_fr_alley_tabela.json,projekti/metode_fr/Primjer alley/results/54fe8714952f44cca72a746ccf4578fc.json
+metode_fr,atraj,65,0,False,False,False,False,False,True,True,[],logovi/primjeri_fr_atraj_tabela.json,projekti/metode_fr/Primjer atraj/results/321de9d7497f4ab4aa6f09c694d34b54.json
+metode_fr,california,12,0,False,False,False,False,True,True,True,[],logovi/primjeri_fr_california_tabela.json,projekti/metode_fr/Primjer california/results/a0dd2404d60b48a784eb00174541c515.json
+metode_fr,cunnane,12,0,False,False,False,False,True,True,True,[],logovi/primjeri_fr_cunnane_tabela.json,projekti/metode_fr/Primjer cunnane/results/c2c37cb82c314080997c8f6c51192c7e.json
+metode_fr,dingman,161,0,False,False,False,False,False,True,True,[],logovi/primjeri_fr_dingman_tabela.json,projekti/metode_fr/Primjer dingman/results/60c6d6625c5f4aaa8bfec77eb704f7f6.json
+metode_fr,ea_tmin,65,0,False,False,False,False,False,True,True,[],logovi/primjeri_fr_ea_tmin_tabela.json,projekti/metode_fr/Primjer ea_tmin/results/6493db5b5f9949e9a8e7e167ee338c1d.json
+metode_fr,fao56,65,0,False,False,False,False,False,True,True,[],logovi/primjeri_fr_fao56_tabela.json,projekti/metode_fr/Primjer fao56/results/ded7acc5738d48d3931339ea07c24ce4.json
+metode_fr,hazen,12,0,False,False,False,False,True,True,True,[],logovi/primjeri_fr_hazen_tabela.json,projekti/metode_fr/Primjer hazen/results/baa331df2fa646209fdce02c97e23f2c.json
+metode_fr,hs,65,0,False,False,False,False,False,True,True,[],logovi/primjeri_fr_hs_tabela.json,projekti/metode_fr/Primjer hs/results/0e7410c7506743909bdb1d218ef11228.json
+metode_fr,mae,10,0,False,False,False,False,False,True,True,[],logovi/primjeri_fr_mae_tabela.json,projekti/metode_fr/Primjer mae/results/42d6d7930e454781a85843fdd9abefae.json
+metode_fr,mbe,10,0,False,False,False,False,False,True,True,[],logovi/primjeri_fr_mbe_tabela.json,projekti/metode_fr/Primjer mbe/results/192b0c8b0c7a41bfb027f2f6532636b5.json
+metode_fr,mccabe2007,185,0,False,False,False,False,False,True,True,[],logovi/primjeri_fr_mccabe2007_tabela.json,projekti/metode_fr/Primjer mccabe2007/results/fba8844d8f7a41d885b51067653e6046.json
+metode_fr,palmer,125,0,False,False,False,False,False,True,True,[],logovi/primjeri_fr_palmer_tabela.json,projekti/metode_fr/Primjer palmer/results/fb06feed084f4b21aaaf91cc962ee191.json
+metode_fr,q24,65,0,False,False,False,False,False,True,True,[],logovi/primjeri_fr_q24_tabela.json,projekti/metode_fr/Primjer q24/results/6d501f4897364d27a8289e7f540630a0.json
+metode_fr,q_daily,65,0,False,False,False,False,False,True,True,[],logovi/primjeri_fr_q_daily_tabela.json,projekti/metode_fr/Primjer q_daily/results/68330ffa27e54ba7b4c8354da5dc6277.json
+metode_fr,r2,10,0,False,False,False,False,False,True,True,[],logovi/primjeri_fr_r2_tabela.json,projekti/metode_fr/Primjer r2/results/20b2dda7f8ed41be8af0ee2c655dd302.json
+metode_fr,rmse,10,0,False,False,False,False,False,True,True,[],logovi/primjeri_fr_rmse_tabela.json,projekti/metode_fr/Primjer rmse/results/0e707786c5144e62b690efe59e522099.json
+metode_fr,rs_est,65,0,False,False,False,False,False,True,True,[],logovi/primjeri_fr_rs_est_tabela.json,projekti/metode_fr/Primjer rs_est/results/19651eb3ba684a788d616c6b0a440f74.json
+metode_fr,sd2,10,0,False,False,False,False,False,True,True,[],logovi/primjeri_fr_sd2_tabela.json,projekti/metode_fr/Primjer sd2/results/54ad9a3b1e60428a873b700101feeae2.json
+metode_fr,sevruk,12,0,False,False,False,False,True,True,True,[],logovi/primjeri_fr_sevruk_tabela.json,projekti/metode_fr/Primjer sevruk/results/9610ab014d27427ea448b64f97b45885.json
+metode_fr,thor,65,0,False,False,False,False,False,True,True,[],logovi/primjeri_fr_thor_tabela.json,projekti/metode_fr/Primjer thor/results/3b9c99b023224827b9fa34e55c0b596e.json
+metode_fr,thor_printed,65,0,False,False,False,False,False,True,True,[],logovi/primjeri_fr_thor_printed_tabela.json,projekti/metode_fr/Primjer thor_printed/results/3b7b19e3ffb94246a8b1bbeb0e772cbe.json
+metode_fr,thor_wb,125,0,False,False,False,False,False,True,True,[],logovi/primjeri_fr_thor_wb_tabela.json,projekti/metode_fr/Primjer thor_wb/results/ee3f3b718c044d66bf145fb2add6180c.json
+metode_fr,traj,65,0,False,False,False,False,False,True,True,[],logovi/primjeri_fr_traj_tabela.json,projekti/metode_fr/Primjer traj/results/4bc317e6800f4d92aa41d9434a45ae26.json
+metode_fr,turc,65,0,False,False,False,False,False,True,True,[],logovi/primjeri_fr_turc_tabela.json,projekti/metode_fr/Primjer turc/results/9af5f9c66ccc42fd859d0c1125374cd0.json
+metode_fr,weibull_normal,12,0,False,False,False,False,True,True,True,[],logovi/primjeri_fr_weibull_normal_tabela.json,projekti/metode_fr/Primjer weibull_normal/results/db890d1abadb47859f6f0b09acd5cb2c.json

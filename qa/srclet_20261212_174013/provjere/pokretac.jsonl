@@ -1,0 +1,3 @@
+["START-prvo", "run.sh", "Pokretanje, naslov prozora i Ctrl+Q", "en", "pokretac", "—", "Vidljiv SRCLET i uredan izlaz", "{'vidljiv': True, 'sekunde': 53.67436289100078, 'izlaz': 0, 'instalacija': True, 'bez_mreze': False}", "PASS", "Pokretač", "logovi/prvo.log"]
+["START-ponovo", "run.sh", "Pokretanje, naslov prozora i Ctrl+Q", "en", "pokretac", "—", "Vidljiv SRCLET i uredan izlaz", "{'vidljiv': True, 'sekunde': 1.0340669410015835, 'izlaz': 0, 'instalacija': False, 'bez_mreze': True}", "PASS", "Pokretač", "logovi/ponovo.log"]
+["START-windows", "run.bat", "Prvo i ponovno pokretanje", "en", "pokretac", "—", "Windows 10/11", "Fedora 44, Windows nije dostupan. Pregledan run.bat.", "BLOCKED", "Pokretač", "logovi/pokretac.log"]

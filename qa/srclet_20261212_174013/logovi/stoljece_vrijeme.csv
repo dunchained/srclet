@@ -1,0 +1,14 @@
+﻿Ciklus,Jezik,Projekat,Radnja,Sekunde,Najduži razmak Qt ms,RSS MiB,Vršni RSS MiB,Prozori,Vidljivi
+0,ba,—,pokretanje GUI,0.721002,,131.75,131.75,8,1
+1,ba,QA Stoljeće,uvoz pregleda,0.386906,119.698,148.14,148.14,27,2
+1,ba,QA Stoljeće,čuvanje i otvaranje,2.613063,2531.507,238.06,238.06,38,2
+1,ba,QA Stoljeće,ponovno otvaranje,1.509242,1253.378,258.0,258.0,50,2
+1,ba,QA Stoljeće,sužavanje,1.080214,891.454,261.2,261.2,50,2
+1,ba,QA Stoljeće,osvježavanje,1.085892,946.988,261.2,261.2,50,2
+1,ba,QA Stoljeće,izbor fao56,1.422022,1379.956,268.23,268.23,50,2
+1,ba,QA Stoljeće,izbor mccabe2007,1.330442,1301.291,269.56,269.56,50,2
+1,ba,QA Stoljeće,izbor q24,1.300649,1256.384,271.59,271.59,50,2
+1,ba,QA Stoljeće,račun i snimanje,2.557858,2544.582,284.34,284.34,50,2
+1,ba,QA Stoljeće,izvoz csv,0.404727,67.043,285.28,286.0,50,2
+1,ba,QA Stoljeće,izvoz xlsx,3.966563,3571.433,286.54,286.54,50,2
+1,ba,QA Stoljeće,zatvaranje,0.124387,31.358,286.56,286.56,50,1

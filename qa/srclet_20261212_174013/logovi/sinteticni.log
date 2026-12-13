@@ -1,0 +1,76 @@
+_XSERVTransSocketUNIXCreateListener: ...SocketCreateListener() failed
+_XSERVTransMakeAllCOTSServerListeners: server already running
+pci id for fd 11: 10de:0ffe, driver (null)
+pci id for fd 12: 10de:0ffe, driver (null)
+pci id for fd 13: 10de:0ffe, driver (null)
+pci id for fd 12: 10de:0ffe, driver (null)
+pci id for fd 13: 10de:0ffe, driver (null)
+The XKEYBOARD keymap compiler (xkbcomp) reports:
+> Warning:          Multiple symbols for level 1/group 1 on key <FK23>
+>                   Using F23, ignoring XF86TouchpadOff
+> Warning:          Symbol map for key <FK23> redefined
+>                   Using last definition for conflicting fields
+> Warning:          Symbol map for key <FK24> redefined
+>                   Using last definition for conflicting fields
+Errors from xkbcomp are not fatal to the X server
+Screen 0: minimum 1 x 1, current 1920 x 1080, maximum 1920 x 1080
+screen connected 1920x1080+0+0 0mm x 0mm
+   1920x1080      0.00* 
+Naredba ['unshare', '--user', '--map-current-user', '--net', 'python', '-m', 'unittest', 'discover', '-s', 'tests', '-v'] Jezik en Mjerilo 1 Ekran 1920x1080
+test_catalog_method_can_be_saved_and_run (test_desktop.DesktopWorkflowTest.test_catalog_method_can_be_saved_and_run) ... /var/tmp/srcletQA-a47zrg0m/sinteticni_iom9z164/srclet/widgets/ch_widget.py:31: ResourceWarning: unclosed file <_io.TextIOWrapper name='./srclet/characters/en/special_characters_latin.json' mode='r' encoding='UTF-8'>
+  self.characters_list, self.opisi_list, self.rows, self.columns = self.read_characters_file(
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/var/tmp/srcletQA-a47zrg0m/sinteticni_iom9z164/srclet/widgets/ch_widget.py:31: ResourceWarning: unclosed file <_io.TextIOWrapper name='./srclet/characters/en/special_characters_greek.json' mode='r' encoding='UTF-8'>
+  self.characters_list, self.opisi_list, self.rows, self.columns = self.read_characters_file(
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/var/tmp/srcletQA-a47zrg0m/sinteticni_iom9z164/srclet/widgets/ch_widget.py:31: ResourceWarning: unclosed file <_io.TextIOWrapper name='./srclet/characters/en/special_characters_math.json' mode='r' encoding='UTF-8'>
+  self.characters_list, self.opisi_list, self.rows, self.columns = self.read_characters_file(
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/var/tmp/srcletQA-a47zrg0m/sinteticni_iom9z164/srclet/widgets/ch_widget.py:31: ResourceWarning: unclosed file <_io.TextIOWrapper name='./srclet/characters/en/special_characters_python.json' mode='r' encoding='UTF-8'>
+  self.characters_list, self.opisi_list, self.rows, self.columns = self.read_characters_file(
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/var/tmp/srcletQA-a47zrg0m/sinteticni_iom9z164/srclet/widgets/ch_widget.py:31: ResourceWarning: unclosed file <_io.TextIOWrapper name='./srclet/characters/en/special_characters_srclet.json' mode='r' encoding='UTF-8'>
+  self.characters_list, self.opisi_list, self.rows, self.columns = self.read_characters_file(
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/var/tmp/srcletQA-a47zrg0m/sinteticni_iom9z164/srclet/widgets/ch_widget.py:31: ResourceWarning: unclosed file <_io.TextIOWrapper name='./srclet/characters/en/special_characters_other.json' mode='r' encoding='UTF-8'>
+  self.characters_list, self.opisi_list, self.rows, self.columns = self.read_characters_file(
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib64/python3.14/unittest/case.py:615: ResourceWarning: unclosed file <_io.TextIOWrapper name='./srclet/languages/en/basic_parameter_types.json' mode='r' encoding='UTF-8'>
+  result = method()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib64/python3.14/unittest/case.py:615: ResourceWarning: unclosed file <_io.TextIOWrapper name='./srclet/languages/en/changable_parameter_types.json' mode='r' encoding='UTF-8'>
+  result = method()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib64/python3.14/unittest/case.py:615: ResourceWarning: unclosed file <_io.TextIOWrapper name='./srclet/languages/en/other_methods_types.json' mode='r' encoding='UTF-8'>
+  result = method()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib64/python3.14/unittest/case.py:615: ResourceWarning: unclosed file <_io.TextIOWrapper name='./srclet/languages/en/character_types.json' mode='r' encoding='UTF-8'>
+  result = method()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+ok
+test_existing_projects_open (test_desktop.DesktopWorkflowTest.test_existing_projects_open) ... ok
+test_mliniste_desktop (test_desktop.DesktopWorkflowTest.test_mliniste_desktop) ... MESA-INTEL: warning: Haswell Vulkan support is incomplete
+libva error: /usr/lib64/dri/iHD_drv_video.so init failed
+GPUInfo not initialized on GpuInfoUpdate
+ok
+test_saved_series_chain (test_desktop.DesktopWorkflowTest.test_saved_series_chain) ... ok
+test_balance_mass_conservation_and_new_year (test_hydrology.HydrologyTest.test_balance_mass_conservation_and_new_year) ... ok
+test_fao56_monthly_example_17_bangkok (test_hydrology.HydrologyTest.test_fao56_monthly_example_17_bangkok) ... ok
+test_frequency_constant_zero_and_record_length (test_hydrology.HydrologyTest.test_frequency_constant_zero_and_record_length) ... ok
+test_manual_screenshots_chapters_languages_and_video_file (test_manual.ManualTest.test_manual_screenshots_chapters_languages_and_video_file) ... ok
+test_all_probability_methods_and_distributions (test_method_workflow.MethodWorkflowTest.test_all_probability_methods_and_distributions) ... ok
+test_catalog_examples_and_excel_charts (test_method_workflow.MethodWorkflowTest.test_catalog_examples_and_excel_charts) ... ok
+test_gui_selection_by_inputs_then_chained_results (test_method_workflow.MethodWorkflowTest.test_gui_selection_by_inputs_then_chained_results) ... ok
+test_same_editor_for_builtin_and_new_method (test_method_workflow.MethodWorkflowTest.test_same_editor_for_builtin_and_new_method) ... ok
+test_settings_apply_without_restart (test_method_workflow.MethodWorkflowTest.test_settings_apply_without_restart) ... ok
+test_formula_cases_and_groups (test_monthly.MonthlyProjectTest.test_formula_cases_and_groups) ... ok
+test_import_calculate_save_reopen_export (test_monthly.MonthlyProjectTest.test_import_calculate_save_reopen_export) ... ok
+test_legacy_two_header_sheet (test_monthly.MonthlyProjectTest.test_legacy_two_header_sheet) ... ok
+test_missing_values_calendar_and_duplicates (test_monthly.MonthlyProjectTest.test_missing_values_calendar_and_duplicates) ... ok
+
+----------------------------------------------------------------------
+Ran 17 tests in 6.980s
+
+OK
+
+Izlaz 0, 7.709 s

@@ -1,0 +1,548 @@
+﻿Datoteka,Red,Poziv,Kod
+srclet.py,47,bind_key,"bind_key(self, 'windowTitle', 'main_window_title')"
+srclet.py,67,bind_key,"bind_key(menubar.addMenu(''), 'title', 'menu_file')"
+srclet.py,74,bind_key,"bind_key(QAction(QIcon(css.settings_icon), '', self), 'text', 'menu_file_settings')"
+srclet.py,76,settingsAct.setShortcut,settingsAct.setShortcut('Ctrl+S')
+srclet.py,77,bind_key,"bind_key(settingsAct, 'toolTip', 'menu_file_settings_tooltip')"
+srclet.py,78,settingsAct.triggered.connect,settingsAct.triggered.connect(self.settings_window)
+srclet.py,79,fileMenu.addAction,fileMenu.addAction(settingsAct)
+srclet.py,84,bind_key,"bind_key(QAction(QIcon(css.exit_icon), '', self), 'text', 'menu_file_exit')"
+srclet.py,86,exitAct.setShortcut,exitAct.setShortcut('Ctrl+Q')
+srclet.py,87,bind_key,"bind_key(exitAct, 'toolTip', 'menu_file_exit_tooltip')"
+srclet.py,88,exitAct.triggered.connect,exitAct.triggered.connect(self.exit_srclet)
+srclet.py,89,fileMenu.addAction,fileMenu.addAction(exitAct)
+srclet.py,92,bind_key,"bind_key(menubar.addMenu(''), 'title', 'menu_project')"
+srclet.py,99,bind_key,"bind_key(QAction(QIcon(css.new_project_icon), '', self), 'text', 'menu_project_new_project')"
+srclet.py,101,newProjectAct.setShortcut,newProjectAct.setShortcut('Ctrl+N')
+srclet.py,102,bind_key,"bind_key(newProjectAct, 'toolTip', 'menu_project_new_project_tooltip')"
+srclet.py,103,newProjectAct.triggered.connect,newProjectAct.triggered.connect(self.new_project_window)
+srclet.py,104,fileMenu.addAction,fileMenu.addAction(newProjectAct)
+srclet.py,107,bind_key,"bind_key(QAction(QIcon(css.open_project_icon), '', self), 'text', 'menu_project_open_project')"
+srclet.py,109,openProjectAct.setShortcut,openProjectAct.setShortcut('Ctrl+O')
+srclet.py,110,bind_key,"bind_key(openProjectAct, 'toolTip', 'menu_project_open_project_tooltip')"
+srclet.py,111,openProjectAct.triggered.connect,openProjectAct.triggered.connect(self.open_project_window)
+srclet.py,112,fileMenu.addAction,fileMenu.addAction(openProjectAct)
+srclet.py,115,bind_key,"bind_key(menubar.addMenu(''), 'title', 'menu_customize')"
+srclet.py,122,bind_key,"bind_key(QMenu('', self), 'title', 'menu_customize_parameters')"
+srclet.py,130,bind_key,"bind_key(QAction(QIcon(css.parameters_basic_icon), '', self), 'text', 'menu_customize_basic_parameters')"
+srclet.py,132,parametersAct.setShortcut,parametersAct.setShortcut('Ctrl+B')
+srclet.py,133,bind_key,"bind_key(parametersAct, 'toolTip', 'menu_customize_basic_parameters_tooltip')"
+srclet.py,134,parametersAct.triggered.connect,parametersAct.triggered.connect(self.basic_parameters_window)
+srclet.py,135,parameters_menu.addAction,parameters_menu.addAction(parametersAct)
+srclet.py,137,bind_key,"bind_key(QAction(QIcon(css.parameters_complex_icon), '', self), 'text', 'menu_customize_changable_parameters')"
+srclet.py,139,complexParametersAct.setShortcut,complexParametersAct.setShortcut('Ctrl+R')
+srclet.py,140,bind_key,"bind_key(complexParametersAct, 'toolTip', 'menu_customize_changable_parameters_tooltip')"
+srclet.py,141,complexParametersAct.triggered.connect,complexParametersAct.triggered.connect(self.changable_parameters_window)
+srclet.py,142,parameters_menu.addAction,parameters_menu.addAction(complexParametersAct)
+srclet.py,144,fileMenu.addMenu,fileMenu.addMenu(parameters_menu)
+srclet.py,147,bind_key,"bind_key(QMenu('', self), 'title', 'menu_customize_methods')"
+srclet.py,154,bind_key,"bind_key(QAction(QIcon(css.methods_eto_icon), '', self), 'text', 'menu_customize_methods_eto')"
+srclet.py,156,etoAct.triggered.connect,etoAct.triggered.connect(self.eto_methods_window)
+srclet.py,157,etoAct.setShortcut,etoAct.setShortcut('Ctrl+E')
+srclet.py,158,bind_key,"bind_key(etoAct, 'toolTip', 'menu_customize_methods_eto_tooltip')"
+srclet.py,159,methods_menu.addAction,methods_menu.addAction(etoAct)
+srclet.py,161,bind_key,"bind_key(QAction(QIcon(css.methods_wb_icon), '', self), 'text', 'menu_customize_methods_wb')"
+srclet.py,163,wbAct.triggered.connect,wbAct.triggered.connect(self.wb_methods_window)
+srclet.py,164,wbAct.setShortcut,wbAct.setShortcut('Ctrl+W')
+srclet.py,165,bind_key,"bind_key(wbAct, 'toolTip', 'menu_customize_methods_wb_tooltip')"
+srclet.py,166,methods_menu.addAction,methods_menu.addAction(wbAct)
+srclet.py,168,bind_key,"bind_key(QAction(QIcon(css.methods_others_icon), '', self), 'text', 'menu_customize_methods_others')"
+srclet.py,170,otherAct.triggered.connect,otherAct.triggered.connect(self.other_methods_window)
+srclet.py,171,otherAct.setShortcut,otherAct.setShortcut('Ctrl+T')
+srclet.py,172,bind_key,"bind_key(otherAct, 'toolTip', 'menu_customize_methods_others_tooltip')"
+srclet.py,173,methods_menu.addAction,methods_menu.addAction(otherAct)
+srclet.py,175,fileMenu.addMenu,fileMenu.addMenu(methods_menu)
+srclet.py,178,bind_key,"bind_key(menubar.addMenu(''), 'title', 'menu_help')"
+srclet.py,185,bind_key,"bind_key(QAction(QIcon(css.about_icon), '', self), 'text', 'menu_help_about')"
+srclet.py,187,aboutAct.setShortcut,aboutAct.setShortcut('Ctrl+A')
+srclet.py,188,bind_key,"bind_key(aboutAct, 'toolTip', 'menu_help_about_tooltip')"
+srclet.py,189,aboutAct.triggered.connect,aboutAct.triggered.connect(self.about_window)
+srclet.py,190,fileMenu.addAction,fileMenu.addAction(aboutAct)
+srclet.py,193,bind_key,"bind_key(QAction(QIcon(css.manual_icon), '', self), 'text', 'menu_help_manual')"
+srclet.py,195,helpAct.setShortcut,helpAct.setShortcut('F1')
+srclet.py,196,bind_key,"bind_key(helpAct, 'toolTip', 'menu_help_manual_tooltip')"
+srclet.py,197,helpAct.triggered.connect,helpAct.triggered.connect(self.manual_window)
+srclet.py,198,fileMenu.addAction,fileMenu.addAction(helpAct)
+srclet.py,213,self.window.projectCreated.connect,self.window.projectCreated.connect(self.show_project)
+srclet.py,67,menubar.addMenu,menubar.addMenu('')
+srclet.py,74,QAction,"QAction(QIcon(css.settings_icon), '', self)"
+srclet.py,84,QAction,"QAction(QIcon(css.exit_icon), '', self)"
+srclet.py,92,menubar.addMenu,menubar.addMenu('')
+srclet.py,99,QAction,"QAction(QIcon(css.new_project_icon), '', self)"
+srclet.py,107,QAction,"QAction(QIcon(css.open_project_icon), '', self)"
+srclet.py,115,menubar.addMenu,menubar.addMenu('')
+srclet.py,130,QAction,"QAction(QIcon(css.parameters_basic_icon), '', self)"
+srclet.py,137,QAction,"QAction(QIcon(css.parameters_complex_icon), '', self)"
+srclet.py,154,QAction,"QAction(QIcon(css.methods_eto_icon), '', self)"
+srclet.py,161,QAction,"QAction(QIcon(css.methods_wb_icon), '', self)"
+srclet.py,168,QAction,"QAction(QIcon(css.methods_others_icon), '', self)"
+srclet.py,178,menubar.addMenu,menubar.addMenu('')
+srclet.py,185,QAction,"QAction(QIcon(css.about_icon), '', self)"
+srclet.py,193,QAction,"QAction(QIcon(css.manual_icon), '', self)"
+mortys/language_morty.py,138,bind,"bind(obj, prop, SOURCES[key])"
+widgets/formula_editor.py,20,self.currentIndexChanged.connect,self.currentIndexChanged.connect(self.select_language)
+widgets/formula_editor.py,21,events.changed.connect,events.changed.connect(self.sync)
+widgets/formula_editor.py,34,bind,"bind(self, 'windowTitle', 'Formula editor')"
+widgets/formula_editor.py,43,QComboBox,QComboBox()
+widgets/formula_editor.py,47,bind,"bind(QPushButton(), 'text', 'Insert symbol')"
+widgets/formula_editor.py,48,insert_symbol.clicked.connect,insert_symbol.clicked.connect(self.insert_symbol)
+widgets/formula_editor.py,64,self.web.loadFinished.connect,self.web.loadFinished.connect(self.loaded)
+widgets/formula_editor.py,67,QComboBox,QComboBox()
+widgets/formula_editor.py,74,QTableWidget,"QTableWidget(len(self.symbols), 2)"
+widgets/formula_editor.py,84,self.period.currentIndexChanged.connect,self.period.currentIndexChanged.connect(self.show_sample)
+widgets/formula_editor.py,87,QLabel,QLabel()
+widgets/formula_editor.py,98,picker.activated.connect,picker.activated.connect(self.focus_formula)
+widgets/formula_editor.py,99,events.changed.connect,events.changed.connect(self.retranslate)
+widgets/formula_editor.py,184,QLineEdit,QLineEdit(text)
+widgets/formula_editor.py,186,bind,"bind(QPushButton(), 'text', 'Edit formula…')"
+widgets/formula_editor.py,189,self.text.textChanged.connect,self.text.textChanged.connect(self.clear_tree)
+widgets/formula_editor.py,190,button.clicked.connect,button.clicked.connect(self.edit)
+widgets/formula_editor.py,196,self.text.setText,self.text.setText(value)
+widgets/formula_editor.py,18,self.addItem,"self.addItem(name, code)"
+widgets/formula_editor.py,45,self.symbol.addItem,"self.symbol.addItem(f'{key}  ·  {label}', key)"
+widgets/formula_editor.py,47,QPushButton,QPushButton()
+widgets/formula_editor.py,56,bind,"bind(QPushButton(), 'text', label)"
+widgets/formula_editor.py,57,button.clicked.connect,"button.clicked.connect(lambda _, value=template: self.insert(value))"
+widgets/formula_editor.py,69,self.period.addItem,self.period.addItem(label)
+widgets/formula_editor.py,93,bind,"bind(QPushButton(), 'text', label)"
+widgets/formula_editor.py,95,button.clicked.connect,button.clicked.connect(fn)
+widgets/formula_editor.py,110,self.status.setText,"self.status.setText(f""{tr('Result')} = {format_number(self.last_value, 8)}"")"
+widgets/formula_editor.py,118,"self.values.item(i, 1).setText","self.values.item(i, 1).setText('' if val is None else str(val))"
+widgets/formula_editor.py,122,self.status.setText,self.status.setText(tr('Formula editor') + ' · ' + tr('Missing'))
+widgets/formula_editor.py,186,QPushButton,QPushButton()
+widgets/formula_editor.py,219,self.setText,self.setText(dialog.definition['latex'])
+widgets/formula_editor.py,56,QPushButton,QPushButton()
+widgets/formula_editor.py,72,bind,"bind(QLabel(), 'text', 'Sample month')"
+widgets/formula_editor.py,93,QPushButton,QPushButton()
+widgets/formula_editor.py,173,self.status.setText,self.status.setText(tr(message) + sep + detail)
+widgets/formula_editor.py,72,QLabel,QLabel()
+widgets/image_widget.py,10,QLabel,QLabel(self)
+windows/about/about.py,18,bind_key,"bind_key(self, 'windowTitle', 'about_window_title')"
+windows/about/about.py,36,QTabWidget,QTabWidget()
+windows/about/about.py,41,self.tabs.addTab,"self.tabs.addTab(self.tab_version, self.language['version'])"
+windows/about/about.py,42,self.tabs.addTab,"self.tabs.addTab(self.tab_development, self.language['development'])"
+windows/about/about.py,43,self.tabs.addTab,"self.tabs.addTab(self.tab_copyright, self.language['copyright'])"
+windows/about/about.py,44,self.tabs.addTab,"self.tabs.addTab(self.tab_disclamair, self.language['disclamair'])"
+windows/about/about.py,46,events.changed.connect,events.changed.connect(self.translate_tabs)
+windows/about/about.py,56,QLabel,QLabel()
+windows/about/about.py,61,bind_key,"bind_key(QLabel(), 'text', 'version_ver')"
+windows/about/about.py,62,bind_key,"bind_key(QLabel(), 'text', 'version_version')"
+windows/about/about.py,64,bind_key,"bind_key(QLabel(), 'text', 'version_date_text')"
+windows/about/about.py,65,bind_key,"bind_key(QLabel(), 'text', 'version_date_date')"
+windows/about/about.py,67,bind_key,"bind_key(QLabel(), 'text', 'version_dev_text')"
+windows/about/about.py,68,bind_key,"bind_key(QLabel(), 'text', 'version_dev_by')"
+windows/about/about.py,70,bind_key,"bind_key(QLabel(), 'text', 'version_contact')"
+windows/about/about.py,71,bind_key,"bind_key(QLabel(), 'text', 'version_contact_mail')"
+windows/about/about.py,73,bind_key,"bind_key(QLabel(), 'text', 'version_web')"
+windows/about/about.py,74,bind_key,"bind_key(QLabel(), 'text', 'version_web_location')"
+windows/about/about.py,88,QLabel,QLabel()
+windows/about/about.py,92,bind_key,"bind_key(QLabel(), 'text', 'development_text1')"
+windows/about/about.py,94,bind_key,"bind_key(QLabel(), 'text', 'development_text2')"
+windows/about/about.py,96,bind_key,"bind_key(QLabel(), 'text', 'development_text3')"
+windows/about/about.py,114,bind_key,"bind_key(QLabel(), 'text', 'copyright_text1')"
+windows/about/about.py,116,bind_key,"bind_key(QLabel(), 'text', 'copyright_text2')"
+windows/about/about.py,118,bind_key,"bind_key(QLabel(), 'text', 'copyright_text3')"
+windows/about/about.py,120,bind_key,"bind_key(QLabel(), 'text', 'copyright_text4')"
+windows/about/about.py,122,bind_key,"bind_key(QLabel(), 'text', 'copyright_text5')"
+windows/about/about.py,124,bind_key,"bind_key(QLabel(), 'text', 'copyright_text6')"
+windows/about/about.py,144,bind_key,"bind_key(QLabel(), 'text', 'disclamair_text1')"
+windows/about/about.py,146,bind_key,"bind_key(QLabel(), 'text', 'disclamair_text2')"
+windows/about/about.py,148,bind_key,"bind_key(QLabel(), 'text', 'disclamair_text3')"
+windows/about/about.py,61,QLabel,QLabel()
+windows/about/about.py,62,QLabel,QLabel()
+windows/about/about.py,64,QLabel,QLabel()
+windows/about/about.py,65,QLabel,QLabel()
+windows/about/about.py,67,QLabel,QLabel()
+windows/about/about.py,68,QLabel,QLabel()
+windows/about/about.py,70,QLabel,QLabel()
+windows/about/about.py,71,QLabel,QLabel()
+windows/about/about.py,73,QLabel,QLabel()
+windows/about/about.py,74,QLabel,QLabel()
+windows/about/about.py,92,QLabel,QLabel()
+windows/about/about.py,94,QLabel,QLabel()
+windows/about/about.py,96,QLabel,QLabel()
+windows/about/about.py,114,QLabel,QLabel()
+windows/about/about.py,116,QLabel,QLabel()
+windows/about/about.py,118,QLabel,QLabel()
+windows/about/about.py,120,QLabel,QLabel()
+windows/about/about.py,122,QLabel,QLabel()
+windows/about/about.py,124,QLabel,QLabel()
+windows/about/about.py,144,QLabel,QLabel()
+windows/about/about.py,146,QLabel,QLabel()
+windows/about/about.py,148,QLabel,QLabel()
+windows/manual/manual.py,16,bind,"bind(self, 'windowTitle', 'Manual')"
+windows/manual/manual.py,21,self.watch.fileChanged.connect,self.watch.fileChanged.connect(self.video_link)
+windows/manual/manual.py,22,self.watch.directoryChanged.connect,self.watch.directoryChanged.connect(self.video_link)
+windows/manual/manual.py,25,QLabel,QLabel()
+windows/manual/manual.py,33,self.page.loadFinished.connect,self.page.loadFinished.connect(self.loaded)
+windows/manual/manual.py,34,events.changed.connect,events.changed.connect(self.change_language)
+windows/manual/manual.py,46,self.video.setVisible,"self.video.setVisible(url.isValid() and url.scheme() in ('https', 'http') and bool(url.host()))"
+windows/manual/manual.py,49,self.video.setText,"self.video.setText(f'''{tr('Video guide')} · <a href=""{escape(raw, quote=True)}"">{escape(raw)}</a>''')"
+windows/methods/catalog.py,34,bind,"bind(QPushButton(), 'text', title)"
+windows/methods/catalog.py,35,obj.clicked.connect,obj.clicked.connect(fn)
+windows/methods/catalog.py,34,QPushButton,QPushButton()
+windows/methods/catalog.py,44,QTableWidget,"QTableWidget(0, 2)"
+windows/methods/catalog.py,49,button,"button('Add row', lambda: self.add('', ''), line)"
+windows/methods/catalog.py,50,button,"button('Remove row', lambda: self.table.removeRow(self.table.currentRow()), line)"
+windows/methods/catalog.py,54,events.changed.connect,events.changed.connect(self.translate)
+windows/methods/catalog.py,84,bind,"bind(self, 'windowTitle', 'Method catalog')"
+windows/methods/catalog.py,88,QComboBox,QComboBox()
+windows/methods/catalog.py,93,QListWidget,QListWidget()
+windows/methods/catalog.py,95,button,"button('New method', self.new, left)"
+windows/methods/catalog.py,96,button,"button('Duplicate method', self.duplicate, left)"
+windows/methods/catalog.py,97,button,"button('Delete selected method', self.remove, left)"
+windows/methods/catalog.py,112,QComboBox,QComboBox()
+windows/methods/catalog.py,116,QComboBox,QComboBox()
+windows/methods/catalog.py,117,self.prepare.addItem,"self.prepare.addItem(tr('Monthly inputs'), '')"
+windows/methods/catalog.py,118,self.prepare.addItem,"self.prepare.addItem('FAO-56', 'fao')"
+windows/methods/catalog.py,119,self.prepare.addItem,"self.prepare.addItem(tr('Method comparison'), 'comparison')"
+windows/methods/catalog.py,121,QComboBox,QComboBox()
+windows/methods/catalog.py,125,self.group.currentIndexChanged.connect,self.group.currentIndexChanged.connect(lambda: self.dist.setEnabled(self.group.currentData() == 'frequency'))
+windows/methods/catalog.py,129,QTabWidget,QTabWidget()
+windows/methods/catalog.py,132,QLineEdit,QLineEdit()
+windows/methods/catalog.py,133,self.formula.textEdited.connect,self.formula.textEdited.connect(self.clear_expression)
+windows/methods/catalog.py,135,button,"button('Edit formula…', self.edit_formula, eql)"
+windows/methods/catalog.py,136,QListWidget,QListWidget()
+windows/methods/catalog.py,139,button,"button('Add formula step', lambda: self.step_editor(-1), line)"
+windows/methods/catalog.py,140,button,"button('Edit step', lambda: self.step_editor(self.steps.currentRow()) if self.steps.currentRow() >= 0 else None, line)"
+windows/methods/catalog.py,149,button,"button('Remove row', self.remove_step, line)"
+windows/methods/catalog.py,152,QComboBox,QComboBox()
+windows/methods/catalog.py,166,button,"button('Use catalog coefficient', self.add_coefficient, line)"
+windows/methods/catalog.py,171,QLabel,QLabel()
+windows/methods/catalog.py,174,QTableWidget,"QTableWidget(0, 0)"
+windows/methods/catalog.py,185,QLabel,QLabel()
+windows/methods/catalog.py,189,button,"button('Export example data…', self.export_example, line)"
+windows/methods/catalog.py,190,button,"button('Save changes', self.write, line)"
+windows/methods/catalog.py,191,button,"button('Close', self.close, line)"
+windows/methods/catalog.py,194,self.filter.currentIndexChanged.connect,self.filter.currentIndexChanged.connect(self.reload)
+windows/methods/catalog.py,195,self.list.currentRowChanged.connect,self.list.currentRowChanged.connect(self.select)
+windows/methods/catalog.py,197,events.changed.connect,events.changed.connect(self.translate)
+windows/methods/catalog.py,268,self.fields['name'].setText,self.fields['name'].setText(self.fields['name'].text() + ' · ' + tr('Copy'))
+windows/methods/catalog.py,270,self.delete.setEnabled,self.delete.setEnabled(False)
+windows/methods/catalog.py,281,self.dist.setEnabled,self.dist.setEnabled(m['group'] == 'frequency')
+windows/methods/catalog.py,295,self.formula.setText,"self.formula.setText(m.get('latex', ''))"
+windows/methods/catalog.py,299,self.delete.setEnabled,self.delete.setEnabled('id' in m)
+windows/methods/catalog.py,300,self.example.setEnabled,"self.example.setEnabled((ROOT / 'examples/methods' / (m.get('id', '') + '.csv')).is_file())"
+windows/methods/catalog.py,308,self.required.setText,"self.required.setText(tr('Inputs to formula') + ' · ' + ', '.join(sorted(method_inputs(m))))"
+windows/methods/catalog.py,398,QDialog,QDialog(self)
+windows/methods/catalog.py,400,QLineEdit,"QLineEdit(step.get('symbol', ''))"
+windows/methods/catalog.py,401,QLineEdit,"QLineEdit(step.get('latex', ''))"
+windows/methods/catalog.py,402,bind,"bind(QCheckBox(), 'text', 'Publish as a result')"
+windows/methods/catalog.py,407,QLabel,QLabel()
+windows/methods/catalog.py,420,text.textEdited.connect,"text.textEdited.connect(lambda: step.pop('expression', None))"
+windows/methods/catalog.py,421,bind,"bind(QPushButton(), 'text', 'Edit formula…')"
+windows/methods/catalog.py,422,action.clicked.connect,action.clicked.connect(edit)
+windows/methods/catalog.py,443,bind,"bind(QPushButton(), 'text', 'Apply')"
+windows/methods/catalog.py,444,action.clicked.connect,action.clicked.connect(accept)
+windows/methods/catalog.py,551,QFileDialog.getSaveFileName,"QFileDialog.getSaveFileName(self, tr('Export example data…'), source.name, 'CSV (*.csv)')"
+windows/methods/catalog.py,90,self.filter.addItem,"self.filter.addItem(tr(label), key)"
+windows/methods/catalog.py,109,QLineEdit,QLineEdit()
+windows/methods/catalog.py,114,self.group.addItem,"self.group.addItem(tr(name), k)"
+windows/methods/catalog.py,115,bind,"bind(QLabel(), 'text', 'Method group')"
+windows/methods/catalog.py,120,bind,"bind(QLabel(), 'text', 'Input preparation')"
+windows/methods/catalog.py,123,self.dist.addItem,"self.dist.addItem(tr(label), key)"
+windows/methods/catalog.py,124,bind,"bind(QLabel(), 'text', 'Distribution')"
+windows/methods/catalog.py,157,self.coefficients.addItem,"self.coefficients.addItem(param['symbol'] + ' · ' + tr(param['name']), (param['symbol'], param['value']))"
+windows/methods/catalog.py,183,self.tabs.addTab,"self.tabs.addTab(tab, tr(label))"
+windows/methods/catalog.py,230,self.list.item(i).setText,self.list.item(i).setText(tr(m['name']))
+windows/methods/catalog.py,275,field.setText,"field.setText(tr(str(m.get(k) or '')) if k in ('name', 'source') else str(m.get(k) or ''))"
+windows/methods/catalog.py,329,self.steps.addItem,"self.steps.addItem(step['symbol'] + ' = ' + step.get('latex', ''))"
+windows/methods/catalog.py,393,self.formula.setText,self.formula.setText(dialog.definition['latex'])
+windows/methods/catalog.py,402,QCheckBox,QCheckBox()
+windows/methods/catalog.py,404,bind,"bind(QLabel(), 'text', 'Symbol')"
+windows/methods/catalog.py,405,bind,"bind(QLabel(), 'text', 'Formula')"
+windows/methods/catalog.py,421,QPushButton,QPushButton()
+windows/methods/catalog.py,443,QPushButton,QPushButton()
+windows/methods/catalog.py,562,QMessageBox.question,"QMessageBox.question(self, tr('Delete selected method'), tr('Are you sure you want to delete selected method?'))"
+windows/methods/catalog.py,111,bind,"bind(QLabel(), 'text', label)"
+windows/methods/catalog.py,115,QLabel,QLabel()
+windows/methods/catalog.py,120,QLabel,QLabel()
+windows/methods/catalog.py,124,QLabel,QLabel()
+windows/methods/catalog.py,126,self.dist.setEnabled,self.dist.setEnabled(self.group.currentData() == 'frequency')
+windows/methods/catalog.py,210,self.fields[k].setText,"self.fields[k].setText(tr(self.model.get(k, '')))"
+windows/methods/catalog.py,404,QLabel,QLabel()
+windows/methods/catalog.py,405,QLabel,QLabel()
+windows/methods/catalog.py,418,text.setText,text.setText(popup.definition['latex'])
+windows/methods/catalog.py,543,self.status.setText,self.status.setText(tr(str(err)))
+windows/methods/catalog.py,111,QLabel,QLabel()
+windows/methods/catalog.py,435,status.setText,status.setText(tr(str(err)))
+windows/methods/catalog.py,558,self.status.setText,self.status.setText(str(exc))
+windows/parameters/catalog.py,35,bind,"bind(self, 'windowTitle', 'Basic parameters' if kind == 'basic' else 'Changable parameters')"
+windows/parameters/catalog.py,42,QListWidget,QListWidget()
+windows/parameters/catalog.py,59,QComboBox,QComboBox()
+windows/parameters/catalog.py,72,QLabel,QLabel()
+windows/parameters/catalog.py,74,self.list.currentRowChanged.connect,self.list.currentRowChanged.connect(self.select)
+windows/parameters/catalog.py,76,events.changed.connect,events.changed.connect(self.translate)
+windows/parameters/catalog.py,56,QLineEdit,QLineEdit()
+windows/parameters/catalog.py,61,self.category.addItem,"self.category.addItem(tr(title), k)"
+windows/parameters/catalog.py,62,bind,"bind(QLabel(), 'text', 'Category')"
+windows/parameters/catalog.py,69,bind,"bind(QPushButton(), 'text', title)"
+windows/parameters/catalog.py,70,b.clicked.connect,b.clicked.connect(fn)
+windows/parameters/catalog.py,82,self.list.item(i).setText,self.list.item(i).setText(d['symbol'] + ' · ' + tr(d['name']))
+windows/parameters/catalog.py,99,self.list.addItem,self.list.addItem(d['symbol'] + ' · ' + tr(d['name']))
+windows/parameters/catalog.py,113,field.setText,"field.setText(tr(str(d.get(k, ''))) if k in self.displayed else str(d.get(k, '')))"
+windows/parameters/catalog.py,57,bind,"bind(QLabel(), 'text', title)"
+windows/parameters/catalog.py,62,QLabel,QLabel()
+windows/parameters/catalog.py,69,QPushButton,QPushButton()
+windows/parameters/catalog.py,87,field.setText,field.setText(tr(original))
+windows/parameters/catalog.py,148,self.status.setText,self.status.setText(tr(str(exc)))
+windows/parameters/catalog.py,153,QMessageBox.question,"QMessageBox.question(self, tr('Delete selected parameter'), tr('Are you sure you want to delete selected parameter?'))"
+windows/parameters/catalog.py,57,QLabel,QLabel()
+windows/project/calculations.py,52,QLabel,QLabel()
+windows/project/calculations.py,56,QLabel,QLabel()
+windows/project/calculations.py,62,controls.setVisible,controls.setVisible(not results_only)
+windows/project/calculations.py,64,QComboBox,QComboBox()
+windows/project/calculations.py,65,self.input_choice.currentIndexChanged.connect,self.input_choice.currentIndexChanged.connect(self.select_input)
+windows/project/calculations.py,67,QComboBox,QComboBox()
+windows/project/calculations.py,70,self.choices.currentIndexChanged.connect,self.choices.currentIndexChanged.connect(self.select_method)
+windows/project/calculations.py,73,bind,"bind(QPushButton(), 'text', 'Refresh methods list')"
+windows/project/calculations.py,74,refresh.clicked.connect,refresh.clicked.connect(self.refresh_catalog)
+windows/project/calculations.py,81,QLabel,QLabel()
+windows/project/calculations.py,85,bind,"bind(QPushButton(), 'text', 'Edit formula…')"
+windows/project/calculations.py,86,self.edit.clicked.connect,self.edit.clicked.connect(self.edit_formula)
+windows/project/calculations.py,88,bind,"bind(QPushButton(), 'text', 'Calculate and save')"
+windows/project/calculations.py,89,self.run.clicked.connect,self.run.clicked.connect(self.run_method)
+windows/project/calculations.py,92,QLabel,QLabel()
+windows/project/calculations.py,98,QComboBox,QComboBox()
+windows/project/calculations.py,99,self.history.currentIndexChanged.connect,self.history.currentIndexChanged.connect(self.view_saved)
+windows/project/calculations.py,101,bind,"bind(QPushButton(), 'text', 'Export…')"
+windows/project/calculations.py,102,self.export.clicked.connect,self.export.clicked.connect(self.export_file)
+windows/project/calculations.py,105,QLabel,QLabel()
+windows/project/calculations.py,108,QTableWidget,"QTableWidget(0, 4)"
+windows/project/calculations.py,114,events.changed.connect,events.changed.connect(self.retranslate)
+windows/project/calculations.py,125,self.station.setText,"self.station.setText(f""{self.project.name}  ·  {self.meta.get('weather_station', '')}"")"
+windows/project/calculations.py,128,self.input_summary.setText,"self.input_summary.setText(tr('Input columns') + ' · ' + ', '.join(self.headers))"
+windows/project/calculations.py,167,self.status.setText,self.status.setText(symbol + ' · ' + tr('Save this catalog formula in the visual editor to calculate it.'))
+windows/project/calculations.py,172,self.run.setEnabled,self.run.setEnabled(False)
+windows/project/calculations.py,231,self.equation.setText,"self.equation.setText(f""{self.method['source']}   ·   {self.method['unit']}"")"
+windows/project/calculations.py,232,self.edit.setVisible,self.edit.setVisible(self.method.get('expression') is not None and (not self.method.get('steps')) and (not self.method.get('engine')))
+windows/project/calculations.py,245,self.export.setEnabled,self.export.setEnabled(self.result is not None)
+windows/project/calculations.py,315,self.input_choice.addItem,"self.input_choice.addItem(tr('Original inputs'), None)"
+windows/project/calculations.py,348,self.export.setEnabled,self.export.setEnabled(False)
+windows/project/calculations.py,66,bind,"bind(QLabel(), 'text', 'Working data')"
+windows/project/calculations.py,69,self.choices.addItem,self.choices.addItem(method['name'])
+windows/project/calculations.py,73,QPushButton,QPushButton()
+windows/project/calculations.py,76,bind,"bind(QLabel(), 'text', 'Method')"
+windows/project/calculations.py,85,QPushButton,QPushButton()
+windows/project/calculations.py,88,QPushButton,QPushButton()
+windows/project/calculations.py,97,bind,"bind(QLabel(), 'text', 'Saved results')"
+windows/project/calculations.py,101,QPushButton,QPushButton()
+windows/project/calculations.py,152,self.choices.addItem,self.choices.addItem(method['name'])
+windows/project/calculations.py,179,QDoubleSpinBox,QDoubleSpinBox()
+windows/project/calculations.py,190,box.valueChanged.connect,box.valueChanged.connect(self.refresh_method)
+windows/project/calculations.py,228,self.run.setEnabled,self.run.setEnabled(False)
+windows/project/calculations.py,229,self.status.setText,self.status.setText(tr('No methods match these inputs.'))
+windows/project/calculations.py,243,self.status.setText,self.status.setText(tr('Ready'))
+windows/project/calculations.py,244,self.run.setEnabled,self.run.setEnabled(True)
+windows/project/calculations.py,331,self.history.addItem,"self.history.addItem(f'{timestamp}  ·  {tr(name)}', str(path))"
+windows/project/calculations.py,383,self.result_details.setText,"self.result_details.setText(' · '.join(filter(None, (tr(method['name']), tr(method['unit']), params, method.get('series', ''), tr(method.get('distribution', '').title()), method['source']))))"
+windows/project/calculations.py,399,self.export.setEnabled,self.export.setEnabled(True)
+windows/project/calculations.py,405,QFileDialog.getSaveFileName,"QFileDialog.getSaveFileName(self, tr('Export…'), str(self.project / 'results.xlsx'), 'Excel (*.xlsx);;CSV (*.csv);;TSV (*.tsv);;TXT (*.txt)')"
+windows/project/calculations.py,66,QLabel,QLabel()
+windows/project/calculations.py,76,QLabel,QLabel()
+windows/project/calculations.py,97,QLabel,QLabel()
+windows/project/calculations.py,135,self.table.horizontalHeaderItem(i).setText,self.table.horizontalHeaderItem(i).setText(tr(source))
+windows/project/calculations.py,193,bind,"bind(QLabel(), 'text', PARAMETER_LABELS.get(key, key))"
+windows/project/calculations.py,240,self.status.setText,self.status.setText(tr('Missing') + ' · ' + tr(str(exc)))
+windows/project/calculations.py,241,self.run.setEnabled,self.run.setEnabled(False)
+windows/project/calculations.py,274,self.status.setText,self.status.setText(str(exc))
+windows/project/calculations.py,308,self.status.setText,self.status.setText(tr('Data error') + ' · ' + tr(str(exc)))
+windows/project/calculations.py,333,self.input_choice.addItem,"self.input_choice.addItem(f'{output} · {timestamp} · {name}', str(path))"
+windows/project/calculations.py,401,self.status.setText,self.status.setText(tr('Data error') + ' · ' + str(exc))
+windows/project/calculations.py,193,QLabel,QLabel()
+windows/project/calculations.py,219,self.run.setEnabled,self.run.setEnabled(False)
+windows/project/calculations.py,220,self.status.setText,self.status.setText(str(exc))
+windows/project/calculations.py,291,self.status.setText,self.status.setText(str(exc))
+windows/project/calculations.py,420,self.status.setText,self.status.setText(str(dest))
+windows/project/calculations.py,422,self.status.setText,self.status.setText(str(exc))
+windows/project/method_selection.py,46,QLabel,QLabel()
+windows/project/method_selection.py,50,QComboBox,QComboBox()
+windows/project/method_selection.py,51,self.sources.currentIndexChanged.connect,self.sources.currentIndexChanged.connect(self.source_changed)
+windows/project/method_selection.py,54,QComboBox,QComboBox()
+windows/project/method_selection.py,55,self.series.currentIndexChanged.connect,self.series.currentIndexChanged.connect(self.refresh)
+windows/project/method_selection.py,60,QComboBox,QComboBox()
+windows/project/method_selection.py,61,QComboBox,QComboBox()
+windows/project/method_selection.py,67,QTreeWidget,QTreeWidget()
+windows/project/method_selection.py,69,self.tree.itemDoubleClicked.connect,self.tree.itemDoubleClicked.connect(lambda *_: self.append_method())
+windows/project/method_selection.py,70,self.tree.currentItemChanged.connect,self.tree.currentItemChanged.connect(self.buttons)
+windows/project/method_selection.py,73,bind,"bind(QPushButton(), 'text', 'Method catalog')"
+windows/project/method_selection.py,74,self.editors.clicked.connect,self.editors.clicked.connect(self.open_catalog)
+windows/project/method_selection.py,76,bind,"bind(QPushButton(), 'text', 'Edit project data')"
+windows/project/method_selection.py,77,self.data_button.clicked.connect,self.data_button.clicked.connect(self.open_data)
+windows/project/method_selection.py,79,bind,"bind(QPushButton(), 'text', 'Method parameters')"
+windows/project/method_selection.py,80,self.config.clicked.connect,self.config.clicked.connect(self.configure)
+windows/project/method_selection.py,82,bind,"bind(QPushButton(), 'text', 'Select method')"
+windows/project/method_selection.py,83,self.add.clicked.connect,self.add.clicked.connect(self.append_method)
+windows/project/method_selection.py,87,QListWidget,QListWidget()
+windows/project/method_selection.py,89,QLabel,QLabel()
+windows/project/method_selection.py,93,bind,"bind(QPushButton(), 'text', 'Remove last method')"
+windows/project/method_selection.py,94,self.undo.clicked.connect,self.undo.clicked.connect(self.pop)
+windows/project/method_selection.py,96,bind,"bind(QPushButton(), 'text', 'Calculate and save')"
+windows/project/method_selection.py,97,self.save.clicked.connect,self.save.clicked.connect(self.execute)
+windows/project/method_selection.py,100,events.changed.connect,events.changed.connect(self.refresh)
+windows/project/method_selection.py,170,self.inputs.setText,"self.inputs.setText(self.panel.project.name + '  ·  ' + tr('Input columns') + '  ·  ' + ', '.join(headers))"
+windows/project/method_selection.py,260,self.add.setEnabled,self.add.setEnabled(key in self.preview)
+windows/project/method_selection.py,261,self.config.setEnabled,self.config.setEnabled(bool(key and key in self.preview and self.preview[key]['method'].get('parameters')))
+windows/project/method_selection.py,268,self.undo.setEnabled,self.undo.setEnabled(bool(self.plan))
+windows/project/method_selection.py,269,self.save.setEnabled,self.save.setEnabled(bool(self.plan))
+windows/project/method_selection.py,276,QDialog,QDialog(self)
+windows/project/method_selection.py,277,bind,"bind(dialog, 'windowTitle', 'Method parameters')"
+windows/project/method_selection.py,290,QComboBox,QComboBox()
+windows/project/method_selection.py,296,QLabel,QLabel()
+windows/project/method_selection.py,298,bind,"bind(QPushButton(), 'text', 'Apply')"
+windows/project/method_selection.py,312,apply.clicked.connect,apply.clicked.connect(accept)
+windows/project/method_selection.py,52,bind,"bind(QLabel(), 'text', 'Working data')"
+windows/project/method_selection.py,56,bind,"bind(QLabel(), 'text', 'Series for frequency analysis')"
+windows/project/method_selection.py,65,box.currentIndexChanged.connect,box.currentIndexChanged.connect(self.range_changed)
+windows/project/method_selection.py,73,QPushButton,QPushButton()
+windows/project/method_selection.py,76,QPushButton,QPushButton()
+windows/project/method_selection.py,79,QPushButton,QPushButton()
+windows/project/method_selection.py,82,QPushButton,QPushButton()
+windows/project/method_selection.py,86,bind,"bind(QLabel(), 'text', 'Selected calculation sequence')"
+windows/project/method_selection.py,93,QPushButton,QPushButton()
+windows/project/method_selection.py,96,QPushButton,QPushButton()
+windows/project/method_selection.py,107,self.sources.addItem,"self.sources.addItem(self.panel.input_choice.itemText(i), self.panel.input_choice.itemData(i))"
+windows/project/method_selection.py,243,self.queue.addItem,"self.queue.addItem(tr(method['name']) + '  →  ' + (method.get('output') or method.get('series', '')))"
+windows/project/method_selection.py,249,self.message.setText,self.message.setText(tr('No methods match these inputs.'))
+windows/project/method_selection.py,281,QDoubleSpinBox,QDoubleSpinBox()
+windows/project/method_selection.py,298,QPushButton,QPushButton()
+windows/project/method_selection.py,52,QLabel,QLabel()
+windows/project/method_selection.py,56,QLabel,QLabel()
+windows/project/method_selection.py,63,bind,"bind(QLabel(), 'text', label)"
+windows/project/method_selection.py,86,QLabel,QLabel()
+windows/project/method_selection.py,163,self.series.addItem,"self.series.addItem(key, key)"
+windows/project/method_selection.py,288,bind,"bind(QLabel(), 'text', PARAMETER_LABELS.get(k, k))"
+windows/project/method_selection.py,293,dist.addItem,"dist.addItem(tr(name), k)"
+windows/project/method_selection.py,295,bind,"bind(QLabel(), 'text', 'Distribution')"
+windows/project/method_selection.py,352,self.message.setText,self.message.setText(str(exc))
+windows/project/method_selection.py,63,QLabel,QLabel()
+windows/project/method_selection.py,288,QLabel,QLabel()
+windows/project/method_selection.py,295,QLabel,QLabel()
+windows/project/method_selection.py,307,error.setText,error.setText(tr(str(exc)))
+windows/project/method_selection.py,325,self.series.addItem,"self.series.addItem('Deficit', 'Deficit')"
+windows/project/monthly_import.py,20,bind,"bind(self, 'windowTitle', 'New project')"
+windows/project/monthly_import.py,32,QLineEdit,QLineEdit()
+windows/project/monthly_import.py,33,QLineEdit,QLineEdit(str(PROJECTS))
+windows/project/monthly_import.py,37,bind,"bind(QPushButton(), 'text', 'Browse…')"
+windows/project/monthly_import.py,38,browse.clicked.connect,browse.clicked.connect(self.choose_folder)
+windows/project/monthly_import.py,53,bind,"bind(QPushButton(), 'text', 'Choose data file…')"
+windows/project/monthly_import.py,54,choose.clicked.connect,choose.clicked.connect(self.choose_file)
+windows/project/monthly_import.py,56,bind,"bind(QPushButton(), 'text', 'Enter data manually')"
+windows/project/monthly_import.py,57,manual.clicked.connect,manual.clicked.connect(self.manual_data)
+windows/project/monthly_import.py,59,QComboBox,QComboBox()
+windows/project/monthly_import.py,62,self.delim.currentIndexChanged.connect,self.delim.currentIndexChanged.connect(self.preview)
+windows/project/monthly_import.py,65,QComboBox,QComboBox()
+windows/project/monthly_import.py,70,QLabel,QLabel()
+windows/project/monthly_import.py,72,QTableWidget,QTableWidget()
+windows/project/monthly_import.py,76,QLabel,QLabel()
+windows/project/monthly_import.py,81,bind,"bind(QPushButton(), 'text', 'Back')"
+windows/project/monthly_import.py,82,self.back.clicked.connect,self.back.clicked.connect(lambda: self.step(0))
+windows/project/monthly_import.py,83,bind,"bind(QPushButton(), 'text', 'Next')"
+windows/project/monthly_import.py,84,self.next.clicked.connect,self.next.clicked.connect(self.next_page)
+windows/project/monthly_import.py,85,bind,"bind(QPushButton(), 'text', 'Save and close')"
+windows/project/monthly_import.py,86,self.save_close.clicked.connect,self.save_close.clicked.connect(lambda: self.finish(False))
+windows/project/monthly_import.py,87,bind,"bind(QPushButton(), 'text', 'Save and open')"
+windows/project/monthly_import.py,88,self.save.clicked.connect,self.save.clicked.connect(lambda: self.finish(True))
+windows/project/monthly_import.py,89,bind,"bind(QPushButton(), 'text', 'Cancel')"
+windows/project/monthly_import.py,90,cancel.clicked.connect,cancel.clicked.connect(self.reject)
+windows/project/monthly_import.py,94,events.changed.connect,events.changed.connect(self.retranslate)
+windows/project/monthly_import.py,98,self.back.setVisible,self.back.setVisible(bool(page))
+windows/project/monthly_import.py,99,self.next.setVisible,self.next.setVisible(not page)
+windows/project/monthly_import.py,100,self.save.setVisible,self.save.setVisible(bool(page))
+windows/project/monthly_import.py,101,self.save_close.setVisible,self.save_close.setVisible(bool(page))
+windows/project/monthly_import.py,105,QFileDialog.getExistingDirectory,"QFileDialog.getExistingDirectory(self, tr('Folder'), self.folder.text())"
+windows/project/monthly_import.py,130,QFileDialog.getOpenFileName,"QFileDialog.getOpenFileName(self, tr('Monthly data'), '', 'TXT / CSV / Excel (*.txt *.tsv *.csv *.xlsx)')"
+windows/project/monthly_import.py,158,self.filename.setText,self.filename.setText(str(self.file))
+windows/project/monthly_import.py,34,bind,"bind(QLabel(), 'text', 'Name')"
+windows/project/monthly_import.py,37,QPushButton,QPushButton()
+windows/project/monthly_import.py,40,bind,"bind(QLabel(), 'text', 'Folder')"
+windows/project/monthly_import.py,45,QLineEdit,QLineEdit()
+windows/project/monthly_import.py,53,QPushButton,QPushButton()
+windows/project/monthly_import.py,56,QPushButton,QPushButton()
+windows/project/monthly_import.py,61,self.delim.addItem,"self.delim.addItem(tr(label), value)"
+windows/project/monthly_import.py,63,bind,"bind(QLabel(), 'text', 'Delimiter')"
+windows/project/monthly_import.py,67,bind,"bind(QLabel(), 'text', 'Decimal')"
+windows/project/monthly_import.py,81,QPushButton,QPushButton()
+windows/project/monthly_import.py,83,QPushButton,QPushButton()
+windows/project/monthly_import.py,85,QPushButton,QPushButton()
+windows/project/monthly_import.py,87,QPushButton,QPushButton()
+windows/project/monthly_import.py,89,QPushButton,QPushButton()
+windows/project/monthly_import.py,107,self.folder.setText,self.folder.setText(name)
+windows/project/monthly_import.py,112,self.error.setText,self.error.setText(tr('Invalid project name.'))
+windows/project/monthly_import.py,168,QComboBox,QComboBox()
+windows/project/monthly_import.py,169,combo.addItem,"combo.addItem(tr('Skip column'), None)"
+windows/project/monthly_import.py,182,self.error.setText,self.error.setText(tr('No data file selected.'))
+windows/project/monthly_import.py,34,QLabel,QLabel()
+windows/project/monthly_import.py,40,QLabel,QLabel()
+windows/project/monthly_import.py,46,bind,"bind(QLabel(), 'text', label)"
+windows/project/monthly_import.py,63,QLabel,QLabel()
+windows/project/monthly_import.py,67,QLabel,QLabel()
+windows/project/monthly_import.py,114,self.error.setText,self.error.setText(tr('Project folder already exists.'))
+windows/project/monthly_import.py,162,self.error.setText,self.error.setText(tr(str(error)))
+windows/project/monthly_import.py,171,combo.addItem,"combo.addItem(self.field_label(key), key)"
+windows/project/monthly_import.py,193,self.error.setText,self.error.setText(tr(str(error)))
+windows/project/monthly_import.py,46,QLabel,QLabel()
+windows/project/monthly_import.py,127,self.error.setText,self.error.setText(tr(str(exc)))
+windows/project/open_project.py,28,bind_key,"bind_key(self, 'windowTitle', 'open_project_title')"
+windows/project/open_project.py,45,bind_key,"bind_key(QGroupBox(), 'title', 'open_project_caption')"
+windows/project/open_project.py,49,QListWidget,QListWidget()
+windows/project/open_project.py,52,self.project_list.currentItemChanged.connect,self.project_list.currentItemChanged.connect(self.index_changed)
+windows/project/open_project.py,71,bind_key,"bind_key(QGroupBox(), 'title', 'open_project_description_caption')"
+windows/project/open_project.py,75,QLabel,QLabel()
+windows/project/open_project.py,83,bind_key,"bind_key(QGroupBox(), 'title', 'open_project_btn_caption')"
+windows/project/open_project.py,87,bind_key,"bind_key(QPushButton(), 'text', 'open_project_btn_open')"
+windows/project/open_project.py,88,self.buttonOpenProject.clicked.connect,self.buttonOpenProject.clicked.connect(self.open_project)
+windows/project/open_project.py,89,bind_key,"bind_key(QPushButton(), 'text', 'open_project_btn_delete')"
+windows/project/open_project.py,90,self.buttonDeleteProject.clicked.connect,self.buttonDeleteProject.clicked.connect(self.delete_procedure)
+windows/project/open_project.py,91,bind_key,"bind_key(QPushButton(), 'text', 'open_project_btn_cancel')"
+windows/project/open_project.py,92,self.buttonCancel.clicked.connect,self.buttonCancel.clicked.connect(self.close)
+windows/project/open_project.py,95,bind,"bind(QPushButton(), 'text', 'Open folder…')"
+windows/project/open_project.py,96,browse.clicked.connect,browse.clicked.connect(self.choose_folder)
+windows/project/open_project.py,109,QFileDialog.getExistingDirectory,"QFileDialog.getExistingDirectory(self, tr('Project'))"
+windows/project/open_project.py,127,bind_key,"bind_key(msgBox, 'text', 'open_project_delete_message')"
+windows/project/open_project.py,128,bind_key,"bind_key(msgBox, 'windowTitle', 'open_project_delete_message_title')"
+windows/project/open_project.py,130,msgBox.button,msgBox.button(QMessageBox.StandardButton.Ok)
+windows/project/open_project.py,131,bind_key,"bind_key(buttonOK, 'text', 'open_project_delete_ok')"
+windows/project/open_project.py,132,msgBox.button,msgBox.button(QMessageBox.StandardButton.Cancel)
+windows/project/open_project.py,133,bind_key,"bind_key(buttonCancel, 'text', 'open_project_delete_cancel')"
+windows/project/open_project.py,134,msgBox.buttonClicked.connect,msgBox.buttonClicked.connect(self.delete_project)
+windows/project/open_project.py,65,self.label_project_description.setText,"self.label_project_description.setText(str(data.get('project_description', '')))"
+windows/project/open_project.py,87,QPushButton,QPushButton()
+windows/project/open_project.py,89,QPushButton,QPushButton()
+windows/project/open_project.py,91,QPushButton,QPushButton()
+windows/project/open_project.py,95,QPushButton,QPushButton()
+windows/project/open_project.py,67,self.label_project_description.setText,self.label_project_description.setText(tr('Data error') + ' · ' + str(exc))
+windows/project/open_project.py,118,QMessageBox.warning,"QMessageBox.warning(self, tr('Data error'), str(error))"
+windows/project/project_opened.py,27,self.setWindowTitle,self.setWindowTitle(self.language['project_opened_title'] + self.project_title)
+windows/project/project_opened.py,28,self.setWindowTitle,self.setWindowTitle(self.language['project_opened_title'] + self.project_path)
+windows/project/project_opened.py,32,QTabWidget,QTabWidget()
+windows/project/project_opened.py,35,self.tabs.addTab,"self.tabs.addTab(self.central_widget, tr('Method selection'))"
+windows/project/project_opened.py,36,self.tabs.addTab,"self.tabs.addTab(self.calculations, tr('Saved results'))"
+windows/project/project_opened.py,37,self.tabs.currentChanged.connect,self.tabs.currentChanged.connect(self.tab_changed)
+windows/project/project_opened.py,38,events.catalogChanged.connect,events.catalogChanged.connect(self.catalog_changed)
+windows/project/project_opened.py,40,events.changed.connect,events.changed.connect(self.retranslate)
+windows/project/project_opened.py,54,self.setWindowTitle,self.setWindowTitle(f'SRCLET · {self.project_title}')
+windows/project/project_opened.py,70,bind,"bind(menubar.addMenu('File'), 'title', 'File')"
+windows/project/project_opened.py,75,bind,"bind(QAction(self), 'text', 'Close')"
+windows/project/project_opened.py,76,exitAct.setShortcut,exitAct.setShortcut('Ctrl+Q')
+windows/project/project_opened.py,77,exitAct.triggered.connect,exitAct.triggered.connect(self.exit_project)
+windows/project/project_opened.py,78,fileMenu.addAction,fileMenu.addAction(exitAct)
+windows/project/project_opened.py,70,menubar.addMenu,menubar.addMenu('File')
+windows/project/project_opened.py,75,QAction,QAction(self)
+windows/settings/settings.py,17,bind_key,"bind_key(self, 'windowTitle', 'settings_window_title')"
+windows/settings/settings.py,33,QSpinBox,QSpinBox()
+windows/settings/settings.py,37,self.icons.valueChanged.connect,"self.icons.valueChanged.connect(lambda v: set_preference('icon_size', v))"
+windows/settings/settings.py,40,bind,"bind(QPushButton(), 'text', 'Close')"
+windows/settings/settings.py,41,close.clicked.connect,close.clicked.connect(self.close)
+windows/settings/settings.py,43,events.changed.connect,events.changed.connect(self.sync)
+windows/settings/settings.py,44,events.appearanceChanged.connect,events.appearanceChanged.connect(self.sync)
+windows/settings/settings.py,25,QComboBox,QComboBox()
+windows/settings/settings.py,30,combo.currentIndexChanged.connect,"combo.currentIndexChanged.connect(lambda _, k=key, c=combo: set_preference(k, c.currentData()))"
+windows/settings/settings.py,36,bind,"bind(QLabel(), 'text', 'Icon size')"
+windows/settings/settings.py,39,bind,"bind(QLabel(), 'text', 'Language')"
+windows/settings/settings.py,40,QPushButton,QPushButton()
+windows/settings/settings.py,27,combo.addItem,"combo.addItem(tr(text.title()), size)"
+windows/settings/settings.py,29,bind,"bind(QLabel(), 'text', label)"
+windows/settings/settings.py,36,QLabel,QLabel()
+windows/settings/settings.py,39,QLabel,QLabel()
+windows/settings/settings.py,29,QLabel,QLabel()

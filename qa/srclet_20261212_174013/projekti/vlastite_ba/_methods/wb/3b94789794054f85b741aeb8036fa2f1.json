@@ -1,0 +1,68 @@
+{
+  "group": "wb",
+  "name": "QA QASTATE · Račun čćžšđ",
+  "symbol": "QASTATE",
+  "source": "Sintetički izraz · čćžšđ, été",
+  "unit": "mm",
+  "output": "Deficit",
+  "latex": "Bqa",
+  "expression": "Bqa",
+  "steps": [
+    {
+      "expression": [
+        "Add",
+        "Sqa",
+        "PRCP"
+      ],
+      "symbol": "Aqa",
+      "latex": "Sqa + PRCP",
+      "publish": true
+    },
+    {
+      "expression": [
+        "Max",
+        0,
+        [
+          "Subtract",
+          "ET0",
+          "Aqa"
+        ]
+      ],
+      "symbol": "Bqa",
+      "latex": "max(0, ET0 - Aqa)",
+      "publish": false
+    },
+    {
+      "expression": [
+        "Max",
+        0,
+        [
+          "Subtract",
+          "Aqa",
+          "ET0"
+        ]
+      ],
+      "symbol": "Sqa",
+      "latex": "max(0, Aqa - ET0)",
+      "publish": true
+    }
+  ],
+  "version": 1,
+  "parameters": {},
+  "state": {
+    "Sqa": 10
+  },
+  "prepare": "",
+  "inputs": [],
+  "id": "3b94789794054f85b741aeb8036fa2f1",
+  "type": "a",
+  "description": "Sintetički izraz · čćžšđ, été",
+  "method_conditions": "",
+  "formula_math": "Bqa",
+  "method_formula": "Bqa",
+  "basic_parameters": "ET0, PRCP",
+  "changable_parameters": "",
+  "other_methods": "",
+  "eto_methods": "",
+  "category": "other"
+}

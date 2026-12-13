@@ -1,0 +1,2 @@
+["SUDAR-en-unos", "Katalog metoda", "Simbol metode je oznaka unaprijed definisane ulazne kolone", "en", "sudar_en", "—", "Odbijanje ili obavijest o posljedicama", "True", "FAIL", "GUI", "snimci/sudar_en/unos.png"]
+["SUDAR-en-kisa", "Odabir metoda", "ET0 × 0, izlaz QAKisa, simbol PRCP → McCabe", "en", "sudar_en", "podaci/kontrola/bilans.csv", "Zadržano PRCP [60,80,200,0,0,350] ili korisnik obaviješten o zamjeni", [[0.0, 0.0, 0.0, 0.0, 0.0, 0.0], ""], "FAIL", "GUI", "snimci/sudar_en/rezultat.png"]

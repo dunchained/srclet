@@ -1,0 +1,41 @@
+﻿Uloga,Stanje,Maksimiziran,Okvir,Minimum,Granice,Centri izvan,Snimak
+glavni,ulaz,True,"[0, 0, 1024, 782]","[1024, 768]","[0, 0, 853, 480]",[],snimci/velicina_1280_en/glavni-ulaz.png
+glavni,minimum,False,"[0, 1, 1026, 786]","[1024, 768]","[0, 0, 853, 480]",[],snimci/velicina_1280_en/glavni-minimum.png
+glavni,dvoklik,True,"[0, 0, 1024, 782]","[1024, 768]","[0, 0, 853, 480]",[],snimci/velicina_1280_en/glavni-dvoklik.png
+otvori,ulaz,False,"[27, -10, 802, 516]","[800, 500]","[0, 0, 853, 480]",[],snimci/velicina_1280_en/otvori-ulaz.png
+otvori,fiksno,False,"[27, -10, 802, 516]","[800, 500]","[0, 0, 853, 480]",[],snimci/velicina_1280_en/otvori-fiksno.png
+o-programu,ulaz,False,"[27, -60, 802, 616]","[800, 600]","[0, 0, 853, 480]",[],snimci/velicina_1280_en/o-programu-ulaz.png
+o-programu,fiksno,False,"[27, -60, 802, 616]","[800, 600]","[0, 0, 853, 480]",[],snimci/velicina_1280_en/o-programu-fiksno.png
+uputstvo,ulaz,False,"[0, 0, 1081, 787]","[667, 57]","[0, 0, 853, 480]",[],snimci/velicina_1280_en/uputstvo-ulaz.png
+uputstvo,minimum,False,"[0, 1, 669, 75]","[667, 57]","[0, 0, 853, 480]",[],snimci/velicina_1280_en/uputstvo-minimum.png
+uputstvo,dvoklik,True,"[0, 0, 853, 480]","[667, 57]","[0, 0, 853, 480]",[],snimci/velicina_1280_en/uputstvo-dvoklik.png
+osnovni,ulaz,False,"[42, 0, 801, 488]","[430, 470]","[0, 0, 853, 480]",[],snimci/velicina_1280_en/osnovni-ulaz.png
+osnovni,minimum,False,"[0, 1, 432, 488]","[430, 470]","[0, 0, 853, 480]",[],snimci/velicina_1280_en/osnovni-minimum.png
+osnovni,dvoklik,True,"[0, 0, 853, 484]","[430, 470]","[0, 0, 853, 480]",[],snimci/velicina_1280_en/osnovni-dvoklik.png
+promjenjivi,ulaz,False,"[42, 0, 802, 540]","[392, 522]","[0, 0, 853, 480]",[],snimci/velicina_1280_en/promjenjivi-ulaz.png
+promjenjivi,minimum,False,"[0, 1, 394, 540]","[392, 522]","[0, 0, 853, 480]",[],snimci/velicina_1280_en/promjenjivi-minimum.png
+promjenjivi,dvoklik,True,"[0, 0, 853, 536]","[392, 522]","[0, 0, 853, 480]",[],snimci/velicina_1280_en/promjenjivi-dvoklik.png
+postavke,ulaz,False,"[0, 0, 284, 290]","[282, 272]","[0, 0, 853, 480]",[],snimci/velicina_1280_en/postavke-ulaz.png
+postavke,minimum,False,"[0, 1, 284, 290]","[282, 272]","[0, 0, 853, 480]",[],snimci/velicina_1280_en/postavke-minimum.png
+postavke,dvoklik,True,"[0, 0, 853, 480]","[282, 272]","[0, 0, 853, 480]",[],snimci/velicina_1280_en/postavke-dvoklik.png
+katalog,ulaz,False,"[0, 0, 1005, 767]","[1003, 749]","[0, 0, 853, 480]","[['New method', 153, 648], ['Duplicate method', 153, 691], ['Delete selected method', 153, 734], ['Edit formula…', 646, 525], ['Add formula step', 421, 646], ['Edit step', 646, 646], ['Remove row', 872, 646], ['Export example data…', 418, 734], ['Save changes', 653, 734], ['Close', 881, 734]]",snimci/velicina_1280_en/katalog-ulaz.png
+katalog,minimum,False,"[0, 1, 1005, 767]","[1003, 749]","[0, 0, 853, 480]","[['New method', 153, 649], ['Duplicate method', 153, 692], ['Delete selected method', 153, 735], ['Edit formula…', 646, 526], ['Add formula step', 421, 647], ['Edit step', 646, 647], ['Remove row', 872, 647], ['Export example data…', 418, 735], ['Save changes', 653, 735], ['Close', 881, 735]]",snimci/velicina_1280_en/katalog-minimum.png
+katalog,dvoklik,True,"[0, 0, 1003, 763]","[1003, 749]","[0, 0, 853, 480]","[['New method', 152, 647], ['Duplicate method', 152, 690], ['Delete selected method', 152, 733], ['Edit formula…', 645, 524], ['Add formula step', 420, 645], ['Edit step', 645, 645], ['Remove row', 871, 645], ['Export example data…', 417, 733], ['Save changes', 652, 733], ['Close', 880, 733]]",snimci/velicina_1280_en/katalog-dvoklik.png
+formula,ulaz,False,"[51, 0, 801, 547]","[771, 261]","[0, 0, 853, 480]","[['Test formula', 190, 514], ['Apply', 451, 514], ['Cancel', 712, 514]]",snimci/velicina_1280_en/formula-ulaz.png
+formula,minimum,False,"[0, 1, 773, 279]","[771, 261]","[0, 0, 853, 480]",[],snimci/velicina_1280_en/formula-minimum.png
+formula,dvoklik,True,"[0, 0, 853, 480]","[771, 261]","[0, 0, 853, 480]",[],snimci/velicina_1280_en/formula-dvoklik.png
+novi,ulaz,False,"[22, 0, 822, 585]","[800, 567]","[0, 0, 853, 480]","[['Next', 231, 552], ['Cancel', 633, 552]]",snimci/velicina_1280_en/novi-ulaz.png
+novi,minimum,False,"[0, 1, 802, 585]","[800, 567]","[0, 0, 853, 480]","[['Next', 204, 553], ['Cancel', 596, 553]]",snimci/velicina_1280_en/novi-minimum.png
+novi,dvoklik,True,"[0, 0, 853, 581]","[800, 567]","[0, 0, 853, 480]","[['Next', 217, 551], ['Cancel', 635, 551]]",snimci/velicina_1280_en/novi-dvoklik.png
+rucni,ulaz,False,"[0, 0, 852, 567]","[815, 212]","[0, 0, 853, 480]","[['Save data', 425, 534]]",snimci/velicina_1280_en/rucni-ulaz.png
+rucni,minimum,False,"[0, 1, 817, 230]","[815, 212]","[0, 0, 853, 480]",[],snimci/velicina_1280_en/rucni-minimum.png
+rucni,dvoklik,True,"[0, 0, 853, 480]","[815, 212]","[0, 0, 853, 480]",[],snimci/velicina_1280_en/rucni-dvoklik.png
+uvoz,ulaz,False,"[0, 1, 986, 585]","[984, 567]","[0, 0, 853, 480]","[['Back', 129, 553], ['Save and close', 371, 553], ['Save and open', 613, 553], ['Cancel', 855, 553]]",snimci/velicina_1280_en/uvoz-ulaz.png
+uvoz,minimum,False,"[0, 1, 986, 585]","[984, 567]","[0, 0, 853, 480]","[['Back', 129, 553], ['Save and close', 371, 553], ['Save and open', 613, 553], ['Cancel', 855, 553]]",snimci/velicina_1280_en/uvoz-minimum.png
+uvoz,dvoklik,True,"[0, 0, 984, 581]","[984, 567]","[0, 0, 853, 480]","[['Back', 128, 551], ['Save and close', 370, 551], ['Save and open', 612, 551], ['Cancel', 854, 551]]",snimci/velicina_1280_en/uvoz-dvoklik.png
+izbor,ulaz,True,"[0, 0, 853, 566]","[722, 552]","[0, 0, 853, 480]","[['Remove last method', 217, 537], ['Calculate and save', 635, 537]]",snimci/velicina_1280_en/izbor-ulaz.png
+izbor,minimum,False,"[0, 1, 724, 570]","[722, 552]","[0, 0, 853, 480]","[['Remove last method', 185, 539], ['Calculate and save', 538, 539]]",snimci/velicina_1280_en/izbor-minimum.png
+izbor,dvoklik,True,"[0, 0, 853, 566]","[722, 552]","[0, 0, 853, 480]","[['Remove last method', 217, 537], ['Calculate and save', 635, 537]]",snimci/velicina_1280_en/izbor-dvoklik.png
+rezultati,ulaz,True,"[0, 0, 853, 566]","[722, 552]","[0, 0, 853, 480]",[],snimci/velicina_1280_en/rezultati-ulaz.png
+rezultati,minimum,False,"[0, 1, 724, 570]","[722, 552]","[0, 0, 853, 480]",[],snimci/velicina_1280_en/rezultati-minimum.png
+rezultati,dvoklik,True,"[0, 0, 853, 566]","[722, 552]","[0, 0, 853, 480]",[],snimci/velicina_1280_en/rezultati-dvoklik.png

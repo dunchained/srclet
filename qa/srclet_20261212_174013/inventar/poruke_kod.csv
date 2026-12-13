@@ -1,0 +1,315 @@
+﻿Datoteka,Red,Poziv,Poruka
+srclet.py,47,bind_key,"bind_key(self, 'windowTitle', 'main_window_title')"
+srclet.py,67,bind_key,"bind_key(menubar.addMenu(''), 'title', 'menu_file')"
+srclet.py,74,bind_key,"bind_key(QAction(QIcon(css.settings_icon), '', self), 'text', 'menu_file_settings')"
+srclet.py,77,bind_key,"bind_key(settingsAct, 'toolTip', 'menu_file_settings_tooltip')"
+srclet.py,84,bind_key,"bind_key(QAction(QIcon(css.exit_icon), '', self), 'text', 'menu_file_exit')"
+srclet.py,87,bind_key,"bind_key(exitAct, 'toolTip', 'menu_file_exit_tooltip')"
+srclet.py,92,bind_key,"bind_key(menubar.addMenu(''), 'title', 'menu_project')"
+srclet.py,99,bind_key,"bind_key(QAction(QIcon(css.new_project_icon), '', self), 'text', 'menu_project_new_project')"
+srclet.py,102,bind_key,"bind_key(newProjectAct, 'toolTip', 'menu_project_new_project_tooltip')"
+srclet.py,107,bind_key,"bind_key(QAction(QIcon(css.open_project_icon), '', self), 'text', 'menu_project_open_project')"
+srclet.py,110,bind_key,"bind_key(openProjectAct, 'toolTip', 'menu_project_open_project_tooltip')"
+srclet.py,115,bind_key,"bind_key(menubar.addMenu(''), 'title', 'menu_customize')"
+srclet.py,122,bind_key,"bind_key(QMenu('', self), 'title', 'menu_customize_parameters')"
+srclet.py,130,bind_key,"bind_key(QAction(QIcon(css.parameters_basic_icon), '', self), 'text', 'menu_customize_basic_parameters')"
+srclet.py,133,bind_key,"bind_key(parametersAct, 'toolTip', 'menu_customize_basic_parameters_tooltip')"
+srclet.py,137,bind_key,"bind_key(QAction(QIcon(css.parameters_complex_icon), '', self), 'text', 'menu_customize_changable_parameters')"
+srclet.py,140,bind_key,"bind_key(complexParametersAct, 'toolTip', 'menu_customize_changable_parameters_tooltip')"
+srclet.py,147,bind_key,"bind_key(QMenu('', self), 'title', 'menu_customize_methods')"
+srclet.py,154,bind_key,"bind_key(QAction(QIcon(css.methods_eto_icon), '', self), 'text', 'menu_customize_methods_eto')"
+srclet.py,158,bind_key,"bind_key(etoAct, 'toolTip', 'menu_customize_methods_eto_tooltip')"
+srclet.py,161,bind_key,"bind_key(QAction(QIcon(css.methods_wb_icon), '', self), 'text', 'menu_customize_methods_wb')"
+srclet.py,165,bind_key,"bind_key(wbAct, 'toolTip', 'menu_customize_methods_wb_tooltip')"
+srclet.py,168,bind_key,"bind_key(QAction(QIcon(css.methods_others_icon), '', self), 'text', 'menu_customize_methods_others')"
+srclet.py,172,bind_key,"bind_key(otherAct, 'toolTip', 'menu_customize_methods_others_tooltip')"
+srclet.py,178,bind_key,"bind_key(menubar.addMenu(''), 'title', 'menu_help')"
+srclet.py,185,bind_key,"bind_key(QAction(QIcon(css.about_icon), '', self), 'text', 'menu_help_about')"
+srclet.py,188,bind_key,"bind_key(aboutAct, 'toolTip', 'menu_help_about_tooltip')"
+srclet.py,193,bind_key,"bind_key(QAction(QIcon(css.manual_icon), '', self), 'text', 'menu_help_manual')"
+srclet.py,196,bind_key,"bind_key(helpAct, 'toolTip', 'menu_help_manual_tooltip')"
+mortys/language_morty.py,138,bind,"bind(obj, prop, SOURCES[key])"
+mortys/language_morty.py,112,tr,tr(source[8:])
+mortys/language_morty.py,133,tr,tr(source)
+mortys/language_morty.py,35,tr,tr(source)
+mortys/language_morty.py,41,tr,"tr(source.replace('&', ''))"
+mortys/language_morty.py,117,tr,tr('years')
+mortys/language_morty.py,123,tr,tr(value)
+mortys/language_morty.py,115,tr,tr(part)
+mortys/language_morty.py,158,tr,tr(source)
+plambas/formulas.py,31,ValueError,ValueError('Formula is too deeply nested.')
+plambas/formulas.py,45,ValueError,ValueError('Incomplete expression.')
+plambas/formulas.py,63,ValueError,ValueError('No matching case.')
+plambas/formulas.py,65,ValueError,ValueError(f'Unsupported expression: {op}')
+plambas/formulas.py,68,ValueError,ValueError(f'Invalid arguments: {op}')
+plambas/formulas.py,114,ValueError,ValueError('Unsupported legacy formula.')
+plambas/formulas.py,36,ValueError,ValueError('Non-finite number.')
+plambas/formulas.py,42,ValueError,ValueError(f'Unknown symbol: {node}')
+plambas/formulas.py,75,ValueError,ValueError('Non-finite result.')
+plambas/formulas.py,78,ValueError,ValueError(f'{op}: {error}')
+plambas/frequency.py,25,ValueError,ValueError('Invalid month or return period.')
+plambas/frequency.py,35,ValueError,ValueError(f'{len(samples)} / {years:g} ' + 'years')
+plambas/frequency.py,40,ValueError,ValueError('This distribution requires non-negative data.')
+plambas/frequency.py,46,ValueError,ValueError('Invalid probability.')
+plambas/frequency.py,90,ValueError,ValueError('Non-finite result.')
+plambas/frequency.py,32,ValueError,ValueError('Duplicate month.')
+plambas/frequency.py,60,ValueError,ValueError('Too few interior plotting positions.')
+plambas/hydrology.py,64,ValueError,ValueError('Latitude / vapour pressure out of range.')
+plambas/hydrology.py,88,ValueError,ValueError('Invalid wind height or Ångström coefficients.')
+plambas/hydrology.py,155,ValueError,"ValueError('Invalid soil, snow or runoff parameters.')"
+plambas/hydrology.py,197,ValueError,ValueError('Invalid month or return period.')
+plambas/hydrology.py,210,ValueError,ValueError(f'{len(series)} / {int(period)} years')
+plambas/hydrology.py,77,ValueError,ValueError('Sunshine hours outside daylight period.')
+plambas/hydrology.py,94,ValueError,ValueError(f'Duplicate month: {y}-{m:02}')
+plambas/hydrology.py,103,ValueError,ValueError(f'{y}-{m:02}: Tmin > Tmax')
+plambas/hydrology.py,139,ValueError,ValueError(f'{y}-{m:02}: u2 < 0')
+plambas/hydrology.py,141,ValueError,ValueError(f'{y}-{m:02}: elevation')
+plambas/hydrology.py,163,ValueError,ValueError(f'{y}-{m:02}: consecutive months required.')
+plambas/hydrology.py,167,ValueError,"ValueError(f'{y}-{m:02}: Tmean, PRCP, ET0')"
+plambas/hydrology.py,207,ValueError,ValueError(f'{year}-{m:02}: duplicate or negative deficit.')
+plambas/hydrology.py,116,ValueError,ValueError(f'{y}-{m:02}: RH (0–100%)')
+plambas/method_series.py,70,ValueError,ValueError('At least two paired months are required.')
+plambas/method_series.py,191,ValueError,ValueError('No calculable months.')
+plambas/method_series.py,82,ValueError,ValueError('Correlation requires two varying series.')
+plambas/method_series.py,157,ValueError,"ValueError(f'{y}-{m:02} · ' + (', '.join(missing) if missing else 'Consecutive months required.'))"
+plambas/method_series.py,122,ValueError,ValueError('Invalid latitude.')
+plambas/method_series.py,167,ValueError,ValueError('Deficit must be non-negative.')
+plambas/method_series.py,169,ValueError,ValueError(f'{y}-{m:02} · RH (0–100%)')
+plambas/method_series.py,173,ValueError,ValueError(f'{y}-{m:02} · ET0 / PRCP < 0')
+plambas/monthly_data.py,67,ValueError,ValueError('A header and at least one data row are required.')
+plambas/monthly_data.py,84,ValueError,ValueError(str(value))
+plambas/monthly_data.py,91,ValueError,"ValueError('Select year, month and a measurement. Each column ID must be unique.')"
+plambas/monthly_data.py,130,ValueError,ValueError('Invalid project name.')
+plambas/monthly_data.py,133,FileExistsError,FileExistsError(str(target))
+plambas/monthly_data.py,171,ValueError,ValueError('Invalid year or month.')
+plambas/monthly_data.py,71,ValueError,ValueError(f'Row {line}: {len(row)} / {len(headers)} columns.')
+plambas/monthly_data.py,104,ValueError,ValueError(f'{i} · Year / Month: {y} / {m}')
+plambas/monthly_data.py,107,ValueError,ValueError(f'{i} · Duplicate month: {int(y)}-{int(m):02}')
+plambas/monthly_data.py,147,FileExistsError,FileExistsError(str(target))
+plambas/monthly_data.py,101,ValueError,ValueError(f'{i} · {key}: {raw}')
+plambas/monthly_results.py,111,ValueError,ValueError('No calculable months.')
+plambas/monthly_results.py,186,tr,tr(h)
+plambas/monthly_results.py,96,ValueError,ValueError('Deficit must be non-negative.')
+plambas/monthly_results.py,100,ValueError,ValueError(f'{i}: {exc}')
+plambas/monthly_results.py,131,ValueError,ValueError('Invalid method parameters.')
+widgets/formula_editor.py,34,bind,"bind(self, 'windowTitle', 'Formula editor')"
+widgets/formula_editor.py,47,bind,"bind(QPushButton(), 'text', 'Insert symbol')"
+widgets/formula_editor.py,186,bind,"bind(QPushButton(), 'text', 'Edit formula…')"
+widgets/formula_editor.py,56,bind,"bind(QPushButton(), 'text', label)"
+widgets/formula_editor.py,93,bind,"bind(QPushButton(), 'text', label)"
+widgets/formula_editor.py,72,bind,"bind(QLabel(), 'text', 'Sample month')"
+widgets/formula_editor.py,152,ValueError,ValueError(data['error'])
+widgets/formula_editor.py,156,ValueError,ValueError(tr('Missing'))
+widgets/formula_editor.py,122,tr,tr('Missing')
+widgets/formula_editor.py,156,tr,tr('Missing')
+widgets/formula_editor.py,110,tr,tr('Result')
+widgets/formula_editor.py,122,tr,tr('Formula editor')
+widgets/formula_editor.py,166,ValueError,ValueError(tr('Missing') + ' · ' + key)
+widgets/formula_editor.py,173,tr,tr(message)
+widgets/formula_editor.py,166,tr,tr('Missing')
+windows/about/about.py,18,bind_key,"bind_key(self, 'windowTitle', 'about_window_title')"
+windows/about/about.py,61,bind_key,"bind_key(QLabel(), 'text', 'version_ver')"
+windows/about/about.py,62,bind_key,"bind_key(QLabel(), 'text', 'version_version')"
+windows/about/about.py,64,bind_key,"bind_key(QLabel(), 'text', 'version_date_text')"
+windows/about/about.py,65,bind_key,"bind_key(QLabel(), 'text', 'version_date_date')"
+windows/about/about.py,67,bind_key,"bind_key(QLabel(), 'text', 'version_dev_text')"
+windows/about/about.py,68,bind_key,"bind_key(QLabel(), 'text', 'version_dev_by')"
+windows/about/about.py,70,bind_key,"bind_key(QLabel(), 'text', 'version_contact')"
+windows/about/about.py,71,bind_key,"bind_key(QLabel(), 'text', 'version_contact_mail')"
+windows/about/about.py,73,bind_key,"bind_key(QLabel(), 'text', 'version_web')"
+windows/about/about.py,74,bind_key,"bind_key(QLabel(), 'text', 'version_web_location')"
+windows/about/about.py,92,bind_key,"bind_key(QLabel(), 'text', 'development_text1')"
+windows/about/about.py,94,bind_key,"bind_key(QLabel(), 'text', 'development_text2')"
+windows/about/about.py,96,bind_key,"bind_key(QLabel(), 'text', 'development_text3')"
+windows/about/about.py,114,bind_key,"bind_key(QLabel(), 'text', 'copyright_text1')"
+windows/about/about.py,116,bind_key,"bind_key(QLabel(), 'text', 'copyright_text2')"
+windows/about/about.py,118,bind_key,"bind_key(QLabel(), 'text', 'copyright_text3')"
+windows/about/about.py,120,bind_key,"bind_key(QLabel(), 'text', 'copyright_text4')"
+windows/about/about.py,122,bind_key,"bind_key(QLabel(), 'text', 'copyright_text5')"
+windows/about/about.py,124,bind_key,"bind_key(QLabel(), 'text', 'copyright_text6')"
+windows/about/about.py,144,bind_key,"bind_key(QLabel(), 'text', 'disclamair_text1')"
+windows/about/about.py,146,bind_key,"bind_key(QLabel(), 'text', 'disclamair_text2')"
+windows/about/about.py,148,bind_key,"bind_key(QLabel(), 'text', 'disclamair_text3')"
+windows/manual/manual.py,16,bind,"bind(self, 'windowTitle', 'Manual')"
+windows/manual/manual.py,50,tr,tr('Video guide')
+windows/methods/catalog.py,34,bind,"bind(QPushButton(), 'text', title)"
+windows/methods/catalog.py,84,bind,"bind(self, 'windowTitle', 'Method catalog')"
+windows/methods/catalog.py,402,bind,"bind(QCheckBox(), 'text', 'Publish as a result')"
+windows/methods/catalog.py,421,bind,"bind(QPushButton(), 'text', 'Edit formula…')"
+windows/methods/catalog.py,443,bind,"bind(QPushButton(), 'text', 'Apply')"
+windows/methods/catalog.py,115,bind,"bind(QLabel(), 'text', 'Method group')"
+windows/methods/catalog.py,117,tr,tr('Monthly inputs')
+windows/methods/catalog.py,119,tr,tr('Method comparison')
+windows/methods/catalog.py,120,bind,"bind(QLabel(), 'text', 'Input preparation')"
+windows/methods/catalog.py,124,bind,"bind(QLabel(), 'text', 'Distribution')"
+windows/methods/catalog.py,227,tr,tr('Monthly inputs')
+windows/methods/catalog.py,228,tr,tr('Method comparison')
+windows/methods/catalog.py,335,tr,tr(name)
+windows/methods/catalog.py,404,bind,"bind(QLabel(), 'text', 'Symbol')"
+windows/methods/catalog.py,405,bind,"bind(QLabel(), 'text', 'Formula')"
+windows/methods/catalog.py,552,tr,tr('Export example data…')
+windows/methods/catalog.py,58,tr,tr(x)
+windows/methods/catalog.py,76,ValueError,ValueError('Enter a unique symbol and a value.')
+windows/methods/catalog.py,90,tr,tr(label)
+windows/methods/catalog.py,111,bind,"bind(QLabel(), 'text', label)"
+windows/methods/catalog.py,114,tr,tr(name)
+windows/methods/catalog.py,123,tr,tr(label)
+windows/methods/catalog.py,183,tr,tr(label)
+windows/methods/catalog.py,217,tr,tr(label)
+windows/methods/catalog.py,219,tr,tr(label)
+windows/methods/catalog.py,223,tr,tr(label)
+windows/methods/catalog.py,225,tr,tr(label)
+windows/methods/catalog.py,230,tr,tr(m['name'])
+windows/methods/catalog.py,237,tr,tr(m['name'])
+windows/methods/catalog.py,268,tr,tr('Copy')
+windows/methods/catalog.py,469,ValueError,"ValueError('Enter a name, a symbol and a unit.')"
+windows/methods/catalog.py,471,ValueError,ValueError('Invalid symbol.')
+windows/methods/catalog.py,521,ValueError,ValueError('Symbol already exists.')
+windows/methods/catalog.py,564,tr,tr('Delete selected method')
+windows/methods/catalog.py,565,tr,tr('Are you sure you want to delete selected method?')
+windows/methods/catalog.py,158,tr,tr(param['name'])
+windows/methods/catalog.py,210,tr,"tr(self.model.get(k, ''))"
+windows/methods/catalog.py,214,tr,"tr(self.coefficients.itemData(i, ROLE + 1) or sym)"
+windows/methods/catalog.py,276,tr,tr(str(m.get(k) or ''))
+windows/methods/catalog.py,309,tr,tr('Inputs to formula')
+windows/methods/catalog.py,339,tr,tr(method['name'])
+windows/methods/catalog.py,428,ValueError,ValueError('Invalid symbol.')
+windows/methods/catalog.py,543,tr,tr(str(err))
+windows/methods/catalog.py,435,tr,tr(str(err))
+windows/methods/catalog.py,463,tr,"tr(self.model.get(k, ''))"
+windows/parameters/catalog.py,35,bind,"bind(self, 'windowTitle', 'Basic parameters' if kind == 'basic' else 'Changable parameters')"
+windows/parameters/catalog.py,62,bind,"bind(QLabel(), 'text', 'Category')"
+windows/parameters/catalog.py,69,bind,"bind(QPushButton(), 'text', title)"
+windows/parameters/catalog.py,57,bind,"bind(QLabel(), 'text', title)"
+windows/parameters/catalog.py,61,tr,tr(title)
+windows/parameters/catalog.py,80,tr,tr(v)
+windows/parameters/catalog.py,135,ValueError,ValueError('Enter a name and a valid symbol.')
+windows/parameters/catalog.py,140,ValueError,ValueError('Symbol already exists.')
+windows/parameters/catalog.py,142,ValueError,ValueError('Enter a numeric value.')
+windows/parameters/catalog.py,82,tr,tr(d['name'])
+windows/parameters/catalog.py,87,tr,tr(original)
+windows/parameters/catalog.py,99,tr,tr(d['name'])
+windows/parameters/catalog.py,114,tr,"tr(str(d.get(k, '')))"
+windows/parameters/catalog.py,148,tr,tr(str(exc))
+windows/parameters/catalog.py,155,tr,tr('Delete selected parameter')
+windows/parameters/catalog.py,156,tr,tr('Are you sure you want to delete selected parameter?')
+windows/project/calculations.py,73,bind,"bind(QPushButton(), 'text', 'Refresh methods list')"
+windows/project/calculations.py,85,bind,"bind(QPushButton(), 'text', 'Edit formula…')"
+windows/project/calculations.py,88,bind,"bind(QPushButton(), 'text', 'Calculate and save')"
+windows/project/calculations.py,101,bind,"bind(QPushButton(), 'text', 'Export…')"
+windows/project/calculations.py,66,bind,"bind(QLabel(), 'text', 'Working data')"
+windows/project/calculations.py,76,bind,"bind(QLabel(), 'text', 'Method')"
+windows/project/calculations.py,97,bind,"bind(QLabel(), 'text', 'Saved results')"
+windows/project/calculations.py,124,tr,tr('Original inputs')
+windows/project/calculations.py,261,tr,"tr(self.fields.get(key, (key, ''))[0])"
+windows/project/calculations.py,315,tr,tr('Original inputs')
+windows/project/calculations.py,123,tr,tr(method['name'])
+windows/project/calculations.py,170,tr,tr('Save this catalog formula in the visual editor to calculate it.')
+windows/project/calculations.py,193,bind,"bind(QLabel(), 'text', PARAMETER_LABELS.get(key, key))"
+windows/project/calculations.py,229,tr,tr('No methods match these inputs.')
+windows/project/calculations.py,243,tr,tr('Ready')
+windows/project/calculations.py,266,tr,tr('Days in month')
+windows/project/calculations.py,407,tr,tr('Export…')
+windows/project/calculations.py,129,tr,tr('Input columns')
+windows/project/calculations.py,135,tr,tr(source)
+windows/project/calculations.py,266,tr,tr('Water deficit')
+windows/project/calculations.py,360,tr,tr('Year')
+windows/project/calculations.py,360,tr,tr('Month')
+windows/project/calculations.py,360,tr,tr('Result')
+windows/project/calculations.py,360,tr,tr('Missing')
+windows/project/calculations.py,207,ValueError,ValueError('Invalid result history.')
+windows/project/calculations.py,240,tr,tr(str(exc))
+windows/project/calculations.py,308,tr,tr(str(exc))
+windows/project/calculations.py,331,tr,tr(name)
+windows/project/calculations.py,418,ValueError,ValueError(tr('Choose a separate result file.'))
+windows/project/calculations.py,240,tr,tr('Missing')
+windows/project/calculations.py,308,tr,tr('Data error')
+windows/project/calculations.py,367,tr,tr(method['unit'])
+windows/project/calculations.py,388,tr,tr(method['name'])
+windows/project/calculations.py,389,tr,tr(method['unit'])
+windows/project/calculations.py,392,tr,"tr(method.get('distribution', '').title())"
+windows/project/calculations.py,401,tr,tr('Data error')
+windows/project/calculations.py,418,tr,tr('Choose a separate result file.')
+windows/project/method_selection.py,73,bind,"bind(QPushButton(), 'text', 'Method catalog')"
+windows/project/method_selection.py,76,bind,"bind(QPushButton(), 'text', 'Edit project data')"
+windows/project/method_selection.py,79,bind,"bind(QPushButton(), 'text', 'Method parameters')"
+windows/project/method_selection.py,82,bind,"bind(QPushButton(), 'text', 'Select method')"
+windows/project/method_selection.py,93,bind,"bind(QPushButton(), 'text', 'Remove last method')"
+windows/project/method_selection.py,96,bind,"bind(QPushButton(), 'text', 'Calculate and save')"
+windows/project/method_selection.py,277,bind,"bind(dialog, 'windowTitle', 'Method parameters')"
+windows/project/method_selection.py,298,bind,"bind(QPushButton(), 'text', 'Apply')"
+windows/project/method_selection.py,52,bind,"bind(QLabel(), 'text', 'Working data')"
+windows/project/method_selection.py,56,bind,"bind(QLabel(), 'text', 'Series for frequency analysis')"
+windows/project/method_selection.py,86,bind,"bind(QLabel(), 'text', 'Selected calculation sequence')"
+windows/project/method_selection.py,169,tr,tr('Original inputs')
+windows/project/method_selection.py,63,bind,"bind(QLabel(), 'text', label)"
+windows/project/method_selection.py,180,tr,tr('Method')
+windows/project/method_selection.py,180,tr,tr('Output')
+windows/project/method_selection.py,180,tr,tr('Unit')
+windows/project/method_selection.py,180,tr,tr('Valid months / sample size')
+windows/project/method_selection.py,249,tr,tr('No methods match these inputs.')
+windows/project/method_selection.py,288,bind,"bind(QLabel(), 'text', PARAMETER_LABELS.get(k, k))"
+windows/project/method_selection.py,295,bind,"bind(QLabel(), 'text', 'Distribution')"
+windows/project/method_selection.py,224,tr,tr(method['name'])
+windows/project/method_selection.py,226,tr,tr(method['unit'])
+windows/project/method_selection.py,293,tr,tr(name)
+windows/project/method_selection.py,173,tr,tr('Input columns')
+windows/project/method_selection.py,220,tr,tr(GROUPS[group])
+windows/project/method_selection.py,244,tr,tr(method['name'])
+windows/project/method_selection.py,307,tr,tr(str(exc))
+windows/project/monthly_import.py,20,bind,"bind(self, 'windowTitle', 'New project')"
+windows/project/monthly_import.py,37,bind,"bind(QPushButton(), 'text', 'Browse…')"
+windows/project/monthly_import.py,53,bind,"bind(QPushButton(), 'text', 'Choose data file…')"
+windows/project/monthly_import.py,56,bind,"bind(QPushButton(), 'text', 'Enter data manually')"
+windows/project/monthly_import.py,81,bind,"bind(QPushButton(), 'text', 'Back')"
+windows/project/monthly_import.py,83,bind,"bind(QPushButton(), 'text', 'Next')"
+windows/project/monthly_import.py,85,bind,"bind(QPushButton(), 'text', 'Save and close')"
+windows/project/monthly_import.py,87,bind,"bind(QPushButton(), 'text', 'Save and open')"
+windows/project/monthly_import.py,89,bind,"bind(QPushButton(), 'text', 'Cancel')"
+windows/project/monthly_import.py,34,bind,"bind(QLabel(), 'text', 'Name')"
+windows/project/monthly_import.py,40,bind,"bind(QLabel(), 'text', 'Folder')"
+windows/project/monthly_import.py,63,bind,"bind(QLabel(), 'text', 'Delimiter')"
+windows/project/monthly_import.py,67,bind,"bind(QLabel(), 'text', 'Decimal')"
+windows/project/monthly_import.py,105,tr,tr('Folder')
+windows/project/monthly_import.py,130,tr,tr('Monthly data')
+windows/project/monthly_import.py,147,tr,tr('Skip column')
+windows/project/monthly_import.py,149,tr,tr(name)
+windows/project/monthly_import.py,46,bind,"bind(QLabel(), 'text', label)"
+windows/project/monthly_import.py,61,tr,tr(label)
+windows/project/monthly_import.py,112,tr,tr('Invalid project name.')
+windows/project/monthly_import.py,137,tr,tr(label)
+windows/project/monthly_import.py,169,tr,tr('Skip column')
+windows/project/monthly_import.py,182,tr,tr('No data file selected.')
+windows/project/monthly_import.py,114,tr,tr('Project folder already exists.')
+windows/project/monthly_import.py,149,tr,tr(name)
+windows/project/monthly_import.py,162,tr,tr(str(error))
+windows/project/monthly_import.py,193,tr,tr(str(error))
+windows/project/monthly_import.py,127,tr,tr(str(exc))
+windows/project/open_project.py,28,bind_key,"bind_key(self, 'windowTitle', 'open_project_title')"
+windows/project/open_project.py,45,bind_key,"bind_key(QGroupBox(), 'title', 'open_project_caption')"
+windows/project/open_project.py,71,bind_key,"bind_key(QGroupBox(), 'title', 'open_project_description_caption')"
+windows/project/open_project.py,83,bind_key,"bind_key(QGroupBox(), 'title', 'open_project_btn_caption')"
+windows/project/open_project.py,87,bind_key,"bind_key(QPushButton(), 'text', 'open_project_btn_open')"
+windows/project/open_project.py,89,bind_key,"bind_key(QPushButton(), 'text', 'open_project_btn_delete')"
+windows/project/open_project.py,91,bind_key,"bind_key(QPushButton(), 'text', 'open_project_btn_cancel')"
+windows/project/open_project.py,95,bind,"bind(QPushButton(), 'text', 'Open folder…')"
+windows/project/open_project.py,127,bind_key,"bind_key(msgBox, 'text', 'open_project_delete_message')"
+windows/project/open_project.py,128,bind_key,"bind_key(msgBox, 'windowTitle', 'open_project_delete_message_title')"
+windows/project/open_project.py,131,bind_key,"bind_key(buttonOK, 'text', 'open_project_delete_ok')"
+windows/project/open_project.py,133,bind_key,"bind_key(buttonCancel, 'text', 'open_project_delete_cancel')"
+windows/project/open_project.py,109,tr,tr('Project')
+windows/project/open_project.py,118,tr,tr('Data error')
+windows/project/open_project.py,67,tr,tr('Data error')
+windows/project/project_opened.py,70,bind,"bind(menubar.addMenu('File'), 'title', 'File')"
+windows/project/project_opened.py,75,bind,"bind(QAction(self), 'text', 'Close')"
+windows/project/project_opened.py,35,tr,tr('Method selection')
+windows/project/project_opened.py,36,tr,tr('Saved results')
+windows/project/project_opened.py,55,tr,tr('Method selection')
+windows/project/project_opened.py,56,tr,tr('Saved results')
+windows/settings/settings.py,17,bind_key,"bind_key(self, 'windowTitle', 'settings_window_title')"
+windows/settings/settings.py,40,bind,"bind(QPushButton(), 'text', 'Close')"
+windows/settings/settings.py,36,bind,"bind(QLabel(), 'text', 'Icon size')"
+windows/settings/settings.py,39,bind,"bind(QLabel(), 'text', 'Language')"
+windows/settings/settings.py,29,bind,"bind(QLabel(), 'text', label)"
+windows/settings/settings.py,27,tr,tr(text.title())
+windows/settings/settings.py,53,tr,tr(label.title())

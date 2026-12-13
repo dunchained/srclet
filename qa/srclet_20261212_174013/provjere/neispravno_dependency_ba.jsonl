@@ -1,0 +1,3 @@
+["CATNEG-ba-zavisi-param", "Parametri", "zavisi-param", "ba", "neispravno_dependency_ba", "—", "Upozoriti na QAPRODUCE ili spriječiti gubitak parametra", [false, ""], "FAIL", "GUI katalog", "snimci/neispravno_dependency_ba/poslije-param.png"]
+["CATNEG-ba-zavisi-metoda", "Katalog metoda", "zavisi-metoda", "ba", "neispravno_dependency_ba", "—", "Spriječiti brisanje ili upozoriti na QACONSUME", [false, ""], "FAIL", "GUI katalog", "snimci/neispravno_dependency_ba/poslije-metoda.png"]
+["CATNEG-ba-nestalo", "Katalog metoda", "nestalo", "ba", "neispravno_dependency_ba", "—", "Prepoznata nepostojeća zavisnost pri ponovnom čuvanju", "Nepoznat simbol: PodQA", "PASS", "GUI katalog", "snimci/neispravno_dependency_ba/nestala-zavisnost.png"]

@@ -1,0 +1,108 @@
+{
+  "prije": [
+    {
+      "group": "others",
+      "name": "QA QAPRODUCE · Račun čćžšđ",
+      "symbol": "QAPRODUCE",
+      "source": "Sintetički izraz · čćžšđ, été",
+      "unit": "mm",
+      "output": "PodQA",
+      "latex": "QATestX + 1",
+      "expression": [
+        "Add",
+        "QATestX",
+        1
+      ],
+      "version": 1,
+      "parameters": {},
+      "state": {},
+      "prepare": "",
+      "inputs": [],
+      "id": "ca1cb1d9ee5349f2b5dbf27487350bcb",
+      "type": "a",
+      "description": "Sintetički izraz · čćžšđ, été",
+      "method_conditions": "",
+      "formula_math": [
+        "Add",
+        "QATestX",
+        1
+      ],
+      "method_formula": "QATestX + 1",
+      "basic_parameters": "QATestX",
+      "changable_parameters": "",
+      "other_methods": "",
+      "eto_methods": "",
+      "category": "other"
+    },
+    {
+      "group": "others",
+      "name": "QA QACONSUME · Račun čćžšđ",
+      "symbol": "QACONSUME",
+      "source": "Sintetički izraz · čćžšđ, été",
+      "unit": "mm",
+      "output": "PotrosnjaQA",
+      "latex": "PodQA + 1",
+      "expression": [
+        "Add",
+        "PodQA",
+        1
+      ],
+      "version": 1,
+      "parameters": {},
+      "state": {},
+      "prepare": "",
+      "inputs": [],
+      "id": "d9399d6648b94721bf88cbb40dd8da52",
+      "type": "a",
+      "description": "Sintetički izraz · čćžšđ, été",
+      "method_conditions": "",
+      "formula_math": [
+        "Add",
+        "PodQA",
+        1
+      ],
+      "method_formula": "PodQA + 1",
+      "basic_parameters": "PodQA",
+      "changable_parameters": "",
+      "other_methods": "",
+      "eto_methods": "",
+      "category": "other"
+    }
+  ],
+  "poslije": [
+    {
+      "group": "others",
+      "name": "QA QACONSUME · Račun čćžšđ",
+      "symbol": "QACONSUME",
+      "source": "Sintetički izraz · čćžšđ, été",
+      "unit": "mm",
+      "output": "PotrosnjaQA",
+      "latex": "PodQA + 1",
+      "expression": [
+        "Add",
+        "PodQA",
+        1
+      ],
+      "version": 1,
+      "parameters": {},
+      "state": {},
+      "prepare": "",
+      "inputs": [],
+      "id": "d9399d6648b94721bf88cbb40dd8da52",
+      "type": "a",
+      "description": "Sintetički izraz · čćžšđ, été",
+      "method_conditions": "",
+      "formula_math": [
+        "Add",
+        "PodQA",
+        1
+      ],
+      "method_formula": "PodQA + 1",
+      "basic_parameters": "PodQA",
+      "changable_parameters": "",
+      "other_methods": "",
+      "eto_methods": "",
+      "category": "other"
+    }
+  ]
+}

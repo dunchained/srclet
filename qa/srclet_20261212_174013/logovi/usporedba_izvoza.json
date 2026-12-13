@@ -1,0 +1,100 @@
+{
+  "prvi": {
+    "brojevi": {
+      "zapisi": 1245,
+      "redovi": 147795,
+      "prilagođeni_ID": 180,
+      "potvrđeni_roditelji": 578,
+      "namjerni_kvarovi_izdvojeni": 48,
+      "grafikoni": 226,
+      "izvozi_XLSX": 226,
+      "upisi_revizije": 9012,
+      "upisi_roditelja": 4818,
+      "izvozi_CSV": 250,
+      "izvozi_TSV": 192,
+      "izvozi_TXT": 180,
+      "primjeri": 93,
+      "datoteke_izvoza": 941
+    },
+    "otisak_izvoza": "eca6ea01195bb710e49917b5081738f7d86458977795d2df63e73fdbe4ab86d1",
+    "otisak_zapisa": "93f6ad6d20cbeb55129a4312c10f6f84f5ac223d0fc71734f1fe04b8578374ab"
+  },
+  "ponavljanje": {
+    "srclet_20261212_192045": {
+      "brojevi": {
+        "zapisi": 1239,
+        "redovi": 147768,
+        "prilagođeni_ID": 180,
+        "potvrđeni_roditelji": 578,
+        "namjerni_kvarovi_izdvojeni": 48,
+        "grafikoni": 226,
+        "izvozi_XLSX": 226,
+        "upisi_revizije": 9012,
+        "upisi_roditelja": 4818,
+        "izvozi_CSV": 250,
+        "izvozi_TSV": 192,
+        "izvozi_TXT": 180,
+        "primjeri": 93,
+        "datoteke_izvoza": 941
+      },
+      "otisak_izvoza": "eca6ea01195bb710e49917b5081738f7d86458977795d2df63e73fdbe4ab86d1",
+      "otisak_zapisa": "e4a4c0c78543c73c69a9c6b7a0a349fc9a0df2f419cc90a3a5a3a2717f94676e",
+      "zajednički_zapisi": 1239,
+      "nedostaju_iz_prvog": {
+        "projekti/ime_opet_ba/B/results": 2,
+        "projekti/ime_opet_en/B/results": 2,
+        "projekti/ime_opet_fr/B/results": 2
+      },
+      "dodatni": {},
+      "promjene_izvoza": {}
+    },
+    "srclet_20261212_200548": {
+      "brojevi": {
+        "zapisi": 1245,
+        "redovi": 147795,
+        "prilagođeni_ID": 180,
+        "potvrđeni_roditelji": 578,
+        "namjerni_kvarovi_izdvojeni": 48,
+        "grafikoni": 226,
+        "izvozi_XLSX": 226,
+        "upisi_revizije": 9012,
+        "upisi_roditelja": 4818,
+        "izvozi_CSV": 250,
+        "izvozi_TSV": 192,
+        "izvozi_TXT": 180,
+        "primjeri": 93,
+        "datoteke_izvoza": 941
+      },
+      "otisak_izvoza": "eca6ea01195bb710e49917b5081738f7d86458977795d2df63e73fdbe4ab86d1",
+      "otisak_zapisa": "93f6ad6d20cbeb55129a4312c10f6f84f5ac223d0fc71734f1fe04b8578374ab",
+      "zajednički_zapisi": 1245,
+      "nedostaju_iz_prvog": {},
+      "dodatni": {},
+      "promjene_izvoza": {}
+    },
+    "srclet_20261212_210430_854175": {
+      "brojevi": {
+        "zapisi": 1245,
+        "redovi": 147795,
+        "prilagođeni_ID": 180,
+        "potvrđeni_roditelji": 578,
+        "namjerni_kvarovi_izdvojeni": 48,
+        "grafikoni": 226,
+        "izvozi_XLSX": 226,
+        "upisi_revizije": 9012,
+        "upisi_roditelja": 4818,
+        "izvozi_CSV": 250,
+        "izvozi_TSV": 192,
+        "izvozi_TXT": 180,
+        "primjeri": 93,
+        "datoteke_izvoza": 941
+      },
+      "otisak_izvoza": "eca6ea01195bb710e49917b5081738f7d86458977795d2df63e73fdbe4ab86d1",
+      "otisak_zapisa": "93f6ad6d20cbeb55129a4312c10f6f84f5ac223d0fc71734f1fe04b8578374ab",
+      "zajednički_zapisi": 1245,
+      "nedostaju_iz_prvog": {},
+      "dodatni": {},
+      "promjene_izvoza": {}
+    }
+  }
+}

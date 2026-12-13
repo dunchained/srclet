@@ -1,0 +1,18 @@
+﻿Putanja,Prečica,Opis,Aktivno,Ključ
+&File,,File,True,
+&File → Settings,Ctrl+S,Tooltip Settings,True,Settings
+&File → Exit,Ctrl+Q,Tooltip Exit,True,Exit
+&Project,,Project,True,
+&Project → New project,Ctrl+N,Tooltip New project,True,New project
+&Project → Open existing project,Ctrl+O,Tooltip Open existing project,True,Open existing project
+&Customize,,Customize,True,
+&Customize → &Parameters,,Parameters,True,
+&Customize → &Parameters → Basic parameters,Ctrl+B,Tooltip Basic parameters,True,Basic parameters
+&Customize → &Parameters → Adjustable parameters,Ctrl+R,Tooltip Adjustable parameters,True,Changable parameters
+&Customize → &Methods,,Methods,True,
+&Customize → &Methods → Evapotranspiration methods,Ctrl+E,Tooltip Evapotranspiration methods,True,Evapotranspiration methods
+&Customize → &Methods → Water balance methods,Ctrl+W,Tooltip Water balance methods,True,Water balance methods
+&Customize → &Methods → Other methods,Ctrl+T,Tooltip Other methods,True,Other methods
+&Help,,Help,True,
+&Help → About,Ctrl+A,Tooltip About,True,About
+&Help → Manual,F1,Tooltip Manual,True,Manual

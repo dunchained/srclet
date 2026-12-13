@@ -1,0 +1,36 @@
+{
+  "group": "eto",
+  "name": "QA kopija · 1,5",
+  "symbol": "QACOPY",
+  "source": "Sintetički izraz · čćžšđ, été",
+  "unit": "mm",
+  "output": "ET0",
+  "latex": "Kqa * Xqa",
+  "expression": [
+    "Multiply",
+    "Kqa",
+    "Xqa"
+  ],
+  "version": 1,
+  "parameters": {
+    "Kqa": 1.5
+  },
+  "state": {},
+  "prepare": "",
+  "inputs": [],
+  "type": "a",
+  "description": "Sintetički izraz · čćžšđ, été",
+  "method_conditions": "",
+  "formula_math": [
+    "Multiply",
+    "Kqa",
+    "Xqa"
+  ],
+  "method_formula": "Kqa * Xqa",
+  "basic_parameters": "Xqa",
+  "changable_parameters": "Kqa",
+  "other_methods": "",
+  "eto_methods": "",
+  "category": "other",
+  "id": "f968565fc3c04b96b7fa0d0b0dec3e50"
+}

@@ -1,0 +1,5 @@
+Godina,Mjesec,dailyDepth,Daily irrigation hydromodule [L/s/ha],Nedostaje,Formula,SHA256 metode,Izvor,Parametri,Stanica,Ulazni rezultat,Niz,Raspodjela,Period ulaznih podataka
+2023,2,-1.0,-0.11574074074074074,,\frac{\left(10000\cdot \mathrm{dailyDepth}\right)}{\mathrm{seconds}},ef43789d486c8e3bedf288a3c01e3468de2d652a23efcabff6255ed28ee5d4c4,"Čadro (2019), (36)","{""seconds"": 86400}",,,,,2023-02 / 2024-07
+2024,2,-1.0,-0.11574074074074074,,\frac{\left(10000\cdot \mathrm{dailyDepth}\right)}{\mathrm{seconds}},ef43789d486c8e3bedf288a3c01e3468de2d652a23efcabff6255ed28ee5d4c4,"Čadro (2019), (36)","{""seconds"": 86400}",,,,,2023-02 / 2024-07
+2024,4,-1.0,-0.11574074074074074,,\frac{\left(10000\cdot \mathrm{dailyDepth}\right)}{\mathrm{seconds}},ef43789d486c8e3bedf288a3c01e3468de2d652a23efcabff6255ed28ee5d4c4,"Čadro (2019), (36)","{""seconds"": 86400}",,,,,2023-02 / 2024-07
+2024,7,-1.0,-0.11574074074074074,,\frac{\left(10000\cdot \mathrm{dailyDepth}\right)}{\mathrm{seconds}},ef43789d486c8e3bedf288a3c01e3468de2d652a23efcabff6255ed28ee5d4c4,"Čadro (2019), (36)","{""seconds"": 86400}",,,,,2023-02 / 2024-07

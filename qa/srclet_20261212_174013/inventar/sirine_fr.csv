@@ -1,0 +1,139 @@
+﻿Katalog,Oznaka,Jezik,Polje,Tekst,Font px,Polje px,Kursor,Širina,Snimak
+basic,Deficit,fr,name,Déficit hydrique,142,308,16,Unutar procjene,snimci/dodatni_1920_fr/parametar-basic-Deficit.png
+basic,Deficit,fr,description,Déficit hydrique,142,308,16,Unutar procjene,snimci/dodatni_1920_fr/parametar-basic-Deficit.png
+basic,Deficit,fr,unit,mm/month,102,308,8,Unutar procjene,snimci/dodatni_1920_fr/parametar-basic-Deficit.png
+basic,ET0,fr,name,ET de référence,139,308,15,Unutar procjene,snimci/dodatni_1920_fr/parametar-basic-ET0.png
+basic,ET0,fr,description,ET de référence,139,308,15,Unutar procjene,snimci/dodatni_1920_fr/parametar-basic-ET0.png
+basic,ET0,fr,unit,mm/month,102,308,8,Unutar procjene,snimci/dodatni_1920_fr/parametar-basic-ET0.png
+basic,EstimateET,fr,name,ET estimée,97,308,10,Unutar procjene,snimci/dodatni_1920_fr/parametar-basic-EstimateET.png
+basic,EstimateET,fr,description,ET estimée,97,308,10,Unutar procjene,snimci/dodatni_1920_fr/parametar-basic-EstimateET.png
+basic,EstimateET,fr,unit,mm/month,102,308,8,Unutar procjene,snimci/dodatni_1920_fr/parametar-basic-EstimateET.png
+basic,FAOPM,fr,name,ET de référence FAO-56,207,308,22,Unutar procjene,snimci/dodatni_1920_fr/parametar-basic-FAOPM.png
+basic,FAOPM,fr,description,ET de référence FAO-56,207,308,22,Unutar procjene,snimci/dodatni_1920_fr/parametar-basic-FAOPM.png
+basic,FAOPM,fr,unit,mm/month,102,308,8,Unutar procjene,snimci/dodatni_1920_fr/parametar-basic-FAOPM.png
+basic,G,fr,name,Flux de chaleur du sol,194,308,22,Unutar procjene,snimci/dodatni_1920_fr/parametar-basic-G.png
+basic,G,fr,description,Flux de chaleur du sol,194,308,22,Unutar procjene,snimci/dodatni_1920_fr/parametar-basic-G.png
+basic,G,fr,unit,MJ/m²/day,93,308,9,Unutar procjene,snimci/dodatni_1920_fr/parametar-basic-G.png
+basic,M,fr,name,Mois,43,308,4,Unutar procjene,snimci/dodatni_1920_fr/parametar-basic-M.png
+basic,M,fr,description,Numéro du mois du calcul.,239,308,25,Unutar procjene,snimci/dodatni_1920_fr/parametar-basic-M.png
+basic,M,fr,unit,,0,308,0,Unutar procjene,snimci/dodatni_1920_fr/parametar-basic-M.png
+basic,PRCP,fr,name,Précipitations,122,308,14,Unutar procjene,snimci/dodatni_1920_fr/parametar-basic-PRCP.png
+basic,PRCP,fr,description,Cumul mensuel des précipitations.,308,308,33,Unutar procjene,snimci/dodatni_1920_fr/parametar-basic-PRCP.png
+basic,PRCP,fr,unit,mm,36,308,2,Unutar procjene,snimci/dodatni_1920_fr/parametar-basic-PRCP.png
+basic,RHmax,fr,name,Humidité relative maximale,246,308,26,Unutar procjene,snimci/dodatni_1920_fr/parametar-basic-RHmax.png
+basic,RHmax,fr,description,Humidité relative maximale mensuelle de l’air en pourcentage.,557,308,61,Šire,snimci/dodatni_1920_fr/parametar-basic-RHmax.png
+basic,RHmax,fr,unit,%,16,308,1,Unutar procjene,snimci/dodatni_1920_fr/parametar-basic-RHmax.png
+basic,RHmean,fr,name,Humidité relative moyenne,242,308,25,Unutar procjene,snimci/dodatni_1920_fr/parametar-basic-RHmean.png
+basic,RHmean,fr,description,Humidité relative moyenne mensuelle de l’air en pourcentage.,553,308,60,Šire,snimci/dodatni_1920_fr/parametar-basic-RHmean.png
+basic,RHmean,fr,unit,%,16,308,1,Unutar procjene,snimci/dodatni_1920_fr/parametar-basic-RHmean.png
+basic,RHmin,fr,name,Humidité relative minimale,242,308,26,Unutar procjene,snimci/dodatni_1920_fr/parametar-basic-RHmin.png
+basic,RHmin,fr,description,Humidité relative minimale mensuelle de l’air en pourcentage.,553,308,61,Šire,snimci/dodatni_1920_fr/parametar-basic-RHmin.png
+basic,RHmin,fr,unit,%,16,308,1,Unutar procjene,snimci/dodatni_1920_fr/parametar-basic-RHmin.png
+basic,Ra,fr,name,Rayonnement extraterrestre,253,308,26,Unutar procjene,snimci/dodatni_1920_fr/parametar-basic-Ra.png
+basic,Ra,fr,description,Rayonnement extraterrestre,253,308,26,Unutar procjene,snimci/dodatni_1920_fr/parametar-basic-Ra.png
+basic,Ra,fr,unit,MJ/m²/day,93,308,9,Unutar procjene,snimci/dodatni_1920_fr/parametar-basic-Ra.png
+basic,Rn,fr,name,Rayonnement net,159,308,15,Unutar procjene,snimci/dodatni_1920_fr/parametar-basic-Rn.png
+basic,Rn,fr,description,Rayonnement net,159,308,15,Unutar procjene,snimci/dodatni_1920_fr/parametar-basic-Rn.png
+basic,Rn,fr,unit,MJ/m²/day,93,308,9,Unutar procjene,snimci/dodatni_1920_fr/parametar-basic-Rn.png
+basic,Rs,fr,name,Rayonnement solaire,189,308,19,Unutar procjene,snimci/dodatni_1920_fr/parametar-basic-Rs.png
+basic,Rs,fr,description,Rayonnement solaire global journalier de courte longueur d’onde.,587,308,64,Šire,snimci/dodatni_1920_fr/parametar-basic-Rs.png
+basic,Rs,fr,unit,MJ/㎡/day,88,308,8,Unutar procjene,snimci/dodatni_1920_fr/parametar-basic-Rs.png
+basic,Tdew,fr,name,Température du point de rosée,277,308,29,Unutar procjene,snimci/dodatni_1920_fr/parametar-basic-Tdew.png
+basic,Tdew,fr,description,Température du point de rosée en °C.,334,308,36,Šire,snimci/dodatni_1920_fr/parametar-basic-Tdew.png
+basic,Tdew,fr,unit,°C,20,308,2,Unutar procjene,snimci/dodatni_1920_fr/parametar-basic-Tdew.png
+basic,Tmax,fr,name,Température maximale,207,308,20,Unutar procjene,snimci/dodatni_1920_fr/parametar-basic-Tmax.png
+basic,Tmax,fr,description,Moyenne mensuelle des températures maximales de l’air en °C.,565,308,60,Šire,snimci/dodatni_1920_fr/parametar-basic-Tmax.png
+basic,Tmax,fr,unit,°C,20,308,2,Unutar procjene,snimci/dodatni_1920_fr/parametar-basic-Tmax.png
+basic,Tmean,fr,name,Température moyenne,203,308,19,Unutar procjene,snimci/dodatni_1920_fr/parametar-basic-Tmean.png
+basic,Tmean,fr,description,Température moyenne mensuelle de l’air en °C.,421,308,45,Šire,snimci/dodatni_1920_fr/parametar-basic-Tmean.png
+basic,Tmean,fr,unit,°C,20,308,2,Unutar procjene,snimci/dodatni_1920_fr/parametar-basic-Tmean.png
+basic,Tmin,fr,name,Température minimale,203,308,20,Unutar procjene,snimci/dodatni_1920_fr/parametar-basic-Tmin.png
+basic,Tmin,fr,description,Moyenne mensuelle des températures minimales de l’air en °C.,561,308,60,Šire,snimci/dodatni_1920_fr/parametar-basic-Tmin.png
+basic,Tmin,fr,unit,°C,20,308,2,Unutar procjene,snimci/dodatni_1920_fr/parametar-basic-Tmin.png
+basic,Y,fr,name,Année,57,308,5,Unutar procjene,snimci/dodatni_1920_fr/parametar-basic-Y.png
+basic,Y,fr,description,Année civile du calcul.,195,308,23,Unutar procjene,snimci/dodatni_1920_fr/parametar-basic-Y.png
+basic,Y,fr,unit,,0,308,0,Unutar procjene,snimci/dodatni_1920_fr/parametar-basic-Y.png
+basic,dailyDepth,fr,name,Lame d’eau journalière,203,308,22,Unutar procjene,snimci/dodatni_1920_fr/parametar-basic-dailyDepth.png
+basic,dailyDepth,fr,description,Lame d’eau journalière,203,308,22,Unutar procjene,snimci/dodatni_1920_fr/parametar-basic-dailyDepth.png
+basic,dailyDepth,fr,unit,mm/day,75,308,6,Unutar procjene,snimci/dodatni_1920_fr/parametar-basic-dailyDepth.png
+basic,ea,fr,name,Pression de vapeur réelle,225,308,25,Unutar procjene,snimci/dodatni_1920_fr/parametar-basic-ea.png
+basic,ea,fr,description,Pression de vapeur réelle,225,308,25,Unutar procjene,snimci/dodatni_1920_fr/parametar-basic-ea.png
+basic,ea,fr,unit,kPa,32,308,3,Unutar procjene,snimci/dodatni_1920_fr/parametar-basic-ea.png
+basic,heatIndex,fr,name,Indice thermique annuel,220,308,23,Unutar procjene,snimci/dodatni_1920_fr/parametar-basic-heatIndex.png
+basic,heatIndex,fr,description,Indice thermique annuel,220,308,23,Unutar procjene,snimci/dodatni_1920_fr/parametar-basic-heatIndex.png
+basic,heatIndex,fr,unit,,0,308,0,Unutar procjene,snimci/dodatni_1920_fr/parametar-basic-heatIndex.png
+basic,kRs,fr,name,Coefficient de rayonnement de la station,362,308,40,Šire,snimci/dodatni_1920_fr/parametar-basic-kRs.png
+basic,kRs,fr,description,Coefficient de rayonnement de la station,362,308,40,Šire,snimci/dodatni_1920_fr/parametar-basic-kRs.png
+basic,kRs,fr,unit,°C⁻⁰·⁵,45,308,6,Unutar procjene,snimci/dodatni_1920_fr/parametar-basic-kRs.png
+basic,n,fr,name,Durée d’ensoleillement,204,308,22,Unutar procjene,snimci/dodatni_1920_fr/parametar-basic-n.png
+basic,n,fr,description,Durée effective d’ensoleillement en heures par jour.,457,308,52,Šire,snimci/dodatni_1920_fr/parametar-basic-n.png
+basic,n,fr,unit,h/day,51,308,5,Unutar procjene,snimci/dodatni_1920_fr/parametar-basic-n.png
+basic,offset,fr,name,Coefficient de température de la station,355,308,40,Šire,snimci/dodatni_1920_fr/parametar-basic-offset.png
+basic,offset,fr,description,Coefficient de température de la station,355,308,40,Šire,snimci/dodatni_1920_fr/parametar-basic-offset.png
+basic,offset,fr,unit,°C,20,308,2,Unutar procjene,snimci/dodatni_1920_fr/parametar-basic-offset.png
+basic,u2,fr,name,Vitesse du vent à 2 m,189,308,21,Unutar procjene,snimci/dodatni_1920_fr/parametar-basic-u2.png
+basic,u2,fr,description,Vitesse du vent à 2 m,189,308,21,Unutar procjene,snimci/dodatni_1920_fr/parametar-basic-u2.png
+basic,u2,fr,unit,m/s,34,308,3,Unutar procjene,snimci/dodatni_1920_fr/parametar-basic-u2.png
+basic,uz,fr,name,Vitesse du vent,135,308,15,Unutar procjene,snimci/dodatni_1920_fr/parametar-basic-uz.png
+basic,uz,fr,description," Vitesse moyenne journalière du vent à la hauteur de mesure, en m/s.",619,308,68,Šire,snimci/dodatni_1920_fr/parametar-basic-uz.png
+basic,uz,fr,unit,m/s,34,308,3,Unutar procjene,snimci/dodatni_1920_fr/parametar-basic-uz.png
+basic,z,fr,name,Altitude,70,308,8,Unutar procjene,snimci/dodatni_1920_fr/parametar-basic-z.png
+basic,z,fr,description,Altitude au-dessus du niveau de la mer en mètres.,446,308,49,Šire,snimci/dodatni_1920_fr/parametar-basic-z.png
+basic,z,fr,unit,m,18,308,1,Unutar procjene,snimci/dodatni_1920_fr/parametar-basic-z.png
+basic,Φ,fr,name,Latitude,73,308,8,Unutar procjene,snimci/dodatni_1920_fr/parametar-basic-Φ.png
+basic,Φ,fr,description,"Latitude en degrés décimaux, positive au nord et négative au sud.",586,308,65,Šire,snimci/dodatni_1920_fr/parametar-basic-Φ.png
+basic,Φ,fr,unit,decimal degrees,147,308,15,Unutar procjene,snimci/dodatni_1920_fr/parametar-basic-Φ.png
+changable,as,fr,name,Ångström aₛ,110,208,11,Unutar procjene,snimci/dodatni_1920_fr/parametar-changable-as.png
+changable,as,fr,description,Ångström aₛ,110,208,11,Unutar procjene,snimci/dodatni_1920_fr/parametar-changable-as.png
+changable,as,fr,unit,,0,208,0,Unutar procjene,snimci/dodatni_1920_fr/parametar-changable-as.png
+changable,bs,fr,name,Ångström bₛ,111,208,11,Unutar procjene,snimci/dodatni_1920_fr/parametar-changable-bs.png
+changable,bs,fr,description,Ångström bₛ,111,208,11,Unutar procjene,snimci/dodatni_1920_fr/parametar-changable-bs.png
+changable,bs,fr,unit,,0,208,0,Unutar procjene,snimci/dodatni_1920_fr/parametar-changable-bs.png
+changable,capacity,fr,name,Capacité du sol (mm),187,208,20,Unutar procjene,snimci/dodatni_1920_fr/parametar-changable-capacity.png
+changable,capacity,fr,description,Capacité du sol (mm),187,208,20,Unutar procjene,snimci/dodatni_1920_fr/parametar-changable-capacity.png
+changable,capacity,fr,unit,mm,36,208,2,Unutar procjene,snimci/dodatni_1920_fr/parametar-changable-capacity.png
+changable,direct,fr,name,Fraction de ruissellement direct,281,208,32,Šire,snimci/dodatni_1920_fr/parametar-changable-direct.png
+changable,direct,fr,description,Fraction de ruissellement direct,281,208,32,Šire,snimci/dodatni_1920_fr/parametar-changable-direct.png
+changable,direct,fr,unit,,0,208,0,Unutar procjene,snimci/dodatni_1920_fr/parametar-changable-direct.png
+changable,initial,fr,name,Réserve initiale (mm),187,208,21,Unutar procjene,snimci/dodatni_1920_fr/parametar-changable-initial.png
+changable,initial,fr,description,Réserve initiale (mm),187,208,21,Unutar procjene,snimci/dodatni_1920_fr/parametar-changable-initial.png
+changable,initial,fr,unit,mm,36,208,2,Unutar procjene,snimci/dodatni_1920_fr/parametar-changable-initial.png
+changable,kRs,fr,name,Coefficient de rayonnement,248,208,26,Šire,snimci/dodatni_1920_fr/parametar-changable-kRs.png
+changable,kRs,fr,description,Coefficient de rayonnement,248,208,26,Šire,snimci/dodatni_1920_fr/parametar-changable-kRs.png
+changable,kRs,fr,unit,°C⁻⁰·⁵,45,208,6,Unutar procjene,snimci/dodatni_1920_fr/parametar-changable-kRs.png
+changable,latent,fr,name,Chaleur latente de vaporisation,280,208,31,Šire,snimci/dodatni_1920_fr/parametar-changable-latent.png
+changable,latent,fr,description,Chaleur latente de vaporisation,280,208,31,Šire,snimci/dodatni_1920_fr/parametar-changable-latent.png
+changable,latent,fr,unit,MJ/kg,51,208,5,Unutar procjene,snimci/dodatni_1920_fr/parametar-changable-latent.png
+changable,lower,fr,name,Capacité du sol profond,212,208,23,Šire,snimci/dodatni_1920_fr/parametar-changable-lower.png
+changable,lower,fr,description,Capacité du sol profond,212,208,23,Šire,snimci/dodatni_1920_fr/parametar-changable-lower.png
+changable,lower,fr,unit,mm,36,208,2,Unutar procjene,snimci/dodatni_1920_fr/parametar-changable-lower.png
+changable,melt,fr,name,Fraction de fonte maximale,244,208,26,Šire,snimci/dodatni_1920_fr/parametar-changable-melt.png
+changable,melt,fr,description,Fraction de fonte maximale,244,208,26,Šire,snimci/dodatni_1920_fr/parametar-changable-melt.png
+changable,melt,fr,unit,,0,208,0,Unutar procjene,snimci/dodatni_1920_fr/parametar-changable-melt.png
+changable,month,fr,name,Mois critique,115,208,13,Unutar procjene,snimci/dodatni_1920_fr/parametar-changable-month.png
+changable,month,fr,description,Mois critique,115,208,13,Unutar procjene,snimci/dodatni_1920_fr/parametar-changable-month.png
+changable,month,fr,unit,,0,208,0,Unutar procjene,snimci/dodatni_1920_fr/parametar-changable-month.png
+changable,offset,fr,name,Décalage de température,227,208,23,Šire,snimci/dodatni_1920_fr/parametar-changable-offset.png
+changable,offset,fr,description,Décalage de température,227,208,23,Šire,snimci/dodatni_1920_fr/parametar-changable-offset.png
+changable,offset,fr,unit,°C,20,208,2,Unutar procjene,snimci/dodatni_1920_fr/parametar-changable-offset.png
+changable,rain_temp,fr,name,Température de pluie (°C),228,208,25,Šire,snimci/dodatni_1920_fr/parametar-changable-rain_temp.png
+changable,rain_temp,fr,description,Température de pluie (°C),228,208,25,Šire,snimci/dodatni_1920_fr/parametar-changable-rain_temp.png
+changable,rain_temp,fr,unit,,0,208,0,Unutar procjene,snimci/dodatni_1920_fr/parametar-changable-rain_temp.png
+changable,runoff,fr,name,Fraction d’écoulement de l’excédent,317,208,35,Šire,snimci/dodatni_1920_fr/parametar-changable-runoff.png
+changable,runoff,fr,description,Fraction d’écoulement de l’excédent,317,208,35,Šire,snimci/dodatni_1920_fr/parametar-changable-runoff.png
+changable,runoff,fr,unit,,0,208,0,Unutar procjene,snimci/dodatni_1920_fr/parametar-changable-runoff.png
+changable,seconds,fr,name,Durée journalière de fonctionnement,332,208,35,Šire,snimci/dodatni_1920_fr/parametar-changable-seconds.png
+changable,seconds,fr,description,Durée journalière de fonctionnement,332,208,35,Šire,snimci/dodatni_1920_fr/parametar-changable-seconds.png
+changable,seconds,fr,unit,s/day,48,208,5,Unutar procjene,snimci/dodatni_1920_fr/parametar-changable-seconds.png
+changable,snow_temp,fr,name,Température de neige (°C),233,208,25,Šire,snimci/dodatni_1920_fr/parametar-changable-snow_temp.png
+changable,snow_temp,fr,description,Température de neige (°C),233,208,25,Šire,snimci/dodatni_1920_fr/parametar-changable-snow_temp.png
+changable,snow_temp,fr,unit,,0,208,0,Unutar procjene,snimci/dodatni_1920_fr/parametar-changable-snow_temp.png
+changable,surface,fr,name,Capacité du sol superficiel,232,208,27,Šire,snimci/dodatni_1920_fr/parametar-changable-surface.png
+changable,surface,fr,description,Capacité du sol superficiel,232,208,27,Šire,snimci/dodatni_1920_fr/parametar-changable-surface.png
+changable,surface,fr,unit,mm,36,208,2,Unutar procjene,snimci/dodatni_1920_fr/parametar-changable-surface.png
+changable,wind_height,fr,name,Hauteur de mesure du vent (m),280,208,29,Šire,snimci/dodatni_1920_fr/parametar-changable-wind_height.png
+changable,wind_height,fr,description,Hauteur de mesure du vent (m),280,208,29,Šire,snimci/dodatni_1920_fr/parametar-changable-wind_height.png
+changable,wind_height,fr,unit,,0,208,0,Unutar procjene,snimci/dodatni_1920_fr/parametar-changable-wind_height.png
+changable,years,fr,name,Période de retour (ans),205,208,23,Unutar procjene,snimci/dodatni_1920_fr/parametar-changable-years.png
+changable,years,fr,description,Période de retour (ans),205,208,23,Unutar procjene,snimci/dodatni_1920_fr/parametar-changable-years.png
+changable,years,fr,unit,,0,208,0,Unutar procjene,snimci/dodatni_1920_fr/parametar-changable-years.png

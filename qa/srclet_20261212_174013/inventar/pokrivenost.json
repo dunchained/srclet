@@ -1,0 +1,55 @@
+{
+  "nepovezano": [],
+  "svojstva": 1428,
+  "izbori": 195,
+  "sistemska_dugmad": 57,
+  "prozori_osnovno": {
+    "FAIL": 3,
+    "PASS": 75
+  },
+  "prozori_dodatno": {
+    "FAIL": 60,
+    "PASS": 18
+  },
+  "komande": {
+    "FAIL": 75,
+    "PASS": 156
+  },
+  "dugmad": {
+    "FAIL": 72,
+    "PASS": 123
+  },
+  "akcije": {
+    "FAIL": 3,
+    "PASS": 33
+  },
+  "kartice": {
+    "FAIL": 12,
+    "PASS": 18
+  },
+  "meniji": {
+    "PASS": 21
+  },
+  "poglavlja": {
+    "PASS": 27
+  },
+  "slike": {
+    "PASS": 27
+  },
+  "uputstvo": {
+    "FAIL": 9,
+    "PASS": 18
+  },
+  "parametri": {
+    "PASS": 138
+  },
+  "metode": {
+    "PASS": 84
+  },
+  "nezavisni_primjeri": {
+    "PASS": 84
+  },
+  "varijante": {
+    "PASS": 36
+  }
+}

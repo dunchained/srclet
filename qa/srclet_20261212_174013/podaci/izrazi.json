@@ -1,0 +1,1271 @@
+[
+ {
+  "id": "Add",
+  "izraz": [
+   "Add",
+   1,
+   2,
+   -4,
+   8
+  ],
+  "kontekst": {},
+  "vrsta": "MathJSON",
+  "ocekivano": 7,
+  "odbij": false
+ },
+ {
+  "id": "Subtract",
+  "izraz": [
+   "Subtract",
+   2,
+   -1
+  ],
+  "kontekst": {},
+  "vrsta": "MathJSON",
+  "ocekivano": 3,
+  "odbij": false
+ },
+ {
+  "id": "Negate",
+  "izraz": [
+   "Negate",
+   -5
+  ],
+  "kontekst": {},
+  "vrsta": "MathJSON",
+  "ocekivano": 5,
+  "odbij": false
+ },
+ {
+  "id": "Multiply",
+  "izraz": [
+   "Multiply",
+   2,
+   3,
+   5
+  ],
+  "kontekst": {},
+  "vrsta": "MathJSON",
+  "ocekivano": 30,
+  "odbij": false
+ },
+ {
+  "id": "Divide",
+  "izraz": [
+   "Divide",
+   7,
+   8
+  ],
+  "kontekst": {},
+  "vrsta": "MathJSON",
+  "ocekivano": 0.875,
+  "odbij": false
+ },
+ {
+  "id": "Power",
+  "izraz": [
+   "Power",
+   2,
+   -3
+  ],
+  "kontekst": {},
+  "vrsta": "MathJSON",
+  "ocekivano": 0.125,
+  "odbij": false
+ },
+ {
+  "id": "Sqrt",
+  "izraz": [
+   "Sqrt",
+   25
+  ],
+  "kontekst": {},
+  "vrsta": "MathJSON",
+  "ocekivano": 5,
+  "odbij": false
+ },
+ {
+  "id": "Root",
+  "izraz": [
+   "Root",
+   64,
+   3
+  ],
+  "kontekst": {},
+  "vrsta": "MathJSON",
+  "ocekivano": 4,
+  "odbij": false
+ },
+ {
+  "id": "Exp",
+  "izraz": [
+   "Exp",
+   1
+  ],
+  "kontekst": {},
+  "vrsta": "MathJSON",
+  "ocekivano": 2.718281828459045,
+  "odbij": false
+ },
+ {
+  "id": "Ln",
+  "izraz": [
+   "Ln",
+   "ExponentialE"
+  ],
+  "kontekst": {},
+  "vrsta": "MathJSON",
+  "ocekivano": 1,
+  "odbij": false
+ },
+ {
+  "id": "Log",
+  "izraz": [
+   "Log",
+   1000
+  ],
+  "kontekst": {},
+  "vrsta": "MathJSON",
+  "ocekivano": 3,
+  "odbij": false
+ },
+ {
+  "id": "Sin",
+  "izraz": [
+   "Sin",
+   [
+    "Divide",
+    "Pi",
+    6
+   ]
+  ],
+  "kontekst": {},
+  "vrsta": "MathJSON",
+  "ocekivano": 0.5,
+  "odbij": false
+ },
+ {
+  "id": "Cos",
+  "izraz": [
+   "Cos",
+   "Pi"
+  ],
+  "kontekst": {},
+  "vrsta": "MathJSON",
+  "ocekivano": -1,
+  "odbij": false
+ },
+ {
+  "id": "Tan",
+  "izraz": [
+   "Tan",
+   [
+    "Divide",
+    "Pi",
+    4
+   ]
+  ],
+  "kontekst": {},
+  "vrsta": "MathJSON",
+  "ocekivano": 1,
+  "odbij": false
+ },
+ {
+  "id": "Abs",
+  "izraz": [
+   "Abs",
+   -3.14
+  ],
+  "kontekst": {},
+  "vrsta": "MathJSON",
+  "ocekivano": 3.14,
+  "odbij": false
+ },
+ {
+  "id": "Min",
+  "izraz": [
+   "Min",
+   2,
+   -3,
+   0
+  ],
+  "kontekst": {},
+  "vrsta": "MathJSON",
+  "ocekivano": -3,
+  "odbij": false
+ },
+ {
+  "id": "Max",
+  "izraz": [
+   "Max",
+   -2,
+   -4,
+   0
+  ],
+  "kontekst": {},
+  "vrsta": "MathJSON",
+  "ocekivano": 0,
+  "odbij": false
+ },
+ {
+  "id": "Less",
+  "izraz": [
+   "Less",
+   1,
+   1
+  ],
+  "kontekst": {},
+  "vrsta": "MathJSON",
+  "ocekivano": false,
+  "odbij": false
+ },
+ {
+  "id": "Greater",
+  "izraz": [
+   "Greater",
+   2,
+   -9
+  ],
+  "kontekst": {},
+  "vrsta": "MathJSON",
+  "ocekivano": true,
+  "odbij": false
+ },
+ {
+  "id": "LessEqual",
+  "izraz": [
+   "LessEqual",
+   1,
+   1
+  ],
+  "kontekst": {},
+  "vrsta": "MathJSON",
+  "ocekivano": true,
+  "odbij": false
+ },
+ {
+  "id": "GreaterEqual",
+  "izraz": [
+   "GreaterEqual",
+   2,
+   3
+  ],
+  "kontekst": {},
+  "vrsta": "MathJSON",
+  "ocekivano": false,
+  "odbij": false
+ },
+ {
+  "id": "Equal",
+  "izraz": [
+   "Equal",
+   0.125,
+   [
+    "Divide",
+    1,
+    8
+   ]
+  ],
+  "kontekst": {},
+  "vrsta": "MathJSON",
+  "ocekivano": true,
+  "odbij": false
+ },
+ {
+  "id": "NotEqual",
+  "izraz": [
+   "NotEqual",
+   1,
+   0
+  ],
+  "kontekst": {},
+  "vrsta": "MathJSON",
+  "ocekivano": true,
+  "odbij": false
+ },
+ {
+  "id": "Delimiter",
+  "izraz": [
+   "Delimiter",
+   5
+  ],
+  "kontekst": {},
+  "vrsta": "MathJSON",
+  "ocekivano": 5,
+  "odbij": false
+ },
+ {
+  "id": "Group",
+  "izraz": [
+   "Group",
+   4
+  ],
+  "kontekst": {},
+  "vrsta": "MathJSON",
+  "ocekivano": 4,
+  "odbij": false
+ },
+ {
+  "id": "Set",
+  "izraz": [
+   "Set",
+   2
+  ],
+  "kontekst": {},
+  "vrsta": "MathJSON",
+  "ocekivano": 2,
+  "odbij": false
+ },
+ {
+  "id": "InvisibleOperator",
+  "izraz": [
+   "InvisibleOperator",
+   10,
+   7
+  ],
+  "kontekst": {},
+  "vrsta": "MathJSON",
+  "ocekivano": 70,
+  "odbij": false
+ },
+ {
+  "id": "Which",
+  "izraz": [
+   "Which",
+   [
+    "Less",
+    1,
+    0
+   ],
+   -2,
+   "otherwise",
+   3
+  ],
+  "kontekst": {},
+  "vrsta": "MathJSON",
+  "ocekivano": 3,
+  "odbij": false
+ },
+ {
+  "id": "decimalni",
+  "izraz": {
+   "num": "0.0125"
+  },
+  "kontekst": {},
+  "vrsta": "MathJSON",
+  "ocekivano": 0.0125,
+  "odbij": false
+ },
+ {
+  "id": "fiksna-baza",
+  "izraz": [
+   "Log",
+   32,
+   2
+  ],
+  "kontekst": {},
+  "vrsta": "MathJSON",
+  "ocekivano": 5,
+  "odbij": false
+ },
+ {
+  "id": "preskoci-drugu",
+  "izraz": [
+   "Which",
+   "True",
+   9,
+   "True",
+   [
+    "Divide",
+    4,
+    0
+   ]
+  ],
+  "kontekst": {},
+  "vrsta": "MathJSON",
+  "ocekivano": 9,
+  "odbij": false
+ },
+ {
+  "id": "slova",
+  "izraz": [
+   "Multiply",
+   "Φ",
+   "ž"
+  ],
+  "kontekst": {
+   "Φ": 3,
+   "ž": 2.5
+  },
+  "vrsta": "MathJSON",
+  "ocekivano": 7.5,
+  "odbij": false
+ },
+ {
+  "id": "root-neparan",
+  "izraz": [
+   "Root",
+   -8,
+   3
+  ],
+  "kontekst": {},
+  "vrsta": "MathJSON",
+  "ocekivano": -2,
+  "odbij": false
+ },
+ {
+  "id": "neispravno-0",
+  "izraz": [
+   "Power",
+   0,
+   -2
+  ],
+  "kontekst": {},
+  "vrsta": "MathJSON",
+  "ocekivano": null,
+  "odbij": true
+ },
+ {
+  "id": "neispravno-1",
+  "izraz": [
+   "Divide",
+   1,
+   0
+  ],
+  "kontekst": {},
+  "vrsta": "MathJSON",
+  "ocekivano": null,
+  "odbij": true
+ },
+ {
+  "id": "neispravno-2",
+  "izraz": [
+   "Sqrt",
+   -1
+  ],
+  "kontekst": {},
+  "vrsta": "MathJSON",
+  "ocekivano": null,
+  "odbij": true
+ },
+ {
+  "id": "neispravno-3",
+  "izraz": [
+   "Ln",
+   0
+  ],
+  "kontekst": {},
+  "vrsta": "MathJSON",
+  "ocekivano": null,
+  "odbij": true
+ },
+ {
+  "id": "neispravno-4",
+  "izraz": [
+   "Root",
+   1,
+   0
+  ],
+  "kontekst": {},
+  "vrsta": "MathJSON",
+  "ocekivano": null,
+  "odbij": true
+ },
+ {
+  "id": "neispravno-5",
+  "izraz": [
+   "Log",
+   0
+  ],
+  "kontekst": {},
+  "vrsta": "MathJSON",
+  "ocekivano": null,
+  "odbij": true
+ },
+ {
+  "id": "neispravno-6",
+  "izraz": [
+   "Log",
+   1,
+   1
+  ],
+  "kontekst": {},
+  "vrsta": "MathJSON",
+  "ocekivano": null,
+  "odbij": true
+ },
+ {
+  "id": "neispravno-7",
+  "izraz": [
+   "Exp",
+   1024
+  ],
+  "kontekst": {},
+  "vrsta": "MathJSON",
+  "ocekivano": null,
+  "odbij": true
+ },
+ {
+  "id": "neispravno-8",
+  "izraz": [
+   "Min",
+   1
+  ],
+  "kontekst": {},
+  "vrsta": "MathJSON",
+  "ocekivano": null,
+  "odbij": true
+ },
+ {
+  "id": "neispravno-9",
+  "izraz": [
+   "Negate",
+   1,
+   2
+  ],
+  "kontekst": {},
+  "vrsta": "MathJSON",
+  "ocekivano": null,
+  "odbij": true
+ },
+ {
+  "id": "neispravno-10",
+  "izraz": [
+   "Which",
+   0,
+   1
+  ],
+  "kontekst": {},
+  "vrsta": "MathJSON",
+  "ocekivano": null,
+  "odbij": true
+ },
+ {
+  "id": "neispravno-11",
+  "izraz": [
+   "Which",
+   0,
+   1,
+   "True"
+  ],
+  "kontekst": {},
+  "vrsta": "MathJSON",
+  "ocekivano": null,
+  "odbij": true
+ },
+ {
+  "id": "neispravno-12",
+  "izraz": [
+   "Power",
+   2
+  ],
+  "kontekst": {},
+  "vrsta": "MathJSON",
+  "ocekivano": null,
+  "odbij": true
+ },
+ {
+  "id": "neispravno-13",
+  "izraz": [],
+  "kontekst": {},
+  "vrsta": "MathJSON",
+  "ocekivano": null,
+  "odbij": true
+ },
+ {
+  "id": "neispravno-14",
+  "izraz": [
+   "Fiz",
+   1
+  ],
+  "kontekst": {},
+  "vrsta": "MathJSON",
+  "ocekivano": null,
+  "odbij": true
+ },
+ {
+  "id": "neispravno-15",
+  "izraz": "xyz",
+  "kontekst": {},
+  "vrsta": "MathJSON",
+  "ocekivano": null,
+  "odbij": true
+ },
+ {
+  "id": "neispravno-16",
+  "izraz": {
+   "num": "nan"
+  },
+  "kontekst": {},
+  "vrsta": "MathJSON",
+  "ocekivano": null,
+  "odbij": true
+ },
+ {
+  "id": "neispravno-17",
+  "izraz": {
+   "num": "inf"
+  },
+  "kontekst": {},
+  "vrsta": "MathJSON",
+  "ocekivano": null,
+  "odbij": true
+ },
+ {
+  "id": "neispravno-18",
+  "izraz": {
+   "a": 2
+  },
+  "kontekst": {},
+  "vrsta": "MathJSON",
+  "ocekivano": null,
+  "odbij": true
+ },
+ {
+  "id": "neispravno-19",
+  "izraz": [
+   12
+  ],
+  "kontekst": {},
+  "vrsta": "MathJSON",
+  "ocekivano": null,
+  "odbij": true
+ },
+ {
+  "id": "neispravno-20",
+  "izraz": [
+   "Group"
+  ],
+  "kontekst": {},
+  "vrsta": "MathJSON",
+  "ocekivano": null,
+  "odbij": true
+ },
+ {
+  "id": "neispravno-21",
+  "izraz": [
+   "Add",
+   3,
+   null
+  ],
+  "kontekst": {},
+  "vrsta": "MathJSON",
+  "ocekivano": null,
+  "odbij": true
+ },
+ {
+  "id": "dubina64",
+  "izraz": [
+   "Group",
+   [
+    "Group",
+    [
+     "Group",
+     [
+      "Group",
+      [
+       "Group",
+       [
+        "Group",
+        [
+         "Group",
+         [
+          "Group",
+          [
+           "Group",
+           [
+            "Group",
+            [
+             "Group",
+             [
+              "Group",
+              [
+               "Group",
+               [
+                "Group",
+                [
+                 "Group",
+                 [
+                  "Group",
+                  [
+                   "Group",
+                   [
+                    "Group",
+                    [
+                     "Group",
+                     [
+                      "Group",
+                      [
+                       "Group",
+                       [
+                        "Group",
+                        [
+                         "Group",
+                         [
+                          "Group",
+                          [
+                           "Group",
+                           [
+                            "Group",
+                            [
+                             "Group",
+                             [
+                              "Group",
+                              [
+                               "Group",
+                               [
+                                "Group",
+                                [
+                                 "Group",
+                                 [
+                                  "Group",
+                                  [
+                                   "Group",
+                                   [
+                                    "Group",
+                                    [
+                                     "Group",
+                                     [
+                                      "Group",
+                                      [
+                                       "Group",
+                                       [
+                                        "Group",
+                                        [
+                                         "Group",
+                                         [
+                                          "Group",
+                                          [
+                                           "Group",
+                                           [
+                                            "Group",
+                                            [
+                                             "Group",
+                                             [
+                                              "Group",
+                                              [
+                                               "Group",
+                                               [
+                                                "Group",
+                                                [
+                                                 "Group",
+                                                 [
+                                                  "Group",
+                                                  [
+                                                   "Group",
+                                                   [
+                                                    "Group",
+                                                    [
+                                                     "Group",
+                                                     [
+                                                      "Group",
+                                                      [
+                                                       "Group",
+                                                       [
+                                                        "Group",
+                                                        [
+                                                         "Group",
+                                                         [
+                                                          "Group",
+                                                          [
+                                                           "Group",
+                                                           [
+                                                            "Group",
+                                                            [
+                                                             "Group",
+                                                             [
+                                                              "Group",
+                                                              [
+                                                               "Group",
+                                                               [
+                                                                "Group",
+                                                                [
+                                                                 "Group",
+                                                                 [
+                                                                  "Group",
+                                                                  0
+                                                                 ]
+                                                                ]
+                                                               ]
+                                                              ]
+                                                             ]
+                                                            ]
+                                                           ]
+                                                          ]
+                                                         ]
+                                                        ]
+                                                       ]
+                                                      ]
+                                                     ]
+                                                    ]
+                                                   ]
+                                                  ]
+                                                 ]
+                                                ]
+                                               ]
+                                              ]
+                                             ]
+                                            ]
+                                           ]
+                                          ]
+                                         ]
+                                        ]
+                                       ]
+                                      ]
+                                     ]
+                                    ]
+                                   ]
+                                  ]
+                                 ]
+                                ]
+                               ]
+                              ]
+                             ]
+                            ]
+                           ]
+                          ]
+                         ]
+                        ]
+                       ]
+                      ]
+                     ]
+                    ]
+                   ]
+                  ]
+                 ]
+                ]
+               ]
+              ]
+             ]
+            ]
+           ]
+          ]
+         ]
+        ]
+       ]
+      ]
+     ]
+    ]
+   ]
+  ],
+  "kontekst": {},
+  "vrsta": "MathJSON",
+  "ocekivano": 0,
+  "odbij": false
+ },
+ {
+  "id": "dubina65",
+  "izraz": [
+   "Group",
+   [
+    "Group",
+    [
+     "Group",
+     [
+      "Group",
+      [
+       "Group",
+       [
+        "Group",
+        [
+         "Group",
+         [
+          "Group",
+          [
+           "Group",
+           [
+            "Group",
+            [
+             "Group",
+             [
+              "Group",
+              [
+               "Group",
+               [
+                "Group",
+                [
+                 "Group",
+                 [
+                  "Group",
+                  [
+                   "Group",
+                   [
+                    "Group",
+                    [
+                     "Group",
+                     [
+                      "Group",
+                      [
+                       "Group",
+                       [
+                        "Group",
+                        [
+                         "Group",
+                         [
+                          "Group",
+                          [
+                           "Group",
+                           [
+                            "Group",
+                            [
+                             "Group",
+                             [
+                              "Group",
+                              [
+                               "Group",
+                               [
+                                "Group",
+                                [
+                                 "Group",
+                                 [
+                                  "Group",
+                                  [
+                                   "Group",
+                                   [
+                                    "Group",
+                                    [
+                                     "Group",
+                                     [
+                                      "Group",
+                                      [
+                                       "Group",
+                                       [
+                                        "Group",
+                                        [
+                                         "Group",
+                                         [
+                                          "Group",
+                                          [
+                                           "Group",
+                                           [
+                                            "Group",
+                                            [
+                                             "Group",
+                                             [
+                                              "Group",
+                                              [
+                                               "Group",
+                                               [
+                                                "Group",
+                                                [
+                                                 "Group",
+                                                 [
+                                                  "Group",
+                                                  [
+                                                   "Group",
+                                                   [
+                                                    "Group",
+                                                    [
+                                                     "Group",
+                                                     [
+                                                      "Group",
+                                                      [
+                                                       "Group",
+                                                       [
+                                                        "Group",
+                                                        [
+                                                         "Group",
+                                                         [
+                                                          "Group",
+                                                          [
+                                                           "Group",
+                                                           [
+                                                            "Group",
+                                                            [
+                                                             "Group",
+                                                             [
+                                                              "Group",
+                                                              [
+                                                               "Group",
+                                                               [
+                                                                "Group",
+                                                                [
+                                                                 "Group",
+                                                                 [
+                                                                  "Group",
+                                                                  [
+                                                                   "Group",
+                                                                   0
+                                                                  ]
+                                                                 ]
+                                                                ]
+                                                               ]
+                                                              ]
+                                                             ]
+                                                            ]
+                                                           ]
+                                                          ]
+                                                         ]
+                                                        ]
+                                                       ]
+                                                      ]
+                                                     ]
+                                                    ]
+                                                   ]
+                                                  ]
+                                                 ]
+                                                ]
+                                               ]
+                                              ]
+                                             ]
+                                            ]
+                                           ]
+                                          ]
+                                         ]
+                                        ]
+                                       ]
+                                      ]
+                                     ]
+                                    ]
+                                   ]
+                                  ]
+                                 ]
+                                ]
+                               ]
+                              ]
+                             ]
+                            ]
+                           ]
+                          ]
+                         ]
+                        ]
+                       ]
+                      ]
+                     ]
+                    ]
+                   ]
+                  ]
+                 ]
+                ]
+               ]
+              ]
+             ]
+            ]
+           ]
+          ]
+         ]
+        ]
+       ]
+      ]
+     ]
+    ]
+   ]
+  ],
+  "kontekst": {},
+  "vrsta": "MathJSON",
+  "ocekivano": null,
+  "odbij": true
+ },
+ {
+  "id": "tekst-0",
+  "izraz": "2 + 3*4",
+  "kontekst": {
+   "D": 8,
+   "d": 29
+  },
+  "vrsta": "tekst",
+  "ocekivano": 14,
+  "odbij": false
+ },
+ {
+  "id": "tekst-1",
+  "izraz": "(2+3)*4",
+  "kontekst": {
+   "D": 8,
+   "d": 29
+  },
+  "vrsta": "tekst",
+  "ocekivano": 20,
+  "odbij": false
+ },
+ {
+  "id": "tekst-2",
+  "izraz": "2^3^2",
+  "kontekst": {
+   "D": 8,
+   "d": 29
+  },
+  "vrsta": "tekst",
+  "ocekivano": 512,
+  "odbij": false
+ },
+ {
+  "id": "tekst-3",
+  "izraz": "-2^2",
+  "kontekst": {
+   "D": 8,
+   "d": 29
+  },
+  "vrsta": "tekst",
+  "ocekivano": -4,
+  "odbij": false
+ },
+ {
+  "id": "tekst-4",
+  "izraz": "D/2+sqrt(9)+(2.5+1)^2",
+  "kontekst": {
+   "D": 8,
+   "d": 29
+  },
+  "vrsta": "tekst",
+  "ocekivano": 19.25,
+  "odbij": false
+ },
+ {
+  "id": "tekst-5",
+  "izraz": "D if D > 7 else -D",
+  "kontekst": {
+   "D": 8,
+   "d": 29
+  },
+  "vrsta": "tekst",
+  "ocekivano": 8,
+  "odbij": false
+ },
+ {
+  "id": "tekst-6",
+  "izraz": "D if D >= 9 else -D",
+  "kontekst": {
+   "D": 8,
+   "d": 29
+  },
+  "vrsta": "tekst",
+  "ocekivano": -8,
+  "odbij": false
+ },
+ {
+  "id": "tekst-7",
+  "izraz": "1 if D<=8 else 2",
+  "kontekst": {
+   "D": 8,
+   "d": 29
+  },
+  "vrsta": "tekst",
+  "ocekivano": 1,
+  "odbij": false
+ },
+ {
+  "id": "tekst-8",
+  "izraz": "D if D == 1 else 3",
+  "kontekst": {
+   "D": 8,
+   "d": 29
+  },
+  "vrsta": "tekst",
+  "ocekivano": 3,
+  "odbij": false
+ },
+ {
+  "id": "tekst-9",
+  "izraz": "min(1,2)+max(2,4)+abs(-5)",
+  "kontekst": {
+   "D": 8,
+   "d": 29
+  },
+  "vrsta": "tekst",
+  "ocekivano": 10,
+  "odbij": false
+ },
+ {
+  "id": "tekst-10",
+  "izraz": "exp(log(2))",
+  "kontekst": {
+   "D": 8,
+   "d": 29
+  },
+  "vrsta": "tekst",
+  "ocekivano": 2,
+  "odbij": false
+ },
+ {
+  "id": "tekst-11",
+  "izraz": "d",
+  "kontekst": {
+   "D": 8,
+   "d": 29
+  },
+  "vrsta": "tekst",
+  "ocekivano": 29,
+  "odbij": false
+ },
+ {
+  "id": "tekst-odbij-0",
+  "izraz": "",
+  "kontekst": {},
+  "vrsta": "tekst",
+  "ocekivano": null,
+  "odbij": true
+ },
+ {
+  "id": "tekst-odbij-1",
+  "izraz": "1+",
+  "kontekst": {},
+  "vrsta": "tekst",
+  "ocekivano": null,
+  "odbij": true
+ },
+ {
+  "id": "tekst-odbij-2",
+  "izraz": "sqrt(-1)",
+  "kontekst": {},
+  "vrsta": "tekst",
+  "ocekivano": null,
+  "odbij": true
+ },
+ {
+  "id": "tekst-odbij-3",
+  "izraz": "log(0)",
+  "kontekst": {},
+  "vrsta": "tekst",
+  "ocekivano": null,
+  "odbij": true
+ },
+ {
+  "id": "tekst-odbij-4",
+  "izraz": "1/0",
+  "kontekst": {},
+  "vrsta": "tekst",
+  "ocekivano": null,
+  "odbij": true
+ },
+ {
+  "id": "tekst-odbij-5",
+  "izraz": "a[1]",
+  "kontekst": {},
+  "vrsta": "tekst",
+  "ocekivano": null,
+  "odbij": true
+ },
+ {
+  "id": "tekst-odbij-6",
+  "izraz": "abs()",
+  "kontekst": {},
+  "vrsta": "tekst",
+  "ocekivano": null,
+  "odbij": true
+ },
+ {
+  "id": "tekst-odbij-7",
+  "izraz": "1 and 2",
+  "kontekst": {},
+  "vrsta": "tekst",
+  "ocekivano": null,
+  "odbij": true
+ },
+ {
+  "id": "tekst-odbij-8",
+  "izraz": "sqrt(x=1)",
+  "kontekst": {},
+  "vrsta": "tekst",
+  "ocekivano": null,
+  "odbij": true
+ },
+ {
+  "id": "tekst-odbij-9",
+  "izraz": "()",
+  "kontekst": {},
+  "vrsta": "tekst",
+  "ocekivano": null,
+  "odbij": true
+ }
+]

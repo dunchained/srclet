@@ -1,0 +1,1 @@
+["UT-kraj", "Postojeći testovi", "python -m unittest discover -s tests -v", "—", "kraj", "Prazan projects/", "Svi testovi uspješni", "{'test': 'kraj', 'izlaz': 1, 'sekunde': 30.731, 'neovisan_profil': True, 'ekran': '1920x1080', 'skala': '1', 'bez_mreze': True, 'broj': 17, 'errors': 1, 'failures': 0, 'skipped': 0}", "FAIL", "unittest", "logovi/kraj.log"]

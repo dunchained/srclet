@@ -1,0 +1,42 @@
+{
+  "group": "wb",
+  "name": "QA QAWB · Račun čćžšđ",
+  "symbol": "QAWB",
+  "source": "Sintetički izraz · čćžšđ, été",
+  "unit": "mm",
+  "output": "Deficit",
+  "latex": "max(0, ET0 - PRCP)",
+  "expression": [
+    "Max",
+    0,
+    [
+      "Subtract",
+      "ET0",
+      "PRCP"
+    ]
+  ],
+  "version": 1,
+  "parameters": {},
+  "state": {},
+  "prepare": "",
+  "inputs": [],
+  "id": "e16f3a3f79f54227a1acb27ebd335e4a",
+  "type": "a",
+  "description": "Sintetički izraz · čćžšđ, été",
+  "method_conditions": "",
+  "formula_math": [
+    "Max",
+    0,
+    [
+      "Subtract",
+      "ET0",
+      "PRCP"
+    ]
+  ],
+  "method_formula": "max(0, ET0 - PRCP)",
+  "basic_parameters": "ET0, PRCP",
+  "changable_parameters": "",
+  "other_methods": "",
+  "eto_methods": "",
+  "category": "other"
+}

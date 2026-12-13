@@ -1,0 +1,121 @@
+{
+  "ime": "QA QAET · Račun čćžšđ",
+  "izvršenja": 8,
+  "različiti_natpisi": 5,
+  "različite_datoteke": 8,
+  "snimak": "snimci/vlastite_ba/iste-oznake.png",
+  "rezultati": [
+    {
+      "natpis": "2026-12-12T21:46:51+00:00  ·  QA QAET · Račun čćžšđ",
+      "datoteka": "projekti/vlastite_ba/QA Uvoz/results/d23a210707274f4a866e3e83da3dd6fa.json",
+      "sha256": "7466e8b240792d697ad1b1f6e2eb80a72287116cd8e88f171498b5640aa93f53",
+      "vrijeme": "2026-12-12T21:46:51+00:00",
+      "naziv": "QA QAET · Račun čćžšđ",
+      "Kqa": 1.25,
+      "rezultati": [
+        25.0,
+        50.0,
+        37.5,
+        12.5
+      ]
+    },
+    {
+      "natpis": "2026-12-12T21:46:52+00:00  ·  QA QAET · Račun čćžšđ",
+      "datoteka": "projekti/vlastite_ba/QA Uvoz/results/9349ef2ddf4140b38c91eb7608569638.json",
+      "sha256": "6ffbc3aca8c0eac03e68c98f36a4fb64ba9678b02b648c8f07ab6e14ff24bf17",
+      "vrijeme": "2026-12-12T21:46:52+00:00",
+      "naziv": "QA QAET · Račun čćžšđ",
+      "Kqa": 1.25,
+      "rezultati": [
+        25.0,
+        50.0,
+        37.5,
+        12.5
+      ]
+    },
+    {
+      "natpis": "2026-12-12T21:46:52+00:00  ·  QA QAET · Račun čćžšđ",
+      "datoteka": "projekti/vlastite_ba/QA Uvoz/results/f00b8e4638084011807050c38214938f.json",
+      "sha256": "6ffbc3aca8c0eac03e68c98f36a4fb64ba9678b02b648c8f07ab6e14ff24bf17",
+      "vrijeme": "2026-12-12T21:46:52+00:00",
+      "naziv": "QA QAET · Račun čćžšđ",
+      "Kqa": 1.25,
+      "rezultati": [
+        25.0,
+        50.0,
+        37.5,
+        12.5
+      ]
+    },
+    {
+      "natpis": "2026-12-12T21:46:53+00:00  ·  QA QAET · Račun čćžšđ",
+      "datoteka": "projekti/vlastite_ba/QA Uvoz/results/9cc427c42448450ea6170aa0061b96b6.json",
+      "sha256": "0746336e437eacb51c34a593231f32ddb32ce794076f502f1e29aa74a80d1095",
+      "vrijeme": "2026-12-12T21:46:53+00:00",
+      "naziv": "QA QAET · Račun čćžšđ",
+      "Kqa": 1.25,
+      "rezultati": [
+        25.0,
+        50.0,
+        37.5,
+        12.5
+      ]
+    },
+    {
+      "natpis": "2026-12-12T21:46:53+00:00  ·  QA QAET · Račun čćžšđ",
+      "datoteka": "projekti/vlastite_ba/QA Uvoz/results/294291470ecb452f8d49a05be97bd25f.json",
+      "sha256": "0746336e437eacb51c34a593231f32ddb32ce794076f502f1e29aa74a80d1095",
+      "vrijeme": "2026-12-12T21:46:53+00:00",
+      "naziv": "QA QAET · Račun čćžšđ",
+      "Kqa": 1.25,
+      "rezultati": [
+        25.0,
+        50.0,
+        37.5,
+        12.5
+      ]
+    },
+    {
+      "natpis": "2026-12-12T21:46:54+00:00  ·  QA QAET · Račun čćžšđ",
+      "datoteka": "projekti/vlastite_ba/QA Uvoz/results/96133a0d74b4456691e81d49036ee901.json",
+      "sha256": "f0dcfbbd59dfe43b1405c668642909e84413ecc024ad1ce2de797d4588ece2ef",
+      "vrijeme": "2026-12-12T21:46:54+00:00",
+      "naziv": "QA QAET · Račun čćžšđ",
+      "Kqa": 1.25,
+      "rezultati": [
+        25.0,
+        50.0,
+        37.5,
+        12.5
+      ]
+    },
+    {
+      "natpis": "2026-12-12T21:46:55+00:00  ·  QA QAET · Račun čćžšđ",
+      "datoteka": "projekti/vlastite_ba/QA Uvoz/results/9d208160c7e74a509de4f2ea92fc48fe.json",
+      "sha256": "4c22cce0d4d9a90e4796a88e3f0b39e5cb5b5b6741bb4bcc07d9f791b04bfa79",
+      "vrijeme": "2026-12-12T21:46:55+00:00",
+      "naziv": "QA QAET · Račun čćžšđ",
+      "Kqa": 1.25,
+      "rezultati": [
+        25.0,
+        50.0,
+        37.5,
+        12.5
+      ]
+    },
+    {
+      "natpis": "2026-12-12T21:46:55+00:00  ·  QA QAET · Račun čćžšđ",
+      "datoteka": "projekti/vlastite_ba/QA Uvoz/results/f19664bc6d0e47a2b3a40be00aed349d.json",
+      "sha256": "4c22cce0d4d9a90e4796a88e3f0b39e5cb5b5b6741bb4bcc07d9f791b04bfa79",
+      "vrijeme": "2026-12-12T21:46:55+00:00",
+      "naziv": "QA QAET · Račun čćžšđ",
+      "Kqa": 1.25,
+      "rezultati": [
+        25.0,
+        50.0,
+        37.5,
+        12.5
+      ]
+    }
+  ]
+}

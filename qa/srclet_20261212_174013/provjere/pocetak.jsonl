@@ -1,0 +1,1 @@
+["UT-pocetak", "Postojeći testovi", "python -m unittest discover -s tests -v", "—", "pocetak", "Prazan projects/", "Svi testovi uspješni", "{'test': 'pocetak', 'izlaz': 1, 'sekunde': 10.279, 'neovisan_profil': True, 'ekran': '1920x1080', 'skala': '1', 'bez_mreze': False, 'broj': 17, 'errors': 1, 'failures': 0, 'skipped': 0}", "FAIL", "unittest", "logovi/pocetak.log"]

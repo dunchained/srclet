@@ -1,0 +1,522 @@
+﻿ID,Izvor,BA,EN,FR,Struktura
+TXT-001,&Cancel,&Odustani,&Cancel,&Annuler,PASS
+TXT-002,&Customize,&Prilagodi,&Customize,&Personnaliser,PASS
+TXT-003,&File,&Datoteka,&File,&Fichier,PASS
+TXT-004,&Help,&Pomoć,&Help,&Aide,PASS
+TXT-005,&Methods,&Metode,&Methods,&Méthodes,PASS
+TXT-006,&No,&Ne,&No,&Non,PASS
+TXT-007,&Open,&Otvori,&Open,&Ouvrir,PASS
+TXT-008,&Parameters,&Parametri,&Parameters,&Paramètres,PASS
+TXT-009,&Project,&Projekat,&Project,&Projet,PASS
+TXT-010,&Save,&Sačuvaj,&Save,&Enregistrer,PASS
+TXT-011,&Yes,&Da,&Yes,&Oui,PASS
+TXT-012,1.0,1.0,1.0,1.0,PASS
+TXT-013,A header and at least one data row are required.,Potrebni su zaglavlje i bar jedan red podataka.,A header and at least one data row are required.,Un en-tête et une ligne de données sont nécessaires.,PASS
+TXT-014,About,O programu,About,À propos,PASS
+TXT-015,Abouta SRCLET,O programu SRCLET,About SRCLET,À propos de SRCLET,PASS
+TXT-016,Actual sunshine duration in hours per day,Stvarno trajanje sijanja sunca u satima dnevno.,Actual sunshine duration in hours per day,Durée effective d’ensoleillement en heures par jour.,PASS
+TXT-017,Actual vapour pressure,Stvarni pritisak vodene pare,Actual vapour pressure,Pression de vapeur réelle,PASS
+TXT-018,Add basic parameter,Dodaj osnovni parametar,Add basic parameter,Ajouter un paramètre de base,PASS
+TXT-019,Add changable parameter,Dodaj promjenjivi parametar,Add adjustable parameter,Ajouter un paramètre modifiable,PASS
+TXT-020,Add column,Dodaj kolonu,Add column,Ajouter une colonne,PASS
+TXT-021,Add formula step,Dodaj korak formule,Add formula step,Ajouter une étape de calcul,PASS
+TXT-022,Add formulas and coefficients in the method catalog. Each supplied method includes a sample CSV file.,Formule i koeficijente možeš dodati u katalogu metoda. Svaka isporučena metoda ima zaseban primjer CSV datoteke.,Add formulas and coefficients in the method catalog. Each supplied method includes a sample CSV file.,Ajoutez les formules et les coefficients dans le catalogue. Chaque méthode fournie dispose d’un fichier CSV d’exemple.,PASS
+TXT-023,Add new ETO method,Nova metoda ET₀,Add new ETO method,Nouvelle méthode ET₀,PASS
+TXT-024,Add new Other method,Nova pomoćna metoda,Add new Other method,Nouvelle méthode auxiliaire,PASS
+TXT-025,Add new WB method,Nova metoda vodnog bilansa,Add new WB method,Nouvelle méthode de bilan hydrique,PASS
+TXT-026,Add new method,Dodaj metodu,Add new method,Ajouter une méthode,PASS
+TXT-027,Add new method based on selected,Nova metoda po uzoru na odabranu,Add new method based on selected,Dupliquer la méthode sélectionnée,PASS
+TXT-028,Add new parameter,Dodaj parametar,Add new parameter,Ajouter un paramètre,PASS
+TXT-029,Add new parameter based on selected,Novi parametar po uzoru na odabrani,Add new parameter based on selected,Dupliquer le paramètre sélectionné,PASS
+TXT-030,Add row,Dodaj red,Add row,Ajouter une ligne,PASS
+TXT-031,All Files (*),Sve datoteke (*),All Files (*),Tous les fichiers (*),PASS
+TXT-032,All files (*),Sve datoteke (*),All files (*),Tous les fichiers (*),PASS
+TXT-033,All methods,Sve metode,All methods,Toutes les méthodes,PASS
+TXT-034,All rights reserved.,Sva prava zadržana.,All rights reserved.,Tous droits réservés.,PASS
+TXT-035,Annual heat index,Godišnji toplotni indeks,Annual heat index,Indice thermique annuel,PASS
+TXT-036,Applications for such permission should be addressed to the softwere developer Mirza Uzunović by e-mail meet.jeanmonnet@gmail.com,Za dozvolu se obratite programeru Mirzi Uzunoviću na meet.jeanmonnet@gmail.com.,Applications for such permission should be addressed to the software developer Mirza Uzunović by e-mail meet.jeanmonnet@gmail.com,Les demandes d’autorisation doivent être adressées au développeur Mirza Uzunović à meet.jeanmonnet@gmail.com.,PASS
+TXT-037,Apply,Primijeni,Apply,Appliquer,PASS
+TXT-038,Apply saved series,Koristi sačuvani niz kao ulaz,Apply saved series,Utiliser la série enregistrée,PASS
+TXT-039,Are you sure you vant to delete project:,Obrisati projekat,Are you sure you want to delete project:,Supprimer le projet,PASS
+TXT-040,Are you sure you want to delete selected method?,Obrisati odabranu metodu?,Are you sure you want to delete selected method?,Supprimer la méthode sélectionnée ?,PASS
+TXT-041,Are you sure you want to delete selected parameter?,Obrisati odabrani parametar?,Are you sure you want to delete selected parameter?,Supprimer le paramètre sélectionné ?,PASS
+TXT-042,At least one valid month is required.,Potreban je bar jedan ispravan mjesec.,At least one valid month is required.,Au moins un mois valide est requis.,PASS
+TXT-043,At least two paired months are required.,Potrebna su najmanje dva mjeseca s oba podatka.,At least two paired months are required.,Il faut au moins deux mois avec des données appariées.,PASS
+TXT-044,Authors [2022],Autori [2022],Authors [2022],Auteurs [2022],PASS
+TXT-045,"Authors also declines any responsibility for updating the data and assumes no responsibility for errors and omissions in the data provided. Users are, however, kindly asked to report any errors or deficiencies at: meet.jeanmonnet@gmail.com.",Autori ne preuzimaju obavezu ažuriranja podataka niti odgovornost za njihove greške ili propuste. Molimo da ih prijavite na meet.jeanmonnet@gmail.com.,"The authors also decline any responsibility for updating the data and assume no responsibility for errors and omissions in the data provided. Users are, however, kindly asked to report any errors or deficiencies at: meet.jeanmonnet@gmail.com.",Les auteurs ne s’engagent pas à mettre les données à jour et déclinent toute responsabilité pour les erreurs ou omissions. Merci de les signaler à meet.jeanmonnet@gmail.com.,PASS
+TXT-046,Authors decline all responsibility for errors or deficiencies in the database or in the files and documents that come with the SRCLET softwere.,"Autori ne preuzimaju odgovornost za greške ili nedostatke u bazi podataka, datotekama ili dokumentaciji priloženoj uz SRCLET.",Authors decline all responsibility for errors or deficiencies in the database or in the files and documents that come with the SRCLET software.,"Les auteurs déclinent toute responsabilité pour les erreurs ou lacunes de la base de données, des fichiers ou des documents fournis avec SRCLET.",PASS
+TXT-047,"Authors: Sabrija Čadro and Mirza Uzunović, University of Sarajevo (https://www.unsa.ba/), Faculty of Agriculture and Food scenes (https://www.ppf.unsa.ba/), Bosnia and Herzegovina","Autori su Sabrija Čadro i Mirza Uzunović, Univerzitet u Sarajevu (https://www.unsa.ba/), Poljoprivredno-prehrambeni fakultet (https://www.ppf.unsa.ba/), Bosna i Hercegovina.","Authors: Sabrija Čadro and Mirza Uzunović, University of Sarajevo (https://www.unsa.ba/), Faculty of Agriculture and Food Sciences (https://www.ppf.unsa.ba/), Bosnia and Herzegovina","Auteurs : Sabrija Čadro et Mirza Uzunović, Université de Sarajevo (https://www.unsa.ba/), Faculté d’agriculture et des sciences de l’alimentation (https://www.ppf.unsa.ba/), Bosnie-Herzégovine.",PASS
+TXT-048,Automatic,Automatski,Automatic,Automatique,PASS
+TXT-049,Available ETO methods:,Dostupne metode ET₀,Available ETO methods:,Méthodes ET₀ disponibles,PASS
+TXT-050,Available WB methods:,Dostupne metode vodnog bilansa,Available WB methods:,Méthodes de bilan hydrique disponibles,PASS
+TXT-051,Available settings:,Postavke,Available settings:,Paramètres disponibles,PASS
+TXT-052,Average minimum monthly air temperature in degree Celsious,Srednja mjesečna minimalna temperatura zraka u °C.,Average minimum monthly air temperature in degree Celsius,Moyenne mensuelle des températures minimales de l’air en °C.,PASS
+TXT-053,Average monthly maximum air temperature in degree Celsious,Srednja mjesečna maksimalna temperatura zraka u °C.,Average monthly maximum air temperature in degree Celsius,Moyenne mensuelle des températures maximales de l’air en °C.,PASS
+TXT-054,Average monthly reletive air humidity in procentages,Srednja mjesečna relativna vlažnost zraka u procentima.,Average monthly relative air humidity in percent,Humidité relative moyenne mensuelle de l’air en pourcentage.,PASS
+TXT-055,Back,Nazad,Back,Précédent,PASS
+TXT-056,Basic Parameters,Osnovni parametri,Basic Parameters,Paramètres de base,PASS
+TXT-057,Basic parameters,Osnovni parametri,Basic parameters,Paramètres de base,PASS
+TXT-058,Basic parameters:,Osnovni parametri,Basic parameters:,Paramètres de base,PASS
+TXT-059,Braces,Vitičaste zagrade,Braces,Accolades,PASS
+TXT-060,Browse,Pregledaj,Browse,Parcourir,PASS
+TXT-061,Browse…,Pregledaj…,Browse…,Parcourir…,PASS
+TXT-062,Calculate and save,Izračunaj i sačuvaj,Calculate and save,Calculer et enregistrer,PASS
+TXT-063,Calculation,Proračun,Calculation,Calcul,PASS
+TXT-064,Calculation methods,Računske metode,Calculation methods,Méthodes de calcul,PASS
+TXT-065,Cancel,Odustani,Cancel,Annuler,PASS
+TXT-066,Cancel changes,Poništi izmjene,Cancel changes,Annuler les modifications,PASS
+TXT-067,Cases,Uslovi,Cases,Cas,PASS
+TXT-068,Category,Kategorija,Category,Catégorie,PASS
+TXT-069,Changable Parameters,Promjenjivi parametri,Adjustable Parameters,Paramètres modifiables,PASS
+TXT-070,Changable parameters,Promjenjivi parametri,Adjustable parameters,Paramètres modifiables,PASS
+TXT-071,Changable parameters:,Promjenjivi parametri,Adjustable parameters:,Paramètres modifiables,PASS
+TXT-072,Changes...,Izmjene,Changes...,Modifications,PASS
+TXT-073,Charts,Grafikoni,Charts,Graphiques,PASS
+TXT-074,Check data,Provjeri podatke,Check data,Vérifier les données,PASS
+TXT-075,Check for data file:,Provjeri datoteku s podacima,Check for data file:,Vérifier le fichier de données,PASS
+TXT-076,Choose,Odaberi,Choose,Choisir,PASS
+TXT-077,Choose a separate result file.,Izaberite posebnu datoteku za rezultate.,Choose a separate result file.,Choisissez un fichier distinct pour les résultats.,PASS
+TXT-078,Choose data file…,Izaberi datoteku…,Choose data file…,Choisir un fichier…,PASS
+TXT-079,Click to enter data type,Klikni za odabir vrste podataka,Click to enter data type,Cliquer pour choisir le type de données,PASS
+TXT-080,Close,Zatvori,Close,Fermer,PASS
+TXT-081,Comma,Zarez,Comma,Virgule,PASS
+TXT-082,Consecutive months required.,Potrebni su uzastopni mjeseci.,Consecutive months required.,Des mois consécutifs sont nécessaires.,PASS
+TXT-083,Contact:,Kontakt,Contact:,Contact,PASS
+TXT-084,Copy,Kopija,Copy,Copie,PASS
+TXT-085,Copyright,Autorska prava,Copyright,Droits d’auteur,PASS
+TXT-086,Correlation requires two varying series.,Za korelaciju se oba niza moraju mijenjati.,Correlation requires two varying series.,La corrélation exige deux séries non constantes.,PASS
+TXT-087,Country,Država,Country,Pays,PASS
+TXT-088,Country:,Država,Country:,Pays,PASS
+TXT-089,Create New Folder,Napravi novi folder,Create New Folder,Créer un dossier,PASS
+TXT-090,Create new project...,Kreiraj novi projekat…,Create new project...,Créer un projet…,PASS
+TXT-091,Create new project:,Kreiraj novi projekat,Create new project:,Créer un projet,PASS
+TXT-092,Create project,Kreiraj projekat,Create project,Créer le projet,PASS
+TXT-093,Critical month,Kritični mjesec,Critical month,Mois critique,PASS
+TXT-094,Daily global solar radiation (shortwave),Dnevno globalno kratkotalasno sunčevo zračenje.,Daily global solar radiation (shortwave),Rayonnement solaire global journalier de courte longueur d’onde.,PASS
+TXT-095,Daily irrigation depth,Dnevna potrošnja vode,Daily irrigation depth,Lame d’eau journalière,PASS
+TXT-096,Daily irrigation hydromodule,Dnevni hidromodul navodnjavanja,Daily irrigation hydromodule,Débit spécifique journalier d’irrigation,PASS
+TXT-097,Daily mean estimated ET,Procijenjena srednja dnevna ET,Daily mean estimated ET,ET journalière moyenne estimée,PASS
+TXT-098,Daily mean reference ET,Referentna srednja dnevna ET,Daily mean reference ET,ET journalière moyenne de référence,PASS
+TXT-099,Daily operating time,Dnevno vrijeme rada,Daily operating time,Durée journalière de fonctionnement,PASS
+TXT-100,Daily reference minus estimate,Dnevna razlika referentne i procijenjene ET,Daily reference minus estimate,Écart journalier entre ET de référence et estimée,PASS
+TXT-101,Data begining date:,Početni datum,Data begining date:,Date de début,PASS
+TXT-102,Data end date:,Završni datum,Data end date:,Date de fin,PASS
+TXT-103,Data error,Greška u podacima,Data error,Erreur de données,PASS
+TXT-104,Data file not tabbex txt.,Datoteka nije tekst s tabulatorima.,Data file not tabbex txt.,Le fichier n’est pas un texte tabulé.,PASS
+TXT-105,Data file...,Datoteka s podacima…,Data file...,Fichier de données…,PASS
+TXT-106,Data file: OK,Datoteka je ispravna,Data file: OK,Fichier valide,PASS
+TXT-107,Data options:,Opcije podataka,Data options:,Options des données,PASS
+TXT-108,Data saved...,Podaci su sačuvani.,Data saved...,Données enregistrées.,PASS
+TXT-109,Data shape:,Dimenzije podataka,Data shape:,Dimensions du tableau,PASS
+TXT-110,Date Modified,Datum izmjene,Date Modified,Date de modification,PASS
+TXT-111,Days,Dani,Days,Jours,PASS
+TXT-112,Days in month,Broj dana u mjesecu,Days in month,Jours dans le mois,PASS
+TXT-113,Decimal,Decimalni znak,Decimal,Séparateur décimal,PASS
+TXT-114,Default value,Početna vrijednost,Default value,Valeur par défaut,PASS
+TXT-115,Deficit,Manjak,Deficit,Déficit,PASS
+TXT-116,Deficit (mm),Manjak (mm),Deficit (mm),Déficit (mm),PASS
+TXT-117,Deficit must be non-negative.,Manjak vode mora biti pozitivan ili nula.,Deficit must be non-negative.,Le déficit doit être positif ou nul.,PASS
+TXT-118,Degree-day melt factor,Koeficijent topljenja po stepen-danu,Degree-day melt factor,Facteur de fonte par degré-jour,PASS
+TXT-119,Delete method...,Brisanje metode,Delete method...,Suppression de la méthode,PASS
+TXT-120,Delete parameter...,Brisanje parametra,Delete parameter...,Supprimer le paramètre,PASS
+TXT-121,Delete project?,Obrisati projekat?,Delete project?,Supprimer le projet ?,PASS
+TXT-122,Delete selected method,Obriši odabranu metodu,Delete selected method,Supprimer la méthode sélectionnée,PASS
+TXT-123,Delete selected parameter,Obriši odabrani parametar,Delete selected parameter,Supprimer le paramètre sélectionné,PASS
+TXT-124,Delete selected project...,Obriši projekat,Delete selected project...,Supprimer le projet,PASS
+TXT-125,Delimiter,Razdjelnik kolona,Delimiter,Séparateur,PASS
+TXT-126,Description,Opis,Description,Description,PASS
+TXT-127,Detail View,Detaljni prikaz,Detail View,Affichage détaillé,PASS
+TXT-128,Developed by:,Autori,Developed by:,Développé par,PASS
+TXT-129,Development,Razvoj,Development,Développement,PASS
+TXT-130,Dew point temperature,Temperatura rosišta,Dew point temperature,Température du point de rosée,PASS
+TXT-131,Dew point temperature in degrees Celsious,Temperatura tačke rose u °C.,Dew point temperature in degrees Celsius,Température du point de rosée en °C.,PASS
+TXT-132,Direct runoff fraction,Koeficijent direktnog oticaja,Direct runoff fraction,Fraction de ruissellement direct,PASS
+TXT-133,Directory:,Folder,Directory:,Dossier,PASS
+TXT-134,Disclamair,Napomene,Disclaimer,Avertissement,PASS
+TXT-135,Distribution,Raspodjela,Distribution,Distribution,PASS
+TXT-136,Do not use...,Preskoči…,Do not use...,Ignorer…,PASS
+TXT-137,Do something with selected project...,Rad s projektom,Do something with selected project...,Actions,PASS
+TXT-138,Duplicate method,Kopiraj metodu,Duplicate method,Dupliquer la méthode,PASS
+TXT-139,Duplicate month,Mjesec se ponavlja,Duplicate month,Mois en double,PASS
+TXT-140,Duplicate month.,Mjesec se ponavlja.,Duplicate month.,Mois en double.,PASS
+TXT-141,ET0 Methods,Metode ET₀,ET0 Methods,Méthodes ET₀,PASS
+TXT-142,ET0 methods:,Metode ET₀,ET0 methods:,Méthodes ET₀,PASS
+TXT-143,ETO Methods,Metode ET₀,ETO Methods,Méthodes ET₀,PASS
+TXT-144,Edit formula…,Uredi formulu…,Edit formula…,Modifier la formule…,PASS
+TXT-145,Edit project data,Uredi podatke projekta,Edit project data,Modifier les données du projet,PASS
+TXT-146,Edit step,Uredi korak,Edit step,Modifier l’étape,PASS
+TXT-147,Elevation,Nadmorska visina,Elevation,Altitude,PASS
+TXT-148,Elevation (m),Nadmorska visina (m),Elevation (m),Altitude (m),PASS
+TXT-149,Elevation above sea level in meters,Nadmorska visina u metrima.,Elevation above sea level in meters,Altitude au-dessus du niveau de la mer en mètres.,PASS
+TXT-150,English,Engleski,English,Anglais,PASS
+TXT-151,Enter a name and a valid symbol.,Unesi naziv i ispravnu oznaku.,Enter a name and a valid symbol.,Saisissez un nom et un symbole valide.,PASS
+TXT-152,"Enter a name, a symbol and a unit.","Unesi naziv, oznaku i jedinicu.","Enter a name, a symbol and a unit.","Saisissez un nom, un symbole et une unité.",PASS
+TXT-153,Enter a numeric value.,Unesi broj.,Enter a numeric value.,Saisissez une valeur numérique.,PASS
+TXT-154,Enter a unique symbol and a value.,Unesi jedinstvenu oznaku i vrijednost.,Enter a unique symbol and a value.,Saisissez un symbole unique et une valeur.,PASS
+TXT-155,Enter data manually,Ručni unos podataka,Enter data manually,Saisir les données,PASS
+TXT-156,Enter new project name:,Unesi naziv novog projekta,Enter new project name:,Saisir le nom du nouveau projet,PASS
+TXT-157,Estimated ET,Procijenjena ET,Estimated ET,ET estimée,PASS
+TXT-158,Evapotranspiration methods,Metode evapotranspiracije,Evapotranspiration methods,Méthodes d’évapotranspiration,PASS
+TXT-159,Exceedance frequency,Učestalost prevazilaženja,Exceedance frequency,Fréquence de dépassement,PASS
+TXT-160,Exceedance probability (%),Vjerovatnoća prevazilaženja (%),Exceedance probability (%),Probabilité de dépassement (%),PASS
+TXT-161,Exit,Izlaz,Exit,Quitter,PASS
+TXT-162,Exponential,Eksponencijalna,Exponential,Exponentielle,PASS
+TXT-163,Export example data…,Izvezi primjer podataka…,Export example data…,Exporter les données d’exemple…,PASS
+TXT-164,Export…,Izvezi…,Export…,Exporter…,PASS
+TXT-165,Extraterrestrial radiation,Ekstraterestričko zračenje,Extraterrestrial radiation,Rayonnement extraterrestre,PASS
+TXT-166,File,Datoteka,File,Fichier,PASS
+TXT-167,File &name:,&Naziv datoteke,File &name:,&Nom du fichier,PASS
+TXT-168,File name:,Naziv datoteke,File name:,Nom du fichier,PASS
+TXT-169,File not checked.,Datoteka još nije provjerena.,File not checked.,Le fichier n’a pas encore été vérifié.,PASS
+TXT-170,File type:,Vrsta datoteke,File type:,Type de fichier,PASS
+TXT-171,Files of type:,Vrsta datoteke,Files of type:,Type de fichier,PASS
+TXT-172,Fill the missing data...,Dopuni podatke koji nedostaju…,Fill the missing data...,Compléter les données manquantes…,PASS
+TXT-173,Finish,Završi,Finish,Terminer,PASS
+TXT-174,Folder,Folder,Folder,Dossier,PASS
+TXT-175,Formula,Formula,Formula,Formule,PASS
+TXT-176,Formula editor,Editor formula,Formula editor,Éditeur de formules,PASS
+TXT-177,Formula is too deeply nested.,Formula sadrži previše nivoa ugnježđivanja.,Formula is too deeply nested.,La formule contient trop de niveaux imbriqués.,PASS
+TXT-178,Forward,Naprijed,Forward,Suivant,PASS
+TXT-179,Fraction,Razlomak,Fraction,Fraction,PASS
+TXT-180,Frequency analysis,Analiza učestalosti,Frequency analysis,Analyse fréquentielle,PASS
+TXT-181,From month,Od mjeseca,From month,Du mois,PASS
+TXT-182,Gamma,Gama,Gamma,Gamma,PASS
+TXT-183,Good to go...,Spremno za rad.,Good to go...,Prêt.,PASS
+TXT-184,Gumbel,Gumbel,Gumbel,Gumbel,PASS
+TXT-185,Historical conditions,Naslijeđeni uslovi,Historical conditions,Conditions historiques,PASS
+TXT-186,Humidity,Vlažnost,Humidity,Humidité,PASS
+TXT-187,Icon size,Veličina ikona,Icon size,Taille des icônes,PASS
+TXT-188,Import monthly measurements or enter them in the data editor.,Uvezi mjesečna mjerenja ili ih upiši u editor podataka.,Import monthly measurements or enter them in the data editor.,Importez des mesures mensuelles ou saisissez-les dans l’éditeur de données.,PASS
+TXT-189,Incomplete expression.,Izraz nije dovršen.,Incomplete expression.,Expression incomplète.,PASS
+TXT-190,Initial soil water (mm),Početna zaliha vode (mm),Initial soil water (mm),Réserve initiale (mm),PASS
+TXT-191,Initial value or parameter,Početna vrijednost ili koeficijent,Initial value or parameter,Valeur initiale ou paramètre,PASS
+TXT-192,Inline condition,Uslov u formuli,Inline condition,Condition dans la formule,PASS
+TXT-193,Input columns,Ulazne kolone,Input columns,Colonnes d’entrée,PASS
+TXT-194,Input data,Ulazni podaci,Input data,Données d’entrée,PASS
+TXT-195,Input font size,Veličina slova u poljima za unos,Input font size,Taille du texte des champs,PASS
+TXT-196,Input font size:,Veličina slova pri unosu:,Input font size:,Police de saisie :,PASS
+TXT-197,Input period,Period ulaznih podataka,Input period,Période des données,PASS
+TXT-198,Input preparation,Priprema podataka,Input preparation,Préparation des données,PASS
+TXT-199,Input result,Ulazni rezultat,Input result,Résultat utilisé en entrée,PASS
+TXT-200,Input values,Ulazne vrijednosti,Input values,Valeurs d’entrée,PASS
+TXT-201,Inputs to formula,Ulazi formule,Inputs to formula,Variables de la formule,PASS
+TXT-202,Inputs used,Korišteni ulazi,Inputs used,Entrées utilisées,PASS
+TXT-203,Insert ET0 method:,Umetni metodu ET₀,Insert ET0 method:,Insérer une méthode ET₀,PASS
+TXT-204,Insert basic parameter:,Umetni osnovni parametar,Insert basic parameter:,Insérer un paramètre de base,PASS
+TXT-205,Insert changable parameter:,Umetni promjenjivi parametar,Insert adjustable parameter:,Insérer un paramètre modifiable,PASS
+TXT-206,Insert other method:,Umetni drugu metodu,Insert other method:,Insérer une autre méthode,PASS
+TXT-207,"Insert parameters, special characters or other methods:","Umetni parametar, znak ili metodu","Insert parameters, special characters or other methods:","Insérer un paramètre, un symbole ou une méthode",PASS
+TXT-208,Insert special character:,Umetni poseban znak,Insert special character:,Insérer un caractère spécial,PASS
+TXT-209,Insert symbol,Umetni simbol,Insert symbol,Insérer un symbole,PASS
+TXT-210,Insolation,Trajanje sijanja sunca,Insolation,Durée d’ensoleillement,PASS
+TXT-211,Invalid arguments,Neispravni argumenti,Invalid arguments,Arguments incorrects,PASS
+TXT-212,Invalid latitude.,Neispravna geografska širina.,Invalid latitude.,Latitude incorrecte.,PASS
+TXT-213,Invalid method parameters.,Provjeri koeficijente metode.,Invalid method parameters.,Vérifiez les paramètres de la méthode.,PASS
+TXT-214,Invalid month or return period.,Neispravan mjesec ili povratni period.,Invalid month or return period.,Mois ou période de retour incorrects.,PASS
+TXT-215,Invalid probability.,Vjerovatnoća mora biti između 0 i 1.,Invalid probability.,La probabilité doit être comprise entre 0 et 1.,PASS
+TXT-216,Invalid project name.,Naziv projekta nije ispravan.,Invalid project name.,Nom de projet invalide.,PASS
+TXT-217,Invalid result history.,Neispravna veza između prethodnih rezultata.,Invalid result history.,Historique des résultats incohérent.,PASS
+TXT-218,"Invalid soil, snow or runoff parameters.","Provjeri parametre tla, snijega i oticaja.","Invalid soil, snow or runoff parameters.","Vérifiez les paramètres du sol, de la neige et du ruissellement.",PASS
+TXT-219,Invalid station coordinates.,Neispravne koordinate ili nadmorska visina stanice.,Invalid station coordinates.,Coordonnées ou altitude de station incorrectes.,PASS
+TXT-220,Invalid symbol.,Neispravna oznaka.,Invalid symbol.,Symbole incorrect.,PASS
+TXT-221,Invalid wind height or Ångström coefficients.,Provjeri visinu mjerenja vjetra i Ångströmove koeficijente.,Invalid wind height or Ångström coefficients.,Vérifiez la hauteur de mesure du vent et les coefficients d’Ångström.,PASS
+TXT-222,Invalid year or month.,Neispravna godina ili mjesec.,Invalid year or month.,Année ou mois incorrect.,PASS
+TXT-223,Irrigation hydromodule,Hidromodul navodnjavanja,Irrigation hydromodule,Débit spécifique d’irrigation,PASS
+TXT-224,Language,Jezik,Language,Langue,PASS
+TXT-225,Large,Velika,Large,Grande,PASS
+TXT-226,Latent heat of vaporisation,Latentna toplota isparavanja,Latent heat of vaporisation,Chaleur latente de vaporisation,PASS
+TXT-227,Latitude,Geografska širina,Latitude,Latitude,PASS
+TXT-228,Latitude (°),Geografska širina (°),Latitude (°),Latitude (°),PASS
+TXT-229,Latitude / vapour pressure out of range.,Provjeri geografsku širinu i pritisak vodene pare.,Latitude / vapour pressure out of range.,Vérifiez la latitude et la pression de vapeur.,PASS
+TXT-230,"Latitude in decimal degrees. Positive for northern latitude, and negative for southern.","Geografska širina u decimalnim stepenima. Sjeverna je pozitivna, a južna negativna.","Latitude in decimal degrees. Positive for northern latitude, and negative for southern.","Latitude en degrés décimaux, positive au nord et négative au sud.",PASS
+TXT-231,List View,Prikaz liste,List View,Affichage en liste,PASS
+TXT-232,List of available methods:,Dostupne metode,List of available methods:,Méthodes disponibles,PASS
+TXT-233,List of available parameters:,Dostupni parametri,List of available parameters:,Paramètres disponibles,PASS
+TXT-234,Load file and check data,Učitaj datoteku i provjeri podatke,Load file and check data,Charger le fichier et vérifier les données,PASS
+TXT-235,Log-normal,Lognormalna,Log-normal,Log-normale,PASS
+TXT-236,Longitude (°),Geografska dužina (°),Longitude (°),Longitude (°),PASS
+TXT-237,Look in:,Folder,Look in:,Dossier,PASS
+TXT-238,Lower soil capacity,Kapacitet donjeg sloja tla,Lower soil capacity,Capacité du sol profond,PASS
+TXT-239,Manual,Uputstvo,Manual,Manuel,PASS
+TXT-240,Mathod symbol:,Simbol metode,Method symbol:,Symbole de la méthode,PASS
+TXT-241,Maximum melt fraction,Najveći udio topljenja snijega,Maximum melt fraction,Fraction de fonte maximale,PASS
+TXT-242,Maximum monthly relative air humidity in procentage,Maksimalna mjesečna relativna vlažnost zraka u procentima.,Maximum monthly relative air humidity in percent,Humidité relative maximale mensuelle de l’air en pourcentage.,PASS
+TXT-243,Maximum relative air humidity,Maksimalna relativna vlažnost zraka,Maximum relative air humidity,Humidité relative maximale,PASS
+TXT-244,Maximum temperature,Maksimalna temperatura,Maximum temperature,Température maximale,PASS
+TXT-245,"Mean daily wind speed at ""zu"" height in meters per second",Srednja dnevna brzina vjetra na mjernoj visini u m/s.,"Mean daily wind speed at ""zu"" height in meters per second","Vitesse moyenne journalière du vent à la hauteur de mesure, en m/s.",PASS
+TXT-246,Mean monthly air temperature in degree Celsious,Srednja mjesečna temperatura zraka u °C.,Mean monthly air temperature in degree Celsius,Température moyenne mensuelle de l’air en °C.,PASS
+TXT-247,Mean reletive air humidity,Srednja relativna vlažnost zraka,Mean relative air humidity,Humidité relative moyenne,PASS
+TXT-248,Mean temperature,Srednja temperatura,Mean temperature,Température moyenne,PASS
+TXT-249,Medium,Srednja,Medium,Moyenne,PASS
+TXT-250,Menu font size,Veličina slova u menijima,Menu font size,Taille du texte des menus,PASS
+TXT-251,Menu font size:,Veličina slova menija:,Menu font size:,Police des menus :,PASS
+TXT-252,Method,Metoda,Method,Méthode,PASS
+TXT-253,Method SHA256,SHA256 metode,Method SHA256,SHA256 de la méthode,PASS
+TXT-254,Method basic parameters:,Osnovni parametri metode,Method basic parameters:,Paramètres de base de la méthode,PASS
+TXT-255,Method calculation formula:,Računska formula,Method calculation formula:,Formule de calcul,PASS
+TXT-256,Method catalog,Katalog metoda,Method catalog,Catalogue des méthodes,PASS
+TXT-257,Method category:,Kategorija,Method category:,Catégorie,PASS
+TXT-258,Method changable parameters:,Promjenjivi parametri metode,Method adjustable parameters:,Paramètres modifiables de la méthode,PASS
+TXT-259,Method comparison,Poređenje metoda,Method comparison,Comparaison des méthodes,PASS
+TXT-260,Method conditions:,Uslovi primjene,Method conditions:,Conditions,PASS
+TXT-261,Method description:,Opis metode,Method description:,Description de la méthode,PASS
+TXT-262,Method formula:,Formula metode,Method formula:,Formule de la méthode,PASS
+TXT-263,Method group,Grupa metoda,Method group,Famille de méthodes,PASS
+TXT-264,Method information:,Podaci o metodi,Method information:,Informations sur la méthode,PASS
+TXT-265,Method name...,Naziv metode,Method name...,Nom de la méthode,PASS
+TXT-266,Method name:,Naziv metode,Method name:,Nom de la méthode,PASS
+TXT-267,Method other methods:,Zavisne metode,Method other methods:,Méthodes requises,PASS
+TXT-268,Method parameters,Koeficijenti metode,Method parameters,Paramètres de la méthode,PASS
+TXT-269,Method saved...,Metoda je sačuvana.,Method saved...,Méthode enregistrée.,PASS
+TXT-270,Method selection,Odabir metoda,Method selection,Sélection des méthodes,PASS
+TXT-271,Method symbol:,Simbol metode,Method symbol:,Symbole de la méthode,PASS
+TXT-272,Method unit:,Jedinica,Method unit:,Unité,PASS
+TXT-273,Method with this name already exists. Try another name.,Metoda s ovim nazivom već postoji.,Method with this name already exists. Try another name.,Une méthode porte déjà ce nom.,PASS
+TXT-274,Minimum monthly relative air humidity in procentages,Minimalna mjesečna relativna vlažnost zraka u procentima.,Minimum monthly relative air humidity in percent,Humidité relative minimale mensuelle de l’air en pourcentage.,PASS
+TXT-275,Minimum relative air humidity,Minimalna relativna vlažnost zraka,Minimum relative air humidity,Humidité relative minimale,PASS
+TXT-276,Minimum temperature,Minimalna temperatura,Minimum temperature,Température minimale,PASS
+TXT-277,Missing,Nedostaje,Missing,Manquant,PASS
+TXT-278,Missing data...,Nedostaju podaci…,Missing data...,Données manquantes…,PASS
+TXT-279,Missing method attributes...,Nedostaju podaci o metodi,Missing method attributes...,Attributs de méthode manquants,PASS
+TXT-280,Missing values,Podaci koji nedostaju,Missing values,Valeurs manquantes,PASS
+TXT-281,Model output,Izlazi modela,Model output,Sorties du modèle,PASS
+TXT-282,Month,Mjesec,Month,Mois,PASS
+TXT-283,Monthly data,Mjesečni podaci,Monthly data,Données mensuelles,PASS
+TXT-284,Monthly inputs,Mjesečni podaci,Monthly inputs,Données mensuelles,PASS
+TXT-285,Name,Naziv,Name,Nom,PASS
+TXT-286,Net radiation,Neto zračenje,Net radiation,Rayonnement net,PASS
+TXT-287,New Folder,Novi folder,New Folder,Nouveau dossier,PASS
+TXT-288,New method,Nova metoda,New method,Nouvelle méthode,PASS
+TXT-289,New parameter,Novi parametar,New parameter,Nouveau paramètre,PASS
+TXT-290,New project,Novi projekat,New project,Nouveau projet,PASS
+TXT-291,Next,Dalje,Next,Suivant,PASS
+TXT-292,No,Ne,No,Non,PASS
+TXT-293,No calculable months.,Nijedan mjesec nema dovoljno podataka za proračun.,No calculable months.,Aucun mois ne comporte toutes les données nécessaires.,PASS
+TXT-294,No data file selected.,Datoteka s podacima još nije odabrana.,No data file selected.,Aucun fichier de données sélectionné.,PASS
+TXT-295,No file selected.,Nijedna datoteka nije odabrana.,No file selected.,Aucun fichier sélectionné.,PASS
+TXT-296,No matching case.,Nijedan uslov nije ispunjen.,No matching case.,Aucun cas ne correspond.,PASS
+TXT-297,No methods match these inputs.,Za ove podatke nema dostupnih metoda.,No methods match these inputs.,Aucune méthode ne correspond à ces données.,PASS
+TXT-298,No saved results,Nema sačuvanih rezultata,No saved results,Aucun résultat enregistré,PASS
+TXT-299,Non-finite number.,Broj mora imati konačnu vrijednost.,Non-finite number.,Le nombre doit être fini.,PASS
+TXT-300,Non-finite result.,Rezultat mora imati konačnu vrijednost.,Non-finite result.,Le résultat doit être fini.,PASS
+TXT-301,Normal,Normalna,Normal,Normale,PASS
+TXT-302,Number of rows and months ratio: NOT OK,Broj redova ne odgovara broju mjeseci.,Number of rows and months ratio: NOT OK,Le nombre de lignes ne correspond pas au nombre de mois.,PASS
+TXT-303,Number of rows and months ratio: OK,Broj redova odgovara broju mjeseci.,Number of rows and months ratio: OK,Le nombre de lignes correspond au nombre de mois.,PASS
+TXT-304,Number of rows:,Broj redova,Number of rows:,Nombre de lignes,PASS
+TXT-305,Number of selected columns:,Broj odabranih kolona,Number of selected columns:,Nombre de colonnes sélectionnées,PASS
+TXT-306,October 2022,Oktobar 2022.,October 2022,Octobre 2022,PASS
+TXT-307,Open,Otvori,Open,Ouvrir,PASS
+TXT-308,Open data file...,Otvori datoteku s podacima…,Open data file...,Ouvrir un fichier de données…,PASS
+TXT-309,Open existing project,Otvori postojeći projekat,Open existing project,Ouvrir un projet,PASS
+TXT-310,Open existing project...,Otvori postojeći projekat,Open existing project...,Ouvrir un projet,PASS
+TXT-311,Open file,Otvori datoteku,Open file,Ouvrir le fichier,PASS
+TXT-312,Open folder…,Otvori folder…,Open folder…,Ouvrir un dossier…,PASS
+TXT-313,Open in calculation,Otvori u proračunu,Open in calculation,Ouvrir dans le calcul,PASS
+TXT-314,Open selected project...,Otvori projekat,Open selected project...,Ouvrir le projet,PASS
+TXT-315,Open video guide,Otvori videouputstvo,Open video guide,Ouvrir le guide vidéo,PASS
+TXT-316,Open video manual,Otvori videouputstvo,Open video manual,Ouvrir le guide vidéo,PASS
+TXT-317,Ordinal number of the month for which the calculation is performed.,Redni broj mjeseca za koji se vrši proračun.,Ordinal number of the month for which the calculation is performed.,Numéro du mois du calcul.,PASS
+TXT-318,Ordinal number of the year for which the calculation is performed.,Kalendarska godina za koju se vrši proračun.,Ordinal number of the year for which the calculation is performed.,Année civile du calcul.,PASS
+TXT-319,Original inputs,Izvorni podaci,Original inputs,Données d’origine,PASS
+TXT-320,Other,Ostalo,Other,Autre,PASS
+TXT-321,Other Methods,Ostale metode,Other Methods,Autres méthodes,PASS
+TXT-322,Other methods,Ostale metode,Other methods,Autres méthodes,PASS
+TXT-323,Other methods:,Ostale metode,Other methods:,Autres méthodes,PASS
+TXT-324,Output,Izlazna veličina,Output,Variable de sortie,PASS
+TXT-325,Parameter category:,Kategorija parametra,Parameter category:,Catégorie,PASS
+TXT-326,Parameter description:,Opis parametra,Parameter description:,Description,PASS
+TXT-327,Parameter information:,Podaci o parametru,Parameter information:,Informations sur le paramètre,PASS
+TXT-328,Parameter must have name...,Unesite naziv parametra.,Parameter must have name...,Saisissez le nom du paramètre.,PASS
+TXT-329,Parameter name or unit empty...,Unesite naziv i jedinicu parametra.,Parameter name or unit empty...,Saisissez le nom et l’unité du paramètre.,PASS
+TXT-330,Parameter name...,Naziv parametra,Parameter name...,Nom du paramètre,PASS
+TXT-331,Parameter name:,Naziv parametra,Parameter name:,Nom du paramètre,PASS
+TXT-332,Parameter saved...,Parametar je sačuvan.,Parameter saved...,Paramètre enregistré.,PASS
+TXT-333,Parameter symbol:,Simbol parametra,Parameter symbol:,Symbole,PASS
+TXT-334,Parameter unit:,Jedinica parametra,Parameter unit:,Unité,PASS
+TXT-335,Parameter value:,Vrijednost parametra,Parameter value:,Valeur,PASS
+TXT-336,Parameter with this name or symbol already exists. Parameter name and symbol are unique values.,Ovaj naziv ili simbol je već zauzet. Izaberite jedinstven naziv i simbol.,Parameter with this name or symbol already exists. Parameter name and symbol are unique values.,Ce nom ou ce symbole est déjà utilisé. Choisissez un nom et un symbole uniques.,PASS
+TXT-337,Parameters,Parametri,Parameters,Paramètres,PASS
+TXT-338,Parameters for this run,Parametri ovog proračuna,Parameters for this run,Paramètres de ce calcul,PASS
+TXT-339,Paremeter category.,Kategorija parametra.,Paremeter category.,Catégorie du paramètre.,PASS
+TXT-340,Parent Directory,Nadređeni folder,Parent Directory,Dossier parent,PASS
+TXT-341,Pick a method in the calculation tab.,Odaberite metodu u kartici Proračun.,Pick a method in the calculation tab.,Sélectionnez une méthode dans l’onglet Calcul.,PASS
+TXT-342,Please select data file...,Odaberi datoteku s podacima…,Please select data file...,Choisir un fichier de données…,PASS
+TXT-343,Power,Stepen,Power,Puissance,PASS
+TXT-344,Precipitation,Padavine,Precipitation,Précipitations,PASS
+TXT-345,Preview,Pregled,Preview,Aperçu,PASS
+TXT-346,Previous month,Prethodni mjesec,Previous month,Mois précédent,PASS
+TXT-347,"Procedures, methods, algorithms and documentation were developed and/or tested by Mirza Uzunović, Sabrija Čadro, Ognjen Žurovec, Monika Marković and Milan Gocić.","Procedure, metode, algoritme i dokumentaciju razvili su ili testirali Mirza Uzunović, Sabrija Čadro, Ognjen Žurovec, Monika Marković i Milan Gocić.","Procedures, methods, algorithms and documentation were developed and/or tested by Mirza Uzunović, Sabrija Čadro, Ognjen Žurovec, Monika Marković and Milan Gocić.","Les procédures, méthodes, algorithmes et documents ont été développés ou testés par Mirza Uzunović, Sabrija Čadro, Ognjen Žurovec, Monika Marković et Milan Gocić.",PASS
+TXT-348,Project,Projekat,Project,Projet,PASS
+TXT-349,Project data and methods,Projektni podaci i metode,Project data and methods,Données et méthodes du projet,PASS
+TXT-350,Project data file:,Datoteka s podacima projekta,Project data file:,Fichier de données du projet,PASS
+TXT-351,Project files,Projektne datoteke,Project files,Fichiers du projet,PASS
+TXT-352,Project folder already exists.,Folder projekta već postoji.,Project folder already exists.,Le dossier du projet existe déjà.,PASS
+TXT-353,Project info:,Podaci o projektu,Project info:,Informations sur le projet,PASS
+TXT-354,Project name can not be empty...,Naziv projekta je obavezan.,Project name can not be empty...,Le nom du projet est obligatoire.,PASS
+TXT-355,Project name...,Naziv projekta…,Project name...,Nom du projet…,PASS
+TXT-356,Project saved...,Projekat je sačuvan.,Project saved...,Projet enregistré.,PASS
+TXT-357,Provide some short description of the project.,Unesi kratak opis projekta.,Provide some short description of the project.,Saisir une brève description du projet.,PASS
+TXT-358,Publish as a result,Ponudi kao rezultat,Publish as a result,Rendre disponible en sortie,PASS
+TXT-359,Radiation coefficient,Koeficijent zračenja,Radiation coefficient,Coefficient de rayonnement,PASS
+TXT-360,Rain,Kiša,Rain,Pluie,PASS
+TXT-361,Rain + snow,Kiša i snijeg,Rain + snow,Pluie et neige,PASS
+TXT-362,Rain temperature (°C),Temperatura kiše (°C),Rain temperature (°C),Température de pluie (°C),PASS
+TXT-363,Ready,Spremno,Ready,Prêt,PASS
+TXT-364,Reference ET,Referentna ET,Reference ET,ET de référence,PASS
+TXT-365,Reference FAO-56 ET,Referentna FAO-56 ET,Reference FAO-56 ET,ET de référence FAO-56,PASS
+TXT-366,Reference evapotranspiration,Referentna evapotranspiracija,Reference evapotranspiration,Évapotranspiration de référence,PASS
+TXT-367,Refresh changable parameters list,Osvježi promjenjive parametre,Refresh adjustable parameters list,Actualiser les paramètres modifiables,PASS
+TXT-368,Refresh methods list,Osvježi listu metoda,Refresh methods list,Actualiser les méthodes,PASS
+TXT-369,Refresh parameters list,Osvježi listu parametara,Refresh parameters list,Actualiser les paramètres,PASS
+TXT-370,Released:,Datum izdanja,Released:,Date de publication,PASS
+TXT-371,Remove last method,Ukloni posljednju metodu,Remove last method,Retirer la dernière méthode,PASS
+TXT-372,Remove row,Ukloni red,Remove row,Supprimer la ligne,PASS
+TXT-373,"Reproduction and dissemination of material related to this computer software for educational, research or other non-commercial purposes are authorized without any prior written permission from the copyright holders provided the source is fully acknowledged.","Umnožavanje i širenje materijala ovog softvera u obrazovne, istraživačke i druge nekomercijalne svrhe dozvoljeno je bez prethodne pisane dozvole nosilaca prava uz potpuno navođenje izvora.","Reproduction and dissemination of material related to this computer software for educational, research or other non-commercial purposes are authorized without any prior written permission from the copyright holders provided the source is fully acknowledged.","La reproduction et la diffusion des documents de ce logiciel à des fins pédagogiques, scientifiques ou non commerciales sont autorisées sans accord écrit préalable des titulaires des droits, sous réserve de citer intégralement la source.",PASS
+TXT-374,Reproduction of material in this information product for resale or other commercial purposes is prohibited without written permission of the copyright holders.,Za umnožavanje materijala radi preprodaje ili druge komercijalne upotrebe potrebna je pisana dozvola nosilaca prava.,Reproduction of material in this information product for resale or other commercial purposes is prohibited without written permission of the copyright holders.,La reproduction de ce contenu pour la revente ou à toute autre fin commerciale nécessite l’autorisation écrite des titulaires des droits.,PASS
+TXT-375,Result,Rezultat,Result,Résultat,PASS
+TXT-376,Results,Rezultati,Results,Résultats,PASS
+TXT-377,Return period (years),Povratni period (godine),Return period (years),Période de retour (ans),PASS
+TXT-378,Root,Korijen,Root,Racine,PASS
+TXT-379,Row,Red,Row,Ligne,PASS
+TXT-380,SRCLET,SRCLET,SRCLET,SRCLET,PASS
+TXT-381,SRCLET 1.0 was developed as part of Jean Monnet project Modern techniques to ensure environmental sustainability in Eastern Europe - MEET (Project Reference: 621118-EPP-1-2020-1-BA-EPPJMO-MODULE) with the support of the Erasmus+ Programme of the European Union.,"SRCLET 1.0 razvijen je u okviru projekta Jean Monnet „Savremene tehnike za okolišnu održivost u istočnoj Evropi – MEET“ (621118-EPP-1-2020-1-BA-EPPJMO-MODULE), uz podršku programa Erasmus+ Evropske unije.",SRCLET 1.0 was developed as part of Jean Monnet project Modern techniques to ensure environmental sustainability in Eastern Europe - MEET (Project Reference: 621118-EPP-1-2020-1-BA-EPPJMO-MODULE) with the support of the Erasmus+ Programme of the European Union.,"SRCLET 1.0 a été développé dans le cadre du projet Jean Monnet « Techniques modernes pour la durabilité environnementale en Europe de l’Est – MEET » (621118-EPP-1-2020-1-BA-EPPJMO-MODULE), avec le soutien du programme Erasmus+ de l’Union européenne.",PASS
+TXT-382,"Sabrija Čadro, Mirza Uzunović","Sabrija Čadro, Mirza Uzunović","Sabrija Čadro, Mirza Uzunović","Sabrija Čadro, Mirza Uzunović",PASS
+TXT-383,Sample month,Probni mjesec,Sample month,Mois d’essai,PASS
+TXT-384,Save,Sačuvaj,Save,Enregistrer,PASS
+TXT-385,Save As,Sačuvaj kao,Save As,Enregistrer sous,PASS
+TXT-386,Save and close,Sačuvaj i zatvori,Save and close,Enregistrer et fermer,PASS
+TXT-387,Save and open,Sačuvaj i otvori,Save and open,Enregistrer et ouvrir,PASS
+TXT-388,Save and open project,Sačuvaj i otvori projekat,Save and open project,Enregistrer et ouvrir le projet,PASS
+TXT-389,Save changes,Sačuvaj izmjene,Save changes,Enregistrer les modifications,PASS
+TXT-390,Save data,Sačuvaj podatke,Save data,Enregistrer les données,PASS
+TXT-391,Save project and exit,Sačuvaj projekat i zatvori,Save project and exit,Enregistrer le projet et fermer,PASS
+TXT-392,"Save the calculation sequence to keep each result, its formula and its inputs. Open Saved results to export a table or an Excel chart.","Sačuvaj redoslijed proračuna da zadržiš svaki rezultat, formulu i korištene ulaze. U sačuvanim rezultatima možeš izvesti tabelu ili Excel grafikon.","Save the calculation sequence to keep each result, its formula and its inputs. Open Saved results to export a table or an Excel chart.","Enregistrez la séquence pour conserver chaque résultat, sa formule et ses données. Ouvrez les résultats enregistrés pour exporter un tableau ou un graphique Excel.",PASS
+TXT-393,Save this catalog formula in the visual editor to calculate it.,Za proračun prvo sačuvajte ovu katalošku formulu u vizuelnom editoru.,Save this catalog formula in the visual editor to calculate it.,Enregistrez cette formule dans l’éditeur visuel pour la calculer.,PASS
+TXT-394,Saved results,Sačuvani rezultati,Saved results,Résultats enregistrés,PASS
+TXT-395,Select a month for the preview.,Izaberite mjesec za provjeru formule.,Select a month for the preview.,Sélectionnez un mois pour tester la formule.,PASS
+TXT-396,Select an available method. Its outputs make further methods available in the same project.,Odaberi dostupnu metodu. Njeni rezultati omogućavaju izbor narednih metoda u istom projektu.,Select an available method. Its outputs make further methods available in the same project.,Sélectionnez une méthode disponible. Ses résultats rendent d’autres méthodes accessibles dans le même projet.,PASS
+TXT-397,Select language:,Izaberite jezik:,Select language:,Choisir la langue :,PASS
+TXT-398,Select method,Odaberi metodu,Select method,Sélectionner la méthode,PASS
+TXT-399,Select project from the list:,Izaberite projekat s liste,Select project from the list:,Sélectionner un projet,PASS
+TXT-400,"Select year, month and a measurement. Each column ID must be unique.","Odaberite godinu, mjesec i mjerenje. Svaki parametar smije imati samo jednu kolonu.","Select year, month and a measurement. Each column ID must be unique.","Sélectionnez l’année, le mois et une mesure. Chaque colonne doit être unique.",PASS
+TXT-401,Selected ET0 methods:,Odabrane metode ET₀,Selected ET0 methods:,Méthodes ET₀ sélectionnées,PASS
+TXT-402,Selected basic parameters:,Odabrani osnovni parametri,Selected basic parameters:,Paramètres de base sélectionnés,PASS
+TXT-403,Selected calculation sequence,Redoslijed odabranih metoda,Selected calculation sequence,Séquence de calcul choisie,PASS
+TXT-404,Selected changable parameters:,Odabrani promjenjivi parametri,Selected adjustable parameters:,Paramètres modifiables sélectionnés,PASS
+TXT-405,Selected other methods:,Odabrane ostale metode,Selected other methods:,Autres méthodes sélectionnées,PASS
+TXT-406,Semicolon,Tačka-zarez,Semicolon,Point-virgule,PASS
+TXT-407,Series,Niz,Series,Série,PASS
+TXT-408,Series for frequency analysis,Niz za analizu učestalosti,Series for frequency analysis,Série pour l’analyse fréquentielle,PASS
+TXT-409,Settings,Postavke,Settings,Paramètres,PASS
+TXT-410,Settings saved.,Postavke su sačuvane.,Settings saved.,Paramètres enregistrés.,PASS
+TXT-411,Settings...,Postavke,Settings...,Paramètres,PASS
+TXT-412,Short project description:,Opis projekta,Short project description:,Description du projet,PASS
+TXT-413,Show hidden files,Prikaži skrivene datoteke,Show hidden files,Afficher les fichiers cachés,PASS
+TXT-414,Size,Veličina,Size,Taille,PASS
+TXT-415,Skip column,Preskoči kolonu,Skip column,Ignorer la colonne,PASS
+TXT-416,Skip number of rows:,Broj redova za preskakanje,Skip number of rows:,Nombre de lignes à ignorer,PASS
+TXT-417,Skiping the rows can help...,Preskoči redove ispred zaglavlja.,Skiping the rows can help...,Ignorer les lignes précédant l’en-tête.,PASS
+TXT-418,Small,Mala,Small,Petite,PASS
+TXT-419,Snow temperature (°C),Temperatura snijega (°C),Snow temperature (°C),Température de neige (°C),PASS
+TXT-420,Snow threshold,Temperaturni prag za snijeg,Snow threshold,Seuil thermique de neige,PASS
+TXT-421,Soil capacity (mm),Kapacitet tla (mm),Soil capacity (mm),Capacité du sol (mm),PASS
+TXT-422,Soil heat flux,Toplotni tok u tlu,Soil heat flux,Flux de chaleur du sol,PASS
+TXT-423,Soil water balance,Vodni bilans tla,Soil water balance,Bilan hydrique du sol,PASS
+TXT-424,Solar radiation,Sunčevo zračenje,Solar radiation,Rayonnement solaire,PASS
+TXT-425,Solar radiation from temperature range,Sunčevo zračenje iz temperaturne amplitude,Solar radiation from temperature range,Rayonnement solaire à partir de l’amplitude thermique,PASS
+TXT-426,"Some of the method attributes are missing. Method has to be defined with name, unit, symbol, formula and basic parameters.","Unesite naziv, jedinicu, simbol, formulu i osnovne parametre metode.","Some of the method attributes are missing. Method has to be defined with name, unit, symbol, formula and basic parameters.","Indiquez le nom, l’unité, le symbole, la formule et les paramètres de base de la méthode.",PASS
+TXT-427,Source,Izvor,Source,Source,PASS
+TXT-428,Source file,Izvorna datoteka,Source file,Fichier source,PASS
+TXT-429,Space,Razmak,Space,Espace,PASS
+TXT-430,State symbol,Oznaka prenesene veličine,State symbol,Symbole de la variable reportée,PASS
+TXT-431,Station,Stanica,Station,Station,PASS
+TXT-432,Station radiation coefficient,Koeficijent zračenja za stanicu,Station radiation coefficient,Coefficient de rayonnement de la station,PASS
+TXT-433,Station temperature offset,Temperaturni koeficijent za stanicu,Station temperature offset,Coefficient de température de la station,PASS
+TXT-434,Subscript,Indeks,Subscript,Indice,PASS
+TXT-435,Success!,Sačuvano,Success!,Enregistré,PASS
+TXT-436,Success...,Sačuvano,Success...,Enregistré,PASS
+TXT-437,Successful...,Uspješno završeno.,Successful...,Opération réussie.,PASS
+TXT-438,Sum of monthly precipitation,Suma mjesečnih padavina.,Sum of monthly precipitation,Cumul mensuel des précipitations.,PASS
+TXT-439,Sunshine / Radiation,Insolacija i zračenje,Sunshine / Radiation,Ensoleillement et rayonnement,PASS
+TXT-440,Sunshine hours outside daylight period.,Insolacija je duža od dana.,Sunshine hours outside daylight period.,L’insolation dépasse la durée du jour.,PASS
+TXT-441,Surface soil capacity,Kapacitet površinskog sloja tla,Surface soil capacity,Capacité du sol superficiel,PASS
+TXT-442,Surplus runoff fraction,Koeficijent oticanja viška,Surplus runoff fraction,Fraction d’écoulement de l’excédent,PASS
+TXT-443,Symbol,Oznaka,Symbol,Symbole,PASS
+TXT-444,Symbol already exists.,Oznaka već postoji.,Symbol already exists.,Ce symbole existe déjà.,PASS
+TXT-445,Tab,Tabulator,Tab,Tabulation,PASS
+TXT-446,Temperature,Temperatura,Temperature,Température,PASS
+TXT-447,Temperature offset,Temperaturni pomak,Temperature offset,Décalage de température,PASS
+TXT-448,Test formula,Isprobaj formulu,Test formula,Tester la formule,PASS
+TXT-449,Text font size,Veličina teksta,Text font size,Taille du texte,PASS
+TXT-450,Text font size:,Veličina slova teksta:,Text font size:,Police du texte :,PASS
+TXT-451,Text to be used as parameter short description.,Kratak opis parametra.,Text to be used as parameter short description.,Description courte du paramètre.,PASS
+TXT-452,Text to be used as parameter symbol in formulas.,Simbol parametra u formulama.,Text to be used as parameter symbol in formulas.,Symbole du paramètre dans les formules.,PASS
+TXT-453,Text to be used for short explinations.,Kratko objašnjenje.,Text to be used for short explinations.,Brève explication.,PASS
+TXT-454,"The European Commission support for the production of this prodact does not constitute an endorsement of the contents which reflects the views only of the authors, and the Commission cannot be held responsible for any use which may be made of the information contained therein.",Podrška Evropske komisije izradi ovog proizvoda ne podrazumijeva odobravanje sadržaja. Sadržaj odražava stavove autora. Komisija ne odgovara za upotrebu navedenih informacija.,"The European Commission support for the production of this product does not constitute an endorsement of the contents which reflects the views only of the authors, and the Commission cannot be held responsible for any use which may be made of the information contained therein.","Le soutien de la Commission européenne à la réalisation de ce produit ne vaut pas approbation de son contenu, qui reflète le point de vue des auteurs. La Commission ne peut être tenue responsable de l’utilisation des informations qu’il contient.",PASS
+TXT-455,"The authors hope that this software tool, with God's help, will be useful to all people.","Autori se nadaju da će, uz Božiju pomoć, ovaj program koristiti svim ljudima.","The authors hope that this software tool, with God's help, will be useful to all people.",Les auteurs espèrent qu’avec l’aide de Dieu ce logiciel sera utile à tous.,PASS
+TXT-456,There is a project with that name already...,Projekat s tim nazivom već postoji.,There is a project with that name already...,Un projet de ce nom existe déjà.,PASS
+TXT-457,This distribution requires non-negative data.,Ova raspodjela zahtijeva nenegativne vrijednosti.,This distribution requires non-negative data.,Cette distribution exige des valeurs positives ou nulles.,PASS
+TXT-458,Thornthwaite (1948) · PET,Thornthwaite (1948) · potencijalna ET,Thornthwaite (1948) · PET,Thornthwaite (1948) · ET potentielle,PASS
+TXT-459,Thornthwaite (1948) · WB,Thornthwaite (1948) · vodni bilans,Thornthwaite (1948) · WB,Thornthwaite (1948) · bilan hydrique,PASS
+TXT-460,Thornthwaite · equation 24 as printed,Thornthwaite · štampana jednačina 24,Thornthwaite · equation 24 as printed,Thornthwaite · équation 24 imprimée,PASS
+TXT-461,To month,Do mjeseca,To month,Au mois,PASS
+TXT-462,Too few interior plotting positions.,Premalo je tačaka s vjerovatnoćom između 0 i 1.,Too few interior plotting positions.,Trop peu de points ont une probabilité strictement comprise entre 0 et 1.,PASS
+TXT-463,Tooltip About,O programu,Tooltip About,À propos,PASS
+TXT-464,Tooltip Basic parameters,Osnovni parametri,Tooltip Basic parameters,Paramètres de base,PASS
+TXT-465,Tooltip Changable parameters,Promjenjivi parametri,Tooltip Adjustable parameters,Paramètres modifiables,PASS
+TXT-466,Tooltip Evapotranspiration methods,Metode evapotranspiracije,Tooltip Evapotranspiration methods,Méthodes d’évapotranspiration,PASS
+TXT-467,Tooltip Exit,Izlaz,Tooltip Exit,Quitter,PASS
+TXT-468,Tooltip Manual,Uputstvo,Tooltip Manual,Manuel,PASS
+TXT-469,Tooltip New project,Novi projekat,Tooltip New project,Nouveau projet,PASS
+TXT-470,Tooltip Open existing project,Otvori postojeći projekat,Tooltip Open existing project,Ouvrir un projet,PASS
+TXT-471,Tooltip Other methods,Ostale metode,Tooltip Other methods,Autres méthodes,PASS
+TXT-472,Tooltip Settings,Postavke,Tooltip Settings,Paramètres,PASS
+TXT-473,Tooltip Water balance methods,Metode vodnog bilansa,Tooltip Water balance methods,Méthodes de bilan hydrique,PASS
+TXT-474,Type,Vrsta,Type,Type,PASS
+TXT-475,Unit,Jedinica,Unit,Unité,PASS
+TXT-476,Unit to be used...,Mjerna jedinica,Unit to be used...,Unité de mesure,PASS
+TXT-477,Unknown symbol,Nepoznat simbol,Unknown symbol,Symbole inconnu,PASS
+TXT-478,Unsaved formula,Nesačuvana formula,Unsaved formula,Formule non enregistrée,PASS
+TXT-479,Unsupported expression,Nepodržan izraz,Unsupported expression,Expression non prise en charge,PASS
+TXT-480,Unsupported legacy formula.,Stara formula zahtijeva uređivanje.,Unsupported legacy formula.,L’ancienne formule doit être modifiée.,PASS
+TXT-481,Use catalog coefficient,Preuzmi koeficijent iz kataloga,Use catalog coefficient,Utiliser le coefficient du catalogue,PASS
+TXT-482,Use result as input,Koristi rezultat kao ulaz,Use result as input,Utiliser le résultat en entrée,PASS
+TXT-483,Valid months / sample size,Ispravni mjeseci / veličina uzorka,Valid months / sample size,Mois valides / taille de l’échantillon,PASS
+TXT-484,Value to be used in calculations.,Vrijednost za proračun.,Value to be used in calculations.,Valeur utilisée dans le calcul.,PASS
+TXT-485,Vapour pressure from minimum temperature,Pritisak vodene pare iz minimalne temperature,Vapour pressure from minimum temperature,Pression de vapeur à partir de la température minimale,PASS
+TXT-486,Version,Verzija,Version,Version,PASS
+TXT-487,Version:,Verzija,Version:,Version,PASS
+TXT-488,Video guide,Videouputstvo,Video guide,Guide vidéo,PASS
+TXT-489,Videos,Video,Videos,Vidéos,PASS
+TXT-490,WB Methods,Metode vodnog bilansa,WB Methods,Méthodes du bilan hydrique,PASS
+TXT-491,Water balance methods,Metode vodnog bilansa,Water balance methods,Méthodes de bilan hydrique,PASS
+TXT-492,Water deficit,Manjak vode,Water deficit,Déficit hydrique,PASS
+TXT-493,Wather station name:,Naziv meteorološke stanice,Weather station name:,Nom de la station météorologique,PASS
+TXT-494,Weather station elevation (z):,Nadmorska visina stanice (z),Weather station elevation (z):,Altitude de la station (z),PASS
+TXT-495,Weather station latitude (ϕ):,Geografska širina stanice (ϕ),Weather station latitude (ϕ):,Latitude de la station (ϕ),PASS
+TXT-496,Weather station longitude (ϕ):,Geografska dužina stanice (λ),Weather station longitude (ϕ):,Longitude de la station (λ),PASS
+TXT-497,Web:,Web-stranica,Web:,Site web,PASS
+TXT-498,Weibull,Weibull,Weibull,Weibull,PASS
+TXT-499,Wind,Vjetar,Wind,Vent,PASS
+TXT-500,Wind measurement height (m),Visina mjerenja vjetra (m),Wind measurement height (m),Hauteur de mesure du vent (m),PASS
+TXT-501,Wind speed,Brzina vjetra,Wind speed,Vitesse du vent,PASS
+TXT-502,Wind speed at 2 m,Brzina vjetra na 2 m,Wind speed at 2 m,Vitesse du vent à 2 m,PASS
+TXT-503,Working data,Radni podaci,Working data,Données de travail,PASS
+TXT-504,Working with project:,Otvoreni projekat,Working with project:,Projet en cours,PASS
+TXT-505,Year,Godina,Year,Année,PASS
+TXT-506,Yes,Da,Yes,Oui,PASS
+TXT-507,_new,_novi,_new,_nouveau,PASS
+TXT-508,columns.,kolona.,columns.,colonnes.,PASS
+TXT-509,data_info,Podaci,data_info,Données,PASS
+TXT-510,decimal degrees.,decimalni stepeni,decimal degrees.,degrés décimaux,PASS
+TXT-511,https://meet.motherlandia.org/srclet/,https://meet.motherlandia.org/srclet/,https://meet.motherlandia.org/srclet/,https://meet.motherlandia.org/srclet/,PASS
+TXT-512,meet.jeanmonnet@gmail.com,meet.jeanmonnet@gmail.com,meet.jeanmonnet@gmail.com,meet.jeanmonnet@gmail.com,PASS
+TXT-513,meters.,metri,meters.,mètres,PASS
+TXT-514,methods_info,Metode,methods_info,Méthodes,PASS
+TXT-515,mm/month,mm/mjesec,mm/month,mm/mois,PASS
+TXT-516,save_export_calc,Sačuvaj i izvezi proračun,save_export_calc,Enregistrer et exporter le calcul,PASS
+TXT-517,status_info,Status,status_info,État,PASS
+TXT-518,viz_options,Opcije prikaza,viz_options,Options d’affichage,PASS
+TXT-519,years,godina,years,ans,PASS
+TXT-520,Ångström aₛ,Ångström aₛ,Ångström aₛ,Ångström aₛ,PASS
+TXT-521,Ångström bₛ,Ångström bₛ,Ångström bₛ,Ångström bₛ,PASS

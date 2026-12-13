@@ -1,0 +1,13 @@
+# Zadrži identičan sadržaj potpisanih dokaza i ulaza, uključujući BOM i CRLF.
+* -text
+*.csv whitespace=cr-at-eol
+*.png binary
+*.jpg binary
+*.xlsx binary
+*.gz binary
+*.zip binary
+*.tsv whitespace=cr-at-eol
+podaci/formati/isti.txt whitespace=cr-at-eol
+# Sirovi izlaz xrandr sadrži završne razmake. Prazna polja izvoza su dio dokaza.
+*.log whitespace=-blank-at-eol
+*.dokaz binary

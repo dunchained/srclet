@@ -1,0 +1,24 @@
+_XSERVTransSocketUNIXCreateListener: ...SocketCreateListener() failed
+_XSERVTransMakeAllCOTSServerListeners: server already running
+pci id for fd 11: 10de:0ffe, driver (null)
+pci id for fd 12: 10de:0ffe, driver (null)
+pci id for fd 13: 10de:0ffe, driver (null)
+pci id for fd 12: 10de:0ffe, driver (null)
+pci id for fd 13: 10de:0ffe, driver (null)
+The XKEYBOARD keymap compiler (xkbcomp) reports:
+> Warning:          Multiple symbols for level 1/group 1 on key <FK23>
+>                   Using F23, ignoring XF86TouchpadOff
+> Warning:          Symbol map for key <FK23> redefined
+>                   Using last definition for conflicting fields
+> Warning:          Symbol map for key <FK24> redefined
+>                   Using last definition for conflicting fields
+Errors from xkbcomp are not fatal to the X server
+Screen 0: minimum 1 x 1, current 1920 x 1080, maximum 1920 x 1080
+screen connected 1920x1080+0+0 0mm x 0mm
+   1920x1080      0.00* 
+Naredba ['./.venv/bin/python', './qa/srclet_20261212_174013/testovi/pokretac.py'] Jezik en Mjerilo 1 Ekran 1920x1080
+PASS START-prvo {'vidljiv': True, 'sekunde': 53.67436289100078, 'izlaz': 0, 'instalacija': True, 'bez_mreze': False}
+PASS START-ponovo {'vidljiv': True, 'sekunde': 1.0340669410015835, 'izlaz': 0, 'instalacija': False, 'bez_mreze': True}
+BLOCKED START-windows Fedora 44, Windows nije dostupan. Pregledan run.bat.
+
+Izlaz 0, 56.696 s

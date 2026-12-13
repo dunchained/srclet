@@ -1,0 +1,2 @@
+Godina,Mjesec,n,period,Weibull (1939) [mm/month],Nedostaje,RMSE,"q24 (31 d, L/s/ha)",Formula,SHA256 metode,Izvor,Parametri,Stanica,Ulazni rezultat,Niz,Raspodjela,Period ulaznih podataka
+,8,30,20.0,20.910926359889427,,0.9698738093670098,0.07807245504737689,\frac{r}{\left(n+1\right)},141edeb1e90ef39cd359cb760df856396f292ab2a19c87d5844d4c81f4f95551,"Čadro (2019), §5.1.2.3, (32)","{""month"": 8.0, ""years"": 20.0}",,,Deficit,weibull,1995-08 / 2024-08

@@ -1,0 +1,22 @@
+﻿ID,Stanje,Jezik,Ključ,Vidljive stavke,Prikaz,Provjera komandi,Snimak
+M01,meni-datoteka-0,ba,&File,Postavke | Izlaz,PASS,PASS,snimci/ekran_1920_100_ba/meni-datoteka-0.png
+M02,meni-projekat-0,ba,&Project,Novi projekat | Otvori postojeći projekat,PASS,PASS,snimci/ekran_1920_100_ba/meni-projekat-0.png
+M03,meni-osnovni-0,ba,&Customize,&Parametri | &Metode,PASS,N/A,snimci/ekran_1920_100_ba/meni-osnovni-0.png
+M04,meni-osnovni-1,ba,&Parameters,Osnovni parametri | Promjenjivi parametri,PASS,PASS,snimci/ekran_1920_100_ba/meni-osnovni-1.png
+M05,meni-metode-1,ba,&Methods,Metode evapotranspiracije | Metode vodnog bilansa | Ostale metode,PASS,FAIL,snimci/ekran_1920_100_ba/meni-metode-1.png
+M06,meni-pomoc-0,ba,&Help,O programu | Uputstvo,PASS,PASS,snimci/ekran_1920_100_ba/meni-pomoc-0.png
+M07,+meni-zatvori-0,ba,File,Zatvori,PASS,PASS,snimci/dodatni_1920_ba/meni-zatvori-0.png
+M01,meni-datoteka-0,en,&File,Settings | Exit,PASS,PASS,snimci/ekran_1920_100_en/meni-datoteka-0.png
+M02,meni-projekat-0,en,&Project,New project | Open existing project,PASS,PASS,snimci/ekran_1920_100_en/meni-projekat-0.png
+M03,meni-osnovni-0,en,&Customize,&Parameters | &Methods,PASS,N/A,snimci/ekran_1920_100_en/meni-osnovni-0.png
+M04,meni-osnovni-1,en,&Parameters,Basic parameters | Adjustable parameters,PASS,PASS,snimci/ekran_1920_100_en/meni-osnovni-1.png
+M05,meni-metode-1,en,&Methods,Evapotranspiration methods | Water balance methods | Other methods,PASS,FAIL,snimci/ekran_1920_100_en/meni-metode-1.png
+M06,meni-pomoc-0,en,&Help,About | Manual,PASS,PASS,snimci/ekran_1920_100_en/meni-pomoc-0.png
+M07,+meni-zatvori-0,en,File,Close,PASS,PASS,snimci/dodatni_1920_en/meni-zatvori-0.png
+M01,meni-datoteka-0,fr,&File,Paramètres | Quitter,PASS,PASS,snimci/ekran_1920_100_fr/meni-datoteka-0.png
+M02,meni-projekat-0,fr,&Project,Nouveau projet | Ouvrir un projet,PASS,PASS,snimci/ekran_1920_100_fr/meni-projekat-0.png
+M03,meni-osnovni-0,fr,&Customize,&Paramètres | &Méthodes,PASS,N/A,snimci/ekran_1920_100_fr/meni-osnovni-0.png
+M04,meni-osnovni-1,fr,&Parameters,Paramètres de base | Paramètres modifiables,PASS,PASS,snimci/ekran_1920_100_fr/meni-osnovni-1.png
+M05,meni-metode-1,fr,&Methods,Méthodes d’évapotranspiration | Méthodes de bilan hydrique | Autres méthodes,PASS,FAIL,snimci/ekran_1920_100_fr/meni-metode-1.png
+M06,meni-pomoc-0,fr,&Help,À propos | Manuel,PASS,PASS,snimci/ekran_1920_100_fr/meni-pomoc-0.png
+M07,+meni-zatvori-0,fr,File,Fermer,PASS,PASS,snimci/dodatni_1920_fr/meni-zatvori-0.png

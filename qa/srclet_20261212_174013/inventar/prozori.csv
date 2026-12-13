@@ -1,0 +1,79 @@
+﻿Uloga,Opis,Jezik,Qt ili Web,Osnovno,Sa dodatnim provjerama,ID osnovno,ID dodatno,Snimak
+glavni,Glavni prozor,ba,MainWindow,PASS,FAIL,UI-ba-start UI-ba-key-Ctrl+Q,UI-ba-key-Ctrl+T,snimci/ekran_1920_100_ba/glavni.png
+glavni,Glavni prozor,en,MainWindow,PASS,FAIL,UI-en-start UI-en-key-Ctrl+Q,UI-en-key-Ctrl+T,snimci/ekran_1920_100_en/glavni.png
+glavni,Glavni prozor,fr,MainWindow,PASS,FAIL,UI-fr-start UI-fr-key-Ctrl+Q,UI-fr-key-Ctrl+T,snimci/ekran_1920_100_fr/glavni.png
+postavke,Postavke,ba,SettingsWindow,PASS,FAIL,UI-ba-povratak UI-ba-font-0 UI-ba-font-1 UI-ba-font-2,LIVE-ba-zastala-poruka LIVE-ba-history-2 VEL-velicina_1920_ba-ikone-40,snimci/ekran_1920_100_ba/postavke.png
+postavke,Postavke,en,SettingsWindow,PASS,FAIL,UI-en-povratak UI-en-font-0 UI-en-font-1 UI-en-font-2,LIVE-en-zastala-poruka LIVE-en-history-2 VEL-velicina_1920_en-ikone-40,snimci/ekran_1920_100_en/postavke.png
+postavke,Postavke,fr,SettingsWindow,PASS,FAIL,UI-fr-povratak UI-fr-font-0 UI-fr-font-1 UI-fr-font-2,LIVE-fr-zastala-poruka LIVE-fr-history-2 VEL-velicina_1920_fr-ikone-40,snimci/ekran_1920_100_fr/postavke.png
+novi,Novi projekat i uvoz,ba,ProjectImport,PASS,FAIL,TOK-ba-03 TOK-ba-04 PR-ba-mapiranje,PR-ba-koordinate PR-ba-prazan-folder BAD-ba-min_max BAD-ba-neg_kisa PR-ba-sirina OST-ba-osnovni-kvar,snimci/ekran_1920_100_ba/uvoz.png
+novi,Novi projekat i uvoz,en,ProjectImport,PASS,FAIL,TOK-en-03 TOK-en-04 PR-en-mapiranje,PR-en-koordinate PR-en-prazan-folder BAD-en-min_max BAD-en-neg_kisa PR-en-sirina OST-en-osnovni-kvar,snimci/ekran_1920_100_en/uvoz.png
+novi,Novi projekat i uvoz,fr,ProjectImport,PASS,FAIL,TOK-fr-03 TOK-fr-04 PR-fr-mapiranje,PR-fr-koordinate PR-fr-prazan-folder BAD-fr-min_max BAD-fr-neg_kisa PR-fr-sirina OST-fr-osnovni-kvar,snimci/ekran_1920_100_fr/uvoz.png
+lista,Postojeći projekat,ba,OpenProjectWindow,PASS,FAIL,PR-ba-opis PR-ba-vanjski PR-ba-dva,UI-ba-open-empty SUK-ba-brisanje IME-ba-upis IME-ba-ponovo RUB-ba-opis RUB-ba-knjiga RUB-ba-kolone RUB-ba-uredeno,snimci/ekran_1920_100_ba/otvori.png
+lista,Postojeći projekat,en,OpenProjectWindow,PASS,FAIL,PR-en-opis PR-en-vanjski PR-en-dva,UI-en-open-empty SUK-en-brisanje IME-en-upis IME-en-ponovo RUB-en-opis RUB-en-knjiga RUB-en-kolone RUB-en-uredeno,snimci/ekran_1920_100_en/otvori.png
+lista,Postojeći projekat,fr,OpenProjectWindow,PASS,FAIL,PR-fr-opis PR-fr-vanjski PR-fr-dva,UI-fr-open-empty SUK-fr-brisanje IME-fr-upis IME-fr-ponovo RUB-fr-opis RUB-fr-knjiga RUB-fr-kolone RUB-fr-uredeno,snimci/ekran_1920_100_fr/otvori.png
+rucni,Ručni unos,ba,DataEditor,PASS,FAIL,PR-ba-rucni RUC-ba-unos RUC-ba-knjiga,SUK-ba-rucno-povratak PR-ba-zadnji,snimci/ekran_1920_100_ba/rucni.png
+rucni,Ručni unos,en,DataEditor,PASS,FAIL,PR-en-rucni RUC-en-unos RUC-en-knjiga,SUK-en-rucno-povratak PR-en-zadnji,snimci/ekran_1920_100_en/rucni.png
+rucni,Ručni unos,fr,DataEditor,PASS,FAIL,PR-fr-rucni RUC-fr-unos RUC-fr-knjiga,SUK-fr-rucno-povratak PR-fr-zadnji,snimci/ekran_1920_100_fr/rucni.png
+uredi,Uređivanje podataka,ba,DataEditor,PASS,FAIL,PR-ba-refresh PR-ba-ponovo PR-ba-ocuvano,PR-ba-koordinate-uredi SUK-ba-isti NAST-ba-mijesanje,snimci/ekran_1920_100_ba/uredi.png
+uredi,Uređivanje podataka,en,DataEditor,PASS,FAIL,PR-en-refresh PR-en-ponovo PR-en-ocuvano,PR-en-koordinate-uredi SUK-en-isti NAST-en-mijesanje,snimci/ekran_1920_100_en/uredi.png
+uredi,Uređivanje podataka,fr,DataEditor,PASS,FAIL,PR-fr-refresh PR-fr-ponovo PR-fr-ocuvano,PR-fr-koordinate-uredi SUK-fr-isti NAST-fr-mijesanje,snimci/ekran_1920_100_fr/uredi.png
+projekat,Projekat s odabirom i rezultatima,ba,ProjectWindow,PASS,FAIL,TOK-ba-06 TOK-ba-07 TOK-ba-09 TOK-ba-10,NAST-ba-mijesanje NAST-ba-raspon RUP-ba-sredina-prikaz KVAR-ba-revizija VID-ba-formula VID-ba-ulazi SAD-ba-izbor-minimum PRN-ba-izbor1 PRN-ba-brojevi,snimci/ekran_1920_100_ba/izbor.png
+projekat,Projekat s odabirom i rezultatima,en,ProjectWindow,PASS,FAIL,TOK-en-06 TOK-en-07 TOK-en-09 TOK-en-10,NAST-en-mijesanje NAST-en-raspon RUP-en-sredina-prikaz KVAR-en-revizija VID-en-formula VID-en-ulazi SAD-en-izbor-minimum PRN-en-izbor1 PRN-en-brojevi,snimci/ekran_1920_100_en/izbor.png
+projekat,Projekat s odabirom i rezultatima,fr,ProjectWindow,PASS,FAIL,TOK-fr-06 TOK-fr-07 TOK-fr-09 TOK-fr-10,NAST-fr-mijesanje NAST-fr-raspon RUP-fr-sredina-prikaz KVAR-fr-revizija VID-fr-formula VID-fr-ulazi SAD-fr-izbor-minimum PRN-fr-izbor1 PRN-fr-brojevi,snimci/ekran_1920_100_fr/izbor.png
+osnovni,Osnovni parametri,ba,ParameterCatalog,PASS,FAIL,CAT-ba-kategorije-basic OWN-ba-unesi-Xqa OWN-ba-restart-Xqa,CATNEG-ba-bez-jedinice CATNEG-ba-sudar-metoda OBR-ba-basic-zastita OBR-ba-basic-sirina PRN-ba-opis,snimci/ekran_1920_100_ba/osnovni.png
+osnovni,Osnovni parametri,en,ParameterCatalog,PASS,FAIL,CAT-en-kategorije-basic OWN-en-unesi-Xqa OWN-en-restart-Xqa,CATNEG-en-bez-jedinice CATNEG-en-sudar-metoda OBR-en-basic-zastita OBR-en-basic-sirina PRN-en-opis,snimci/ekran_1920_100_en/osnovni.png
+osnovni,Osnovni parametri,fr,ParameterCatalog,PASS,FAIL,CAT-fr-kategorije-basic OWN-fr-unesi-Xqa OWN-fr-restart-Xqa,CATNEG-fr-bez-jedinice CATNEG-fr-sudar-metoda OBR-fr-basic-zastita OBR-fr-basic-sirina PRN-fr-opis,snimci/ekran_1920_100_fr/osnovni.png
+promjenjivi,Promjenjivi parametri,ba,ParameterCatalog,PASS,FAIL,CAT-ba-kategorije-changable OWN-ba-unesi-Kqa OWN-ba-restart-Kqa,CATNEG-ba-sudar-osnovni OBR-ba-changable-zastita OBR-ba-changable-sirina OST-ba-koef-kvar,snimci/ekran_1920_100_ba/promjenjivi.png
+promjenjivi,Promjenjivi parametri,en,ParameterCatalog,PASS,FAIL,CAT-en-kategorije-changable OWN-en-unesi-Kqa OWN-en-restart-Kqa,CATNEG-en-sudar-osnovni OBR-en-changable-zastita OBR-en-changable-sirina OST-en-koef-kvar,snimci/ekran_1920_100_en/promjenjivi.png
+promjenjivi,Promjenjivi parametri,fr,ParameterCatalog,PASS,FAIL,CAT-fr-kategorije-changable OWN-fr-unesi-Kqa OWN-fr-restart-Kqa,CATNEG-fr-sudar-osnovni OBR-fr-changable-zastita OBR-fr-changable-sirina OST-fr-koef-kvar,snimci/ekran_1920_100_fr/promjenjivi.png
+katalog,Metode,ba,MethodCatalog,PASS,FAIL,CAT-ba-menija-sve CAT-ba-projekta-sve OWN-ba-restart-QAET,CATNEG-ba-sudar-parametar KAT2-ba-sukob CATNEG-ba-redoslijed MJE-ba-unos PRN-ba-upis PRN-ba-ponovo OST-ba-metoda-kvar STU-ba-fao56-wind_height,snimci/ekran_1920_100_ba/katalog.png
+katalog,Metode,en,MethodCatalog,PASS,FAIL,CAT-en-menija-sve CAT-en-projekta-sve OWN-en-restart-QAET,CATNEG-en-sudar-parametar KAT2-en-sukob CATNEG-en-redoslijed MJE-en-unos PRN-en-upis PRN-en-ponovo OST-en-metoda-kvar STU-en-fao56-wind_height,snimci/ekran_1920_100_en/katalog.png
+katalog,Metode,fr,MethodCatalog,PASS,FAIL,CAT-fr-menija-sve CAT-fr-projekta-sve OWN-fr-restart-QAET,CATNEG-fr-sudar-parametar KAT2-fr-sukob CATNEG-fr-redoslijed MJE-fr-unos PRN-fr-upis PRN-fr-ponovo OST-fr-metoda-kvar STU-fr-fao56-wind_height,snimci/ekran_1920_100_fr/katalog.png
+formula,Editor formule,ba,FormulaEditor,PASS,FAIL,MATH-ba-slozena VIS-ba-potvrda MATH-ba-ponovo,MATH-ba-nedovrsen-stepen LIVE-ba-simbol-1 SAD-ba-formula-minimum RUB-ba-formula-js RUB-ba-formula-html,snimci/ekran_1920_100_ba/formula.png
+formula,Editor formule,en,FormulaEditor,PASS,FAIL,MATH-en-slozena VIS-en-potvrda MATH-en-ponovo,MATH-en-nedovrsen-stepen LIVE-en-simbol-1 SAD-en-formula-minimum RUB-en-formula-js RUB-en-formula-html,snimci/ekran_1920_100_en/formula.png
+formula,Editor formule,fr,FormulaEditor,PASS,FAIL,MATH-fr-slozena VIS-fr-potvrda MATH-fr-ponovo,MATH-fr-nedovrsen-stepen LIVE-fr-simbol-1 SAD-fr-formula-minimum RUB-fr-formula-js RUB-fr-formula-html,snimci/ekran_1920_100_fr/formula.png
+korak,Korak formule,ba,QDialog,PASS,PASS,MATH-ba-korak MATH-ba-korak-ponovo,CATNEG-ba-step-sym CATNEG-ba-step-txt DLG-ba-korak,snimci/ekran_1920_100_ba/korak.png
+korak,Korak formule,en,QDialog,PASS,PASS,MATH-en-korak MATH-en-korak-ponovo,CATNEG-en-step-sym CATNEG-en-step-txt DLG-en-korak,snimci/ekran_1920_100_en/korak.png
+korak,Korak formule,fr,QDialog,PASS,PASS,MATH-fr-korak MATH-fr-korak-ponovo,CATNEG-fr-step-sym CATNEG-fr-step-txt DLG-fr-korak,snimci/ekran_1920_100_fr/korak.png
+opcije,Koeficijenti i izbor raspodjele,ba,QDialog,PASS,FAIL,SEL-ba-jedan-koef TOK-ba-10,SEL-ba-opcija-izvor SEL-ba-kratko,snimci/ekran_1920_100_ba/raspodjela.png
+opcije,Koeficijenti i izbor raspodjele,en,QDialog,PASS,FAIL,SEL-en-jedan-koef TOK-en-10,SEL-en-opcija-izvor SEL-en-kratko,snimci/ekran_1920_100_en/raspodjela.png
+opcije,Koeficijenti i izbor raspodjele,fr,QDialog,PASS,FAIL,SEL-fr-jedan-koef TOK-fr-10,SEL-fr-opcija-izvor SEL-fr-kratko,snimci/ekran_1920_100_fr/raspodjela.png
+o-programu,O programu,ba,AboutWindow,PASS,PASS,UI-ba-about-0 UI-ba-about-1 UI-ba-about-2 UI-ba-about-3,UI-ba-x-Ctrl+A LIVE-ba-about-2,snimci/ekran_1920_100_ba/o-programu-0.png
+o-programu,O programu,en,AboutWindow,PASS,PASS,UI-en-about-0 UI-en-about-1 UI-en-about-2 UI-en-about-3,UI-en-x-Ctrl+A LIVE-en-about-2,snimci/ekran_1920_100_en/o-programu-0.png
+o-programu,O programu,fr,AboutWindow,PASS,PASS,UI-fr-about-0 UI-fr-about-1 UI-fr-about-2 UI-fr-about-3,UI-fr-x-Ctrl+A LIVE-fr-about-2,snimci/ekran_1920_100_fr/o-programu-0.png
+pomoc,Uputstvo,ba,ManualWindow,PASS,FAIL,HELP-ba-start HELP-ba-results HELP-ba-formula,HELP-ba-video-nevaljan HELP-ba-live-2 HELP-ba-x SAD-ba-uputstvo-minimum,snimci/ekran_1920_100_ba/uputstvo.png
+pomoc,Uputstvo,en,ManualWindow,PASS,FAIL,HELP-en-start HELP-en-results HELP-en-formula,HELP-en-video-nevaljan HELP-en-live-2 HELP-en-x SAD-en-uputstvo-minimum,snimci/ekran_1920_100_en/uputstvo.png
+pomoc,Uputstvo,fr,ManualWindow,PASS,FAIL,HELP-fr-start HELP-fr-results HELP-fr-formula,HELP-fr-video-nevaljan HELP-fr-live-2 HELP-fr-x SAD-fr-uputstvo-minimum,snimci/ekran_1920_100_fr/uputstvo.png
+slika,Uvećanje slike u uputstvu,ba,HTML dialog,PASS,PASS,HELP-ba-formula-zoom,HELP-ba-settings-zoom HELP-ba-results-zoom,snimci/pomoc_ba/formula-slika.png
+slika,Uvećanje slike u uputstvu,en,HTML dialog,PASS,PASS,HELP-en-formula-zoom,HELP-en-settings-zoom HELP-en-results-zoom,snimci/pomoc_en/formula-slika.png
+slika,Uvećanje slike u uputstvu,fr,HTML dialog,PASS,PASS,HELP-fr-formula-zoom,HELP-fr-settings-zoom HELP-fr-results-zoom,snimci/pomoc_fr/formula-slika.png
+folder,Odredište novog projekta,ba,QFileDialog,PASS,PASS,TOK-ba-02,DLG-ba-folder PR-ba-odustani-folder,snimci/ekran_1920_100_ba/folder.png
+folder,Odredište novog projekta,en,QFileDialog,PASS,PASS,TOK-en-02,DLG-en-folder PR-en-odustani-folder,snimci/ekran_1920_100_en/folder.png
+folder,Odredište novog projekta,fr,QFileDialog,PASS,PASS,TOK-fr-02,DLG-fr-folder PR-fr-odustani-folder,snimci/ekran_1920_100_fr/folder.png
+vanjski,Odabir postojećeg foldera,ba,QFileDialog,PASS,PASS,PR-ba-vanjski,PR-ba-odustani-vanjski PR-ba-bez-json PR-ba-bez-xlsx,snimci/dodatni_1920_ba/vanjski.png
+vanjski,Odabir postojećeg foldera,en,QFileDialog,PASS,PASS,PR-en-vanjski,PR-en-odustani-vanjski PR-en-bez-json PR-en-bez-xlsx,snimci/dodatni_1920_en/vanjski.png
+vanjski,Odabir postojećeg foldera,fr,QFileDialog,PASS,PASS,PR-fr-vanjski,PR-fr-odustani-vanjski PR-fr-bez-json PR-fr-bez-xlsx,snimci/dodatni_1920_fr/vanjski.png
+fajl,Odabir ulaza,ba,QFileDialog,PASS,PASS,TOK-ba-03,PR-ba-zamjena DLG-ba-izbor,snimci/ekran_1920_100_ba/fajl.png
+fajl,Odabir ulaza,en,QFileDialog,PASS,PASS,TOK-en-03,PR-en-zamjena DLG-en-izbor,snimci/ekran_1920_100_en/fajl.png
+fajl,Odabir ulaza,fr,QFileDialog,PASS,PASS,TOK-fr-03,PR-fr-zamjena DLG-fr-izbor,snimci/ekran_1920_100_fr/fajl.png
+primjer,Izvoz primjera,ba,QFileDialog,PASS,FAIL,EX-ba-hs-csv EX-ba-q24-csv,DLG-ba-x-primjer OBR-ba-primjer-zastita OBR-ba-primjer-oporavak OBR-ba-primjer-data.json OBR-ba-primjer-data.xlsx,snimci/dodatni_1920_ba/primjer.png
+primjer,Izvoz primjera,en,QFileDialog,PASS,FAIL,EX-en-hs-csv EX-en-q24-csv,DLG-en-x-primjer OBR-en-primjer-zastita OBR-en-primjer-oporavak OBR-en-primjer-data.json OBR-en-primjer-data.xlsx,snimci/dodatni_1920_en/primjer.png
+primjer,Izvoz primjera,fr,QFileDialog,PASS,FAIL,EX-fr-hs-csv EX-fr-q24-csv,DLG-fr-x-primjer OBR-fr-primjer-zastita OBR-fr-primjer-oporavak OBR-fr-primjer-data.json OBR-fr-primjer-data.xlsx,snimci/dodatni_1920_fr/primjer.png
+izvoz,Izvoz rezultata,ba,QFileDialog,PASS,FAIL,DST-ba-xlsx DST-ba-csv DST-ba-tsv DST-ba-txt,DST-ba-projekt-podaci DST-ba-projekt-opis DST-ba-projekt-rezultat DST-ba-filter-pdf,snimci/ekran_1920_100_ba/izvoz.png
+izvoz,Izvoz rezultata,en,QFileDialog,PASS,FAIL,DST-en-xlsx DST-en-csv DST-en-tsv DST-en-txt,DST-en-projekt-podaci DST-en-projekt-opis DST-en-projekt-rezultat DST-en-filter-pdf,snimci/ekran_1920_100_en/izvoz.png
+izvoz,Izvoz rezultata,fr,QFileDialog,PASS,FAIL,DST-fr-xlsx DST-fr-csv DST-fr-tsv DST-fr-txt,DST-fr-projekt-podaci DST-fr-projekt-opis DST-fr-projekt-rezultat DST-fr-filter-pdf,snimci/ekran_1920_100_fr/izvoz.png
+prepisivanje,Potvrda prepisivanja,ba,QMessageBox,PASS,FAIL,DST-ba-da DST-ba-ne,DST-ba-otkazi OBR-ba-primjer-data.json OBR-ba-primjer-data.xlsx,snimci/dodatni_1920_ba/prepisivanje.png
+prepisivanje,Potvrda prepisivanja,en,QMessageBox,PASS,FAIL,DST-en-da DST-en-ne,DST-en-otkazi OBR-en-primjer-data.json OBR-en-primjer-data.xlsx,snimci/dodatni_1920_en/prepisivanje.png
+prepisivanje,Potvrda prepisivanja,fr,QMessageBox,PASS,FAIL,DST-fr-da DST-fr-ne,DST-fr-otkazi OBR-fr-primjer-data.json OBR-fr-primjer-data.xlsx,snimci/dodatni_1920_fr/prepisivanje.png
+upozorenje,Otvaranje neispravnog projekta,ba,QMessageBox,PASS,FAIL,PR-ba-bez-oba PR-ba-bez-xlsx PR-ba-bez-json,PR-ba-vanjski RUB-ba-kolone-poruka RUB-ba-knjiga-poruka RUB-ba-opis-poruka RUB-ba-uredeno-poruka,snimci/dodatni_1920_ba/upozorenje.png
+upozorenje,Otvaranje neispravnog projekta,en,QMessageBox,PASS,FAIL,PR-en-bez-oba PR-en-bez-xlsx PR-en-bez-json,PR-en-vanjski RUB-en-kolone-poruka RUB-en-knjiga-poruka RUB-en-opis-poruka RUB-en-uredeno-poruka,snimci/dodatni_1920_en/upozorenje.png
+upozorenje,Otvaranje neispravnog projekta,fr,QMessageBox,PASS,FAIL,PR-fr-bez-oba PR-fr-bez-xlsx PR-fr-bez-json,PR-fr-vanjski RUB-fr-kolone-poruka RUB-fr-knjiga-poruka RUB-fr-opis-poruka RUB-fr-uredeno-poruka,snimci/dodatni_1920_fr/upozorenje.png
+brisanje,Potvrda brisanja projekta,ba,QMessageBox,FAIL,FAIL,X11-ba-potvrda,PR-ba-brisanje-A-otkazi PR-ba-brisanje-B-ok SUK-ba-brisanje POT-ba-enter POT-ba-identitet POT-ba-opis,snimci/ekran_1920_100_ba/brisanje.png
+brisanje,Potvrda brisanja projekta,en,QMessageBox,FAIL,FAIL,X11-en-potvrda,PR-en-brisanje-A-otkazi PR-en-brisanje-B-ok SUK-en-brisanje POT-en-enter POT-en-identitet POT-en-opis,snimci/ekran_1920_100_en/brisanje.png
+brisanje,Potvrda brisanja projekta,fr,QMessageBox,FAIL,FAIL,X11-fr-potvrda,PR-fr-brisanje-A-otkazi PR-fr-brisanje-B-ok SUK-fr-brisanje POT-fr-enter POT-fr-identitet POT-fr-opis,snimci/ekran_1920_100_fr/brisanje.png
+potvrda-parametra,Potvrda brisanja parametra,ba,QMessageBox,PASS,FAIL,CATNEG-ba-brisi CATNEG-ba-ne-brisi,CATNEG-ba-zavisi-param ZBR-ba-osnovni ZBR-ba-koef,snimci/dodatni_1920_ba/potvrda-parametra.png
+potvrda-parametra,Potvrda brisanja parametra,en,QMessageBox,PASS,FAIL,CATNEG-en-brisi CATNEG-en-ne-brisi,CATNEG-en-zavisi-param ZBR-en-osnovni ZBR-en-koef,snimci/dodatni_1920_en/potvrda-parametra.png
+potvrda-parametra,Potvrda brisanja parametra,fr,QMessageBox,PASS,FAIL,CATNEG-fr-brisi CATNEG-fr-ne-brisi,CATNEG-fr-zavisi-param ZBR-fr-osnovni ZBR-fr-koef,snimci/dodatni_1920_fr/potvrda-parametra.png
+potvrda-metode,Potvrda brisanja metode,ba,QMessageBox,PASS,FAIL,CATNEG-ba-brisi-metoda CATNEG-ba-odustani-metoda,CATNEG-ba-zavisi-metoda ZBR-ba-metoda,snimci/dodatni_1920_ba/potvrda-metode.png
+potvrda-metode,Potvrda brisanja metode,en,QMessageBox,PASS,FAIL,CATNEG-en-brisi-metoda CATNEG-en-odustani-metoda,CATNEG-en-zavisi-metoda ZBR-en-metoda,snimci/dodatni_1920_en/potvrda-metode.png
+potvrda-metode,Potvrda brisanja metode,fr,QMessageBox,PASS,FAIL,CATNEG-fr-brisi-metoda CATNEG-fr-odustani-metoda,CATNEG-fr-zavisi-metoda ZBR-fr-metoda,snimci/dodatni_1920_fr/potvrda-metode.png

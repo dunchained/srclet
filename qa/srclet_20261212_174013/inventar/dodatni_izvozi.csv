@@ -1,0 +1,48 @@
+﻿ID,Jezik,Ćelije,Grafikon,Brojevi,Brojevi grafikona,Najveća razlika,Najveća razlika grafikona,Uspjeh,Zapis,Fajl
+ciklus-1,en,75,10,20,4,0.0,0.0,True,projekti/ciklusi/QA A/results/159373339f88412da628f07f2dd5257c.json,izvozi/ciklusi/ciklus-01.xlsx
+ciklus-2,fr,90,0,25,0,0.0,0.0,True,projekti/ciklusi/QA B/results/ea9b562c7e9b4e9dacc36a63d8a82637.json,izvozi/ciklusi/ciklus-02.csv
+ciklus-3,ba,75,0,20,0,0.0,0.0,True,projekti/ciklusi/QA A/results/78e8ea3ab8304004b86668e052c79be6.json,izvozi/ciklusi/ciklus-03.tsv
+ciklus-4,en,90,0,25,0,0.0,0.0,True,projekti/ciklusi/QA B/results/53db3cd975a54a71aee583701833b3a7.json,izvozi/ciklusi/ciklus-04.txt
+ciklus-5,fr,75,10,20,4,0.0,0.0,True,projekti/ciklusi/QA A/results/aeb7fab9f2174f65b4514d97796c9347.json,izvozi/ciklusi/ciklus-05.xlsx
+ciklus-6,ba,90,0,25,0,0.0,0.0,True,projekti/ciklusi/QA B/results/1674cce9b05645e09c85952a3df56bcf.json,izvozi/ciklusi/ciklus-06.csv
+ciklus-7,en,75,0,20,0,0.0,0.0,True,projekti/ciklusi/QA A/results/a9e41a13bdc847f488ace659fbb40d70.json,izvozi/ciklusi/ciklus-07.tsv
+ciklus-8,fr,90,0,25,0,0.0,0.0,True,projekti/ciklusi/QA B/results/1966f52b732a4386b70cbcb2f5f4acf2.json,izvozi/ciklusi/ciklus-08.txt
+ciklus-9,ba,75,10,20,4,0.0,0.0,True,projekti/ciklusi/QA A/results/72c566f75cda4082ab1468d7f614f95a.json,izvozi/ciklusi/ciklus-09.xlsx
+ciklus-10,en,90,0,25,0,0.0,0.0,True,projekti/ciklusi/QA B/results/74a2ae1b5d4149c1863b82b4bb08c484.json,izvozi/ciklusi/ciklus-10.csv
+ciklus-11,fr,75,0,20,0,0.0,0.0,True,projekti/ciklusi/QA A/results/94fc767c6c5f43d597c4a0ffa272bb36.json,izvozi/ciklusi/ciklus-11.tsv
+ciklus-12,ba,90,0,25,0,0.0,0.0,True,projekti/ciklusi/QA B/results/a10f6e8eeb6547e28c57f8af9245df25.json,izvozi/ciklusi/ciklus-12.txt
+ciklus-13,en,75,10,20,4,0.0,0.0,True,projekti/ciklusi/QA A/results/0a0395c27538473081f91b9bfab1b34e.json,izvozi/ciklusi/ciklus-13.xlsx
+ciklus-14,fr,90,0,25,0,0.0,0.0,True,projekti/ciklusi/QA B/results/13dc48181d844253a1ee53d36daa1215.json,izvozi/ciklusi/ciklus-14.csv
+ciklus-15,ba,75,0,20,0,0.0,0.0,True,projekti/ciklusi/QA A/results/9a07e64b6df74be2b94007f29be8175a.json,izvozi/ciklusi/ciklus-15.tsv
+ciklus-16,en,90,0,25,0,0.0,0.0,True,projekti/ciklusi/QA B/results/f42f8eee82824117aaf561d72dc76cca.json,izvozi/ciklusi/ciklus-16.txt
+ciklus-17,fr,75,10,20,4,0.0,0.0,True,projekti/ciklusi/QA A/results/64f1cf974d6f418da52570708cad31f2.json,izvozi/ciklusi/ciklus-17.xlsx
+ciklus-18,ba,90,0,25,0,0.0,0.0,True,projekti/ciklusi/QA B/results/b269e3f79f704e5499949a781ed4b17d.json,izvozi/ciklusi/ciklus-18.csv
+ciklus-19,en,75,0,20,0,0.0,0.0,True,projekti/ciklusi/QA A/results/99e0780ce302449b94b5d368b5f6a674.json,izvozi/ciklusi/ciklus-19.tsv
+ciklus-20,fr,90,0,25,0,0.0,0.0,True,projekti/ciklusi/QA B/results/a31d010c12264a589b0d339987c13825.json,izvozi/ciklusi/ciklus-20.txt
+ciklus-21,ba,75,10,20,4,0.0,0.0,True,projekti/ciklusi/QA A/results/24a9435d2bfa4e7b90d9c8de55dcc33d.json,izvozi/ciklusi/ciklus-21.xlsx
+ciklus-22,en,90,0,25,0,0.0,0.0,True,projekti/ciklusi/QA B/results/8fdc4c9ff03041eea08f28bab1161bcb.json,izvozi/ciklusi/ciklus-22.csv
+ciklus-23,fr,75,0,20,0,0.0,0.0,True,projekti/ciklusi/QA A/results/5bc4eb48595442c1a5d3e5d1d7913a44.json,izvozi/ciklusi/ciklus-23.tsv
+ciklus-24,ba,90,0,25,0,0.0,0.0,True,projekti/ciklusi/QA B/results/965bcaaecbcf473084e9a1d8d9386aa6.json,izvozi/ciklusi/ciklus-24.txt
+stoljece-csv,ba,18015,0,6000,0,0.0,0.0,True,projekti/stoljece/QA Stoljeće/results/5ad2c63117c344339100ebe8818664a8.json,izvozi/stoljece/stoljece.csv
+stoljece-xlsx,ba,18015,2402,6000,1200,5.684341886080802e-14,5.551115123125783e-17,True,projekti/stoljece/QA Stoljeće/results/5ad2c63117c344339100ebe8818664a8.json,izvozi/stoljece/stoljece.xlsx
+ba-bez-csv,ba,75,0,20,0,0.0,0.0,True,projekti/odrediste_ba/results/f33e876297f6441ab3e983a8e4645867.json,izvozi/odrediste_ba/bez-csv.csv
+ba-bez-tsv,ba,75,0,20,0,0.0,0.0,True,projekti/odrediste_ba/results/f33e876297f6441ab3e983a8e4645867.json,izvozi/odrediste_ba/bez-tsv.tsv
+ba-bez-txt,ba,75,0,20,0,0.0,0.0,True,projekti/odrediste_ba/results/f33e876297f6441ab3e983a8e4645867.json,izvozi/odrediste_ba/bez-txt.txt
+ba-bez-xlsx,ba,75,10,20,4,0.0,0.0,True,projekti/odrediste_ba/results/f33e876297f6441ab3e983a8e4645867.json,izvozi/odrediste_ba/bez-xlsx.xlsx
+ba-nepodudaranje,ba,75,0,20,0,0.0,0.0,True,projekti/odrediste_ba/results/f33e876297f6441ab3e983a8e4645867.json,izvozi/odrediste_ba/nepodudaranje.csv
+ba-oporavak,ba,75,10,20,4,0.0,0.0,True,projekti/odrediste_ba/results/f33e876297f6441ab3e983a8e4645867.json,izvozi/odrediste_ba/oporavak.xlsx
+ba-testni,ba,75,0,20,0,0.0,0.0,True,projekti/odrediste_ba/results/f33e876297f6441ab3e983a8e4645867.json,izvozi/odrediste_ba/testni.csv
+en-bez-csv,en,75,0,20,0,0.0,0.0,True,projekti/odrediste_en/results/bd63e05222184c9ba4da7d83c68fcec5.json,izvozi/odrediste_en/bez-csv.csv
+en-bez-tsv,en,75,0,20,0,0.0,0.0,True,projekti/odrediste_en/results/bd63e05222184c9ba4da7d83c68fcec5.json,izvozi/odrediste_en/bez-tsv.tsv
+en-bez-txt,en,75,0,20,0,0.0,0.0,True,projekti/odrediste_en/results/bd63e05222184c9ba4da7d83c68fcec5.json,izvozi/odrediste_en/bez-txt.txt
+en-bez-xlsx,en,75,10,20,4,0.0,0.0,True,projekti/odrediste_en/results/bd63e05222184c9ba4da7d83c68fcec5.json,izvozi/odrediste_en/bez-xlsx.xlsx
+en-nepodudaranje,en,75,0,20,0,0.0,0.0,True,projekti/odrediste_en/results/bd63e05222184c9ba4da7d83c68fcec5.json,izvozi/odrediste_en/nepodudaranje.csv
+en-oporavak,en,75,10,20,4,0.0,0.0,True,projekti/odrediste_en/results/bd63e05222184c9ba4da7d83c68fcec5.json,izvozi/odrediste_en/oporavak.xlsx
+en-testni,en,75,0,20,0,0.0,0.0,True,projekti/odrediste_en/results/bd63e05222184c9ba4da7d83c68fcec5.json,izvozi/odrediste_en/testni.csv
+fr-bez-csv,fr,75,0,20,0,0.0,0.0,True,projekti/odrediste_fr/results/2a9056ee5954433eb314d937d898efcf.json,izvozi/odrediste_fr/bez-csv.csv
+fr-bez-tsv,fr,75,0,20,0,0.0,0.0,True,projekti/odrediste_fr/results/2a9056ee5954433eb314d937d898efcf.json,izvozi/odrediste_fr/bez-tsv.tsv
+fr-bez-txt,fr,75,0,20,0,0.0,0.0,True,projekti/odrediste_fr/results/2a9056ee5954433eb314d937d898efcf.json,izvozi/odrediste_fr/bez-txt.txt
+fr-bez-xlsx,fr,75,10,20,4,0.0,0.0,True,projekti/odrediste_fr/results/2a9056ee5954433eb314d937d898efcf.json,izvozi/odrediste_fr/bez-xlsx.xlsx
+fr-nepodudaranje,fr,75,0,20,0,0.0,0.0,True,projekti/odrediste_fr/results/2a9056ee5954433eb314d937d898efcf.json,izvozi/odrediste_fr/nepodudaranje.csv
+fr-oporavak,fr,75,10,20,4,0.0,0.0,True,projekti/odrediste_fr/results/2a9056ee5954433eb314d937d898efcf.json,izvozi/odrediste_fr/oporavak.xlsx
+fr-testni,fr,75,0,20,0,0.0,0.0,True,projekti/odrediste_fr/results/2a9056ee5954433eb314d937d898efcf.json,izvozi/odrediste_fr/testni.csv

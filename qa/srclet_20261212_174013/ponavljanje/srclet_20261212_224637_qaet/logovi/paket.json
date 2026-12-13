@@ -1,0 +1,27 @@
+{
+  "izbor": "brza serija QAET",
+  "početak": "2026-12-12T22:46:37+01:00",
+  "obrađeno": {
+    "vlastite_ba": {
+      "kraj": "2026-12-12T22:46:57+01:00",
+      "izlaz": 0,
+      "gotov": true
+    },
+    "vlastite_en": {
+      "kraj": "2026-12-12T22:47:17+01:00",
+      "izlaz": 0,
+      "gotov": true
+    },
+    "vlastite_fr": {
+      "kraj": "2026-12-12T22:47:35+01:00",
+      "izlaz": 0,
+      "gotov": true
+    }
+  },
+  "završen": true,
+  "preostalo": [],
+  "ishodi": {
+    "FAIL": 3
+  },
+  "kraj": "2026-12-12T22:47:35+01:00"
+}

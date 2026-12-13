@@ -1,0 +1,512 @@
+{
+  "format_version": 1,
+  "timestamp": "2026-12-12T18:10:56+00:00",
+  "method": {
+    "id": "hs",
+    "name": "Hargreaves–Samani (1985)",
+    "symbol": "HS",
+    "unit": "mm/month",
+    "group": "eto",
+    "output": "ET0",
+    "parameters": {
+      "kRs": 0.17
+    },
+    "source": "Čadro (2019), (28)",
+    "expression": [
+      "Multiply",
+      [
+        "Multiply",
+        [
+          "Multiply",
+          [
+            "Multiply",
+            [
+              "Multiply",
+              [
+                "Multiply",
+                "d",
+                0.0135
+              ],
+              "kRs"
+            ],
+            0.408
+          ],
+          "Ra"
+        ],
+        [
+          "Add",
+          "Tmean",
+          17.8
+        ]
+      ],
+      [
+        "Sqrt",
+        [
+          "Subtract",
+          "Tmax",
+          "Tmin"
+        ]
+      ]
+    ],
+    "latex": "\\left(\\left(\\left(\\left(\\left(\\left(d\\cdot 0.0135\\right)\\cdot \\mathrm{kRs}\\right)\\cdot 0.408\\right)\\cdot \\mathrm{Ra}\\right)\\cdot \\left(\\mathrm{Tmean}+17.8\\right)\\right)\\cdot \\sqrt{\\left(\\mathrm{Tmax}-\\mathrm{Tmin}\\right)}\\right)",
+    "version": 1,
+    "type": "a",
+    "description": "Čadro (2019), (28)",
+    "method_conditions": "",
+    "method_formula": "\\left(\\left(\\left(\\left(\\left(\\left(d\\cdot 0.0135\\right)\\cdot \\mathrm{kRs}\\right)\\cdot 0.408\\right)\\cdot \\mathrm{Ra}\\right)\\cdot \\left(\\mathrm{Tmean}+17.8\\right)\\right)\\cdot \\sqrt{\\left(\\mathrm{Tmax}-\\mathrm{Tmin}\\right)}\\right)",
+    "formula_math": [
+      "Multiply",
+      [
+        "Multiply",
+        [
+          "Multiply",
+          [
+            "Multiply",
+            [
+              "Multiply",
+              [
+                "Multiply",
+                "d",
+                0.0135
+              ],
+              "kRs"
+            ],
+            0.408
+          ],
+          "Ra"
+        ],
+        [
+          "Add",
+          "Tmean",
+          17.8
+        ]
+      ],
+      [
+        "Sqrt",
+        [
+          "Subtract",
+          "Tmax",
+          "Tmin"
+        ]
+      ]
+    ],
+    "basic_parameters": "Ra, Tmax, Tmean, Tmin, d",
+    "changable_parameters": "kRs",
+    "other_methods": "",
+    "eto_methods": "",
+    "category": "other"
+  },
+  "formula_revision": "0c43101219de079652c6a03ad53ff11eb1723fbe182bd14a29329ee1d546c475",
+  "rows": [
+    {
+      "year": 1995,
+      "month": 1,
+      "inputs": {
+        "d": 31,
+        "Tmin": -5.20341,
+        "Tmean": -1.15156,
+        "Tmax": 2.90028,
+        "Ra": 12.36158170087502
+      },
+      "value": 17.005662089644368,
+      "missing": []
+    },
+    {
+      "year": 1995,
+      "month": 2,
+      "inputs": {
+        "d": 28,
+        "Tmin": -6.43311,
+        "Tmean": -1.47253,
+        "Tmax": 3.48804,
+        "Ra": 17.87020680671
+      },
+      "value": 24.0951905532565,
+      "missing": []
+    },
+    {
+      "year": 1995,
+      "month": 3,
+      "inputs": {
+        "d": 31,
+        "Tmin": -1.06974,
+        "Tmean": 4.37564,
+        "Tmax": 9.82101,
+        "Ra": 25.18579131491296
+      },
+      "value": 53.50140712122115,
+      "missing": []
+    },
+    {
+      "year": 1995,
+      "month": 4,
+      "inputs": {
+        "d": 30,
+        "Tmin": 4.73514,
+        "Tmean": 10.83512,
+        "Tmax": 16.9351,
+        "Ra": 33.431847988987116
+      },
+      "value": 93.92964953910709,
+      "missing": []
+    },
+    {
+      "year": 1995,
+      "month": 5,
+      "inputs": {
+        "d": 31,
+        "Tmin": 9.02671,
+        "Tmean": 15.57477,
+        "Tmax": 22.12284,
+        "Ra": 39.29199077990495
+      },
+      "value": 137.75213875473074,
+      "missing": []
+    },
+    {
+      "year": 1995,
+      "month": 6,
+      "inputs": {
+        "d": 30,
+        "Tmin": 14.74823,
+        "Tmean": 21.60439,
+        "Tmax": 28.46056,
+        "Ra": 41.86873859820335
+      },
+      "value": 171.61459571000174,
+      "missing": []
+    },
+    {
+      "year": 1995,
+      "month": 7,
+      "inputs": {
+        "d": 31,
+        "Tmin": 16.47852,
+        "Tmean": 23.0444,
+        "Tmax": 29.61027,
+        "Ra": 40.63952003458195
+      },
+      "value": 174.60108602611132,
+      "missing": []
+    },
+    {
+      "year": 1995,
+      "month": 8,
+      "inputs": {
+        "d": 31,
+        "Tmin": 13.57603,
+        "Tmean": 20.26426,
+        "Tmax": 26.95249,
+        "Ra": 35.7664200848222
+      },
+      "value": 144.5333299707319,
+      "missing": []
+    },
+    {
+      "year": 1995,
+      "month": 9,
+      "inputs": {
+        "d": 30,
+        "Tmin": 10.96191,
+        "Tmean": 16.60782,
+        "Tmax": 22.25373,
+        "Ra": 28.168956584586105
+      },
+      "value": 91.49007824122714,
+      "missing": []
+    },
+    {
+      "year": 1995,
+      "month": 10,
+      "inputs": {
+        "d": 31,
+        "Tmin": 4.11531,
+        "Tmean": 9.34902,
+        "Tmax": 14.58274,
+        "Ra": 20.10765175839079
+      },
+      "value": 51.267258229994866,
+      "missing": []
+    },
+    {
+      "year": 1995,
+      "month": 11,
+      "inputs": {
+        "d": 30,
+        "Tmin": -1.31565,
+        "Tmean": 4.19393,
+        "Tmax": 9.70351,
+        "Ra": 13.638105985989366
+      },
+      "value": 27.970179398108478,
+      "missing": []
+    },
+    {
+      "year": 1995,
+      "month": 12,
+      "inputs": {
+        "d": 31,
+        "Tmin": -4.52261,
+        "Tmean": 0.68732,
+        "Tmax": 5.89725,
+        "Ra": 10.92958919934455
+      },
+      "value": 18.932731946749744,
+      "missing": []
+    },
+    {
+      "year": 1996,
+      "month": 1,
+      "inputs": {
+        "d": 31,
+        "Tmin": -5.51197,
+        "Tmean": -1.57545,
+        "Tmax": 2.36107,
+        "Ra": 12.36158170087502
+      },
+      "value": 16.33512565263879,
+      "missing": []
+    },
+    {
+      "year": 1996,
+      "month": 2,
+      "inputs": {
+        "d": 29,
+        "Tmin": -3.58664,
+        "Tmean": 0.51385,
+        "Tmax": 4.61435,
+        "Ra": 17.87020680671
+      },
+      "value": 25.449732583790485,
+      "missing": []
+    },
+    {
+      "year": 1996,
+      "month": 3,
+      "inputs": {
+        "d": 31,
+        "Tmin": 0.27883,
+        "Tmean": 5.76907,
+        "Tmax": 11.25931,
+        "Ra": 25.463577118124462
+      },
+      "value": 57.72674486320042,
+      "missing": []
+    },
+    {
+      "year": 1996,
+      "month": 4,
+      "inputs": {
+        "d": 30,
+        "Tmin": 4.89525,
+        "Tmean": 10.28531,
+        "Tmax": 15.67538,
+        "Ra": 33.67086471016909
+      },
+      "value": 87.21869783200549,
+      "missing": []
+    },
+    {
+      "year": 1996,
+      "month": 5,
+      "inputs": {
+        "d": 31,
+        "Tmin": 11.63311,
+        "Tmean": 17.52503,
+        "Tmax": 23.41696,
+        "Ra": 39.43415503961263
+      },
+      "value": 138.80439852074647,
+      "missing": []
+    },
+    {
+      "year": 1996,
+      "month": 6,
+      "inputs": {
+        "d": 30,
+        "Tmin": 16.14781,
+        "Tmean": 23.07834,
+        "Tmax": 30.00888,
+        "Ra": 41.886965911015395
+      },
+      "value": 179.074868493713,
+      "missing": []
+    },
+    {
+      "year": 1996,
+      "month": 7,
+      "inputs": {
+        "d": 31,
+        "Tmin": 15.52892,
+        "Tmean": 22.47031,
+        "Tmax": 29.4117,
+        "Ra": 40.536627333788644
+      },
+      "value": 176.55310210958348,
+      "missing": []
+    },
+    {
+      "year": 1996,
+      "month": 8,
+      "inputs": {
+        "d": 31,
+        "Tmin": 15.09797,
+        "Tmean": 21.51459,
+        "Tmax": 27.93121,
+        "Ra": 35.55626536773187
+      },
+      "value": 145.35922360681568,
+      "missing": []
+    },
+    {
+      "year": 1996,
+      "month": 9,
+      "inputs": {
+        "d": 30,
+        "Tmin": 12.13988,
+        "Tmean": 17.87993,
+        "Tmax": 23.61999,
+        "Ra": 27.89805722379571
+      },
+      "value": 94.74037224897336,
+      "missing": []
+    },
+    {
+      "year": 1996,
+      "month": 10,
+      "inputs": {
+        "d": 31,
+        "Tmin": 6.48306,
+        "Tmean": 12.38715,
+        "Tmax": 18.29124,
+        "Ra": 19.85613630778907
+      },
+      "value": 59.787843279933256,
+      "missing": []
+    },
+    {
+      "year": 1996,
+      "month": 11,
+      "inputs": {
+        "d": 30,
+        "Tmin": 0.71325,
+        "Tmean": 5.89551,
+        "Tmax": 11.07778,
+        "Ra": 13.485698797073475
+      },
+      "value": 28.89870822083742,
+      "missing": []
+    },
+    {
+      "year": 1996,
+      "month": 12,
+      "inputs": {
+        "d": 31,
+        "Tmin": -4.57979,
+        "Tmean": 0.06758,
+        "Tmax": 4.71495,
+        "Ra": 10.908050201312836
+      },
+      "value": 17.247892352344742,
+      "missing": []
+    }
+  ],
+  "input_period": [
+    "1995-01",
+    "1996-12"
+  ],
+  "input_result": "",
+  "station_metadata": {
+    "weather_station": "",
+    "weather_station_country": "",
+    "weather_station_latitude": "",
+    "weather_station_longitude": "",
+    "weather_station_elevation": "",
+    "project_description": "",
+    "skip_rows": "1",
+    "source_file": "m24.csv",
+    "import_columns": [
+      {
+        "header": "Year",
+        "id": "Year"
+      },
+      {
+        "header": "Month",
+        "id": "Month"
+      },
+      {
+        "header": "Tmin",
+        "id": "Tmin"
+      },
+      {
+        "header": "Tmax",
+        "id": "Tmax"
+      },
+      {
+        "header": "Tmean",
+        "id": "Tmean"
+      },
+      {
+        "header": "PRCP",
+        "id": "PRCP"
+      },
+      {
+        "header": "z",
+        "id": "z"
+      },
+      {
+        "header": "Φ",
+        "id": "Φ"
+      },
+      {
+        "header": "u2",
+        "id": "u2"
+      },
+      {
+        "header": "RHmean",
+        "id": "RHmean"
+      },
+      {
+        "header": "Rs",
+        "id": "Rs"
+      },
+      {
+        "header": "Rn",
+        "id": "Rn"
+      },
+      {
+        "header": "G",
+        "id": "G"
+      },
+      {
+        "header": "kRs",
+        "id": "kRs"
+      },
+      {
+        "header": "offset",
+        "id": "offset"
+      }
+    ],
+    "decimal": ".",
+    "delimiter": "auto",
+    "format_version": 2,
+    "columns": [
+      "Year",
+      "Month",
+      "Tmin",
+      "Tmax",
+      "Tmean",
+      "PRCP",
+      "z",
+      "Φ",
+      "u2",
+      "RHmean",
+      "Rs",
+      "Rn",
+      "G",
+      "kRs",
+      "offset"
+    ]
+  },
+  "station": ""
+}

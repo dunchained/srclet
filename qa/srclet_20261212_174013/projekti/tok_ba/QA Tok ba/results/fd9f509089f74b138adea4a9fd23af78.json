@@ -1,0 +1,258 @@
+{
+  "format_version": 1,
+  "timestamp": "2026-12-12T16:48:28+00:00",
+  "method": {
+    "id": "weibull_normal",
+    "name": "Weibull (1939)",
+    "symbol": "weibull_normal",
+    "unit": "mm/month",
+    "group": "frequency",
+    "output": null,
+    "parameters": {
+      "month": 8.0,
+      "years": 10.0
+    },
+    "source": "Čadro (2019), §5.1.2.3, (32)",
+    "expression": [
+      "Divide",
+      "r",
+      [
+        "Add",
+        "n",
+        1
+      ]
+    ],
+    "latex": "\\frac{r}{\\left(n+1\\right)}",
+    "version": 1,
+    "engine": "frequency",
+    "inputs": [
+      "Deficit"
+    ],
+    "distribution": "normal",
+    "order": 3,
+    "type": "a",
+    "description": "Čadro (2019), §5.1.2.3, (32)",
+    "method_conditions": "",
+    "method_formula": "\\frac{r}{\\left(n+1\\right)}",
+    "formula_math": [
+      "Divide",
+      "r",
+      [
+        "Add",
+        "n",
+        1
+      ]
+    ],
+    "basic_parameters": "Deficit",
+    "changable_parameters": "month, years",
+    "other_methods": "",
+    "eto_methods": "",
+    "category": "other",
+    "series": "Deficit"
+  },
+  "formula_revision": "73dd42573f19c06126cc1e5343112b744ca99d3bc43963c595d247cb26b69a0f",
+  "rows": [
+    {
+      "year": null,
+      "month": 8,
+      "value": 80.07414688778664,
+      "missing": [],
+      "inputs": {
+        "n": 12,
+        "period": 10.0
+      },
+      "outputs": {
+        "RMSE": 3.855279116434885,
+        "q24 (31 d, L/s/ha)": 0.29896261532178403
+      },
+      "series": [
+        [
+          2000,
+          61.34958242640099
+        ],
+        [
+          2001,
+          77.86425340968012
+        ],
+        [
+          2002,
+          68.60680461718573
+        ],
+        [
+          2003,
+          46.67722441554709
+        ],
+        [
+          2004,
+          32.52772936513499
+        ],
+        [
+          2005,
+          38.951246222486674
+        ],
+        [
+          2006,
+          60.74991147579272
+        ],
+        [
+          2007,
+          76.63051419039311
+        ],
+        [
+          2008,
+          73.1990604371895
+        ],
+        [
+          2009,
+          53.00240706033435
+        ],
+        [
+          2010,
+          34.699860287466635
+        ],
+        [
+          2011,
+          34.992991202938384
+        ]
+      ],
+      "plotting_positions": [
+        [
+          77.86425340968012,
+          0.07692307692307693
+        ],
+        [
+          76.63051419039311,
+          0.15384615384615385
+        ],
+        [
+          73.1990604371895,
+          0.23076923076923078
+        ],
+        [
+          68.60680461718573,
+          0.3076923076923077
+        ],
+        [
+          61.34958242640099,
+          0.38461538461538464
+        ],
+        [
+          60.74991147579272,
+          0.46153846153846156
+        ],
+        [
+          53.00240706033435,
+          0.5384615384615384
+        ],
+        [
+          46.67722441554709,
+          0.6153846153846154
+        ],
+        [
+          38.951246222486674,
+          0.6923076923076923
+        ],
+        [
+          34.992991202938384,
+          0.7692307692307693
+        ],
+        [
+          34.699860287466635,
+          0.8461538461538461
+        ],
+        [
+          32.52772936513499,
+          0.9230769230769231
+        ]
+      ]
+    }
+  ],
+  "input_period": [
+    "2000-01",
+    "2011-12"
+  ],
+  "input_result": "92e29cb78d2c4306a8e1c1c395530a8e.json",
+  "station_metadata": {
+    "weather_station": "Sintetička stanica Čćžšđ",
+    "weather_station_country": "BiH",
+    "weather_station_latitude": "43.85",
+    "weather_station_longitude": "18.3",
+    "weather_station_elevation": "500",
+    "project_description": "Sintetički podaci za QA",
+    "skip_rows": "1",
+    "source_file": "workflow.csv",
+    "import_columns": [
+      {
+        "header": "Year",
+        "id": "Year"
+      },
+      {
+        "header": "Month",
+        "id": "Month"
+      },
+      {
+        "header": "Tmin",
+        "id": "Tmin"
+      },
+      {
+        "header": "Tmax",
+        "id": "Tmax"
+      },
+      {
+        "header": "Tmean",
+        "id": "Tmean"
+      },
+      {
+        "header": "PRCP",
+        "id": "PRCP"
+      },
+      {
+        "header": "z",
+        "id": "z"
+      },
+      {
+        "header": "Φ",
+        "id": "Φ"
+      },
+      {
+        "header": "u2",
+        "id": "u2"
+      },
+      {
+        "header": "RHmean",
+        "id": "RHmean"
+      },
+      {
+        "header": "Rs",
+        "id": "Rs"
+      },
+      {
+        "header": "Rn",
+        "id": "Rn"
+      },
+      {
+        "header": "G",
+        "id": "G"
+      }
+    ],
+    "decimal": ".",
+    "delimiter": "auto",
+    "format_version": 2,
+    "columns": [
+      "Year",
+      "Month",
+      "Tmin",
+      "Tmax",
+      "Tmean",
+      "PRCP",
+      "z",
+      "Φ",
+      "u2",
+      "RHmean",
+      "Rs",
+      "Rn",
+      "G"
+    ]
+  },
+  "station": "Sintetička stanica Čćžšđ"
+}

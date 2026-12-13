@@ -1,0 +1,100 @@
+{
+  "format_version": 1,
+  "timestamp": "2026-12-12T17:27:26+00:00",
+  "method": {
+    "group": "eto",
+    "name": "QA kopija · 1,5",
+    "symbol": "QACOPY",
+    "source": "Sintetički izraz · čćžšđ, été",
+    "unit": "mm",
+    "output": "ET0",
+    "latex": "Kqa * Xqa",
+    "expression": [
+      "Multiply",
+      "Kqa",
+      "Xqa"
+    ],
+    "version": 1,
+    "parameters": {
+      "Kqa": 1.5
+    },
+    "state": {},
+    "prepare": "",
+    "inputs": [],
+    "type": "a",
+    "description": "Sintetički izraz · čćžšđ, été",
+    "method_conditions": "",
+    "formula_math": [
+      "Multiply",
+      "Kqa",
+      "Xqa"
+    ],
+    "method_formula": "Kqa * Xqa",
+    "basic_parameters": "Xqa",
+    "changable_parameters": "Kqa",
+    "other_methods": "",
+    "eto_methods": "",
+    "category": "other",
+    "id": "f968565fc3c04b96b7fa0d0b0dec3e50"
+  },
+  "formula_revision": "68cee0742aa57ab7031fafc8e353cb784677562b0a51827fe82585724dc15acd",
+  "rows": [
+    {
+      "year": 2023,
+      "month": 12,
+      "inputs": {
+        "Xqa": 20.0
+      },
+      "value": 30.0,
+      "missing": []
+    },
+    {
+      "year": 2024,
+      "month": 1,
+      "inputs": {
+        "Xqa": 40.0
+      },
+      "value": 60.0,
+      "missing": []
+    },
+    {
+      "year": 2024,
+      "month": 2,
+      "inputs": {
+        "Xqa": 30.0
+      },
+      "value": 45.0,
+      "missing": []
+    },
+    {
+      "year": 2024,
+      "month": 3,
+      "inputs": {
+        "Xqa": 10.0
+      },
+      "value": 15.0,
+      "missing": []
+    }
+  ],
+  "input_period": [
+    "2023-12",
+    "2024-03"
+  ],
+  "input_result": "",
+  "station_metadata": {
+    "weather_station": "Čapljina · sintetika bez mjerenja",
+    "weather_station_country": "",
+    "weather_station_latitude": "",
+    "weather_station_longitude": "",
+    "weather_station_elevation": "",
+    "project_description": "",
+    "format_version": 2,
+    "columns": [
+      "Year",
+      "Month",
+      "Xqa",
+      "PRCP"
+    ]
+  },
+  "station": "Čapljina · sintetika bez mjerenja"
+}

@@ -1,0 +1,350 @@
+﻿Ključ,Izvor,BA,EN,FR,Ulaz u interface.json
+language_name,English,Engleski,English,Anglais,True
+language_description,en,en,en,en,False
+//,WB Methods Window END,WB Methods Window END,WB Methods Window END,WB Methods Window END,False
+main_window_title,SRCLET,SRCLET,SRCLET,SRCLET,True
+menu_file,&File,&Datoteka,&File,&Fichier,True
+menu_file_settings,Settings,Postavke,Settings,Paramètres,True
+menu_file_settings_tooltip,Tooltip Settings,Postavke,Tooltip Settings,Paramètres,True
+menu_file_exit,Exit,Izlaz,Exit,Quitter,True
+menu_file_exit_tooltip,Tooltip Exit,Izlaz,Tooltip Exit,Quitter,True
+menu_project,&Project,&Projekat,&Project,&Projet,True
+menu_project_new_project,New project,Novi projekat,New project,Nouveau projet,True
+menu_project_new_project_tooltip,Tooltip New project,Novi projekat,Tooltip New project,Nouveau projet,True
+menu_project_open_project,Open existing project,Otvori postojeći projekat,Open existing project,Ouvrir un projet,True
+menu_project_open_project_tooltip,Tooltip Open existing project,Otvori postojeći projekat,Tooltip Open existing project,Ouvrir un projet,True
+menu_customize,&Customize,&Prilagodi,&Customize,&Personnaliser,True
+menu_customize_parameters,&Parameters,&Parametri,&Parameters,&Paramètres,True
+menu_customize_basic_parameters,Basic parameters,Osnovni parametri,Basic parameters,Paramètres de base,True
+menu_customize_basic_parameters_tooltip,Tooltip Basic parameters,Osnovni parametri,Tooltip Basic parameters,Paramètres de base,True
+menu_customize_changable_parameters,Changable parameters,Promjenjivi parametri,Adjustable parameters,Paramètres modifiables,True
+menu_customize_changable_parameters_tooltip,Tooltip Changable parameters,Promjenjivi parametri,Tooltip Adjustable parameters,Paramètres modifiables,True
+menu_customize_methods,&Methods,&Metode,&Methods,&Méthodes,True
+menu_customize_methods_eto,Evapotranspiration methods,Metode evapotranspiracije,Evapotranspiration methods,Méthodes d’évapotranspiration,True
+menu_customize_methods_eto_tooltip,Tooltip Evapotranspiration methods,Metode evapotranspiracije,Tooltip Evapotranspiration methods,Méthodes d’évapotranspiration,True
+menu_customize_methods_wb,Water balance methods,Metode vodnog bilansa,Water balance methods,Méthodes de bilan hydrique,True
+menu_customize_methods_wb_tooltip,Tooltip Water balance methods,Metode vodnog bilansa,Tooltip Water balance methods,Méthodes de bilan hydrique,True
+menu_customize_methods_others,Other methods,Ostale metode,Other methods,Autres méthodes,True
+menu_customize_methods_others_tooltip,Tooltip Other methods,Ostale metode,Tooltip Other methods,Autres méthodes,True
+menu_help,&Help,&Pomoć,&Help,&Aide,True
+menu_help_about,About,O programu,About,À propos,True
+menu_help_about_tooltip,Tooltip About,O programu,Tooltip About,À propos,True
+menu_help_manual,Manual,Uputstvo,Manual,Manuel,True
+menu_help_manual_tooltip,Tooltip Manual,Uputstvo,Tooltip Manual,Manuel,True
+settings_window_title,Settings,Postavke,Settings,Paramètres,True
+settings_window_menu_font,Menu font size:,Veličina slova menija:,Menu font size:,Police des menus :,True
+settings_window_text_font,Text font size:,Veličina slova teksta:,Text font size:,Police du texte :,True
+settings_window_input_font,Input font size:,Veličina slova pri unosu:,Input font size:,Police de saisie :,True
+settings_window_language,Select language:,Izaberite jezik:,Select language:,Choisir la langue :,True
+settings_window_btn_save,Save,Sačuvaj,Save,Enregistrer,True
+settings_window_btn_close,Close,Zatvori,Close,Fermer,True
+settings_window_groupbox,Available settings:,Postavke,Available settings:,Paramètres disponibles,True
+settings_window_message,Settings saved.,Postavke su sačuvane.,Settings saved.,Paramètres enregistrés.,True
+settings_window_message_caption,Settings...,Postavke,Settings...,Paramètres,True
+new_project_title,Create new project...,Kreiraj novi projekat…,Create new project...,Créer un projet…,True
+new_project_caption,Enter new project name:,Unesi naziv novog projekta,Enter new project name:,Saisir le nom du nouveau projet,True
+new_project_btn_create,Create project,Kreiraj projekat,Create project,Créer le projet,True
+new_project_btn_cancel,Cancel,Odustani,Cancel,Annuler,True
+new_project_message_name_title,Project name...,Naziv projekta…,Project name...,Nom du projet…,True
+new_project_message_name,There is a project with that name already...,Projekat s tim nazivom već postoji.,There is a project with that name already...,Un projet de ce nom existe déjà.,True
+new_project_message_empty_title,Project name...,Naziv projekta…,Project name...,Nom du projet…,True
+new_project_message_empty,Project name can not be empty...,Naziv projekta je obavezan.,Project name can not be empty...,Le nom du projet est obligatoire.,True
+new_project_2_title,Create new project: ,Kreiraj novi projekat ,Create new project: ,Créer un projet ,True
+new_project_2_data_caption,Project data file:,Datoteka s podacima projekta,Project data file:,Fichier de données du projet,True
+new_project_2_btn_browse,Browse,Pregledaj,Browse,Parcourir,True
+new_project_2_label_browse,No file selected.,Nijedna datoteka nije odabrana.,No file selected.,Aucun fichier sélectionné.,True
+new_project_2_btn_loadandcheck,Load file and check data,Učitaj datoteku i provjeri podatke,Load file and check data,Charger le fichier et vérifier les données,True
+new_project_2_label_loadandcheck,File not checked.,Datoteka još nije provjerena.,File not checked.,Le fichier n’a pas encore été vérifié.,True
+new_project_2_label_loaded,Data file: OK,Datoteka je ispravna,Data file: OK,Fichier valide,True
+new_project_2_file_dialog,Open data file...,Otvori datoteku s podacima…,Open data file...,Ouvrir un fichier de données…,True
+new_project_2_load_message,Please select data file...,Odaberi datoteku s podacima…,Please select data file...,Choisir un fichier de données…,True
+new_project_2_load_message_caption,Data file...,Datoteka s podacima…,Data file...,Fichier de données…,True
+new_project_2_browse_message,Data file not tabbex txt.,Datoteka nije tekst s tabulatorima.,Data file not tabbex txt.,Le fichier n’est pas un texte tabulé.,True
+new_project_2_browse_message_caption,Data file...,Datoteka s podacima…,Data file...,Fichier de données…,True
+new_project_2_description_caption,Short project description:,Opis projekta,Short project description:,Description du projet,True
+new_project_2_description_initial,Provide some short description of the project.,Unesi kratak opis projekta.,Provide some short description of the project.,Saisir une brève description du projet.,True
+new_project_2_btn_save_and_exit,Save project and exit,Sačuvaj projekat i zatvori,Save project and exit,Enregistrer le projet et fermer,True
+new_project_2_btn_save_and_exit_tooltip,Save project and exit,Sačuvaj projekat i zatvori,Save project and exit,Enregistrer le projet et fermer,True
+new_project_2_btn_save_and_open,Save and open project,Sačuvaj i otvori projekat,Save and open project,Enregistrer et ouvrir le projet,True
+new_project_2_btn_save_and_open_tooltip,Save and open project,Sačuvaj i otvori projekat,Save and open project,Enregistrer et ouvrir le projet,True
+new_project_2_btn_cancel,Cancel,Odustani,Cancel,Annuler,True
+new_project_2_btn_cancel_tooltip,Cancel,Odustani,Cancel,Annuler,True
+new_project_2_save_and_exit_message_caption,Success!,Sačuvano,Success!,Enregistré,True
+new_project_2_save_and_exit_message,Project saved...,Projekat je sačuvan.,Project saved...,Projet enregistré.,True
+new_project_2_save_and_open_message_caption,Success!,Sačuvano,Success!,Enregistré,True
+new_project_2_save_and_open_message,Project saved...,Projekat je sačuvan.,Project saved...,Projet enregistré.,True
+check_data_title,Check for data file: ,Provjeri datoteku s podacima ,Check for data file: ,Vérifier le fichier de données ,True
+check_data_select,Click to enter data type,Klikni za odabir vrste podataka,Click to enter data type,Cliquer pour choisir le type de données,True
+check_data_select_donotuse,Do not use...,Preskoči…,Do not use...,Ignorer…,True
+check_data_select_eto_method,ET0 Methods,Metode ET₀,ET0 Methods,Méthodes ET₀,True
+check_data_select_wb_method,WB Methods,Metode vodnog bilansa,WB Methods,Méthodes du bilan hydrique,True
+check_data_select_other_method,Other Methods,Ostale metode,Other Methods,Autres méthodes,True
+month,Month,Mjesec,Month,Mois,True
+year,Year,Godina,Year,Année,True
+check_data_data_options,Data options: ,Opcije podataka ,Data options: ,Options des données ,True
+check_data_station_name,Wather station name: ,Naziv meteorološke stanice ,Weather station name: ,Nom de la station météorologique ,True
+check_data_country,Country: ,Država ,Country: ,Pays ,True
+check_data_elevation,Weather station elevation (z): ,Nadmorska visina stanice (z) ,Weather station elevation (z): ,Altitude de la station (z) ,True
+check_data_elevation1,meters.,metri,meters.,mètres,True
+check_data_latitude,Weather station latitude (ϕ): ,Geografska širina stanice (ϕ) ,Weather station latitude (ϕ): ,Latitude de la station (ϕ) ,True
+check_data_latitude1,decimal degrees.,decimalni stepeni,decimal degrees.,degrés décimaux,True
+check_data_longitude,Weather station longitude (ϕ): ,Geografska dužina stanice (λ) ,Weather station longitude (ϕ): ,Longitude de la station (λ) ,True
+check_data_longitude1,decimal degrees.,decimalni stepeni,decimal degrees.,degrés décimaux,True
+check_data_number_of_rows,Skip number of rows: ,Broj redova za preskakanje ,Skip number of rows: ,Nombre de lignes à ignorer ,True
+check_data_begining_date,Data begining date: ,Početni datum ,Data begining date: ,Date de début ,True
+check_data_end_date,Data end date: ,Završni datum ,Data end date: ,Date de fin ,True
+check_data_num_rows,Number of rows: ,Broj redova ,Number of rows: ,Nombre de lignes ,True
+check_data_num_cols,Number of selected columns: ,Broj odabranih kolona ,Number of selected columns: ,Nombre de colonnes sélectionnées ,True
+check_data_btn_check_data,Check data,Provjeri podatke,Check data,Vérifier les données,True
+check_data_message,Fill the missing data...,Dopuni podatke koji nedostaju…,Fill the missing data...,Compléter les données manquantes…,True
+check_data_caption,Missing data...,Nedostaju podaci…,Missing data...,Données manquantes…,True
+check_data_message1,Data saved...,Podaci su sačuvani.,Data saved...,Données enregistrées.,True
+check_data_caption1,Successful...,Uspješno završeno.,Successful...,Opération réussie.,True
+check_data_btn_save_data,Save data,Sačuvaj podatke,Save data,Enregistrer les données,True
+check_data_btn_cancel,Cancel,Odustani,Cancel,Annuler,True
+check_data_msg_1,Number of rows and months ratio: OK,Broj redova odgovara broju mjeseci.,Number of rows and months ratio: OK,Le nombre de lignes correspond au nombre de mois.,True
+check_data_msg_2,Data shape: ,Dimenzije podataka ,Data shape: ,Dimensions du tableau ,True
+check_data_msg_3,Good to go...,Spremno za rad.,Good to go...,Prêt.,True
+check_data_msg_4,Number of rows and months ratio: NOT OK,Broj redova ne odgovara broju mjeseci.,Number of rows and months ratio: NOT OK,Le nombre de lignes ne correspond pas au nombre de mois.,True
+check_data_msg_5,Skiping the rows can help...,Preskoči redove ispred zaglavlja.,Skiping the rows can help...,Ignorer les lignes précédant l’en-tête.,True
+open_project_title,Open existing project...,Otvori postojeći projekat,Open existing project...,Ouvrir un projet,True
+open_project_caption,Select project from the list:,Izaberite projekat s liste,Select project from the list:,Sélectionner un projet,True
+open_project_description_caption,Short project description:,Opis projekta,Short project description:,Description du projet,True
+open_project_btn_caption,Do something with selected project...,Rad s projektom,Do something with selected project...,Actions,True
+open_project_btn_open,Open selected project...,Otvori projekat,Open selected project...,Ouvrir le projet,True
+open_project_btn_delete,Delete selected project...,Obriši projekat,Delete selected project...,Supprimer le projet,True
+open_project_btn_cancel,Cancel,Odustani,Cancel,Annuler,True
+open_project_delete_message,Are you sure you vant to delete project:,Obrisati projekat,Are you sure you want to delete project:,Supprimer le projet,True
+open_project_delete_message_title,Delete project?,Obrisati projekat?,Delete project?,Supprimer le projet ?,True
+open_project_delete_ok,Yes,Da,Yes,Oui,True
+open_project_delete_cancel,No,Ne,No,Non,True
+project_opened_title,Working with project: ,Otvoreni projekat ,Working with project: ,Projet en cours ,True
+project_opened_menu_file,File,Datoteka,File,Fichier,True
+project_opened_menu_exit,Exit,Izlaz,Exit,Quitter,True
+project_opened_widget_project_info,Project info: ,Podaci o projektu ,Project info: ,Informations sur le projet ,True
+project_opened_widget_data_info,data_info,Podaci,data_info,Données,True
+project_opened_widget_methods_info,methods_info,Metode,methods_info,Méthodes,True
+project_opened_widget_vizualization_options,viz_options,Opcije prikaza,viz_options,Options d’affichage,True
+project_opened_widget_export_save_calc,save_export_calc,Sačuvaj i izvezi proračun,save_export_calc,Enregistrer et exporter le calcul,True
+project_opened_widget_status_info,status_info,Status,status_info,État,True
+basic_parameters_widget_title,Parameters,Parametri,Parameters,Paramètres,True
+basic_parameters_new_addition,_new,_novi,_new,_nouveau,True
+basic_parameters_widget_caption,List of available parameters:,Dostupni parametri,List of available parameters:,Paramètres disponibles,True
+basic_parameters_widget_btn_add_new,Add new parameter,Dodaj parametar,Add new parameter,Ajouter un paramètre,True
+basic_parameters_widget_btn_add_new_inherit,Add new parameter based on selected,Novi parametar po uzoru na odabrani,Add new parameter based on selected,Dupliquer le paramètre sélectionné,True
+basic_parameters_widget_btn_delete,Delete selected parameter,Obriši odabrani parametar,Delete selected parameter,Supprimer le paramètre sélectionné,True
+basic_parameters_widget_parameter_caption,Parameter information:,Podaci o parametru,Parameter information:,Informations sur le paramètre,True
+basic_parameters_widget_parameter_btn_save_changes,Save changes,Sačuvaj izmjene,Save changes,Enregistrer les modifications,True
+basic_parameters_widget_parameter_btn_cancel_changes,Cancel changes,Poništi izmjene,Cancel changes,Annuler les modifications,True
+basic_parameters_widget_delete_msg_title,Delete parameter...,Brisanje parametra,Delete parameter...,Supprimer le paramètre,True
+basic_parameters_widget_delete_msg_message,Are you sure you want to delete selected parameter?,Obrisati odabrani parametar?,Are you sure you want to delete selected parameter?,Supprimer le paramètre sélectionné ?,True
+basic_parameters_widget_delete_msg_yes,Yes,Da,Yes,Oui,True
+basic_parameters_widget_delete_msg_cancel,Cancel,Odustani,Cancel,Annuler,True
+basic_parameters_widget_save_changes_message,Parameter must have name...,Unesite naziv parametra.,Parameter must have name...,Saisissez le nom du paramètre.,True
+basic_parameters_widget_save_changes_message_caption,Changes...,Izmjene,Changes...,Modifications,True
+changable_parameters_widget_title,Changable Parameters,Promjenjivi parametri,Adjustable Parameters,Paramètres modifiables,True
+changable_parameters_new_addition,_new,_novi,_new,_nouveau,True
+changable_parameters_widget_caption,List of available parameters:,Dostupni parametri,List of available parameters:,Paramètres disponibles,True
+changable_parameters_widget_btn_add_new,Add new parameter,Dodaj parametar,Add new parameter,Ajouter un paramètre,True
+changable_parameters_widget_btn_add_new_inherit,Add new parameter based on selected,Novi parametar po uzoru na odabrani,Add new parameter based on selected,Dupliquer le paramètre sélectionné,True
+changable_parameters_widget_btn_delete,Delete selected parameter,Obriši odabrani parametar,Delete selected parameter,Supprimer le paramètre sélectionné,True
+changable_parameters_widget_parameter_caption,Parameter information:,Podaci o parametru,Parameter information:,Informations sur le paramètre,True
+changable_parameters_widget_parameter_btn_save_changes,Save changes,Sačuvaj izmjene,Save changes,Enregistrer les modifications,True
+changable_parameters_widget_parameter_btn_cancel_changes,Cancel changes,Poništi izmjene,Cancel changes,Annuler les modifications,True
+changable_parameters_widget_delete_msg_title,Delete parameter...,Brisanje parametra,Delete parameter...,Supprimer le paramètre,True
+changable_parameters_widget_delete_msg_message,Are you sure you want to delete selected parameter?,Obrisati odabrani parametar?,Are you sure you want to delete selected parameter?,Supprimer le paramètre sélectionné ?,True
+changable_parameters_widget_delete_msg_yes,Yes,Da,Yes,Oui,True
+changable_parameters_widget_delete_msg_cancel,Cancel,Odustani,Cancel,Annuler,True
+changable_parameters_widget_save_changes_message,Parameter must have name...,Unesite naziv parametra.,Parameter must have name...,Saisissez le nom du paramètre.,True
+changable_parameters_widget_save_changes_message_caption,Changes...,Izmjene,Changes...,Modifications,True
+basic_parameters_window_title,Basic Parameters,Osnovni parametri,Basic Parameters,Paramètres de base,True
+basic_parameters_window_file_menu,File,Datoteka,File,Fichier,True
+basic_parameters_window_file_menu_refresh,Refresh parameters list,Osvježi listu parametara,Refresh parameters list,Actualiser les paramètres,True
+basic_parameters_window_file_menu_exit,Close,Zatvori,Close,Fermer,True
+changable_parameters_window_title,Changable Parameters,Promjenjivi parametri,Adjustable Parameters,Paramètres modifiables,True
+changable_parameters_window_file_menu,File,Datoteka,File,Fichier,True
+changable_parameters_window_file_menu_refresh,Refresh changable parameters list,Osvježi promjenjive parametre,Refresh adjustable parameters list,Actualiser les paramètres modifiables,True
+changable_parameters_window_file_menu_exit,Close,Zatvori,Close,Fermer,True
+add_basic_parameter_window_title,Add basic parameter,Dodaj osnovni parametar,Add basic parameter,Ajouter un paramètre de base,True
+add_basic_parameter_window_category,Parameter category:,Kategorija parametra,Parameter category:,Catégorie,True
+add_basic_parameter_window_category_exp,Paremeter category.,Kategorija parametra.,Paremeter category.,Catégorie du paramètre.,True
+add_basic_parameter_window_name,Parameter name: ,Naziv parametra ,Parameter name: ,Nom du paramètre ,True
+add_basic_parameter_window_name_exp,Text to be used as parameter short description.,Kratak opis parametra.,Text to be used as parameter short description.,Description courte du paramètre.,True
+add_basic_parameter_window_unit,Parameter unit:,Jedinica parametra,Parameter unit:,Unité,True
+add_basic_parameter_window_unit_exp,Unit to be used...,Mjerna jedinica,Unit to be used...,Unité de mesure,True
+add_basic_parameter_window_symbol,Parameter symbol:,Simbol parametra,Parameter symbol:,Symbole,True
+add_basic_parameter_window_symbol_exp,Text to be used as parameter symbol in formulas.,Simbol parametra u formulama.,Text to be used as parameter symbol in formulas.,Symbole du paramètre dans les formules.,True
+add_basic_parameter_window_desc,Parameter description:,Opis parametra,Parameter description:,Description,True
+add_basic_parameter_window_desc_exp,Text to be used for short explinations.,Kratko objašnjenje.,Text to be used for short explinations.,Brève explication.,True
+add_basic_parameter_window_btn_add,Save,Sačuvaj,Save,Enregistrer,True
+add_basic_parameter_window_btn_cancel,Cancel,Odustani,Cancel,Annuler,True
+add_basic_parameter_window_save_message,Parameter name or unit empty...,Unesite naziv i jedinicu parametra.,Parameter name or unit empty...,Saisissez le nom et l’unité du paramètre.,True
+add_basic_parameter_window_save_message_caption,Missing data...,Nedostaju podaci…,Missing data...,Données manquantes…,True
+add_basic_parameter_window_saved_message,Parameter saved...,Parametar je sačuvan.,Parameter saved...,Paramètre enregistré.,True
+add_basic_parameter_window_saved_message_caption,Success...,Sačuvano,Success...,Enregistré,True
+add_basic_parameter_window_name_message,Parameter with this name or symbol already exists. Parameter name and symbol are unique values.,Ovaj naziv ili simbol je već zauzet. Izaberite jedinstven naziv i simbol.,Parameter with this name or symbol already exists. Parameter name and symbol are unique values.,Ce nom ou ce symbole est déjà utilisé. Choisissez un nom et un symbole uniques.,True
+add_basic_parameter_window_name_message_caption,Parameter name...,Naziv parametra,Parameter name...,Nom du paramètre,True
+add_basic_parameter_window_sc,Insert special character:,Umetni poseban znak,Insert special character:,Insérer un caractère spécial,True
+add_changable_parameter_window_title,Add changable parameter,Dodaj promjenjivi parametar,Add adjustable parameter,Ajouter un paramètre modifiable,True
+add_changable_parameter_window_category,Parameter category:,Kategorija parametra,Parameter category:,Catégorie,True
+add_changable_parameter_window_category_exp,Paremeter category.,Kategorija parametra.,Paremeter category.,Catégorie du paramètre.,True
+add_changable_parameter_window_name,Parameter name: ,Naziv parametra ,Parameter name: ,Nom du paramètre ,True
+add_changable_parameter_window_name_exp,Text to be used as parameter short description.,Kratak opis parametra.,Text to be used as parameter short description.,Description courte du paramètre.,True
+add_changable_parameter_window_unit,Parameter unit:,Jedinica parametra,Parameter unit:,Unité,True
+add_changable_parameter_window_unit_exp,Unit to be used...,Mjerna jedinica,Unit to be used...,Unité de mesure,True
+add_changable_parameter_window_symbol,Parameter symbol:,Simbol parametra,Parameter symbol:,Symbole,True
+add_changable_parameter_window_symbol_exp,Text to be used as parameter symbol in formulas.,Simbol parametra u formulama.,Text to be used as parameter symbol in formulas.,Symbole du paramètre dans les formules.,True
+add_changable_parameter_window_value,Parameter value: ,Vrijednost parametra ,Parameter value: ,Valeur ,True
+add_changable_parameter_window_value_exp,Value to be used in calculations.,Vrijednost za proračun.,Value to be used in calculations.,Valeur utilisée dans le calcul.,True
+add_changable_parameter_window_desc,Parameter description:,Opis parametra,Parameter description:,Description,True
+add_changable_parameter_window_desc_exp,Text to be used for short explinations.,Kratko objašnjenje.,Text to be used for short explinations.,Brève explication.,True
+add_changable_parameter_window_btn_add,Save,Sačuvaj,Save,Enregistrer,True
+add_changable_parameter_window_btn_cancel,Cancel,Odustani,Cancel,Annuler,True
+add_changable_parameter_window_save_message,Parameter name or unit empty...,Unesite naziv i jedinicu parametra.,Parameter name or unit empty...,Saisissez le nom et l’unité du paramètre.,True
+add_changable_parameter_window_save_message_caption,Missing data...,Nedostaju podaci…,Missing data...,Données manquantes…,True
+add_changable_parameter_window_saved_message,Parameter saved...,Parametar je sačuvan.,Parameter saved...,Paramètre enregistré.,True
+add_changable_parameter_window_saved_message_caption,Success...,Sačuvano,Success...,Enregistré,True
+add_changable_parameter_window_name_message,Parameter with this name or symbol already exists. Parameter name and symbol are unique values.,Ovaj naziv ili simbol je već zauzet. Izaberite jedinstven naziv i simbol.,Parameter with this name or symbol already exists. Parameter name and symbol are unique values.,Ce nom ou ce symbole est déjà utilisé. Choisissez un nom et un symbole uniques.,True
+add_changable_parameter_window_name_message_caption,Parameter name...,Naziv parametra,Parameter name...,Nom du paramètre,True
+add_changable_parameter_window_sc,Insert special character:,Umetni poseban znak,Insert special character:,Insérer un caractère spécial,True
+about_window_title,Abouta SRCLET,O programu SRCLET,About SRCLET,À propos de SRCLET,True
+version,Version,Verzija,Version,Version,True
+development,Development,Razvoj,Development,Développement,True
+copyright,Copyright,Autorska prava,Copyright,Droits d’auteur,True
+disclamair,Disclamair,Napomene,Disclaimer,Avertissement,True
+version_ver,Version:,Verzija,Version:,Version,True
+version_version,1.0,1.0,1.0,1.0,True
+version_date_text,Released:,Datum izdanja,Released:,Date de publication,True
+version_date_date,October 2022,Oktobar 2022.,October 2022,Octobre 2022,True
+version_dev_text,Developed by:,Autori,Developed by:,Développé par,True
+version_dev_by,"Sabrija Čadro, Mirza Uzunović","Sabrija Čadro, Mirza Uzunović","Sabrija Čadro, Mirza Uzunović","Sabrija Čadro, Mirza Uzunović",True
+version_contact,Contact:,Kontakt,Contact:,Contact,True
+version_contact_mail,meet.jeanmonnet@gmail.com,meet.jeanmonnet@gmail.com,meet.jeanmonnet@gmail.com,meet.jeanmonnet@gmail.com,True
+version_web,Web:,Web-stranica,Web:,Site web,True
+version_web_location,https://meet.motherlandia.org/srclet/,https://meet.motherlandia.org/srclet/,https://meet.motherlandia.org/srclet/,https://meet.motherlandia.org/srclet/,True
+development_text1,SRCLET 1.0 was developed as part of Jean Monnet project Modern techniques to ensure environmental sustainability in Eastern Europe - MEET (Project Reference: 621118-EPP-1-2020-1-BA-EPPJMO-MODULE) with the support of the Erasmus+ Programme of the European Union.,"SRCLET 1.0 razvijen je u okviru projekta Jean Monnet „Savremene tehnike za okolišnu održivost u istočnoj Evropi – MEET“ (621118-EPP-1-2020-1-BA-EPPJMO-MODULE), uz podršku programa Erasmus+ Evropske unije.",SRCLET 1.0 was developed as part of Jean Monnet project Modern techniques to ensure environmental sustainability in Eastern Europe - MEET (Project Reference: 621118-EPP-1-2020-1-BA-EPPJMO-MODULE) with the support of the Erasmus+ Programme of the European Union.,"SRCLET 1.0 a été développé dans le cadre du projet Jean Monnet « Techniques modernes pour la durabilité environnementale en Europe de l’Est – MEET » (621118-EPP-1-2020-1-BA-EPPJMO-MODULE), avec le soutien du programme Erasmus+ de l’Union européenne.",True
+development_text2,"Authors: Sabrija Čadro and Mirza Uzunović, University of Sarajevo (https://www.unsa.ba/), Faculty of Agriculture and Food scenes (https://www.ppf.unsa.ba/), Bosnia and Herzegovina","Autori su Sabrija Čadro i Mirza Uzunović, Univerzitet u Sarajevu (https://www.unsa.ba/), Poljoprivredno-prehrambeni fakultet (https://www.ppf.unsa.ba/), Bosna i Hercegovina.","Authors: Sabrija Čadro and Mirza Uzunović, University of Sarajevo (https://www.unsa.ba/), Faculty of Agriculture and Food Sciences (https://www.ppf.unsa.ba/), Bosnia and Herzegovina","Auteurs : Sabrija Čadro et Mirza Uzunović, Université de Sarajevo (https://www.unsa.ba/), Faculté d’agriculture et des sciences de l’alimentation (https://www.ppf.unsa.ba/), Bosnie-Herzégovine.",True
+development_text3,"Procedures, methods, algorithms and documentation were developed and/or tested by Mirza Uzunović, Sabrija Čadro, Ognjen Žurovec, Monika Marković and Milan Gocić.","Procedure, metode, algoritme i dokumentaciju razvili su ili testirali Mirza Uzunović, Sabrija Čadro, Ognjen Žurovec, Monika Marković i Milan Gocić.","Procedures, methods, algorithms and documentation were developed and/or tested by Mirza Uzunović, Sabrija Čadro, Ognjen Žurovec, Monika Marković and Milan Gocić.","Les procédures, méthodes, algorithmes et documents ont été développés ou testés par Mirza Uzunović, Sabrija Čadro, Ognjen Žurovec, Monika Marković et Milan Gocić.",True
+copyright_text1,All rights reserved.,Sva prava zadržana.,All rights reserved.,Tous droits réservés.,True
+copyright_text2,"Reproduction and dissemination of material related to this computer software for educational, research or other non-commercial purposes are authorized without any prior written permission from the copyright holders provided the source is fully acknowledged.","Umnožavanje i širenje materijala ovog softvera u obrazovne, istraživačke i druge nekomercijalne svrhe dozvoljeno je bez prethodne pisane dozvole nosilaca prava uz potpuno navođenje izvora.","Reproduction and dissemination of material related to this computer software for educational, research or other non-commercial purposes are authorized without any prior written permission from the copyright holders provided the source is fully acknowledged.","La reproduction et la diffusion des documents de ce logiciel à des fins pédagogiques, scientifiques ou non commerciales sont autorisées sans accord écrit préalable des titulaires des droits, sous réserve de citer intégralement la source.",True
+copyright_text3,"The authors hope that this software tool, with God's help, will be useful to all people.","Autori se nadaju da će, uz Božiju pomoć, ovaj program koristiti svim ljudima.","The authors hope that this software tool, with God's help, will be useful to all people.",Les auteurs espèrent qu’avec l’aide de Dieu ce logiciel sera utile à tous.,True
+copyright_text4,Reproduction of material in this information product for resale or other commercial purposes is prohibited without written permission of the copyright holders.,Za umnožavanje materijala radi preprodaje ili druge komercijalne upotrebe potrebna je pisana dozvola nosilaca prava.,Reproduction of material in this information product for resale or other commercial purposes is prohibited without written permission of the copyright holders.,La reproduction de ce contenu pour la revente ou à toute autre fin commerciale nécessite l’autorisation écrite des titulaires des droits.,True
+copyright_text5,Applications for such permission should be addressed to the softwere developer Mirza Uzunović by e-mail meet.jeanmonnet@gmail.com,Za dozvolu se obratite programeru Mirzi Uzunoviću na meet.jeanmonnet@gmail.com.,Applications for such permission should be addressed to the software developer Mirza Uzunović by e-mail meet.jeanmonnet@gmail.com,Les demandes d’autorisation doivent être adressées au développeur Mirza Uzunović à meet.jeanmonnet@gmail.com.,True
+copyright_text6,Authors [2022],Autori [2022],Authors [2022],Auteurs [2022],True
+disclamair_text1,Authors decline all responsibility for errors or deficiencies in the database or in the files and documents that come with the SRCLET softwere.,"Autori ne preuzimaju odgovornost za greške ili nedostatke u bazi podataka, datotekama ili dokumentaciji priloženoj uz SRCLET.",Authors decline all responsibility for errors or deficiencies in the database or in the files and documents that come with the SRCLET software.,"Les auteurs déclinent toute responsabilité pour les erreurs ou lacunes de la base de données, des fichiers ou des documents fournis avec SRCLET.",True
+disclamair_text2,"Authors also declines any responsibility for updating the data and assumes no responsibility for errors and omissions in the data provided. Users are, however, kindly asked to report any errors or deficiencies at: meet.jeanmonnet@gmail.com.",Autori ne preuzimaju obavezu ažuriranja podataka niti odgovornost za njihove greške ili propuste. Molimo da ih prijavite na meet.jeanmonnet@gmail.com.,"The authors also decline any responsibility for updating the data and assume no responsibility for errors and omissions in the data provided. Users are, however, kindly asked to report any errors or deficiencies at: meet.jeanmonnet@gmail.com.",Les auteurs ne s’engagent pas à mettre les données à jour et déclinent toute responsabilité pour les erreurs ou omissions. Merci de les signaler à meet.jeanmonnet@gmail.com.,True
+disclamair_text3,"The European Commission support for the production of this prodact does not constitute an endorsement of the contents which reflects the views only of the authors, and the Commission cannot be held responsible for any use which may be made of the information contained therein.",Podrška Evropske komisije izradi ovog proizvoda ne podrazumijeva odobravanje sadržaja. Sadržaj odražava stavove autora. Komisija ne odgovara za upotrebu navedenih informacija.,"The European Commission support for the production of this product does not constitute an endorsement of the contents which reflects the views only of the authors, and the Commission cannot be held responsible for any use which may be made of the information contained therein.","Le soutien de la Commission européenne à la réalisation de ce produit ne vaut pas approbation de son contenu, qui reflète le point de vue des auteurs. La Commission ne peut être tenue responsable de l’utilisation des informations qu’il contient.",True
+add_other_method_window_title,Add new Other method,Nova pomoćna metoda,Add new Other method,Nouvelle méthode auxiliaire,True
+add_other_method_inserts,"Insert parameters, special characters or other methods:","Umetni parametar, znak ili metodu","Insert parameters, special characters or other methods:","Insérer un paramètre, un symbole ou une méthode",True
+add_other_method_inserts_sc,Insert special character:,Umetni poseban znak,Insert special character:,Insérer un caractère spécial,True
+add_other_method_inserts_bp,Insert basic parameter:,Umetni osnovni parametar,Insert basic parameter:,Insérer un paramètre de base,True
+add_other_method_inserts_cp,Insert changable parameter:,Umetni promjenjivi parametar,Insert adjustable parameter:,Insérer un paramètre modifiable,True
+add_other_method_inserts_om,Insert other method:,Umetni drugu metodu,Insert other method:,Insérer une autre méthode,True
+add_other_method_info_caption,Method information:,Podaci o metodi,Method information:,Informations sur la méthode,True
+add_other_method_info_name,Method name:,Naziv metode,Method name:,Nom de la méthode,True
+add_other_method_info_unit,Method unit:,Jedinica,Method unit:,Unité,True
+add_other_method_info_symbol,Method symbol:,Simbol metode,Method symbol:,Symbole de la méthode,True
+add_other_method_info_category,Method category:,Kategorija,Method category:,Catégorie,True
+add_other_method_info_description,Method description:,Opis metode,Method description:,Description de la méthode,True
+add_other_method_info_conditions,Method conditions:,Uslovi primjene,Method conditions:,Conditions,True
+add_other_method_info_formula,Method calculation formula:,Računska formula,Method calculation formula:,Formule de calcul,True
+add_other_method_info_bp,Basic parameters:,Osnovni parametri,Basic parameters:,Paramètres de base,True
+add_other_method_info_cp,Changable parameters:,Promjenjivi parametri,Adjustable parameters:,Paramètres modifiables,True
+add_other_method_info_om,Other methods:,Ostale metode,Other methods:,Autres méthodes,True
+add_other_method_info_eto,ET0 methods:,Metode ET₀,ET0 methods:,Méthodes ET₀,True
+add_other_method_info_bp_s,Selected basic parameters:,Odabrani osnovni parametri,Selected basic parameters:,Paramètres de base sélectionnés,True
+add_other_method_info_cp_s,Selected changable parameters:,Odabrani promjenjivi parametri,Selected adjustable parameters:,Paramètres modifiables sélectionnés,True
+add_other_method_info_om_s,Selected other methods:,Odabrane ostale metode,Selected other methods:,Autres méthodes sélectionnées,True
+add_other_method_info_eto_s,Selected ET0 methods:,Odabrane metode ET₀,Selected ET0 methods:,Méthodes ET₀ sélectionnées,True
+add_other_method_btn_save,Save,Sačuvaj,Save,Enregistrer,True
+add_other_method_btn_close,Close,Zatvori,Close,Fermer,True
+add_other_method_msg_exists,Method with this name already exists. Try another name.,Metoda s ovim nazivom već postoji.,Method with this name already exists. Try another name.,Une méthode porte déjà ce nom.,True
+add_other_method_msg_exists_title,Method name...,Naziv metode,Method name...,Nom de la méthode,True
+add_other_method_msg_missing,"Some of the method attributes are missing. Method has to be defined with name, unit, symbol, formula and basic parameters.","Unesite naziv, jedinicu, simbol, formulu i osnovne parametre metode.","Some of the method attributes are missing. Method has to be defined with name, unit, symbol, formula and basic parameters.","Indiquez le nom, l’unité, le symbole, la formule et les paramètres de base de la méthode.",True
+add_other_method_msg_missing_title,Missing method attributes...,Nedostaju podaci o metodi,Missing method attributes...,Attributs de méthode manquants,True
+add_other_method_msg_saved,Method saved...,Metoda je sačuvana.,Method saved...,Méthode enregistrée.,True
+add_other_method_msg_saved_title,Success...,Sačuvano,Success...,Enregistré,True
+tooltips_bp_name,Parameter name: ,Naziv parametra ,Parameter name: ,Nom du paramètre ,True
+tooltips_bp_symbol,Parameter symbol: ,Simbol parametra ,Parameter symbol: ,Symbole ,True
+tooltips_bp_unit,Parameter unit: ,Jedinica parametra ,Parameter unit: ,Unité ,True
+tooltips_bp_category,Parameter category: ,Kategorija parametra ,Parameter category: ,Catégorie ,True
+tooltips_bp_desc,Parameter description: ,Opis parametra ,Parameter description: ,Description ,True
+tooltips_cp_value,Parameter value: ,Vrijednost parametra ,Parameter value: ,Valeur ,True
+tooltips_om_name,Method name: ,Naziv metode ,Method name: ,Nom de la méthode ,True
+tooltips_om_symbol,Mathod symbol: ,Simbol metode ,Method symbol: ,Symbole de la méthode ,True
+tooltips_om_unit,Method unit: ,Jedinica ,Method unit: ,Unité ,True
+tooltips_om_mc,Method conditions: ,Uslovi primjene ,Method conditions: ,Conditions ,True
+tooltips_om_mf,Method formula: ,Formula metode ,Method formula: ,Formule de la méthode ,True
+tooltips_om_bps,Method basic parameters: ,Osnovni parametri metode ,Method basic parameters: ,Paramètres de base de la méthode ,True
+tooltips_om_cps,Method changable parameters: ,Promjenjivi parametri metode ,Method adjustable parameters: ,Paramètres modifiables de la méthode ,True
+tooltips_om_oms,Method other methods: ,Zavisne metode ,Method other methods: ,Méthodes requises ,True
+tooltips_om_category,Method category: ,Kategorija ,Method category: ,Catégorie ,True
+tooltips_om_desc,Method description: ,Opis metode ,Method description: ,Description de la méthode ,True
+add_wb_method_window_title,Add new WB method,Nova metoda vodnog bilansa,Add new WB method,Nouvelle méthode de bilan hydrique,True
+add_wb_method_inserts,"Insert parameters, special characters or other methods:","Umetni parametar, znak ili metodu","Insert parameters, special characters or other methods:","Insérer un paramètre, un symbole ou une méthode",True
+add_wb_method_inserts_sc,Insert special character:,Umetni poseban znak,Insert special character:,Insérer un caractère spécial,True
+add_wb_method_inserts_bp,Insert basic parameter:,Umetni osnovni parametar,Insert basic parameter:,Insérer un paramètre de base,True
+add_wb_method_inserts_cp,Insert changable parameter:,Umetni promjenjivi parametar,Insert adjustable parameter:,Insérer un paramètre modifiable,True
+add_wb_method_inserts_om,Insert other method:,Umetni drugu metodu,Insert other method:,Insérer une autre méthode,True
+add_wb_method_inserts_et,Insert ET0 method:,Umetni metodu ET₀,Insert ET0 method:,Insérer une méthode ET₀,True
+add_wb_method_info_caption,Method information:,Podaci o metodi,Method information:,Informations sur la méthode,True
+add_wb_method_info_name,Method name:,Naziv metode,Method name:,Nom de la méthode,True
+add_wb_method_info_unit,Method unit:,Jedinica,Method unit:,Unité,True
+add_wb_method_info_symbol,Method symbol:,Simbol metode,Method symbol:,Symbole de la méthode,True
+add_wb_method_info_category,Method category:,Kategorija,Method category:,Catégorie,True
+add_wb_method_info_description,Method description:,Opis metode,Method description:,Description de la méthode,True
+add_wb_method_info_conditions,Method conditions:,Uslovi primjene,Method conditions:,Conditions,True
+add_wb_method_info_formula,Method calculation formula:,Računska formula,Method calculation formula:,Formule de calcul,True
+add_wb_method_info_bp,Basic parameters:,Osnovni parametri,Basic parameters:,Paramètres de base,True
+add_wb_method_info_cp,Changable parameters:,Promjenjivi parametri,Adjustable parameters:,Paramètres modifiables,True
+add_wb_method_info_om,Other methods:,Ostale metode,Other methods:,Autres méthodes,True
+add_wb_method_info_bp_s,Selected basic parameters:,Odabrani osnovni parametri,Selected basic parameters:,Paramètres de base sélectionnés,True
+add_wb_method_info_cp_s,Selected changable parameters:,Odabrani promjenjivi parametri,Selected adjustable parameters:,Paramètres modifiables sélectionnés,True
+add_wb_method_info_om_s,Selected other methods:,Odabrane ostale metode,Selected other methods:,Autres méthodes sélectionnées,True
+add_wb_method_btn_save,Save,Sačuvaj,Save,Enregistrer,True
+add_wb_method_btn_close,Close,Zatvori,Close,Fermer,True
+add_wb_method_msg_exists,Method with this name already exists. Try another name.,Metoda s ovim nazivom već postoji.,Method with this name already exists. Try another name.,Une méthode porte déjà ce nom.,True
+add_wb_method_msg_exists_title,Method name...,Naziv metode,Method name...,Nom de la méthode,True
+add_wb_method_msg_missing,"Some of the method attributes are missing. Method has to be defined with name, unit, symbol, formula and basic parameters.","Unesite naziv, jedinicu, simbol, formulu i osnovne parametre metode.","Some of the method attributes are missing. Method has to be defined with name, unit, symbol, formula and basic parameters.","Indiquez le nom, l’unité, le symbole, la formule et les paramètres de base de la méthode.",True
+add_wb_method_msg_missing_title,Missing method attributes...,Nedostaju podaci o metodi,Missing method attributes...,Attributs de méthode manquants,True
+add_wb_method_msg_saved,Method saved...,Metoda je sačuvana.,Method saved...,Méthode enregistrée.,True
+add_wb_method_msg_saved_title,Success...,Sačuvano,Success...,Enregistré,True
+add_eto_method_window_title,Add new ETO method,Nova metoda ET₀,Add new ETO method,Nouvelle méthode ET₀,True
+other_methods_new_addition,_new,_novi,_new,_nouveau,True
+other_methods_widget_caption,List of available methods:,Dostupne metode,List of available methods:,Méthodes disponibles,True
+other_methods_widget_btn_add_new,Add new method,Dodaj metodu,Add new method,Ajouter une méthode,True
+other_methods_widget_btn_delete,Delete selected method,Obriši odabranu metodu,Delete selected method,Supprimer la méthode sélectionnée,True
+other_methods_widget_parameter_btn_save_changes,Save changes,Sačuvaj izmjene,Save changes,Enregistrer les modifications,True
+other_methods_widget_parameter_btn_cancel_changes,Cancel changes,Poništi izmjene,Cancel changes,Annuler les modifications,True
+other_methods_widget_delete_msg_title,Delete parameter...,Brisanje parametra,Delete parameter...,Supprimer le paramètre,True
+other_methods_widget_delete_msg_message,Are you sure you want to delete selected parameter?,Obrisati odabrani parametar?,Are you sure you want to delete selected parameter?,Supprimer le paramètre sélectionné ?,True
+other_methods_widget_delete_msg_yes,Yes,Da,Yes,Oui,True
+other_methods_widget_delete_msg_cancel,Cancel,Odustani,Cancel,Annuler,True
+other_methods_widget_save_changes_message,Parameter must have name...,Unesite naziv parametra.,Parameter must have name...,Saisissez le nom du paramètre.,True
+other_methods_widget_save_changes_message_caption,Changes...,Izmjene,Changes...,Modifications,True
+other_methods_widget_btn_add_new_inherit,Add new method based on selected,Nova metoda po uzoru na odabranu,Add new method based on selected,Dupliquer la méthode sélectionnée,True
+other_methods_window_title,Other Methods,Ostale metode,Other Methods,Autres méthodes,True
+other_methods_window_file_menu,File,Datoteka,File,Fichier,True
+other_methods_window_file_menu_refresh,Refresh methods list,Osvježi listu metoda,Refresh methods list,Actualiser les méthodes,True
+other_methods_window_file_menu_exit,Close,Zatvori,Close,Fermer,True
+eto_methods_widget_list,Available ETO methods:,Dostupne metode ET₀,Available ETO methods:,Méthodes ET₀ disponibles,True
+eto_methods_widget_btn_add_method,Add new method,Dodaj metodu,Add new method,Ajouter une méthode,True
+eto_methods_widget_btn_delete_method,Delete selected method,Obriši odabranu metodu,Delete selected method,Supprimer la méthode sélectionnée,True
+eto_methods_widget_msg_delete,Are you sure you want to delete selected method?,Obrisati odabranu metodu?,Are you sure you want to delete selected method?,Supprimer la méthode sélectionnée ?,True
+eto_methods_widget_msg_delete_title,Delete method...,Brisanje metode,Delete method...,Suppression de la méthode,True
+eto_methods_widget_msg_delete_yes,Yes,Da,Yes,Oui,True
+eto_methods_widget_msg_delete_cancel,Cancel,Odustani,Cancel,Annuler,True
+eto_methods_widget_btn_save_changes,Save changes,Sačuvaj izmjene,Save changes,Enregistrer les modifications,True
+eto_methods_widget_btn_cancel_changes,Cancel changes,Poništi izmjene,Cancel changes,Annuler les modifications,True
+wb_methods_widget_list,Available WB methods:,Dostupne metode vodnog bilansa,Available WB methods:,Méthodes de bilan hydrique disponibles,True
+eto_methods_window_title,ETO Methods,Metode ET₀,ETO Methods,Méthodes ET₀,True
+eto_methods_window_file_menu,File,Datoteka,File,Fichier,True
+eto_methods_window_file_menu_refresh,Refresh methods list,Osvježi listu metoda,Refresh methods list,Actualiser les méthodes,True
+eto_methods_window_file_menu_exit,Close,Zatvori,Close,Fermer,True
+wb_methods_window_title,WB Methods,Metode vodnog bilansa,WB Methods,Méthodes du bilan hydrique,True
+input_cp_parameter_val,Parameter value: ,Vrijednost parametra ,Parameter value: ,Valeur ,True
+input_bp_parameter_name,Parameter name: ,Naziv parametra ,Parameter name: ,Nom du paramètre ,True
+input_bp_parameter_cat,Parameter category: ,Kategorija parametra ,Parameter category: ,Catégorie ,True
+input_bp_parameter_unit,Parameter unit: ,Jedinica parametra ,Parameter unit: ,Unité ,True
+input_bp_parameter_sym,Parameter symbol: ,Simbol parametra ,Parameter symbol: ,Symbole ,True
+input_bp_parameter_desc,Parameter description: ,Opis parametra ,Parameter description: ,Description ,True

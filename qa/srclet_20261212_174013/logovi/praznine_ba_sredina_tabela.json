@@ -1,0 +1,39 @@
+{
+  "headers": [
+    "Godina",
+    "Mjesec",
+    "Rezultat",
+    "Nedostaje",
+    "QAprvi"
+  ],
+  "rows": [
+    [
+      "2024",
+      "1",
+      "21 mm",
+      "",
+      "20"
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null
+    ]
+  ]
+}

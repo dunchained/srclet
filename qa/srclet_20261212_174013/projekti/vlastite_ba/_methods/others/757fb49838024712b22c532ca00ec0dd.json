@@ -1,0 +1,36 @@
+{
+  "group": "others",
+  "name": "QA QACOMP · Račun čćžšđ",
+  "symbol": "QACOMP",
+  "source": "Sintetički izraz · čćžšđ, été",
+  "unit": "mm/d",
+  "output": null,
+  "latex": "sqrt(meanSquare)",
+  "expression": [
+    "Sqrt",
+    "meanSquare"
+  ],
+  "version": 1,
+  "parameters": {},
+  "state": {},
+  "prepare": "",
+  "engine": "comparison",
+  "inputs": [
+    "FAOPM",
+    "EstimateET"
+  ],
+  "id": "757fb49838024712b22c532ca00ec0dd",
+  "type": "a",
+  "description": "Sintetički izraz · čćžšđ, été",
+  "method_conditions": "",
+  "formula_math": [
+    "Sqrt",
+    "meanSquare"
+  ],
+  "method_formula": "sqrt(meanSquare)",
+  "basic_parameters": "EstimateET, FAOPM",
+  "changable_parameters": "",
+  "other_methods": "",
+  "eto_methods": "",
+  "category": "other"
+}

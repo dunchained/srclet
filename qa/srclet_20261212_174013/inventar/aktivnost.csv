@@ -1,0 +1,81 @@
+﻿Datoteka,Status,Broj fizičkih redova u tragu,Klase
+srclet.py,Pri pokretanju,190,MyProxyStyle / MainWindow
+mortys/__init__.py,Pri pokretanju,1,
+mortys/basic_parameters_morty.py,Nije učitan tokom praćenih testova,0,
+mortys/changable_parameters_morty.py,Nije učitan tokom praćenih testova,0,
+mortys/font_morty.py,Pri pokretanju,33,
+mortys/icon_morty.py,Pri pokretanju,9,
+mortys/language_morty.py,Pri pokretanju,118,LanguageEvents / InterfaceTranslator
+mortys/methods_morty.py,Nije učitan tokom praćenih testova,0,
+mortys/parameters_morty.py,Nije učitan tokom praćenih testova,0,
+mortys/project_description_morty.py,Nije učitan tokom praćenih testova,0,
+mortys/reader_morty.py,Nije učitan tokom praćenih testova,0,
+plambas/__init__.py,Pri pokretanju,1,
+plambas/formulas.py,Pri pokretanju,102,
+plambas/frequency.py,Pri pokretanju,94,
+plambas/hydrology.py,Pri pokretanju,197,
+plambas/last/the_constructor.py,Nije učitan tokom praćenih testova,0,
+plambas/last/the_morty_no_001.py,Nije učitan tokom praćenih testova,0,
+plambas/last/the_morty_no_43_23.py,Nije učitan tokom praćenih testova,0,
+plambas/last/the_morty_no_442.py,Nije učitan tokom praćenih testova,0,
+plambas/method_series.py,Pri pokretanju,177,
+plambas/monthly_data.py,Pri pokretanju,145,
+plambas/monthly_results.py,Pri pokretanju,162,
+plambas/project_plambases.py,Nije učitan tokom praćenih testova,0,
+plambas/result_charts.py,Učitan naknadno,81,
+variables/__init__.py,Pri pokretanju,1,
+variables/css.py,Pri pokretanju,31,
+variables/var.py,Pri pokretanju,37,
+widgets/__init__.py,Pri pokretanju,1,
+widgets/bp_widget.py,Nije učitan tokom praćenih testova,0,BasicParameterWidget
+widgets/ch_widget.py,Nije učitan tokom praćenih testova,0,InputCharacterWidget
+widgets/character_widget.py,Nije učitan tokom praćenih testova,0,InputCharacterWidget
+widgets/cp_widget.py,Nije učitan tokom praćenih testova,0,ChangableParameterWidget
+widgets/et_widget.py,Nije učitan tokom praćenih testova,0,ET0MethodsWidget
+widgets/formula_editor.py,Pri pokretanju,148,LanguagePicker / FormulaEditor / FormulaField
+widgets/image_widget.py,Pri pokretanju,13,ImageWidget
+widgets/om_widget.py,Nije učitan tokom praćenih testova,0,OtherMethodsWidget
+windows/__init__.py,Pri pokretanju,1,
+windows/about/about.py,Pri pokretanju,148,AboutWindow / MyTabWidget
+windows/data/check_data.py,Nije učitan tokom praćenih testova,0,TableWidget / CheckDataTypeWidget
+windows/manual/manual.py,Pri pokretanju,62,ManualWindow
+windows/methods/catalog.py,Pri pokretanju,449,Pairs / MethodCatalog
+windows/methods/css.py,Nije učitan tokom praćenih testova,0,
+windows/methods/eto_methods.py,Nije učitan tokom praćenih testova,0,ETOMethods
+windows/methods/eto_methods_add.py,Nije učitan tokom praćenih testova,0,AddET0Method
+windows/methods/eto_methods_widget.py,Nije učitan tokom praćenih testova,0,ETOMethodsWidget
+windows/methods/font_morty.py,Nije učitan tokom praćenih testova,0,
+windows/methods/language.py,Nije učitan tokom praćenih testova,0,
+windows/methods/other_methods.py,Nije učitan tokom praćenih testova,0,OtherMethods
+windows/methods/other_methods_add.py,Nije učitan tokom praćenih testova,0,AddOtherMethod
+windows/methods/other_methods_widget.py,Nije učitan tokom praćenih testova,0,OtherMethodCategoryTabs / OtherMethodWidget
+windows/methods/var.py,Nije učitan tokom praćenih testova,0,
+windows/methods/wb_methods.py,Nije učitan tokom praćenih testova,0,WBMethods
+windows/methods/wb_methods_add.py,Nije učitan tokom praćenih testova,0,AddWBMethod
+windows/methods/wb_methods_widget.py,Nije učitan tokom praćenih testova,0,WBMethodsWidget
+windows/parameters/basic_parameters.py,Nije učitan tokom praćenih testova,0,BasicParameters
+windows/parameters/basic_parameters_add.py,Nije učitan tokom praćenih testova,0,AddBasicParameter
+windows/parameters/basic_parameters_widget.py,Nije učitan tokom praćenih testova,0,ParametersCategoryTabs / ParametersWidget
+windows/parameters/catalog.py,Pri pokretanju,120,ParameterCatalog
+windows/parameters/changable_parameters.py,Nije učitan tokom praćenih testova,0,ChangableParameters
+windows/parameters/changable_parameters_add.py,Nije učitan tokom praćenih testova,0,AddChangableParameter
+windows/parameters/changable_parameters_widget.py,Nije učitan tokom praćenih testova,0,ParametersCategoryTabs / ParametersWidget
+windows/project/calculations.py,Pri pokretanju,285,MonthlyCalculations
+windows/project/css.py,Nije učitan tokom praćenih testova,0,
+windows/project/data_editor.py,Učitan naknadno,86,DataEditor
+windows/project/eto_plambases.py,Nije učitan tokom praćenih testova,0,
+windows/project/language.py,Nije učitan tokom praćenih testova,0,
+windows/project/method_selection.py,Pri pokretanju,312,MethodSelection
+windows/project/monthly_import.py,Pri pokretanju,177,ProjectImport
+windows/project/new_project.py,Nije učitan tokom praćenih testova,0,NewProjectWindow
+windows/project/new_project_2.py,Nije učitan tokom praćenih testova,0,NewProjectWindow2
+windows/project/om_plambases.py,Nije učitan tokom praćenih testova,0,
+windows/project/open_project.py,Pri pokretanju,133,OpenProjectWindow
+windows/project/pow_dev.py,Nije učitan tokom praćenih testova,0,CalculateWidget
+windows/project/project_opened.py,Pri pokretanju,69,ProjectWindow
+windows/project/project_opened_widget.py,Nije učitan tokom praćenih testova,0,CalculateWidget
+windows/project/project_plambases.py,Nije učitan tokom praćenih testova,0,
+windows/project/test.py,Nije učitan tokom praćenih testova,0,
+windows/project/var.py,Nije učitan tokom praćenih testova,0,
+windows/project/wb_plambases.py,Nije učitan tokom praćenih testova,0,
+windows/settings/settings.py,Pri pokretanju,43,SettingsWindow

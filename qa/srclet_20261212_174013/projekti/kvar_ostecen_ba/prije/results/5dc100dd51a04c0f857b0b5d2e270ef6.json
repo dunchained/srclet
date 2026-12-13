@@ -1,0 +1,647 @@
+{
+  "format_version": 1,
+  "timestamp": "2026-12-12T18:10:56+00:00",
+  "method": {
+    "id": "thor_wb",
+    "name": "Thornthwaite (1948) · WB",
+    "symbol": "THORWB",
+    "unit": "mm/month",
+    "group": "wb",
+    "output": "Deficit",
+    "parameters": {
+      "capacity": 100.0,
+      "initial": 100.0
+    },
+    "source": "Čadro (2019), §5.1.2.2, 11",
+    "expression": [
+      "Subtract",
+      "ET0",
+      "AET"
+    ],
+    "latex": "\\left(\\mathrm{ET0}-\\mathrm{AET}\\right)",
+    "version": 1,
+    "order": 20,
+    "state": {
+      "ST": "initial"
+    },
+    "steps": [
+      {
+        "symbol": "W",
+        "expression": "PRCP",
+        "latex": "\\mathrm{PRCP}",
+        "publish": true
+      },
+      {
+        "symbol": "draw",
+        "expression": [
+          "Min",
+          "ST",
+          [
+            "Max",
+            0,
+            [
+              "Subtract",
+              "ET0",
+              "W"
+            ]
+          ]
+        ],
+        "latex": "\\min\\left(\\mathrm{ST},\\max\\left(0,\\left(\\mathrm{ET0}-W\\right)\\right)\\right)",
+        "publish": false
+      },
+      {
+        "symbol": "use",
+        "expression": [
+          "Min",
+          "ET0",
+          [
+            "Add",
+            "W",
+            "draw"
+          ]
+        ],
+        "latex": "\\min\\left(\\mathrm{ET0},\\left(W+\\mathrm{draw}\\right)\\right)",
+        "publish": false
+      },
+      {
+        "symbol": "SURPLUS",
+        "expression": [
+          "Max",
+          0,
+          [
+            "Subtract",
+            [
+              "Subtract",
+              [
+                "Add",
+                "ST",
+                "W"
+              ],
+              "ET0"
+            ],
+            "capacity"
+          ]
+        ],
+        "latex": "\\max\\left(0,\\left(\\left(\\left(\\mathrm{ST}+W\\right)-\\mathrm{ET0}\\right)-\\mathrm{capacity}\\right)\\right)",
+        "publish": true
+      },
+      {
+        "symbol": "ST",
+        "expression": [
+          "Min",
+          "capacity",
+          [
+            "Max",
+            0,
+            [
+              "Subtract",
+              [
+                "Add",
+                "ST",
+                "W"
+              ],
+              "use"
+            ]
+          ]
+        ],
+        "latex": "\\min\\left(\\mathrm{capacity},\\max\\left(0,\\left(\\left(\\mathrm{ST}+W\\right)-\\mathrm{use}\\right)\\right)\\right)",
+        "publish": true
+      },
+      {
+        "symbol": "AET",
+        "expression": "use",
+        "latex": "\\mathrm{use}",
+        "publish": true
+      },
+      {
+        "symbol": "RO",
+        "expression": "SURPLUS",
+        "latex": "\\mathrm{SURPLUS}",
+        "publish": true
+      }
+    ],
+    "type": "a",
+    "description": "Čadro (2019), §5.1.2.2, 11",
+    "method_conditions": "",
+    "method_formula": "\\left(\\mathrm{ET0}-\\mathrm{AET}\\right)",
+    "formula_math": [
+      "Subtract",
+      "ET0",
+      "AET"
+    ],
+    "basic_parameters": "ET0, PRCP",
+    "changable_parameters": "capacity, initial",
+    "other_methods": "",
+    "eto_methods": "",
+    "category": "other"
+  },
+  "formula_revision": "d5c227d708838978f63ed3a35375415d864900602f24a7d33e4c901316f3e3d9",
+  "rows": [
+    {
+      "year": 1995,
+      "month": 1,
+      "inputs": {
+        "ET0": 17.005662089644368,
+        "PRCP": 131.75528
+      },
+      "value": 0.0,
+      "missing": [],
+      "outputs": {
+        "W": 131.75528,
+        "SURPLUS": 114.74961791035562,
+        "ST": 100.0,
+        "AET": 17.005662089644368,
+        "RO": 114.74961791035562
+      }
+    },
+    {
+      "year": 1995,
+      "month": 2,
+      "inputs": {
+        "ET0": 24.0951905532565,
+        "PRCP": 62.17795
+      },
+      "value": 0.0,
+      "missing": [],
+      "outputs": {
+        "W": 62.17795,
+        "SURPLUS": 38.08275944674352,
+        "ST": 100.0,
+        "AET": 24.0951905532565,
+        "RO": 38.08275944674352
+      }
+    },
+    {
+      "year": 1995,
+      "month": 3,
+      "inputs": {
+        "ET0": 53.50140712122115,
+        "PRCP": 67.65348
+      },
+      "value": 0.0,
+      "missing": [],
+      "outputs": {
+        "W": 67.65348,
+        "SURPLUS": 14.152072878778853,
+        "ST": 100.0,
+        "AET": 53.50140712122115,
+        "RO": 14.152072878778853
+      }
+    },
+    {
+      "year": 1995,
+      "month": 4,
+      "inputs": {
+        "ET0": 93.92964953910709,
+        "PRCP": 56.26124
+      },
+      "value": 0.0,
+      "missing": [],
+      "outputs": {
+        "W": 56.26124,
+        "SURPLUS": 0.0,
+        "ST": 62.3315904608929,
+        "AET": 93.92964953910709,
+        "RO": 0.0
+      }
+    },
+    {
+      "year": 1995,
+      "month": 5,
+      "inputs": {
+        "ET0": 137.75213875473074,
+        "PRCP": 177.40589
+      },
+      "value": 0.0,
+      "missing": [],
+      "outputs": {
+        "W": 177.40589,
+        "SURPLUS": 1.9853417061621599,
+        "ST": 100.0,
+        "AET": 137.75213875473074,
+        "RO": 1.9853417061621599
+      }
+    },
+    {
+      "year": 1995,
+      "month": 6,
+      "inputs": {
+        "ET0": 171.61459571000174,
+        "PRCP": 184.36066
+      },
+      "value": 0.0,
+      "missing": [],
+      "outputs": {
+        "W": 184.36066,
+        "SURPLUS": 12.746064289998259,
+        "ST": 100.0,
+        "AET": 171.61459571000174,
+        "RO": 12.746064289998259
+      }
+    },
+    {
+      "year": 1995,
+      "month": 7,
+      "inputs": {
+        "ET0": 174.60108602611132,
+        "PRCP": 172.31255
+      },
+      "value": 0.0,
+      "missing": [],
+      "outputs": {
+        "W": 172.31255,
+        "SURPLUS": 0.0,
+        "ST": 97.71146397388867,
+        "AET": 174.60108602611132,
+        "RO": 0.0
+      }
+    },
+    {
+      "year": 1995,
+      "month": 8,
+      "inputs": {
+        "ET0": 144.5333299707319,
+        "PRCP": 97.8096
+      },
+      "value": 0.0,
+      "missing": [],
+      "outputs": {
+        "W": 97.8096,
+        "SURPLUS": 0.0,
+        "ST": 50.98773400315676,
+        "AET": 144.5333299707319,
+        "RO": 0.0
+      }
+    },
+    {
+      "year": 1995,
+      "month": 9,
+      "inputs": {
+        "ET0": 91.49007824122714,
+        "PRCP": 125.78686
+      },
+      "value": 0.0,
+      "missing": [],
+      "outputs": {
+        "W": 125.78686,
+        "SURPLUS": 0.0,
+        "ST": 85.28451576192964,
+        "AET": 91.49007824122714,
+        "RO": 0.0
+      }
+    },
+    {
+      "year": 1995,
+      "month": 10,
+      "inputs": {
+        "ET0": 51.267258229994866,
+        "PRCP": 176.65664
+      },
+      "value": 0.0,
+      "missing": [],
+      "outputs": {
+        "W": 176.65664,
+        "SURPLUS": 110.67389753193476,
+        "ST": 100.0,
+        "AET": 51.267258229994866,
+        "RO": 110.67389753193476
+      }
+    },
+    {
+      "year": 1995,
+      "month": 11,
+      "inputs": {
+        "ET0": 27.970179398108478,
+        "PRCP": 68.93351
+      },
+      "value": 0.0,
+      "missing": [],
+      "outputs": {
+        "W": 68.93351,
+        "SURPLUS": 40.96333060189153,
+        "ST": 100.0,
+        "AET": 27.970179398108478,
+        "RO": 40.96333060189153
+      }
+    },
+    {
+      "year": 1995,
+      "month": 12,
+      "inputs": {
+        "ET0": 18.932731946749744,
+        "PRCP": 89.66561
+      },
+      "value": 0.0,
+      "missing": [],
+      "outputs": {
+        "W": 89.66561,
+        "SURPLUS": 70.73287805325026,
+        "ST": 100.0,
+        "AET": 18.932731946749744,
+        "RO": 70.73287805325026
+      }
+    },
+    {
+      "year": 1996,
+      "month": 1,
+      "inputs": {
+        "ET0": 16.33512565263879,
+        "PRCP": 73.0598
+      },
+      "value": 0.0,
+      "missing": [],
+      "outputs": {
+        "W": 73.0598,
+        "SURPLUS": 56.7246743473612,
+        "ST": 100.0,
+        "AET": 16.33512565263879,
+        "RO": 56.7246743473612
+      }
+    },
+    {
+      "year": 1996,
+      "month": 2,
+      "inputs": {
+        "ET0": 25.449732583790485,
+        "PRCP": 84.01573
+      },
+      "value": 0.0,
+      "missing": [],
+      "outputs": {
+        "W": 84.01573,
+        "SURPLUS": 58.56599741620954,
+        "ST": 100.0,
+        "AET": 25.449732583790485,
+        "RO": 58.56599741620954
+      }
+    },
+    {
+      "year": 1996,
+      "month": 3,
+      "inputs": {
+        "ET0": 57.72674486320042,
+        "PRCP": 67.26395
+      },
+      "value": 0.0,
+      "missing": [],
+      "outputs": {
+        "W": 67.26395,
+        "SURPLUS": 9.537205136799571,
+        "ST": 100.0,
+        "AET": 57.72674486320042,
+        "RO": 9.537205136799571
+      }
+    },
+    {
+      "year": 1996,
+      "month": 4,
+      "inputs": {
+        "ET0": 87.21869783200549,
+        "PRCP": 99.61718
+      },
+      "value": 0.0,
+      "missing": [],
+      "outputs": {
+        "W": 99.61718,
+        "SURPLUS": 12.39848216799453,
+        "ST": 100.0,
+        "AET": 87.21869783200549,
+        "RO": 12.39848216799453
+      }
+    },
+    {
+      "year": 1996,
+      "month": 5,
+      "inputs": {
+        "ET0": 138.80439852074647,
+        "PRCP": 119.88813
+      },
+      "value": 0.0,
+      "missing": [],
+      "outputs": {
+        "W": 119.88813,
+        "SURPLUS": 0.0,
+        "ST": 81.08373147925352,
+        "AET": 138.80439852074647,
+        "RO": 0.0
+      }
+    },
+    {
+      "year": 1996,
+      "month": 6,
+      "inputs": {
+        "ET0": 179.074868493713,
+        "PRCP": 101.90212
+      },
+      "value": 0.0,
+      "missing": [],
+      "outputs": {
+        "W": 101.90212,
+        "SURPLUS": 0.0,
+        "ST": 3.9109829855404996,
+        "AET": 179.074868493713,
+        "RO": 0.0
+      }
+    },
+    {
+      "year": 1996,
+      "month": 7,
+      "inputs": {
+        "ET0": 176.55310210958348,
+        "PRCP": 95.634
+      },
+      "value": 77.00811912404298,
+      "missing": [],
+      "outputs": {
+        "W": 95.634,
+        "SURPLUS": 0.0,
+        "ST": 0.0,
+        "AET": 99.5449829855405,
+        "RO": 0.0
+      }
+    },
+    {
+      "year": 1996,
+      "month": 8,
+      "inputs": {
+        "ET0": 145.35922360681568,
+        "PRCP": 128.04325
+      },
+      "value": 17.315973606815675,
+      "missing": [],
+      "outputs": {
+        "W": 128.04325,
+        "SURPLUS": 0.0,
+        "ST": 0.0,
+        "AET": 128.04325,
+        "RO": 0.0
+      }
+    },
+    {
+      "year": 1996,
+      "month": 9,
+      "inputs": {
+        "ET0": 94.74037224897336,
+        "PRCP": 59.61999
+      },
+      "value": 35.12038224897336,
+      "missing": [],
+      "outputs": {
+        "W": 59.61999,
+        "SURPLUS": 0.0,
+        "ST": 0.0,
+        "AET": 59.61999,
+        "RO": 0.0
+      }
+    },
+    {
+      "year": 1996,
+      "month": 10,
+      "inputs": {
+        "ET0": 59.787843279933256,
+        "PRCP": 66.80673
+      },
+      "value": 0.0,
+      "missing": [],
+      "outputs": {
+        "W": 66.80673,
+        "SURPLUS": 0.0,
+        "ST": 7.018886720066746,
+        "AET": 59.787843279933256,
+        "RO": 0.0
+      }
+    },
+    {
+      "year": 1996,
+      "month": 11,
+      "inputs": {
+        "ET0": 28.89870822083742,
+        "PRCP": 61.36061
+      },
+      "value": 0.0,
+      "missing": [],
+      "outputs": {
+        "W": 61.36061,
+        "SURPLUS": 0.0,
+        "ST": 39.480788499229334,
+        "AET": 28.89870822083742,
+        "RO": 0.0
+      }
+    },
+    {
+      "year": 1996,
+      "month": 12,
+      "inputs": {
+        "ET0": 17.247892352344742,
+        "PRCP": 34.77509
+      },
+      "value": 0.0,
+      "missing": [],
+      "outputs": {
+        "W": 34.77509,
+        "SURPLUS": 0.0,
+        "ST": 57.0079861468846,
+        "AET": 17.247892352344742,
+        "RO": 0.0
+      }
+    }
+  ],
+  "input_period": [
+    "1995-01",
+    "1996-12"
+  ],
+  "input_result": "5a26b446b444429bb47aa49471bb2e6c.json",
+  "station_metadata": {
+    "weather_station": "",
+    "weather_station_country": "",
+    "weather_station_latitude": "",
+    "weather_station_longitude": "",
+    "weather_station_elevation": "",
+    "project_description": "",
+    "skip_rows": "1",
+    "source_file": "m24.csv",
+    "import_columns": [
+      {
+        "header": "Year",
+        "id": "Year"
+      },
+      {
+        "header": "Month",
+        "id": "Month"
+      },
+      {
+        "header": "Tmin",
+        "id": "Tmin"
+      },
+      {
+        "header": "Tmax",
+        "id": "Tmax"
+      },
+      {
+        "header": "Tmean",
+        "id": "Tmean"
+      },
+      {
+        "header": "PRCP",
+        "id": "PRCP"
+      },
+      {
+        "header": "z",
+        "id": "z"
+      },
+      {
+        "header": "Φ",
+        "id": "Φ"
+      },
+      {
+        "header": "u2",
+        "id": "u2"
+      },
+      {
+        "header": "RHmean",
+        "id": "RHmean"
+      },
+      {
+        "header": "Rs",
+        "id": "Rs"
+      },
+      {
+        "header": "Rn",
+        "id": "Rn"
+      },
+      {
+        "header": "G",
+        "id": "G"
+      },
+      {
+        "header": "kRs",
+        "id": "kRs"
+      },
+      {
+        "header": "offset",
+        "id": "offset"
+      }
+    ],
+    "decimal": ".",
+    "delimiter": "auto",
+    "format_version": 2,
+    "columns": [
+      "Year",
+      "Month",
+      "Tmin",
+      "Tmax",
+      "Tmean",
+      "PRCP",
+      "z",
+      "Φ",
+      "u2",
+      "RHmean",
+      "Rs",
+      "Rn",
+      "G",
+      "kRs",
+      "offset"
+    ]
+  },
+  "station": ""
+}

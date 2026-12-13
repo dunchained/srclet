@@ -1,0 +1,101 @@
+{
+  "content": {
+    ".gitignore": {
+      "count": 1,
+      "sha256": "354e8f66ee59d9f1abf9cb54a52a6d91a2b05d56742e7233ed8a759549235832"
+    },
+    ".vscode": {
+      "count": 1,
+      "sha256": "4f932a4d37c754af228fdc8d77d48ef51ebc820e07e5b2729b4b05b4702435cc"
+    },
+    "AGENTS.md": {
+      "count": 1,
+      "sha256": "65534de2bb90e5221902b734a3bbbe864ad43e60b09993f75afac737e842f4b5"
+    },
+    "README.md": {
+      "count": 1,
+      "sha256": "5549237fd5cef2347666a7d0b3f1abc06502f8f8afab3ce88ec99860773eb4eb"
+    },
+    "SRCLET_Codex_CLI_kompletno_testiranje.txt": {
+      "count": 1,
+      "sha256": "8dc592ee0434d01796b5a69ec0a030af0ee919b902f341548e0ad75ffa0b1a19"
+    },
+    "docs": {
+      "count": 4,
+      "sha256": "d5fcb145b10eb3d9a1a1fdda6dcdcbbc60fd75c0047d4c3409456360ee648f72"
+    },
+    "examples": {
+      "count": 30,
+      "sha256": "086294ef75b422a57df7fd14d9cde6cfd05f8252b558b736a5a9f8a5e94c2ce4"
+    },
+    "methods": {
+      "count": 28,
+      "sha256": "cc07f61ecc01c4ed9547d2ea6f4eed97919004bed9778925ec64427645fa8bf3"
+    },
+    "mortys": {
+      "count": 10,
+      "sha256": "19a5147693664f20317dc4710ec81781495a04bf188223e14b8188c36b806578"
+    },
+    "parameters": {
+      "count": 47,
+      "sha256": "b382fc744e92246ee954cd1a522d1606c92e44d4a079fcae733a3b859cc5f8d7"
+    },
+    "plambas": {
+      "count": 13,
+      "sha256": "9a486bda2dfae777a444d725f8ce9904411c5894797bb2b4f3146a5995adbaff"
+    },
+    "projects": {
+      "count": 29,
+      "sha256": "52b2049b0212dde74bc2c0d33bbd34cbeffb0de1aa62e1ab08ad13a8045e6f8c"
+    },
+    "requirements.txt": {
+      "count": 1,
+      "sha256": "c67292a81bdce7c86b30d0276fdc73de0bb36d32c585bacb9e498aba0d9d4c92"
+    },
+    "run.bat": {
+      "count": 1,
+      "sha256": "403ddc14b161fda82b28c5e36a3a1a151e7b5d4776fd21228693bbb9cc76fc05"
+    },
+    "run.sh": {
+      "count": 1,
+      "sha256": "1d59596d964a98aea8b22fe4b4284c77ee1f2d52fa5c4b8f6befe63223811952"
+    },
+    "srclet": {
+      "count": 117,
+      "sha256": "34d93050430b3ec3c3157acfdf980278352d8b3af49d5fac652a25a1ad215964"
+    },
+    "srclet.py": {
+      "count": 1,
+      "sha256": "e0a273d2134ac437073a2b82aa8bfc386c71aeb03a2f211dba86b7c6d1b0d445"
+    },
+    "tests": {
+      "count": 5,
+      "sha256": "a1dd1b2b48d9bacd33e6e311f916851ad80c73e7243b9a791222716f2e164a2b"
+    },
+    "tools": {
+      "count": 1,
+      "sha256": "9bdce747ff5117cec3dbce3142de5d27b24f5ec231737486803ae584233ddd9d"
+    },
+    "variables": {
+      "count": 3,
+      "sha256": "97d88db2cb36aacbdd827c1b4772953d2ea67c68f1865ef78883f2dd9f31b095"
+    },
+    "video_url.txt": {
+      "count": 1,
+      "sha256": "455820e249637b5e896a93b9fdce6ee3ab5522d91d17eab70ce13c1788281f8c"
+    },
+    "widgets": {
+      "count": 9,
+      "sha256": "ab08a7fc7d4c4a5b1cb2f101736a22f04863c975c9547b32a0eef14a32d29e4d"
+    },
+    "windows": {
+      "count": 44,
+      "sha256": "1d249059b08eabb3b1168c8f8aa683dec384629b022a9e489ce372a5f99af002"
+    }
+  },
+  "head": "db884c9e8aa504e684ad8699fb589d4cb42e96b5",
+  "branch": "master",
+  "status_outside_qa": "## master...origin/master\n?? SRCLET_Codex_CLI_kompletno_testiranje.txt",
+  "diff": "",
+  "staged": ""
+}

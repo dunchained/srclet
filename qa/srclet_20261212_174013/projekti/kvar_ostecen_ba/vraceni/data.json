@@ -1,0 +1,92 @@
+{
+  "weather_station": "",
+  "weather_station_country": "",
+  "weather_station_latitude": "",
+  "weather_station_longitude": "",
+  "weather_station_elevation": "",
+  "project_description": "",
+  "skip_rows": "1",
+  "source_file": "m24.csv",
+  "import_columns": [
+    {
+      "header": "Year",
+      "id": "Year"
+    },
+    {
+      "header": "Month",
+      "id": "Month"
+    },
+    {
+      "header": "Tmin",
+      "id": "Tmin"
+    },
+    {
+      "header": "Tmax",
+      "id": "Tmax"
+    },
+    {
+      "header": "Tmean",
+      "id": "Tmean"
+    },
+    {
+      "header": "PRCP",
+      "id": "PRCP"
+    },
+    {
+      "header": "z",
+      "id": "z"
+    },
+    {
+      "header": "Φ",
+      "id": "Φ"
+    },
+    {
+      "header": "u2",
+      "id": "u2"
+    },
+    {
+      "header": "RHmean",
+      "id": "RHmean"
+    },
+    {
+      "header": "Rs",
+      "id": "Rs"
+    },
+    {
+      "header": "Rn",
+      "id": "Rn"
+    },
+    {
+      "header": "G",
+      "id": "G"
+    },
+    {
+      "header": "kRs",
+      "id": "kRs"
+    },
+    {
+      "header": "offset",
+      "id": "offset"
+    }
+  ],
+  "decimal": ".",
+  "delimiter": "auto",
+  "format_version": 2,
+  "columns": [
+    "Year",
+    "Month",
+    "Tmin",
+    "Tmax",
+    "Tmean",
+    "PRCP",
+    "z",
+    "Φ",
+    "u2",
+    "RHmean",
+    "Rs",
+    "Rn",
+    "G",
+    "kRs",
+    "offset"
+  ]
+}

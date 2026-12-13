@@ -1,0 +1,105 @@
+_XSERVTransSocketUNIXCreateListener: ...SocketCreateListener() failed
+_XSERVTransMakeAllCOTSServerListeners: server already running
+_XSERVTransSocketUNIXCreateListener: ...SocketCreateListener() failed
+_XSERVTransMakeAllCOTSServerListeners: server already running
+_XSERVTransSocketUNIXCreateListener: ...SocketCreateListener() failed
+_XSERVTransMakeAllCOTSServerListeners: server already running
+_XSERVTransSocketUNIXCreateListener: ...SocketCreateListener() failed
+_XSERVTransMakeAllCOTSServerListeners: server already running
+_XSERVTransSocketUNIXCreateListener: ...SocketCreateListener() failed
+_XSERVTransMakeAllCOTSServerListeners: server already running
+pci id for fd 15: 10de:0ffe, driver (null)
+pci id for fd 16: 10de:0ffe, driver (null)
+pci id for fd 17: 10de:0ffe, driver (null)
+pci id for fd 16: 10de:0ffe, driver (null)
+pci id for fd 17: 10de:0ffe, driver (null)
+The XKEYBOARD keymap compiler (xkbcomp) reports:
+> Warning:          Multiple symbols for level 1/group 1 on key <FK23>
+>                   Using F23, ignoring XF86TouchpadOff
+> Warning:          Symbol map for key <FK23> redefined
+>                   Using last definition for conflicting fields
+> Warning:          Symbol map for key <FK24> redefined
+>                   Using last definition for conflicting fields
+Errors from xkbcomp are not fatal to the X server
+Screen 0: minimum 1 x 1, current 1920 x 1080, maximum 1920 x 1080
+screen connected 1920x1080+0+0 0mm x 0mm
+   1920x1080      0.00* 
+Naredba ['unshare', '--user', '--map-current-user', '--net', './.venv/bin/python', './qa/srclet_20261212_174013/testovi/prati.py', './qa/srclet_20261212_174013/testovi/dijagnostika.py'] Jezik ba Mjerilo 1 Ekran 1920x1080
+Moduli 29 cwd /var/tmp/srcletQA-a47zrg0m/dijagnostika_ba_d3byh289/srclet profil /var/tmp/srcletQA-a47zrg0m/dijagnostika_ba_d3byh289/profil
+Mreža Inter-|   Receive                                                |  Transmit
+ face |bytes    packets errs drop fifo frame compressed multicast|bytes    packets errs drop fifo colls carrier compressed
+    lo:       0       0    0    0    0     0          0         0        0       0    0    0    0     0       0          0
+
+PASS DIJ-ba-tmax-0 ['Maksimalna temperatura', 'Moja izmjena žđ · été', 'Tmax', '°C']
+PASS DIJ-ba-tmax-1 ['Maximum temperature', 'Moja izmjena žđ · été', 'Tmax', '°C']
+PASS DIJ-ba-tmax-2 ['Température maximale', 'Moja izmjena žđ · été', 'Tmax', '°C']
+PASS DIJ-ba-tmax-3 ['Maksimalna temperatura', 'Moja izmjena žđ · été', 'Tmax', '°C']
+PASS DIJ-ba-tmax-4 ['Maksimalna temperatura', 'Moja izmjena žđ · été', 'Tmax', '°C']
+PASS DIJ-ba-tmax-disk ['Maximum temperature', 'Moja izmjena žđ · été']
+PASS DIJ-ba-malo Neispravni argumenti: Min
+PASS DIJ-ba-puno Neispravni argumenti: Sqrt
+PASS DIJ-ba-beskonacno Broj mora imati konačnu vrijednost.
+PASS DIJ-ba-duboko Formula sadrži previše nivoa ugnježđivanja.
+PASS DIJ-ba-oporavak ['Add', 1, 2]
+/var/tmp/srcletQA-a47zrg0m/dijagnostika_ba_d3byh289/srclet/plambas/frequency.py:66: RankWarning: Polyfit may be poorly conditioned
+  slope, intercept = np.polyfit(z, observed, 1)
+PASS DIJ-ba-izbor-QAOUT ['upis True', 'ponuđen False', '']
+FAIL DIJ-ba-izbor-QAFLAT ['upis True', 'ponuđen True', '']
+/var/tmp/srcletQA-a47zrg0m/dijagnostika_ba_d3byh289/srclet/plambas/frequency.py:66: RankWarning: Polyfit may be poorly conditioned
+  slope, intercept = np.polyfit(z, observed, 1)
+/var/tmp/srcletQA-a47zrg0m/dijagnostika_ba_d3byh289/srclet/plambas/frequency.py:66: RankWarning: Polyfit may be poorly conditioned
+  slope, intercept = np.polyfit(z, observed, 1)
+/var/tmp/srcletQA-a47zrg0m/dijagnostika_ba_d3byh289/srclet/plambas/frequency.py:66: RankWarning: Polyfit may be poorly conditioned
+  slope, intercept = np.polyfit(z, observed, 1)
+FAIL DIJ-ba-rezultat-QAFLAT2 [[[50.0, 0.4], [40.0, 0.4], [30.0, 0.4], [20.0, 0.4], [10.0, 0.4]], 14.999999999999998, {'RMSE': 14.142135623730951, 'q24 (31 d, L/s/ha)': 0.05600358422939067}]
+/var/tmp/srcletQA-a47zrg0m/dijagnostika_ba_d3byh289/srclet/plambas/frequency.py:66: RankWarning: Polyfit may be poorly conditioned
+  slope, intercept = np.polyfit(z, observed, 1)
+/var/tmp/srcletQA-a47zrg0m/dijagnostika_ba_d3byh289/srclet/plambas/frequency.py:66: RankWarning: Polyfit may be poorly conditioned
+  slope, intercept = np.polyfit(z, observed, 1)
+/var/tmp/srcletQA-a47zrg0m/dijagnostika_ba_d3byh289/srclet/plambas/frequency.py:66: RankWarning: Polyfit may be poorly conditioned
+  slope, intercept = np.polyfit(z, observed, 1)
+/var/tmp/srcletQA-a47zrg0m/dijagnostika_ba_d3byh289/srclet/plambas/frequency.py:66: RankWarning: Polyfit may be poorly conditioned
+  slope, intercept = np.polyfit(z, observed, 1)
+FAIL DIJ-ba-rezultat-QAFLAT5 [[[50.0, 0.4], [40.0, 0.4], [30.0, 0.4], [20.0, 0.4], [10.0, 0.4]], 64.83012770754594, {'RMSE': 14.142135623730951, 'q24 (31 d, L/s/ha)': 0.24204796784478022}]
+/var/tmp/srcletQA-a47zrg0m/dijagnostika_ba_d3byh289/srclet/plambas/frequency.py:66: RankWarning: Polyfit may be poorly conditioned
+  slope, intercept = np.polyfit(z, observed, 1)
+FAIL DIJ-ba-izbor-QAREV ['upis True', 'ponuđen True', '']
+/var/tmp/srcletQA-a47zrg0m/dijagnostika_ba_d3byh289/srclet/plambas/frequency.py:66: RankWarning: Polyfit may be poorly conditioned
+  slope, intercept = np.polyfit(z, observed, 1)
+/var/tmp/srcletQA-a47zrg0m/dijagnostika_ba_d3byh289/srclet/plambas/frequency.py:66: RankWarning: Polyfit may be poorly conditioned
+  slope, intercept = np.polyfit(z, observed, 1)
+/var/tmp/srcletQA-a47zrg0m/dijagnostika_ba_d3byh289/srclet/plambas/frequency.py:66: RankWarning: Polyfit may be poorly conditioned
+  slope, intercept = np.polyfit(z, observed, 1)
+FAIL DIJ-ba-rezultat-QAREV2 [[[50.0, 0.8333333333333334], [40.0, 0.6666666666666667], [30.0, 0.5], [20.0, 0.33333333333333337], [10.0, 0.16666666666666663]], 30.00000000000001, {'RMSE': 0.6328697262575099, 'q24 (31 d, L/s/ha)': 0.1120071684587814}]
+/var/tmp/srcletQA-a47zrg0m/dijagnostika_ba_d3byh289/srclet/plambas/frequency.py:66: RankWarning: Polyfit may be poorly conditioned
+  slope, intercept = np.polyfit(z, observed, 1)
+/var/tmp/srcletQA-a47zrg0m/dijagnostika_ba_d3byh289/srclet/plambas/frequency.py:66: RankWarning: Polyfit may be poorly conditioned
+  slope, intercept = np.polyfit(z, observed, 1)
+/var/tmp/srcletQA-a47zrg0m/dijagnostika_ba_d3byh289/srclet/plambas/frequency.py:66: RankWarning: Polyfit may be poorly conditioned
+  slope, intercept = np.polyfit(z, observed, 1)
+/var/tmp/srcletQA-a47zrg0m/dijagnostika_ba_d3byh289/srclet/plambas/frequency.py:66: RankWarning: Polyfit may be poorly conditioned
+  slope, intercept = np.polyfit(z, observed, 1)
+FAIL DIJ-ba-rezultat-QAREV5 [[[50.0, 0.8333333333333334], [40.0, 0.6666666666666667], [30.0, 0.5], [20.0, 0.33333333333333337], [10.0, 0.16666666666666663]], 12.24665445396457, {'RMSE': 0.6328697262575099, 'q24 (31 d, L/s/ha)': 0.045723769616056495}]
+/var/tmp/srcletQA-a47zrg0m/dijagnostika_ba_d3byh289/srclet/plambas/frequency.py:66: RankWarning: Polyfit may be poorly conditioned
+  slope, intercept = np.polyfit(z, observed, 1)
+PASS DIJ-ba-izbor-QAINC ['upis True', 'ponuđen True', '']
+/var/tmp/srcletQA-a47zrg0m/dijagnostika_ba_d3byh289/srclet/plambas/frequency.py:66: RankWarning: Polyfit may be poorly conditioned
+  slope, intercept = np.polyfit(z, observed, 1)
+/var/tmp/srcletQA-a47zrg0m/dijagnostika_ba_d3byh289/srclet/plambas/frequency.py:66: RankWarning: Polyfit may be poorly conditioned
+  slope, intercept = np.polyfit(z, observed, 1)
+/var/tmp/srcletQA-a47zrg0m/dijagnostika_ba_d3byh289/srclet/plambas/frequency.py:66: RankWarning: Polyfit may be poorly conditioned
+  slope, intercept = np.polyfit(z, observed, 1)
+PASS DIJ-ba-rezultat-QAINC2 [[[50.0, 0.16666666666666666], [40.0, 0.3333333333333333], [30.0, 0.5], [20.0, 0.6666666666666666], [10.0, 0.8333333333333334]], 30.00000000000001, {'RMSE': 0.6328697262575099, 'q24 (31 d, L/s/ha)': 0.1120071684587814}]
+/var/tmp/srcletQA-a47zrg0m/dijagnostika_ba_d3byh289/srclet/plambas/frequency.py:66: RankWarning: Polyfit may be poorly conditioned
+  slope, intercept = np.polyfit(z, observed, 1)
+/var/tmp/srcletQA-a47zrg0m/dijagnostika_ba_d3byh289/srclet/plambas/frequency.py:66: RankWarning: Polyfit may be poorly conditioned
+  slope, intercept = np.polyfit(z, observed, 1)
+/var/tmp/srcletQA-a47zrg0m/dijagnostika_ba_d3byh289/srclet/plambas/frequency.py:66: RankWarning: Polyfit may be poorly conditioned
+  slope, intercept = np.polyfit(z, observed, 1)
+/var/tmp/srcletQA-a47zrg0m/dijagnostika_ba_d3byh289/srclet/plambas/frequency.py:66: RankWarning: Polyfit may be poorly conditioned
+  slope, intercept = np.polyfit(z, observed, 1)
+PASS DIJ-ba-rezultat-QAINC5 [[[50.0, 0.16666666666666666], [40.0, 0.3333333333333333], [30.0, 0.5], [20.0, 0.6666666666666666], [10.0, 0.8333333333333334]], 47.75334554603545, {'RMSE': 0.6328697262575099, 'q24 (31 d, L/s/ha)': 0.1782905673015063}]
+/var/tmp/srcletQA-a47zrg0m/dijagnostika_ba_d3byh289/srclet/plambas/frequency.py:66: RankWarning: Polyfit may be poorly conditioned
+  slope, intercept = np.polyfit(z, observed, 1)
+
+Izlaz 0, 32.349 s

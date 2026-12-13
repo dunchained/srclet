@@ -1,0 +1,47 @@
+{
+  "weather_station": "",
+  "weather_station_country": "",
+  "weather_station_latitude": "",
+  "weather_station_longitude": "",
+  "weather_station_elevation": "",
+  "project_description": "",
+  "skip_rows": "1",
+  "source_file": "poznati.csv",
+  "import_columns": [
+    {
+      "header": "Year",
+      "id": "Year"
+    },
+    {
+      "header": "Month",
+      "id": "Month"
+    },
+    {
+      "header": "Xqa",
+      "id": "Xqa"
+    },
+    {
+      "header": "PRCP",
+      "id": "PRCP"
+    },
+    {
+      "header": "ET0",
+      "id": "ET0"
+    },
+    {
+      "header": "Deficit",
+      "id": "Deficit"
+    }
+  ],
+  "decimal": ".",
+  "delimiter": "auto",
+  "format_version": 2,
+  "columns": [
+    "Year",
+    "Month",
+    "Xqa",
+    "PRCP",
+    "ET0",
+    "Deficit"
+  ]
+}

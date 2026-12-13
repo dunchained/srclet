@@ -1,0 +1,15 @@
+{
+  "weather_station": "Čapljina · sintetika bez mjerenja",
+  "weather_station_country": "",
+  "weather_station_latitude": "",
+  "weather_station_longitude": "",
+  "weather_station_elevation": "",
+  "project_description": "",
+  "format_version": 2,
+  "columns": [
+    "Year",
+    "Month",
+    "Xqa",
+    "PRCP"
+  ]
+}

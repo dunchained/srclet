@@ -1,0 +1,152 @@
+{
+  "format_version": 1,
+  "timestamp": "2026-12-12T17:25:50+00:00",
+  "method": {
+    "group": "wb",
+    "name": "QA QASTATE · Račun čćžšđ",
+    "symbol": "QASTATE",
+    "source": "Sintetički izraz · čćžšđ, été",
+    "unit": "mm",
+    "output": "Deficit",
+    "latex": "Bqa",
+    "expression": "Bqa",
+    "steps": [
+      {
+        "expression": [
+          "Add",
+          "Sqa",
+          "PRCP"
+        ],
+        "symbol": "Aqa",
+        "latex": "Sqa + PRCP",
+        "publish": true
+      },
+      {
+        "expression": [
+          "Max",
+          0,
+          [
+            "Subtract",
+            "ET0",
+            "Aqa"
+          ]
+        ],
+        "symbol": "Bqa",
+        "latex": "max(0, ET0 - Aqa)",
+        "publish": false
+      },
+      {
+        "expression": [
+          "Max",
+          0,
+          [
+            "Subtract",
+            "Aqa",
+            "ET0"
+          ]
+        ],
+        "symbol": "Sqa",
+        "latex": "max(0, Aqa - ET0)",
+        "publish": true
+      }
+    ],
+    "version": 1,
+    "parameters": {},
+    "state": {
+      "Sqa": 10
+    },
+    "prepare": "",
+    "inputs": [],
+    "id": "3b94789794054f85b741aeb8036fa2f1",
+    "type": "a",
+    "description": "Sintetički izraz · čćžšđ, été",
+    "method_conditions": "",
+    "formula_math": "Bqa",
+    "method_formula": "Bqa",
+    "basic_parameters": "ET0, PRCP",
+    "changable_parameters": "",
+    "other_methods": "",
+    "eto_methods": "",
+    "category": "other"
+  },
+  "formula_revision": "f30b516e43ff9caa6c241a77388062ad64fcd71727c5fdef7f6d8cc452d9f7cf",
+  "rows": [
+    {
+      "year": 2023,
+      "month": 12,
+      "inputs": {
+        "ET0": 40.0,
+        "PRCP": 35.0
+      },
+      "value": 0.0,
+      "missing": [],
+      "outputs": {
+        "Aqa": 45.0,
+        "Sqa": 5.0
+      }
+    },
+    {
+      "year": 2024,
+      "month": 1,
+      "inputs": {
+        "ET0": 80.0,
+        "PRCP": 30.0
+      },
+      "value": 45.0,
+      "missing": [],
+      "outputs": {
+        "Aqa": 35.0,
+        "Sqa": 0.0
+      }
+    },
+    {
+      "year": 2024,
+      "month": 2,
+      "inputs": {
+        "ET0": 60.0,
+        "PRCP": 90.0
+      },
+      "value": 0.0,
+      "missing": [],
+      "outputs": {
+        "Aqa": 90.0,
+        "Sqa": 30.0
+      }
+    },
+    {
+      "year": 2024,
+      "month": 3,
+      "inputs": {
+        "ET0": 20.0,
+        "PRCP": 0.0
+      },
+      "value": 0.0,
+      "missing": [],
+      "outputs": {
+        "Aqa": 30.0,
+        "Sqa": 10.0
+      }
+    }
+  ],
+  "input_period": [
+    "2023-12",
+    "2024-03"
+  ],
+  "input_result": "5211366f275244bdbdd7bad21b0d98a4.json",
+  "station_metadata": {
+    "weather_station": "Čapljina · sintetika bez mjerenja",
+    "weather_station_country": "",
+    "weather_station_latitude": "",
+    "weather_station_longitude": "",
+    "weather_station_elevation": "",
+    "project_description": "",
+    "format_version": 2,
+    "columns": [
+      "Year",
+      "Month",
+      "Xqa",
+      "PRCP"
+    ]
+  },
+  "station": "Čapljina · sintetika bez mjerenja"
+}

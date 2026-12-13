@@ -1,0 +1,17 @@
+﻿Krug,ID,Glavni,Ponovljeni,Razlog ili ishod,Dokaz
+R1,GEOM-ekran_1280_125_ba-korak,Preskočeno,"[368, 234, 1, 1]",Prolazni okvir prije mjerenja X11,ponavljanje/srclet_20261212_192045/snimci/ekran_1280_125_ba/korak.png
+R1,GEOM-ekran_1280_150_en-brisanje,Preskočeno,"[212, 161, 1, 0]",Prolazni okvir prije mjerenja X11,ponavljanje/srclet_20261212_192045/snimci/ekran_1280_150_en/brisanje.png
+R1,GEOM-ekran_1366_100_ba-uredi,Preskočeno,"[242, 79, 1, 1]",Prolazni okvir prije mjerenja X11,ponavljanje/srclet_20261212_192045/snimci/ekran_1366_100_ba/uredi.png
+R1,GEOM-ekran_1366_100_fr-brisanje,Preskočeno,"[542, 306, 1, 1]",Prolazni okvir prije mjerenja X11,ponavljanje/srclet_20261212_192045/snimci/ekran_1366_100_fr/brisanje.png
+R1,GEOM-ekran_1366_125_ba-uvoz,PASS,FAIL,"{'prozor': [48, 0, 1051, 589], 'ekran': [0, 0, 1093, 614], 'izvan': [], 'kratko': [], 'stane': False}",ponavljanje/srclet_20261212_192045/snimci/ekran_1366_125_ba/uvoz.png
+R1,GEOM-ekran_1366_150_ba-raspodjela,Preskočeno,"[225, 131, 1, 0]",Prolazni okvir prije mjerenja X11,ponavljanje/srclet_20261212_192045/snimci/ekran_1366_150_ba/raspodjela.png
+R1,CIT-ba-mae,FAIL,Nedostaje prikaz ćelije,Bez automatizovane ocjene,ponavljanje/srclet_20261212_192045/snimci/naslovi_ba/mae.png
+R1,CIT-fr-alley,FAIL,Nedostaje prikaz ćelije,Bez automatizovane ocjene,ponavljanje/srclet_20261212_192045/snimci/naslovi_fr/alley.png
+R1,CIT-fr-atraj,FAIL,Nedostaje prikaz ćelije,Bez automatizovane ocjene,ponavljanje/srclet_20261212_192045/snimci/naslovi_fr/atraj.png
+R1,CIT-fr-mccabe2007,FAIL,Nedostaje prikaz ćelije,Bez automatizovane ocjene,ponavljanje/srclet_20261212_192045/snimci/naslovi_fr/mccabe2007.png
+R1,CIT-fr-thor_wb,FAIL,Nedostaje prikaz ćelije,Bez automatizovane ocjene,ponavljanje/srclet_20261212_192045/snimci/naslovi_fr/thor_wb.png
+R2,GEOM-ekran_1366_125_fr-uvoz,PASS,FAIL,"{'prozor': [66, 0, 1041, 589], 'ekran': [0, 0, 1093, 614], 'izvan': [], 'kratko': [], 'stane': False}",ponavljanje/srclet_20261212_200548/snimci/ekran_1366_125_fr/uvoz.png
+R2,GLED-fr-tok-mccabe2007,PASS,Druga slika,Bez automatizovane ocjene,ponavljanje/srclet_20261212_200548/snimci/kalk/tok-fr-mccabe2007-graf.png
+R5,GEOM-ekran_1366_125_fr-uvoz,PASS,FAIL,"{'prozor': [66, 0, 1040, 589], 'ekran': [0, 0, 1093, 614], 'izvan': [], 'kratko': [], 'stane': False}",ponavljanje/srclet_20261212_210430_854175/snimci/ekran_1366_125_fr/uvoz.png
+R5,GLED-ba-raspodjele-weibull_normal-gamma,FAIL,Druga slika,Bez automatizovane ocjene,ponavljanje/srclet_20261212_210430_854175/snimci/kalk/raspodjele-ba-weibull_normal-gamma-graf.png
+R10,DUP-vlastite_fr,Nije u prvom krugu,FAIL,"{'natpisi': {'2026-12-12T21:47:29+00:00  ·  QA QAET · Račun čćžšđ': 1, '2026-12-12T21:47:30+00:00  ·  QA QAET · Račun čćžšđ': 1, '2026-12-12T21:47:31+00:00  ·  QA QAET · Račun čćžšđ': 1, '2026-12-12T21:47:32+00:00  ·  QA QAET · Račun čćžšđ': 2, '2026-12-12T21:47:33+00:00  ·  QA QAET · Račun čćžšđ': 2, '2026-12-12T21:47:34+00:00  ·  QA QAET · Račun čćžšđ': 1}, 'datoteke': 8}",ponavljanje/srclet_20261212_224637_qaet/snimci/vlastite_fr/iste-oznake.png

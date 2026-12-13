@@ -1,0 +1,49 @@
+{
+  "group": "frequency",
+  "name": "QA QAFREQ · Račun čćžšđ",
+  "symbol": "QAFREQ",
+  "source": "Sintetički izraz · čćžšđ, été",
+  "unit": "mm",
+  "output": null,
+  "latex": "r / (n + 1)",
+  "expression": [
+    "Divide",
+    "r",
+    [
+      "Add",
+      "n",
+      1
+    ]
+  ],
+  "version": 1,
+  "parameters": {
+    "month": 8,
+    "years": 10
+  },
+  "state": {},
+  "prepare": "",
+  "engine": "frequency",
+  "distribution": "normal",
+  "inputs": [
+    "Deficit"
+  ],
+  "id": "56b5e7d28008480db07619a0c5b8a62c",
+  "type": "a",
+  "description": "Sintetički izraz · čćžšđ, été",
+  "method_conditions": "",
+  "formula_math": [
+    "Divide",
+    "r",
+    [
+      "Add",
+      "n",
+      1
+    ]
+  ],
+  "method_formula": "r / (n + 1)",
+  "basic_parameters": "Deficit",
+  "changable_parameters": "month, years",
+  "other_methods": "",
+  "eto_methods": "",
+  "category": "other"
+}

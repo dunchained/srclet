@@ -1,0 +1,50 @@
+{
+  "group": "hydro",
+  "name": "QA QAHYD · Račun čćžšđ",
+  "symbol": "QAHYD",
+  "source": "Sintetički izraz · čćžšđ, été",
+  "unit": "L/s/ha",
+  "output": "QAflux",
+  "latex": "10000 * D / (86400 * d)",
+  "expression": [
+    "Divide",
+    [
+      "Multiply",
+      10000,
+      "D"
+    ],
+    [
+      "Multiply",
+      86400,
+      "d"
+    ]
+  ],
+  "version": 1,
+  "parameters": {},
+  "state": {},
+  "prepare": "",
+  "inputs": [],
+  "id": "c651ff0b774e4f42b25b37075f8631e4",
+  "type": "a",
+  "description": "Sintetički izraz · čćžšđ, été",
+  "method_conditions": "",
+  "formula_math": [
+    "Divide",
+    [
+      "Multiply",
+      10000,
+      "D"
+    ],
+    [
+      "Multiply",
+      86400,
+      "d"
+    ]
+  ],
+  "method_formula": "10000 * D / (86400 * d)",
+  "basic_parameters": "D, d",
+  "changable_parameters": "",
+  "other_methods": "",
+  "eto_methods": "",
+  "category": "other"
+}

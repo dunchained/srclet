@@ -1,0 +1,122 @@
+{
+  "format_version": 1,
+  "timestamp": "2026-12-12T21:47:13+00:00",
+  "method": {
+    "group": "eto",
+    "name": "QA QAET · Račun čćžšđ",
+    "symbol": "QAET",
+    "source": "Sintetički izraz · čćžšđ, été",
+    "unit": "mm",
+    "output": "ET0",
+    "latex": "Kqa * Xqa",
+    "expression": [
+      "Multiply",
+      "Kqa",
+      "Xqa"
+    ],
+    "version": 1,
+    "parameters": {
+      "Kqa": 1.25
+    },
+    "state": {},
+    "prepare": "",
+    "inputs": [],
+    "id": "dcb2a2184f934a7797c770d8657d00c8",
+    "type": "a",
+    "description": "Sintetički izraz · čćžšđ, été",
+    "method_conditions": "",
+    "formula_math": [
+      "Multiply",
+      "Kqa",
+      "Xqa"
+    ],
+    "method_formula": "Kqa * Xqa",
+    "basic_parameters": "Xqa",
+    "changable_parameters": "Kqa",
+    "other_methods": "",
+    "eto_methods": "",
+    "category": "other"
+  },
+  "formula_revision": "7bf3e2a139a20e6ac8eb6189cd006788af1b6527ba2e62752432b9281c01b38a",
+  "rows": [
+    {
+      "year": 2023,
+      "month": 12,
+      "inputs": {
+        "Xqa": 20.0
+      },
+      "value": 25.0,
+      "missing": []
+    },
+    {
+      "year": 2024,
+      "month": 1,
+      "inputs": {
+        "Xqa": 40.0
+      },
+      "value": 50.0,
+      "missing": []
+    },
+    {
+      "year": 2024,
+      "month": 2,
+      "inputs": {
+        "Xqa": 30.0
+      },
+      "value": 37.5,
+      "missing": []
+    },
+    {
+      "year": 2024,
+      "month": 3,
+      "inputs": {
+        "Xqa": 10.0
+      },
+      "value": 12.5,
+      "missing": []
+    }
+  ],
+  "input_period": [
+    "2023-12",
+    "2024-03"
+  ],
+  "input_result": "",
+  "station_metadata": {
+    "weather_station": "QA planina · čćžšđ",
+    "weather_station_country": "",
+    "weather_station_latitude": "",
+    "weather_station_longitude": "",
+    "weather_station_elevation": "",
+    "project_description": "",
+    "skip_rows": "1",
+    "source_file": "unos.csv",
+    "import_columns": [
+      {
+        "header": "Year",
+        "id": "Year"
+      },
+      {
+        "header": "Month",
+        "id": "Month"
+      },
+      {
+        "header": "Xqa",
+        "id": "Xqa"
+      },
+      {
+        "header": "PRCP",
+        "id": "PRCP"
+      }
+    ],
+    "decimal": ".",
+    "delimiter": "auto",
+    "format_version": 2,
+    "columns": [
+      "Year",
+      "Month",
+      "Xqa",
+      "PRCP"
+    ]
+  },
+  "station": "QA planina · čćžšđ"
+}

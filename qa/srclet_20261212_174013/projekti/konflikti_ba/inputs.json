@@ -1,0 +1,33 @@
+{
+  "rows": [
+    {
+      "Year": 2023,
+      "Month": 2,
+      "Deficit": 241.92
+    },
+    {
+      "Year": 2024,
+      "Month": 2,
+      "Deficit": 25.056
+    },
+    {
+      "Year": 2024,
+      "Month": 4,
+      "Deficit": 25.92
+    },
+    {
+      "Year": 2024,
+      "Month": 7,
+      "Deficit": 26.784
+    }
+  ],
+  "columns": [
+    "Year",
+    "Month",
+    "Deficit"
+  ],
+  "metadata": {
+    "weather_station_latitude": "",
+    "weather_station_elevation": ""
+  }
+}

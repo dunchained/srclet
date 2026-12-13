@@ -1,0 +1,223 @@
+﻿Katalog,Oznaka ili ID,Jezik,Naziv,Jedinica,Predloženi prikaz,Status prikaza jedinice,Snimak
+Osnovni parametri,Deficit,ba,Manjak vode,mm/month,mm/mjesec,FAIL,snimci/dodatni_1920_ba/parametar-basic-Deficit.png
+Osnovni parametri,Deficit,en,Water deficit,mm/month,mm/month,PASS,snimci/dodatni_1920_en/parametar-basic-Deficit.png
+Osnovni parametri,Deficit,fr,Déficit hydrique,mm/month,mm/mois,FAIL,snimci/dodatni_1920_fr/parametar-basic-Deficit.png
+Osnovni parametri,ET0,ba,Referentna ET,mm/month,mm/mjesec,FAIL,snimci/dodatni_1920_ba/parametar-basic-ET0.png
+Osnovni parametri,ET0,en,Reference ET,mm/month,mm/month,PASS,snimci/dodatni_1920_en/parametar-basic-ET0.png
+Osnovni parametri,ET0,fr,ET de référence,mm/month,mm/mois,FAIL,snimci/dodatni_1920_fr/parametar-basic-ET0.png
+Osnovni parametri,EstimateET,ba,Procijenjena ET,mm/month,mm/mjesec,FAIL,snimci/dodatni_1920_ba/parametar-basic-EstimateET.png
+Osnovni parametri,EstimateET,en,Estimated ET,mm/month,mm/month,PASS,snimci/dodatni_1920_en/parametar-basic-EstimateET.png
+Osnovni parametri,EstimateET,fr,ET estimée,mm/month,mm/mois,FAIL,snimci/dodatni_1920_fr/parametar-basic-EstimateET.png
+Osnovni parametri,FAOPM,ba,Referentna FAO-56 ET,mm/month,mm/mjesec,FAIL,snimci/dodatni_1920_ba/parametar-basic-FAOPM.png
+Osnovni parametri,FAOPM,en,Reference FAO-56 ET,mm/month,mm/month,PASS,snimci/dodatni_1920_en/parametar-basic-FAOPM.png
+Osnovni parametri,FAOPM,fr,ET de référence FAO-56,mm/month,mm/mois,FAIL,snimci/dodatni_1920_fr/parametar-basic-FAOPM.png
+Osnovni parametri,G,ba,Toplotni tok u tlu,MJ/m²/day,MJ/m²/dan,FAIL,snimci/dodatni_1920_ba/parametar-basic-G.png
+Osnovni parametri,G,en,Soil heat flux,MJ/m²/day,MJ/m²/day,PASS,snimci/dodatni_1920_en/parametar-basic-G.png
+Osnovni parametri,G,fr,Flux de chaleur du sol,MJ/m²/day,MJ/m²/jour,FAIL,snimci/dodatni_1920_fr/parametar-basic-G.png
+Osnovni parametri,M,ba,Mjesec,,,PASS,snimci/dodatni_1920_ba/parametar-basic-M.png
+Osnovni parametri,M,en,Month,,,PASS,snimci/dodatni_1920_en/parametar-basic-M.png
+Osnovni parametri,M,fr,Mois,,,PASS,snimci/dodatni_1920_fr/parametar-basic-M.png
+Osnovni parametri,PRCP,ba,Padavine,mm,mm,PASS,snimci/dodatni_1920_ba/parametar-basic-PRCP.png
+Osnovni parametri,PRCP,en,Precipitation,mm,mm,PASS,snimci/dodatni_1920_en/parametar-basic-PRCP.png
+Osnovni parametri,PRCP,fr,Précipitations,mm,mm,PASS,snimci/dodatni_1920_fr/parametar-basic-PRCP.png
+Osnovni parametri,RHmax,ba,Maksimalna relativna vlažnost zraka,%,%,PASS,snimci/dodatni_1920_ba/parametar-basic-RHmax.png
+Osnovni parametri,RHmax,en,Maximum relative air humidity,%,%,PASS,snimci/dodatni_1920_en/parametar-basic-RHmax.png
+Osnovni parametri,RHmax,fr,Humidité relative maximale,%,%,PASS,snimci/dodatni_1920_fr/parametar-basic-RHmax.png
+Osnovni parametri,RHmean,ba,Srednja relativna vlažnost zraka,%,%,PASS,snimci/dodatni_1920_ba/parametar-basic-RHmean.png
+Osnovni parametri,RHmean,en,Mean relative air humidity,%,%,PASS,snimci/dodatni_1920_en/parametar-basic-RHmean.png
+Osnovni parametri,RHmean,fr,Humidité relative moyenne,%,%,PASS,snimci/dodatni_1920_fr/parametar-basic-RHmean.png
+Osnovni parametri,RHmin,ba,Minimalna relativna vlažnost zraka,%,%,PASS,snimci/dodatni_1920_ba/parametar-basic-RHmin.png
+Osnovni parametri,RHmin,en,Minimum relative air humidity,%,%,PASS,snimci/dodatni_1920_en/parametar-basic-RHmin.png
+Osnovni parametri,RHmin,fr,Humidité relative minimale,%,%,PASS,snimci/dodatni_1920_fr/parametar-basic-RHmin.png
+Osnovni parametri,Ra,ba,Ekstraterestričko zračenje,MJ/m²/day,MJ/m²/dan,FAIL,snimci/dodatni_1920_ba/parametar-basic-Ra.png
+Osnovni parametri,Ra,en,Extraterrestrial radiation,MJ/m²/day,MJ/m²/day,PASS,snimci/dodatni_1920_en/parametar-basic-Ra.png
+Osnovni parametri,Ra,fr,Rayonnement extraterrestre,MJ/m²/day,MJ/m²/jour,FAIL,snimci/dodatni_1920_fr/parametar-basic-Ra.png
+Osnovni parametri,Rn,ba,Neto zračenje,MJ/m²/day,MJ/m²/dan,FAIL,snimci/dodatni_1920_ba/parametar-basic-Rn.png
+Osnovni parametri,Rn,en,Net radiation,MJ/m²/day,MJ/m²/day,PASS,snimci/dodatni_1920_en/parametar-basic-Rn.png
+Osnovni parametri,Rn,fr,Rayonnement net,MJ/m²/day,MJ/m²/jour,FAIL,snimci/dodatni_1920_fr/parametar-basic-Rn.png
+Osnovni parametri,Rs,ba,Sunčevo zračenje,MJ/㎡/day,MJ/m²/dan,FAIL,snimci/dodatni_1920_ba/parametar-basic-Rs.png
+Osnovni parametri,Rs,en,Solar radiation,MJ/㎡/day,MJ/㎡/day,PASS,snimci/dodatni_1920_en/parametar-basic-Rs.png
+Osnovni parametri,Rs,fr,Rayonnement solaire,MJ/㎡/day,MJ/m²/jour,FAIL,snimci/dodatni_1920_fr/parametar-basic-Rs.png
+Osnovni parametri,Tdew,ba,Temperatura rosišta,°C,°C,PASS,snimci/dodatni_1920_ba/parametar-basic-Tdew.png
+Osnovni parametri,Tdew,en,Dew point temperature,°C,°C,PASS,snimci/dodatni_1920_en/parametar-basic-Tdew.png
+Osnovni parametri,Tdew,fr,Température du point de rosée,°C,°C,PASS,snimci/dodatni_1920_fr/parametar-basic-Tdew.png
+Osnovni parametri,Tmax,ba,Maksimalna temperatura,°C,°C,PASS,snimci/dodatni_1920_ba/parametar-basic-Tmax.png
+Osnovni parametri,Tmax,en,Maximum temperature,°C,°C,PASS,snimci/dodatni_1920_en/parametar-basic-Tmax.png
+Osnovni parametri,Tmax,fr,Température maximale,°C,°C,PASS,snimci/dodatni_1920_fr/parametar-basic-Tmax.png
+Osnovni parametri,Tmean,ba,Srednja temperatura,°C,°C,PASS,snimci/dodatni_1920_ba/parametar-basic-Tmean.png
+Osnovni parametri,Tmean,en,Mean temperature,°C,°C,PASS,snimci/dodatni_1920_en/parametar-basic-Tmean.png
+Osnovni parametri,Tmean,fr,Température moyenne,°C,°C,PASS,snimci/dodatni_1920_fr/parametar-basic-Tmean.png
+Osnovni parametri,Tmin,ba,Minimalna temperatura,°C,°C,PASS,snimci/dodatni_1920_ba/parametar-basic-Tmin.png
+Osnovni parametri,Tmin,en,Minimum temperature,°C,°C,PASS,snimci/dodatni_1920_en/parametar-basic-Tmin.png
+Osnovni parametri,Tmin,fr,Température minimale,°C,°C,PASS,snimci/dodatni_1920_fr/parametar-basic-Tmin.png
+Osnovni parametri,Y,ba,Godina,,,PASS,snimci/dodatni_1920_ba/parametar-basic-Y.png
+Osnovni parametri,Y,en,Year,,,PASS,snimci/dodatni_1920_en/parametar-basic-Y.png
+Osnovni parametri,Y,fr,Année,,,PASS,snimci/dodatni_1920_fr/parametar-basic-Y.png
+Osnovni parametri,dailyDepth,ba,Dnevna potrošnja vode,mm/day,mm/dan,FAIL,snimci/dodatni_1920_ba/parametar-basic-dailyDepth.png
+Osnovni parametri,dailyDepth,en,Daily irrigation depth,mm/day,mm/day,PASS,snimci/dodatni_1920_en/parametar-basic-dailyDepth.png
+Osnovni parametri,dailyDepth,fr,Lame d’eau journalière,mm/day,mm/jour,FAIL,snimci/dodatni_1920_fr/parametar-basic-dailyDepth.png
+Osnovni parametri,ea,ba,Stvarni pritisak vodene pare,kPa,kPa,PASS,snimci/dodatni_1920_ba/parametar-basic-ea.png
+Osnovni parametri,ea,en,Actual vapour pressure,kPa,kPa,PASS,snimci/dodatni_1920_en/parametar-basic-ea.png
+Osnovni parametri,ea,fr,Pression de vapeur réelle,kPa,kPa,PASS,snimci/dodatni_1920_fr/parametar-basic-ea.png
+Osnovni parametri,heatIndex,ba,Godišnji toplotni indeks,,,PASS,snimci/dodatni_1920_ba/parametar-basic-heatIndex.png
+Osnovni parametri,heatIndex,en,Annual heat index,,,PASS,snimci/dodatni_1920_en/parametar-basic-heatIndex.png
+Osnovni parametri,heatIndex,fr,Indice thermique annuel,,,PASS,snimci/dodatni_1920_fr/parametar-basic-heatIndex.png
+Osnovni parametri,kRs,ba,Koeficijent zračenja za stanicu,°C⁻⁰·⁵,°C⁻⁰·⁵,PASS,snimci/dodatni_1920_ba/parametar-basic-kRs.png
+Osnovni parametri,kRs,en,Station radiation coefficient,°C⁻⁰·⁵,°C⁻⁰·⁵,PASS,snimci/dodatni_1920_en/parametar-basic-kRs.png
+Osnovni parametri,kRs,fr,Coefficient de rayonnement de la station,°C⁻⁰·⁵,°C⁻⁰·⁵,PASS,snimci/dodatni_1920_fr/parametar-basic-kRs.png
+Osnovni parametri,n,ba,Trajanje sijanja sunca,h/day,h/dan,FAIL,snimci/dodatni_1920_ba/parametar-basic-n.png
+Osnovni parametri,n,en,Insolation,h/day,h/day,PASS,snimci/dodatni_1920_en/parametar-basic-n.png
+Osnovni parametri,n,fr,Durée d’ensoleillement,h/day,h/jour,FAIL,snimci/dodatni_1920_fr/parametar-basic-n.png
+Osnovni parametri,offset,ba,Temperaturni koeficijent za stanicu,°C,°C,PASS,snimci/dodatni_1920_ba/parametar-basic-offset.png
+Osnovni parametri,offset,en,Station temperature offset,°C,°C,PASS,snimci/dodatni_1920_en/parametar-basic-offset.png
+Osnovni parametri,offset,fr,Coefficient de température de la station,°C,°C,PASS,snimci/dodatni_1920_fr/parametar-basic-offset.png
+Osnovni parametri,u2,ba,Brzina vjetra na 2 m,m/s,m/s,PASS,snimci/dodatni_1920_ba/parametar-basic-u2.png
+Osnovni parametri,u2,en,Wind speed at 2 m,m/s,m/s,PASS,snimci/dodatni_1920_en/parametar-basic-u2.png
+Osnovni parametri,u2,fr,Vitesse du vent à 2 m,m/s,m/s,PASS,snimci/dodatni_1920_fr/parametar-basic-u2.png
+Osnovni parametri,uz,ba,Brzina vjetra,m/s,m/s,PASS,snimci/dodatni_1920_ba/parametar-basic-uz.png
+Osnovni parametri,uz,en,Wind speed,m/s,m/s,PASS,snimci/dodatni_1920_en/parametar-basic-uz.png
+Osnovni parametri,uz,fr,Vitesse du vent,m/s,m/s,PASS,snimci/dodatni_1920_fr/parametar-basic-uz.png
+Osnovni parametri,z,ba,Nadmorska visina,m,m,PASS,snimci/dodatni_1920_ba/parametar-basic-z.png
+Osnovni parametri,z,en,Elevation,m,m,PASS,snimci/dodatni_1920_en/parametar-basic-z.png
+Osnovni parametri,z,fr,Altitude,m,m,PASS,snimci/dodatni_1920_fr/parametar-basic-z.png
+Osnovni parametri,Φ,ba,Geografska širina,decimal degrees,decimalni stepeni,FAIL,snimci/dodatni_1920_ba/parametar-basic-Φ.png
+Osnovni parametri,Φ,en,Latitude,decimal degrees,decimal degrees,PASS,snimci/dodatni_1920_en/parametar-basic-Φ.png
+Osnovni parametri,Φ,fr,Latitude,decimal degrees,degrés décimaux,FAIL,snimci/dodatni_1920_fr/parametar-basic-Φ.png
+Promjenjivi parametri,as,ba,Ångström aₛ,,,PASS,snimci/dodatni_1920_ba/parametar-changable-as.png
+Promjenjivi parametri,as,en,Ångström aₛ,,,PASS,snimci/dodatni_1920_en/parametar-changable-as.png
+Promjenjivi parametri,as,fr,Ångström aₛ,,,PASS,snimci/dodatni_1920_fr/parametar-changable-as.png
+Promjenjivi parametri,bs,ba,Ångström bₛ,,,PASS,snimci/dodatni_1920_ba/parametar-changable-bs.png
+Promjenjivi parametri,bs,en,Ångström bₛ,,,PASS,snimci/dodatni_1920_en/parametar-changable-bs.png
+Promjenjivi parametri,bs,fr,Ångström bₛ,,,PASS,snimci/dodatni_1920_fr/parametar-changable-bs.png
+Promjenjivi parametri,capacity,ba,Kapacitet tla (mm),mm,mm,PASS,snimci/dodatni_1920_ba/parametar-changable-capacity.png
+Promjenjivi parametri,capacity,en,Soil capacity (mm),mm,mm,PASS,snimci/dodatni_1920_en/parametar-changable-capacity.png
+Promjenjivi parametri,capacity,fr,Capacité du sol (mm),mm,mm,PASS,snimci/dodatni_1920_fr/parametar-changable-capacity.png
+Promjenjivi parametri,direct,ba,Koeficijent direktnog oticaja,,,PASS,snimci/dodatni_1920_ba/parametar-changable-direct.png
+Promjenjivi parametri,direct,en,Direct runoff fraction,,,PASS,snimci/dodatni_1920_en/parametar-changable-direct.png
+Promjenjivi parametri,direct,fr,Fraction de ruissellement direct,,,PASS,snimci/dodatni_1920_fr/parametar-changable-direct.png
+Promjenjivi parametri,initial,ba,Početna zaliha vode (mm),mm,mm,PASS,snimci/dodatni_1920_ba/parametar-changable-initial.png
+Promjenjivi parametri,initial,en,Initial soil water (mm),mm,mm,PASS,snimci/dodatni_1920_en/parametar-changable-initial.png
+Promjenjivi parametri,initial,fr,Réserve initiale (mm),mm,mm,PASS,snimci/dodatni_1920_fr/parametar-changable-initial.png
+Promjenjivi parametri,kRs,ba,Koeficijent zračenja,°C⁻⁰·⁵,°C⁻⁰·⁵,PASS,snimci/dodatni_1920_ba/parametar-changable-kRs.png
+Promjenjivi parametri,kRs,en,Radiation coefficient,°C⁻⁰·⁵,°C⁻⁰·⁵,PASS,snimci/dodatni_1920_en/parametar-changable-kRs.png
+Promjenjivi parametri,kRs,fr,Coefficient de rayonnement,°C⁻⁰·⁵,°C⁻⁰·⁵,PASS,snimci/dodatni_1920_fr/parametar-changable-kRs.png
+Promjenjivi parametri,latent,ba,Latentna toplota isparavanja,MJ/kg,MJ/kg,PASS,snimci/dodatni_1920_ba/parametar-changable-latent.png
+Promjenjivi parametri,latent,en,Latent heat of vaporisation,MJ/kg,MJ/kg,PASS,snimci/dodatni_1920_en/parametar-changable-latent.png
+Promjenjivi parametri,latent,fr,Chaleur latente de vaporisation,MJ/kg,MJ/kg,PASS,snimci/dodatni_1920_fr/parametar-changable-latent.png
+Promjenjivi parametri,lower,ba,Kapacitet donjeg sloja tla,mm,mm,PASS,snimci/dodatni_1920_ba/parametar-changable-lower.png
+Promjenjivi parametri,lower,en,Lower soil capacity,mm,mm,PASS,snimci/dodatni_1920_en/parametar-changable-lower.png
+Promjenjivi parametri,lower,fr,Capacité du sol profond,mm,mm,PASS,snimci/dodatni_1920_fr/parametar-changable-lower.png
+Promjenjivi parametri,melt,ba,Najveći udio topljenja snijega,,,PASS,snimci/dodatni_1920_ba/parametar-changable-melt.png
+Promjenjivi parametri,melt,en,Maximum melt fraction,,,PASS,snimci/dodatni_1920_en/parametar-changable-melt.png
+Promjenjivi parametri,melt,fr,Fraction de fonte maximale,,,PASS,snimci/dodatni_1920_fr/parametar-changable-melt.png
+Promjenjivi parametri,month,ba,Kritični mjesec,,,PASS,snimci/dodatni_1920_ba/parametar-changable-month.png
+Promjenjivi parametri,month,en,Critical month,,,PASS,snimci/dodatni_1920_en/parametar-changable-month.png
+Promjenjivi parametri,month,fr,Mois critique,,,PASS,snimci/dodatni_1920_fr/parametar-changable-month.png
+Promjenjivi parametri,offset,ba,Temperaturni pomak,°C,°C,PASS,snimci/dodatni_1920_ba/parametar-changable-offset.png
+Promjenjivi parametri,offset,en,Temperature offset,°C,°C,PASS,snimci/dodatni_1920_en/parametar-changable-offset.png
+Promjenjivi parametri,offset,fr,Décalage de température,°C,°C,PASS,snimci/dodatni_1920_fr/parametar-changable-offset.png
+Promjenjivi parametri,rain_temp,ba,Temperatura kiše (°C),,,PASS,snimci/dodatni_1920_ba/parametar-changable-rain_temp.png
+Promjenjivi parametri,rain_temp,en,Rain temperature (°C),,,PASS,snimci/dodatni_1920_en/parametar-changable-rain_temp.png
+Promjenjivi parametri,rain_temp,fr,Température de pluie (°C),,,PASS,snimci/dodatni_1920_fr/parametar-changable-rain_temp.png
+Promjenjivi parametri,runoff,ba,Koeficijent oticanja viška,,,PASS,snimci/dodatni_1920_ba/parametar-changable-runoff.png
+Promjenjivi parametri,runoff,en,Surplus runoff fraction,,,PASS,snimci/dodatni_1920_en/parametar-changable-runoff.png
+Promjenjivi parametri,runoff,fr,Fraction d’écoulement de l’excédent,,,PASS,snimci/dodatni_1920_fr/parametar-changable-runoff.png
+Promjenjivi parametri,seconds,ba,Dnevno vrijeme rada,s/day,s/dan,FAIL,snimci/dodatni_1920_ba/parametar-changable-seconds.png
+Promjenjivi parametri,seconds,en,Daily operating time,s/day,s/day,PASS,snimci/dodatni_1920_en/parametar-changable-seconds.png
+Promjenjivi parametri,seconds,fr,Durée journalière de fonctionnement,s/day,s/jour,FAIL,snimci/dodatni_1920_fr/parametar-changable-seconds.png
+Promjenjivi parametri,snow_temp,ba,Temperatura snijega (°C),,,PASS,snimci/dodatni_1920_ba/parametar-changable-snow_temp.png
+Promjenjivi parametri,snow_temp,en,Snow temperature (°C),,,PASS,snimci/dodatni_1920_en/parametar-changable-snow_temp.png
+Promjenjivi parametri,snow_temp,fr,Température de neige (°C),,,PASS,snimci/dodatni_1920_fr/parametar-changable-snow_temp.png
+Promjenjivi parametri,surface,ba,Kapacitet površinskog sloja tla,mm,mm,PASS,snimci/dodatni_1920_ba/parametar-changable-surface.png
+Promjenjivi parametri,surface,en,Surface soil capacity,mm,mm,PASS,snimci/dodatni_1920_en/parametar-changable-surface.png
+Promjenjivi parametri,surface,fr,Capacité du sol superficiel,mm,mm,PASS,snimci/dodatni_1920_fr/parametar-changable-surface.png
+Promjenjivi parametri,wind_height,ba,Visina mjerenja vjetra (m),,,PASS,snimci/dodatni_1920_ba/parametar-changable-wind_height.png
+Promjenjivi parametri,wind_height,en,Wind measurement height (m),,,PASS,snimci/dodatni_1920_en/parametar-changable-wind_height.png
+Promjenjivi parametri,wind_height,fr,Hauteur de mesure du vent (m),,,PASS,snimci/dodatni_1920_fr/parametar-changable-wind_height.png
+Promjenjivi parametri,years,ba,Povratni period (godine),,,PASS,snimci/dodatni_1920_ba/parametar-changable-years.png
+Promjenjivi parametri,years,en,Return period (years),,,PASS,snimci/dodatni_1920_en/parametar-changable-years.png
+Promjenjivi parametri,years,fr,Période de retour (ans),,,PASS,snimci/dodatni_1920_fr/parametar-changable-years.png
+Katalog metoda,ahs,ba,Hargreaves–Samani (AHS),mm/month,mm/mjesec,FAIL,snimci/primjeri_ba/definicija-ahs.png
+Katalog metoda,ahs,en,Hargreaves–Samani (AHS),mm/month,mm/month,PASS,snimci/primjeri_en/definicija-ahs.png
+Katalog metoda,ahs,fr,Hargreaves–Samani (AHS),mm/month,mm/mois,FAIL,snimci/primjeri_fr/definicija-ahs.png
+Katalog metoda,atraj,ba,Trajković (ATRAJ),mm/month,mm/mjesec,FAIL,snimci/primjeri_ba/definicija-atraj.png
+Katalog metoda,atraj,en,Trajković (ATRAJ),mm/month,mm/month,PASS,snimci/primjeri_en/definicija-atraj.png
+Katalog metoda,atraj,fr,Trajković (ATRAJ),mm/month,mm/mois,FAIL,snimci/primjeri_fr/definicija-atraj.png
+Katalog metoda,fao56,ba,FAO-56 Penman–Monteith,mm/month,mm/mjesec,FAIL,snimci/primjeri_ba/definicija-fao56.png
+Katalog metoda,fao56,en,FAO-56 Penman–Monteith,mm/month,mm/month,PASS,snimci/primjeri_en/definicija-fao56.png
+Katalog metoda,fao56,fr,FAO-56 Penman–Monteith,mm/month,mm/mois,FAIL,snimci/primjeri_fr/definicija-fao56.png
+Katalog metoda,hs,ba,Hargreaves–Samani (1985),mm/month,mm/mjesec,FAIL,snimci/primjeri_ba/definicija-hs.png
+Katalog metoda,hs,en,Hargreaves–Samani (1985),mm/month,mm/month,PASS,snimci/primjeri_en/definicija-hs.png
+Katalog metoda,hs,fr,Hargreaves–Samani (1985),mm/month,mm/mois,FAIL,snimci/primjeri_fr/definicija-hs.png
+Katalog metoda,thor,ba,Thornthwaite (1948) · potencijalna ET,mm/month,mm/mjesec,FAIL,snimci/primjeri_ba/definicija-thor.png
+Katalog metoda,thor,en,Thornthwaite (1948) · PET,mm/month,mm/month,PASS,snimci/primjeri_en/definicija-thor.png
+Katalog metoda,thor,fr,Thornthwaite (1948) · ET potentielle,mm/month,mm/mois,FAIL,snimci/primjeri_fr/definicija-thor.png
+Katalog metoda,thor_printed,ba,Thornthwaite · štampana jednačina 24,mm/month,mm/mjesec,FAIL,snimci/primjeri_ba/definicija-thor_printed.png
+Katalog metoda,thor_printed,en,Thornthwaite · equation 24 as printed,mm/month,mm/month,PASS,snimci/primjeri_en/definicija-thor_printed.png
+Katalog metoda,thor_printed,fr,Thornthwaite · équation 24 imprimée,mm/month,mm/mois,FAIL,snimci/primjeri_fr/definicija-thor_printed.png
+Katalog metoda,traj,ba,Trajković (2007),mm/month,mm/mjesec,FAIL,snimci/primjeri_ba/definicija-traj.png
+Katalog metoda,traj,en,Trajković (2007),mm/month,mm/month,PASS,snimci/primjeri_en/definicija-traj.png
+Katalog metoda,traj,fr,Trajković (2007),mm/month,mm/mois,FAIL,snimci/primjeri_fr/definicija-traj.png
+Katalog metoda,turc,ba,Turc (1961),mm/month,mm/mjesec,FAIL,snimci/primjeri_ba/definicija-turc.png
+Katalog metoda,turc,en,Turc (1961),mm/month,mm/month,PASS,snimci/primjeri_en/definicija-turc.png
+Katalog metoda,turc,fr,Turc (1961),mm/month,mm/mois,FAIL,snimci/primjeri_fr/definicija-turc.png
+Katalog metoda,adamowski,ba,Adamowski (1981),mm/month,mm/mjesec,FAIL,snimci/primjeri_ba/definicija-adamowski.png
+Katalog metoda,adamowski,en,Adamowski (1981),mm/month,mm/month,PASS,snimci/primjeri_en/definicija-adamowski.png
+Katalog metoda,adamowski,fr,Adamowski (1981),mm/month,mm/mois,FAIL,snimci/primjeri_fr/definicija-adamowski.png
+Katalog metoda,california,ba,California (1923),mm/month,mm/mjesec,FAIL,snimci/primjeri_ba/definicija-california.png
+Katalog metoda,california,en,California (1923),mm/month,mm/month,PASS,snimci/primjeri_en/definicija-california.png
+Katalog metoda,california,fr,California (1923),mm/month,mm/mois,FAIL,snimci/primjeri_fr/definicija-california.png
+Katalog metoda,cunnane,ba,Cunnane (1978),mm/month,mm/mjesec,FAIL,snimci/primjeri_ba/definicija-cunnane.png
+Katalog metoda,cunnane,en,Cunnane (1978),mm/month,mm/month,PASS,snimci/primjeri_en/definicija-cunnane.png
+Katalog metoda,cunnane,fr,Cunnane (1978),mm/month,mm/mois,FAIL,snimci/primjeri_fr/definicija-cunnane.png
+Katalog metoda,ea_tmin,ba,Pritisak vodene pare iz minimalne temperature,kPa,kPa,PASS,snimci/primjeri_ba/definicija-ea_tmin.png
+Katalog metoda,ea_tmin,en,Vapour pressure from minimum temperature,kPa,kPa,PASS,snimci/primjeri_en/definicija-ea_tmin.png
+Katalog metoda,ea_tmin,fr,Pression de vapeur à partir de la température minimale,kPa,kPa,PASS,snimci/primjeri_fr/definicija-ea_tmin.png
+Katalog metoda,hazen,ba,Hazen (1930),mm/month,mm/mjesec,FAIL,snimci/primjeri_ba/definicija-hazen.png
+Katalog metoda,hazen,en,Hazen (1930),mm/month,mm/month,PASS,snimci/primjeri_en/definicija-hazen.png
+Katalog metoda,hazen,fr,Hazen (1930),mm/month,mm/mois,FAIL,snimci/primjeri_fr/definicija-hazen.png
+Katalog metoda,mae,ba,MAE,mm/day,mm/dan,FAIL,snimci/primjeri_ba/definicija-mae.png
+Katalog metoda,mae,en,MAE,mm/day,mm/day,PASS,snimci/primjeri_en/definicija-mae.png
+Katalog metoda,mae,fr,MAE,mm/day,mm/jour,FAIL,snimci/primjeri_fr/definicija-mae.png
+Katalog metoda,mbe,ba,MBE,mm/day,mm/dan,FAIL,snimci/primjeri_ba/definicija-mbe.png
+Katalog metoda,mbe,en,MBE,mm/day,mm/day,PASS,snimci/primjeri_en/definicija-mbe.png
+Katalog metoda,mbe,fr,MBE,mm/day,mm/jour,FAIL,snimci/primjeri_fr/definicija-mbe.png
+Katalog metoda,q24,ba,Hidromodul navodnjavanja,L/s/ha,L/s/ha,PASS,snimci/primjeri_ba/definicija-q24.png
+Katalog metoda,q24,en,Irrigation hydromodule,L/s/ha,L/s/ha,PASS,snimci/primjeri_en/definicija-q24.png
+Katalog metoda,q24,fr,Débit spécifique d’irrigation,L/s/ha,L/s/ha,PASS,snimci/primjeri_fr/definicija-q24.png
+Katalog metoda,q_daily,ba,Dnevni hidromodul navodnjavanja,L/s/ha,L/s/ha,PASS,snimci/primjeri_ba/definicija-q_daily.png
+Katalog metoda,q_daily,en,Daily irrigation hydromodule,L/s/ha,L/s/ha,PASS,snimci/primjeri_en/definicija-q_daily.png
+Katalog metoda,q_daily,fr,Débit spécifique journalier d’irrigation,L/s/ha,L/s/ha,PASS,snimci/primjeri_fr/definicija-q_daily.png
+Katalog metoda,r2,ba,R²,1,1,PASS,snimci/primjeri_ba/definicija-r2.png
+Katalog metoda,r2,en,R²,1,1,PASS,snimci/primjeri_en/definicija-r2.png
+Katalog metoda,r2,fr,R²,1,1,PASS,snimci/primjeri_fr/definicija-r2.png
+Katalog metoda,rmse,ba,RMSE,mm/day,mm/dan,FAIL,snimci/primjeri_ba/definicija-rmse.png
+Katalog metoda,rmse,en,RMSE,mm/day,mm/day,PASS,snimci/primjeri_en/definicija-rmse.png
+Katalog metoda,rmse,fr,RMSE,mm/day,mm/jour,FAIL,snimci/primjeri_fr/definicija-rmse.png
+Katalog metoda,rs_est,ba,Sunčevo zračenje iz temperaturne amplitude,MJ/m²/day,MJ/m²/dan,FAIL,snimci/primjeri_ba/definicija-rs_est.png
+Katalog metoda,rs_est,en,Solar radiation from temperature range,MJ/m²/day,MJ/m²/day,PASS,snimci/primjeri_en/definicija-rs_est.png
+Katalog metoda,rs_est,fr,Rayonnement solaire à partir de l’amplitude thermique,MJ/m²/day,MJ/m²/jour,FAIL,snimci/primjeri_fr/definicija-rs_est.png
+Katalog metoda,sd2,ba,sd²,(mm/day)²,(mm/dan)²,FAIL,snimci/primjeri_ba/definicija-sd2.png
+Katalog metoda,sd2,en,sd²,(mm/day)²,(mm/day)²,PASS,snimci/primjeri_en/definicija-sd2.png
+Katalog metoda,sd2,fr,sd²,(mm/day)²,(mm/jour)²,FAIL,snimci/primjeri_fr/definicija-sd2.png
+Katalog metoda,sevruk,ba,Sevruk–Geiger (1981),mm/month,mm/mjesec,FAIL,snimci/primjeri_ba/definicija-sevruk.png
+Katalog metoda,sevruk,en,Sevruk–Geiger (1981),mm/month,mm/month,PASS,snimci/primjeri_en/definicija-sevruk.png
+Katalog metoda,sevruk,fr,Sevruk–Geiger (1981),mm/month,mm/mois,FAIL,snimci/primjeri_fr/definicija-sevruk.png
+Katalog metoda,weibull_normal,ba,Weibull (1939),mm/month,mm/mjesec,FAIL,snimci/primjeri_ba/definicija-weibull_normal.png
+Katalog metoda,weibull_normal,en,Weibull (1939),mm/month,mm/month,PASS,snimci/primjeri_en/definicija-weibull_normal.png
+Katalog metoda,weibull_normal,fr,Weibull (1939),mm/month,mm/mois,FAIL,snimci/primjeri_fr/definicija-weibull_normal.png
+Katalog metoda,alley,ba,Alley (1984),mm/month,mm/mjesec,FAIL,snimci/primjeri_ba/definicija-alley.png
+Katalog metoda,alley,en,Alley (1984),mm/month,mm/month,PASS,snimci/primjeri_en/definicija-alley.png
+Katalog metoda,alley,fr,Alley (1984),mm/month,mm/mois,FAIL,snimci/primjeri_fr/definicija-alley.png
+Katalog metoda,dingman,ba,Dingman (2002),mm/month,mm/mjesec,FAIL,snimci/primjeri_ba/definicija-dingman.png
+Katalog metoda,dingman,en,Dingman (2002),mm/month,mm/month,PASS,snimci/primjeri_en/definicija-dingman.png
+Katalog metoda,dingman,fr,Dingman (2002),mm/month,mm/mois,FAIL,snimci/primjeri_fr/definicija-dingman.png
+Katalog metoda,mccabe2007,ba,McCabe–Markstrom (2007),mm/month,mm/mjesec,FAIL,snimci/primjeri_ba/definicija-mccabe2007.png
+Katalog metoda,mccabe2007,en,McCabe–Markstrom (2007),mm/month,mm/month,PASS,snimci/primjeri_en/definicija-mccabe2007.png
+Katalog metoda,mccabe2007,fr,McCabe–Markstrom (2007),mm/month,mm/mois,FAIL,snimci/primjeri_fr/definicija-mccabe2007.png
+Katalog metoda,palmer,ba,Palmer (1965),mm/month,mm/mjesec,FAIL,snimci/primjeri_ba/definicija-palmer.png
+Katalog metoda,palmer,en,Palmer (1965),mm/month,mm/month,PASS,snimci/primjeri_en/definicija-palmer.png
+Katalog metoda,palmer,fr,Palmer (1965),mm/month,mm/mois,FAIL,snimci/primjeri_fr/definicija-palmer.png
+Katalog metoda,thor_wb,ba,Thornthwaite (1948) · vodni bilans,mm/month,mm/mjesec,FAIL,snimci/primjeri_ba/definicija-thor_wb.png
+Katalog metoda,thor_wb,en,Thornthwaite (1948) · WB,mm/month,mm/month,PASS,snimci/primjeri_en/definicija-thor_wb.png
+Katalog metoda,thor_wb,fr,Thornthwaite (1948) · bilan hydrique,mm/month,mm/mois,FAIL,snimci/primjeri_fr/definicija-thor_wb.png

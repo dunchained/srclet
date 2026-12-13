@@ -1,0 +1,109 @@
+{
+  "format_version": 1,
+  "timestamp": "2026-12-12T17:26:31+00:00",
+  "method": {
+    "group": "others",
+    "name": "QA QACOMP · Račun čćžšđ",
+    "symbol": "QACOMP",
+    "source": "Sintetički izraz · čćžšđ, été",
+    "unit": "mm/d",
+    "output": null,
+    "latex": "sqrt(meanSquare)",
+    "expression": [
+      "Sqrt",
+      "meanSquare"
+    ],
+    "version": 1,
+    "parameters": {},
+    "state": {},
+    "prepare": "",
+    "engine": "comparison",
+    "inputs": [
+      "FAOPM",
+      "EstimateET"
+    ],
+    "id": "757fb49838024712b22c532ca00ec0dd",
+    "type": "a",
+    "description": "Sintetički izraz · čćžšđ, été",
+    "method_conditions": "",
+    "formula_math": [
+      "Sqrt",
+      "meanSquare"
+    ],
+    "method_formula": "sqrt(meanSquare)",
+    "basic_parameters": "EstimateET, FAOPM",
+    "changable_parameters": "",
+    "other_methods": "",
+    "eto_methods": "",
+    "category": "other"
+  },
+  "formula_revision": "250b6ae3ccb45edf8e4c5dce9d8a6c3858d29a27f2ca58d4b2e2dc534e546a6b",
+  "rows": [
+    {
+      "year": null,
+      "month": null,
+      "inputs": {
+        "n": 3
+      },
+      "value": 0.816496580927726,
+      "missing": [],
+      "series": [
+        [
+          1.0,
+          1.0
+        ],
+        [
+          2.0,
+          1.0
+        ],
+        [
+          3.0,
+          4.0
+        ]
+      ]
+    }
+  ],
+  "input_period": [
+    "2024-01",
+    "2024-03"
+  ],
+  "input_result": "",
+  "station_metadata": {
+    "weather_station": "",
+    "weather_station_country": "",
+    "weather_station_latitude": "",
+    "weather_station_longitude": "",
+    "weather_station_elevation": "",
+    "project_description": "",
+    "skip_rows": "1",
+    "source_file": "parovi.csv",
+    "import_columns": [
+      {
+        "header": "Year",
+        "id": "Year"
+      },
+      {
+        "header": "Month",
+        "id": "Month"
+      },
+      {
+        "header": "FAOPM",
+        "id": "FAOPM"
+      },
+      {
+        "header": "EstimateET",
+        "id": "EstimateET"
+      }
+    ],
+    "decimal": ".",
+    "delimiter": "auto",
+    "format_version": 2,
+    "columns": [
+      "Year",
+      "Month",
+      "FAOPM",
+      "EstimateET"
+    ]
+  },
+  "station": ""
+}

@@ -1,0 +1,61 @@
+﻿ID,Jezik,Put,Ulaz,Period,D u mm,Broj dana,q24 očekivano u L/s/ha,Dobijeno,Aps. odstupanje,Rel. odstupanje,atol,rtol,Status,Snimak
+UZ-ba-mliniste-prikaz,ba,Iz projekta,examples/mliniste.csv,,,,,,,,,,PASS,snimci/uzorak_ba/mliniste-aktivni-panel.png
+UZ-ba-mliniste-aktivni,ba,Iz projekta,examples/mliniste.csv,,,,,,,,,,FAIL,snimci/uzorak_ba/mliniste-aktivni-editor.png
+UZ-ba-mliniste-skriven,ba,Zasebno pozvana komponenta,examples/mliniste.csv,,,,,,,,,,PASS,snimci/uzorak_ba/mliniste-integracija-editor.png
+UZ-ba-mliniste-08,ba,Zasebno pozvana komponenta,examples/mliniste.csv,2000-08,34,31,0.12694145758661887,0.12694145758661887,0.0,0.0,1e-11,1e-11,PASS,snimci/uzorak_ba/mliniste-08.png
+UZ-ba-godina-prikaz,ba,Iz projekta,examples/methods/q24.csv,,,,,,,,,,PASS,snimci/uzorak_ba/godina-aktivni-panel.png
+UZ-ba-godina-aktivni,ba,Iz projekta,examples/methods/q24.csv,,,,,,,,,,FAIL,snimci/uzorak_ba/godina-aktivni-editor.png
+UZ-ba-godina-skriven,ba,Zasebno pozvana komponenta,examples/methods/q24.csv,,,,,,,,,,PASS,snimci/uzorak_ba/godina-integracija-editor.png
+UZ-ba-godina-01,ba,Zasebno pozvana komponenta,examples/methods/q24.csv,2000-01,3,31,0.011200716845878136,0.011200716845878136,0.0,0.0,1e-11,1e-11,PASS,snimci/uzorak_ba/godina-01.png
+UZ-ba-godina-02,ba,Zasebno pozvana komponenta,examples/methods/q24.csv,2000-02,3,29,0.011973180076628353,0.011973180076628353,0.0,0.0,1e-11,1e-11,PASS,snimci/uzorak_ba/godina-02.png
+UZ-ba-godina-03,ba,Zasebno pozvana komponenta,examples/methods/q24.csv,2000-03,3,31,0.011200716845878136,0.011200716845878136,0.0,0.0,1e-11,1e-11,PASS,snimci/uzorak_ba/godina-03.png
+UZ-ba-godina-04,ba,Zasebno pozvana komponenta,examples/methods/q24.csv,2000-04,3,30,0.011574074074074073,0.011574074074074073,0.0,0.0,1e-11,1e-11,PASS,snimci/uzorak_ba/godina-04.png
+UZ-ba-godina-05,ba,Zasebno pozvana komponenta,examples/methods/q24.csv,2000-05,3,31,0.011200716845878136,0.011200716845878136,0.0,0.0,1e-11,1e-11,PASS,snimci/uzorak_ba/godina-05.png
+UZ-ba-godina-06,ba,Zasebno pozvana komponenta,examples/methods/q24.csv,2000-06,3,30,0.011574074074074073,0.011574074074074073,0.0,0.0,1e-11,1e-11,PASS,snimci/uzorak_ba/godina-06.png
+UZ-ba-godina-07,ba,Zasebno pozvana komponenta,examples/methods/q24.csv,2000-07,3,31,0.011200716845878136,0.011200716845878136,0.0,0.0,1e-11,1e-11,PASS,snimci/uzorak_ba/godina-07.png
+UZ-ba-godina-08,ba,Zasebno pozvana komponenta,examples/methods/q24.csv,2000-08,3,31,0.011200716845878136,0.011200716845878136,0.0,0.0,1e-11,1e-11,PASS,snimci/uzorak_ba/godina-08.png
+UZ-ba-godina-09,ba,Zasebno pozvana komponenta,examples/methods/q24.csv,2000-09,3,30,0.011574074074074073,0.011574074074074073,0.0,0.0,1e-11,1e-11,PASS,snimci/uzorak_ba/godina-09.png
+UZ-ba-godina-10,ba,Zasebno pozvana komponenta,examples/methods/q24.csv,2000-10,3,31,0.011200716845878136,0.011200716845878136,0.0,0.0,1e-11,1e-11,PASS,snimci/uzorak_ba/godina-10.png
+UZ-ba-godina-11,ba,Zasebno pozvana komponenta,examples/methods/q24.csv,2000-11,3,30,0.011574074074074073,0.011574074074074073,0.0,0.0,1e-11,1e-11,PASS,snimci/uzorak_ba/godina-11.png
+UZ-ba-godina-12,ba,Zasebno pozvana komponenta,examples/methods/q24.csv,2000-12,3,31,0.011200716845878136,0.011200716845878136,0.0,0.0,1e-11,1e-11,PASS,snimci/uzorak_ba/godina-12.png
+UZ-ba-stari,ba,Zasebno pozvana komponenta,2+3*4,,,,,,,,,,PASS,snimci/uzorak_ba/izraz.png
+UZ-en-mliniste-prikaz,en,Iz projekta,examples/mliniste.csv,,,,,,,,,,PASS,snimci/uzorak_en/mliniste-aktivni-panel.png
+UZ-en-mliniste-aktivni,en,Iz projekta,examples/mliniste.csv,,,,,,,,,,FAIL,snimci/uzorak_en/mliniste-aktivni-editor.png
+UZ-en-mliniste-skriven,en,Zasebno pozvana komponenta,examples/mliniste.csv,,,,,,,,,,PASS,snimci/uzorak_en/mliniste-integracija-editor.png
+UZ-en-mliniste-08,en,Zasebno pozvana komponenta,examples/mliniste.csv,2000-08,34,31,0.12694145758661887,0.12694145758661887,0.0,0.0,1e-11,1e-11,PASS,snimci/uzorak_en/mliniste-08.png
+UZ-en-godina-prikaz,en,Iz projekta,examples/methods/q24.csv,,,,,,,,,,PASS,snimci/uzorak_en/godina-aktivni-panel.png
+UZ-en-godina-aktivni,en,Iz projekta,examples/methods/q24.csv,,,,,,,,,,FAIL,snimci/uzorak_en/godina-aktivni-editor.png
+UZ-en-godina-skriven,en,Zasebno pozvana komponenta,examples/methods/q24.csv,,,,,,,,,,PASS,snimci/uzorak_en/godina-integracija-editor.png
+UZ-en-godina-01,en,Zasebno pozvana komponenta,examples/methods/q24.csv,2000-01,3,31,0.011200716845878136,0.011200716845878136,0.0,0.0,1e-11,1e-11,PASS,snimci/uzorak_en/godina-01.png
+UZ-en-godina-02,en,Zasebno pozvana komponenta,examples/methods/q24.csv,2000-02,3,29,0.011973180076628353,0.011973180076628353,0.0,0.0,1e-11,1e-11,PASS,snimci/uzorak_en/godina-02.png
+UZ-en-godina-03,en,Zasebno pozvana komponenta,examples/methods/q24.csv,2000-03,3,31,0.011200716845878136,0.011200716845878136,0.0,0.0,1e-11,1e-11,PASS,snimci/uzorak_en/godina-03.png
+UZ-en-godina-04,en,Zasebno pozvana komponenta,examples/methods/q24.csv,2000-04,3,30,0.011574074074074073,0.011574074074074073,0.0,0.0,1e-11,1e-11,PASS,snimci/uzorak_en/godina-04.png
+UZ-en-godina-05,en,Zasebno pozvana komponenta,examples/methods/q24.csv,2000-05,3,31,0.011200716845878136,0.011200716845878136,0.0,0.0,1e-11,1e-11,PASS,snimci/uzorak_en/godina-05.png
+UZ-en-godina-06,en,Zasebno pozvana komponenta,examples/methods/q24.csv,2000-06,3,30,0.011574074074074073,0.011574074074074073,0.0,0.0,1e-11,1e-11,PASS,snimci/uzorak_en/godina-06.png
+UZ-en-godina-07,en,Zasebno pozvana komponenta,examples/methods/q24.csv,2000-07,3,31,0.011200716845878136,0.011200716845878136,0.0,0.0,1e-11,1e-11,PASS,snimci/uzorak_en/godina-07.png
+UZ-en-godina-08,en,Zasebno pozvana komponenta,examples/methods/q24.csv,2000-08,3,31,0.011200716845878136,0.011200716845878136,0.0,0.0,1e-11,1e-11,PASS,snimci/uzorak_en/godina-08.png
+UZ-en-godina-09,en,Zasebno pozvana komponenta,examples/methods/q24.csv,2000-09,3,30,0.011574074074074073,0.011574074074074073,0.0,0.0,1e-11,1e-11,PASS,snimci/uzorak_en/godina-09.png
+UZ-en-godina-10,en,Zasebno pozvana komponenta,examples/methods/q24.csv,2000-10,3,31,0.011200716845878136,0.011200716845878136,0.0,0.0,1e-11,1e-11,PASS,snimci/uzorak_en/godina-10.png
+UZ-en-godina-11,en,Zasebno pozvana komponenta,examples/methods/q24.csv,2000-11,3,30,0.011574074074074073,0.011574074074074073,0.0,0.0,1e-11,1e-11,PASS,snimci/uzorak_en/godina-11.png
+UZ-en-godina-12,en,Zasebno pozvana komponenta,examples/methods/q24.csv,2000-12,3,31,0.011200716845878136,0.011200716845878136,0.0,0.0,1e-11,1e-11,PASS,snimci/uzorak_en/godina-12.png
+UZ-en-stari,en,Zasebno pozvana komponenta,2+3*4,,,,,,,,,,PASS,snimci/uzorak_en/izraz.png
+UZ-fr-mliniste-prikaz,fr,Iz projekta,examples/mliniste.csv,,,,,,,,,,PASS,snimci/uzorak_fr/mliniste-aktivni-panel.png
+UZ-fr-mliniste-aktivni,fr,Iz projekta,examples/mliniste.csv,,,,,,,,,,FAIL,snimci/uzorak_fr/mliniste-aktivni-editor.png
+UZ-fr-mliniste-skriven,fr,Zasebno pozvana komponenta,examples/mliniste.csv,,,,,,,,,,PASS,snimci/uzorak_fr/mliniste-integracija-editor.png
+UZ-fr-mliniste-08,fr,Zasebno pozvana komponenta,examples/mliniste.csv,2000-08,34,31,0.12694145758661887,0.12694145758661887,0.0,0.0,1e-11,1e-11,PASS,snimci/uzorak_fr/mliniste-08.png
+UZ-fr-godina-prikaz,fr,Iz projekta,examples/methods/q24.csv,,,,,,,,,,PASS,snimci/uzorak_fr/godina-aktivni-panel.png
+UZ-fr-godina-aktivni,fr,Iz projekta,examples/methods/q24.csv,,,,,,,,,,FAIL,snimci/uzorak_fr/godina-aktivni-editor.png
+UZ-fr-godina-skriven,fr,Zasebno pozvana komponenta,examples/methods/q24.csv,,,,,,,,,,PASS,snimci/uzorak_fr/godina-integracija-editor.png
+UZ-fr-godina-01,fr,Zasebno pozvana komponenta,examples/methods/q24.csv,2000-01,3,31,0.011200716845878136,0.011200716845878136,0.0,0.0,1e-11,1e-11,PASS,snimci/uzorak_fr/godina-01.png
+UZ-fr-godina-02,fr,Zasebno pozvana komponenta,examples/methods/q24.csv,2000-02,3,29,0.011973180076628353,0.011973180076628353,0.0,0.0,1e-11,1e-11,PASS,snimci/uzorak_fr/godina-02.png
+UZ-fr-godina-03,fr,Zasebno pozvana komponenta,examples/methods/q24.csv,2000-03,3,31,0.011200716845878136,0.011200716845878136,0.0,0.0,1e-11,1e-11,PASS,snimci/uzorak_fr/godina-03.png
+UZ-fr-godina-04,fr,Zasebno pozvana komponenta,examples/methods/q24.csv,2000-04,3,30,0.011574074074074073,0.011574074074074073,0.0,0.0,1e-11,1e-11,PASS,snimci/uzorak_fr/godina-04.png
+UZ-fr-godina-05,fr,Zasebno pozvana komponenta,examples/methods/q24.csv,2000-05,3,31,0.011200716845878136,0.011200716845878136,0.0,0.0,1e-11,1e-11,PASS,snimci/uzorak_fr/godina-05.png
+UZ-fr-godina-06,fr,Zasebno pozvana komponenta,examples/methods/q24.csv,2000-06,3,30,0.011574074074074073,0.011574074074074073,0.0,0.0,1e-11,1e-11,PASS,snimci/uzorak_fr/godina-06.png
+UZ-fr-godina-07,fr,Zasebno pozvana komponenta,examples/methods/q24.csv,2000-07,3,31,0.011200716845878136,0.011200716845878136,0.0,0.0,1e-11,1e-11,PASS,snimci/uzorak_fr/godina-07.png
+UZ-fr-godina-08,fr,Zasebno pozvana komponenta,examples/methods/q24.csv,2000-08,3,31,0.011200716845878136,0.011200716845878136,0.0,0.0,1e-11,1e-11,PASS,snimci/uzorak_fr/godina-08.png
+UZ-fr-godina-09,fr,Zasebno pozvana komponenta,examples/methods/q24.csv,2000-09,3,30,0.011574074074074073,0.011574074074074073,0.0,0.0,1e-11,1e-11,PASS,snimci/uzorak_fr/godina-09.png
+UZ-fr-godina-10,fr,Zasebno pozvana komponenta,examples/methods/q24.csv,2000-10,3,31,0.011200716845878136,0.011200716845878136,0.0,0.0,1e-11,1e-11,PASS,snimci/uzorak_fr/godina-10.png
+UZ-fr-godina-11,fr,Zasebno pozvana komponenta,examples/methods/q24.csv,2000-11,3,30,0.011574074074074073,0.011574074074074073,0.0,0.0,1e-11,1e-11,PASS,snimci/uzorak_fr/godina-11.png
+UZ-fr-godina-12,fr,Zasebno pozvana komponenta,examples/methods/q24.csv,2000-12,3,31,0.011200716845878136,0.011200716845878136,0.0,0.0,1e-11,1e-11,PASS,snimci/uzorak_fr/godina-12.png
+UZ-fr-stari,fr,Zasebno pozvana komponenta,2+3*4,,,,,,,,,,PASS,snimci/uzorak_fr/izraz.png

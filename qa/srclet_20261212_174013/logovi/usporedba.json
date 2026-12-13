@@ -1,0 +1,136 @@
+{
+  "ista_polja": 247,
+  "polja": 252,
+  "obuhvat": {
+    "R1": {
+      "putanja": "ponavljanje/srclet_20261212_192045",
+      "cjelina": "sve",
+      "završen": true,
+      "gotovo": 262,
+      "izostavljeno": {
+        "GEOM-ekran_1280_125_ba-korak": "[368, 234, 1, 1]",
+        "GEOM-ekran_1280_150_en-brisanje": "[212, 161, 1, 0]",
+        "GEOM-ekran_1366_100_ba-uredi": "[242, 79, 1, 1]",
+        "GEOM-ekran_1366_100_fr-brisanje": "[542, 306, 1, 1]",
+        "GEOM-ekran_1366_150_ba-raspodjela": "[225, 131, 1, 0]"
+      },
+      "prije": "2026-12-12T19:20:45+01:00",
+      "poslije": "2026-12-12T21:37:57+01:00",
+      "uporedivo": 1260,
+      "isto": 1258,
+      "razlika": 2
+    },
+    "R2": {
+      "putanja": "ponavljanje/srclet_20261212_200548",
+      "cjelina": "sve",
+      "završen": true,
+      "gotovo": 271,
+      "izostavljeno": {},
+      "prije": "2026-12-12T20:05:48+01:00",
+      "poslije": "2026-12-12T23:29:58+01:00",
+      "uporedivo": 1283,
+      "isto": 1281,
+      "razlika": 2
+    },
+    "R3": {
+      "putanja": "ponavljanje/srclet_20261212_204815",
+      "cjelina": "dopunske",
+      "završen": true,
+      "gotovo": 30,
+      "izostavljeno": {},
+      "prije": "2026-12-12T20:48:15+01:00",
+      "poslije": "2026-12-12T21:03:28+01:00",
+      "uporedivo": 85,
+      "isto": 85
+    },
+    "R4": {
+      "putanja": "ponavljanje/srclet_20261212_205230",
+      "cjelina": "sadrzaj",
+      "završen": true,
+      "gotovo": 9,
+      "izostavljeno": {},
+      "prije": "2026-12-12T20:52:30+01:00",
+      "poslije": "2026-12-12T20:55:46+01:00",
+      "uporedivo": 18,
+      "isto": 18
+    },
+    "R5": {
+      "putanja": "ponavljanje/srclet_20261212_210430_854175",
+      "cjelina": "sve",
+      "završen": true,
+      "gotovo": 271,
+      "izostavljeno": {},
+      "prije": "2026-12-12T21:04:30+01:00",
+      "poslije": "2026-12-13T00:48:14+01:00",
+      "uporedivo": 1282,
+      "isto": 1280,
+      "razlika": 2
+    },
+    "R6": {
+      "putanja": "ponavljanje/srclet_20261212_211350",
+      "cjelina": "dopuna_poruka",
+      "završen": true,
+      "gotovo": 9,
+      "izostavljeno": {},
+      "prije": "2026-12-12T21:13:50+01:00",
+      "poslije": "2026-12-12T21:16:18+01:00",
+      "uporedivo": 30,
+      "isto": 30
+    },
+    "R7": {
+      "putanja": "ponavljanje/srclet_20261212_212437",
+      "cjelina": "potvrde",
+      "završen": true,
+      "gotovo": 16,
+      "izostavljeno": {},
+      "prije": "2026-12-12T21:24:37+01:00",
+      "poslije": "2026-12-12T21:26:57+01:00",
+      "uporedivo": 30,
+      "isto": 30
+    },
+    "R8": {
+      "putanja": "ponavljanje/srclet_20261212_212937",
+      "cjelina": "ime",
+      "završen": true,
+      "gotovo": 9,
+      "izostavljeno": {},
+      "prije": "2026-12-12T21:29:38+01:00",
+      "poslije": "2026-12-12T21:31:55+01:00",
+      "uporedivo": 12,
+      "isto": 12
+    },
+    "R9": {
+      "putanja": "ponavljanje/srclet_20261212_214836",
+      "cjelina": "poruke",
+      "završen": true,
+      "gotovo": 6,
+      "izostavljeno": {},
+      "prije": "2026-12-12T21:48:37+01:00",
+      "poslije": "2026-12-12T21:51:22+01:00",
+      "uporedivo": 3,
+      "isto": 3
+    },
+    "R10": {
+      "putanja": "ponavljanje/srclet_20261212_224637_qaet",
+      "cjelina": "brza serija QAET",
+      "završen": true,
+      "gotovo": 3,
+      "izostavljeno": {},
+      "prije": "2026-12-12T22:46:37+01:00",
+      "poslije": "2026-12-12T22:47:35+01:00",
+      "uporedivo": 2,
+      "isto": 2
+    }
+  },
+  "bez_ponavljanja": [],
+  "bez_istog_ishoda": [],
+  "ukupno": 1283,
+  "iste_slike": 79,
+  "slike": 81,
+  "prioriteti": {
+    "P0": 22,
+    "P1": 19,
+    "P2": 33,
+    "P3": 11
+  }
+}

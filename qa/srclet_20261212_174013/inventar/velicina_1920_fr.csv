@@ -1,0 +1,44 @@
+﻿Uloga,Stanje,Maksimiziran,Okvir,Minimum,Granice,Centri izvan,Snimak
+glavni,ulaz,True,"[0, 0, 1920, 1080]","[1024, 768]","[0, 0, 1920, 1080]",[],snimci/velicina_1920_fr/glavni-ulaz.png
+glavni,minimum,False,"[1, 2, 1026, 795]","[1024, 768]","[0, 0, 1920, 1080]",[],snimci/velicina_1920_fr/glavni-minimum.png
+glavni,dvoklik,True,"[0, 0, 1920, 1080]","[1024, 768]","[0, 0, 1920, 1080]",[],snimci/velicina_1920_fr/glavni-dvoklik.png
+otvori,ulaz,False,"[560, 290, 802, 523]","[800, 500]","[0, 0, 1920, 1080]",[],snimci/velicina_1920_fr/otvori-ulaz.png
+otvori,fiksno,False,"[560, 290, 802, 523]","[800, 500]","[0, 0, 1920, 1080]",[],snimci/velicina_1920_fr/otvori-fiksno.png
+o-programu,ulaz,False,"[560, 240, 802, 623]","[800, 600]","[0, 0, 1920, 1080]",[],snimci/velicina_1920_fr/o-programu-ulaz.png
+o-programu,fiksno,False,"[560, 240, 802, 623]","[800, 600]","[0, 0, 1920, 1080]",[],snimci/velicina_1920_fr/o-programu-fiksno.png
+uputstvo,ulaz,False,"[0, 0, 1082, 797]","[667, 57]","[0, 0, 1920, 1080]",[],snimci/velicina_1920_fr/uputstvo-ulaz.png
+uputstvo,minimum,False,"[1, 2, 669, 109]","[667, 57]","[0, 0, 1920, 1080]",[],snimci/velicina_1920_fr/uputstvo-minimum.png
+uputstvo,dvoklik,True,"[0, 0, 1920, 1080]","[667, 57]","[0, 0, 1920, 1080]",[],snimci/velicina_1920_fr/uputstvo-dvoklik.png
+osnovni,ulaz,False,"[549, 253, 802, 497]","[525, 470]","[0, 0, 1920, 1080]",[],snimci/velicina_1920_fr/osnovni-ulaz.png
+osnovni,minimum,False,"[1, 2, 527, 497]","[525, 470]","[0, 0, 1920, 1080]",[],snimci/velicina_1920_fr/osnovni-minimum.png
+osnovni,dvoklik,True,"[0, 0, 1920, 1080]","[525, 470]","[0, 0, 1920, 1080]",[],snimci/velicina_1920_fr/osnovni-dvoklik.png
+promjenjivi,ulaz,False,"[549, 227, 802, 549]","[467, 522]","[0, 0, 1920, 1080]",[],snimci/velicina_1920_fr/promjenjivi-ulaz.png
+promjenjivi,minimum,False,"[1, 2, 469, 549]","[467, 522]","[0, 0, 1920, 1080]",[],snimci/velicina_1920_fr/promjenjivi-minimum.png
+promjenjivi,dvoklik,True,"[0, 0, 1920, 1080]","[467, 522]","[0, 0, 1920, 1080]",[],snimci/velicina_1920_fr/promjenjivi-dvoklik.png
+postavke,ulaz,False,"[0, 0, 402, 299]","[400, 272]","[0, 0, 1920, 1080]",[],snimci/velicina_1920_fr/postavke-ulaz.png
+postavke,minimum,False,"[1, 2, 402, 299]","[400, 272]","[0, 0, 1920, 1080]",[],snimci/velicina_1920_fr/postavke-minimum.png
+postavke,dvoklik,True,"[0, 0, 1920, 1080]","[400, 272]","[0, 0, 1920, 1080]",[],snimci/velicina_1920_fr/postavke-dvoklik.png
+katalog,ulaz,False,"[338, 114, 1224, 776]","[1222, 749]","[0, 0, 1920, 1080]",[],snimci/velicina_1920_fr/katalog-ulaz.png
+katalog,minimum,False,"[1, 2, 1224, 776]","[1222, 749]","[0, 0, 1920, 1080]",[],snimci/velicina_1920_fr/katalog-minimum.png
+katalog,dvoklik,True,"[0, 0, 1920, 1080]","[1222, 749]","[0, 0, 1920, 1080]",[],snimci/velicina_1920_fr/katalog-dvoklik.png
+formula,ulaz,False,"[153, 89, 918, 557]","[916, 261]","[0, 0, 1920, 1080]",[],snimci/velicina_1920_fr/formula-ulaz.png
+formula,minimum,False,"[1, 2, 918, 288]","[916, 261]","[0, 0, 1920, 1080]",[],snimci/velicina_1920_fr/formula-minimum.png
+formula,dvoklik,True,"[0, 0, 1920, 1080]","[916, 261]","[0, 0, 1920, 1080]",[],snimci/velicina_1920_fr/formula-dvoklik.png
+novi,ulaz,False,"[480, 205, 940, 594]","[938, 567]","[0, 0, 1920, 1080]",[],snimci/velicina_1920_fr/novi-ulaz.png
+novi,minimum,False,"[1, 2, 940, 594]","[938, 567]","[0, 0, 1920, 1080]",[],snimci/velicina_1920_fr/novi-minimum.png
+novi,dvoklik,True,"[0, 0, 1920, 1080]","[938, 567]","[0, 0, 1920, 1080]",[],snimci/velicina_1920_fr/novi-dvoklik.png
+rucni,ulaz,False,"[0, 0, 1124, 577]","[1122, 212]","[0, 0, 1920, 1080]",[],snimci/velicina_1920_fr/rucni-ulaz.png
+rucni,minimum,False,"[1, 2, 1124, 239]","[1122, 212]","[0, 0, 1920, 1080]",[],snimci/velicina_1920_fr/rucni-minimum.png
+rucni,dvoklik,True,"[0, 0, 1920, 1080]","[1122, 212]","[0, 0, 1920, 1080]",[],snimci/velicina_1920_fr/rucni-dvoklik.png
+uvoz,ulaz,False,"[1, 2, 972, 594]","[970, 567]","[0, 0, 1920, 1080]",[],snimci/velicina_1920_fr/uvoz-ulaz.png
+uvoz,minimum,False,"[1, 2, 972, 594]","[970, 567]","[0, 0, 1920, 1080]",[],snimci/velicina_1920_fr/uvoz-minimum.png
+uvoz,dvoklik,True,"[0, 0, 1920, 1080]","[970, 567]","[0, 0, 1920, 1080]",[],snimci/velicina_1920_fr/uvoz-dvoklik.png
+izbor,ulaz,True,"[0, 0, 1920, 1080]","[842, 552]","[0, 0, 1920, 1080]",[],snimci/velicina_1920_fr/izbor-ulaz.png
+izbor,minimum,False,"[1, 2, 844, 579]","[842, 552]","[0, 0, 1920, 1080]",[],snimci/velicina_1920_fr/izbor-minimum.png
+izbor,dvoklik,True,"[0, 0, 1920, 1080]","[842, 552]","[0, 0, 1920, 1080]",[],snimci/velicina_1920_fr/izbor-dvoklik.png
+rezultati,ulaz,True,"[0, 0, 1920, 1080]","[842, 552]","[0, 0, 1920, 1080]",[],snimci/velicina_1920_fr/rezultati-ulaz.png
+rezultati,minimum,False,"[1, 2, 844, 579]","[842, 552]","[0, 0, 1920, 1080]",[],snimci/velicina_1920_fr/rezultati-minimum.png
+rezultati,dvoklik,True,"[0, 0, 1920, 1080]","[842, 552]","[0, 0, 1920, 1080]",[],snimci/velicina_1920_fr/rezultati-dvoklik.png
+ikone,12,False,"[489, 223, 940, 594]","[938, 422]","[0, 0, 1920, 1080]",[],snimci/velicina_1920_fr/ikone-12.png
+ikone,96,False,"[489, 223, 940, 1045]","[938, 1018]","[0, 0, 1920, 1080]","[['Next', 728, 1233], ['Cancel', 1189, 1233]]",snimci/velicina_1920_fr/ikone-96.png
+ikone,40,False,"[489, 223, 940, 1045]","[938, 562]","[0, 0, 1920, 1080]","[['Next', 728, 1234], ['Cancel', 1189, 1234]]",snimci/velicina_1920_fr/ikone-40.png

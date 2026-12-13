@@ -1,0 +1,5 @@
+Godina	Mjesec	D	d	Irrigation hydromodule [L/s/ha]	Nedostaje	Formula	SHA256 metode	Izvor	Parametri	Stanica	Ulazni rezultat	Niz	Raspodjela	Period ulaznih podataka
+2023	2	20.0	28	0.08267195767195767		\frac{\left(10000\cdot D\right)}{\left(86400\cdot d\right)}	c3ba48e57f92b62a58d6f66e185f1ae6a93d0389b14931ed54253ee2f55a24dd	Čadro (2019), §5.1.2.3, (37)	{}					2023-02 / 2024-07
+2024	2	25.056	29	0.1		\frac{\left(10000\cdot D\right)}{\left(86400\cdot d\right)}	c3ba48e57f92b62a58d6f66e185f1ae6a93d0389b14931ed54253ee2f55a24dd	Čadro (2019), §5.1.2.3, (37)	{}					2023-02 / 2024-07
+2024	4	25.92	30	0.1		\frac{\left(10000\cdot D\right)}{\left(86400\cdot d\right)}	c3ba48e57f92b62a58d6f66e185f1ae6a93d0389b14931ed54253ee2f55a24dd	Čadro (2019), §5.1.2.3, (37)	{}					2023-02 / 2024-07
+2024	7	26.784	31	0.1		\frac{\left(10000\cdot D\right)}{\left(86400\cdot d\right)}	c3ba48e57f92b62a58d6f66e185f1ae6a93d0389b14931ed54253ee2f55a24dd	Čadro (2019), §5.1.2.3, (37)	{}					2023-02 / 2024-07

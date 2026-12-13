@@ -1,0 +1,82 @@
+{
+  "weather_station": "Sintetička stanica Čćžšđ",
+  "weather_station_country": "BiH",
+  "weather_station_latitude": "43.85",
+  "weather_station_longitude": "18.3",
+  "weather_station_elevation": "500",
+  "project_description": "Sintetički podaci za QA",
+  "skip_rows": "1",
+  "source_file": "workflow.csv",
+  "import_columns": [
+    {
+      "header": "Year",
+      "id": "Year"
+    },
+    {
+      "header": "Month",
+      "id": "Month"
+    },
+    {
+      "header": "Tmin",
+      "id": "Tmin"
+    },
+    {
+      "header": "Tmax",
+      "id": "Tmax"
+    },
+    {
+      "header": "Tmean",
+      "id": "Tmean"
+    },
+    {
+      "header": "PRCP",
+      "id": "PRCP"
+    },
+    {
+      "header": "z",
+      "id": "z"
+    },
+    {
+      "header": "Φ",
+      "id": "Φ"
+    },
+    {
+      "header": "u2",
+      "id": "u2"
+    },
+    {
+      "header": "RHmean",
+      "id": "RHmean"
+    },
+    {
+      "header": "Rs",
+      "id": "Rs"
+    },
+    {
+      "header": "Rn",
+      "id": "Rn"
+    },
+    {
+      "header": "G",
+      "id": "G"
+    }
+  ],
+  "decimal": ".",
+  "delimiter": "auto",
+  "format_version": 2,
+  "columns": [
+    "Year",
+    "Month",
+    "Tmin",
+    "Tmax",
+    "Tmean",
+    "PRCP",
+    "z",
+    "Φ",
+    "u2",
+    "RHmean",
+    "Rs",
+    "Rn",
+    "G"
+  ]
+}

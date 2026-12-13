@@ -1,0 +1,153 @@
+{
+  "format_version": 1,
+  "timestamp": "2026-12-12T17:26:28+00:00",
+  "method": {
+    "group": "frequency",
+    "name": "QA QAFREQ · Račun čćžšđ",
+    "symbol": "QAFREQ",
+    "source": "Sintetički izraz · čćžšđ, été",
+    "unit": "mm/month",
+    "output": null,
+    "latex": "r / (n + 1)",
+    "expression": [
+      "Divide",
+      "r",
+      [
+        "Add",
+        "n",
+        1
+      ]
+    ],
+    "version": 1,
+    "parameters": {
+      "month": 8.0,
+      "years": 2.0
+    },
+    "state": {},
+    "prepare": "",
+    "engine": "frequency",
+    "distribution": "normal",
+    "inputs": [
+      "Deficit"
+    ],
+    "id": "56b5e7d28008480db07619a0c5b8a62c",
+    "type": "a",
+    "description": "Sintetički izraz · čćžšđ, été",
+    "method_conditions": "",
+    "formula_math": [
+      "Divide",
+      "r",
+      [
+        "Add",
+        "n",
+        1
+      ]
+    ],
+    "method_formula": "r / (n + 1)",
+    "basic_parameters": "Deficit",
+    "changable_parameters": "month, years",
+    "other_methods": "",
+    "eto_methods": "",
+    "category": "other",
+    "series": "Deficit"
+  },
+  "formula_revision": "10a0e4d3f1cf9b94edf4f36b7a38bf941e168f55c6e1872b0216751dfe4c2915",
+  "rows": [
+    {
+      "year": null,
+      "month": 8,
+      "value": 30.00000000000001,
+      "missing": [],
+      "inputs": {
+        "n": 5,
+        "period": 2.0
+      },
+      "outputs": {
+        "RMSE": 0.6328697262575099,
+        "q24 (31 d, L/s/ha)": 0.1120071684587814
+      },
+      "series": [
+        [
+          1995,
+          10.0
+        ],
+        [
+          1996,
+          20.0
+        ],
+        [
+          1997,
+          30.0
+        ],
+        [
+          1998,
+          40.0
+        ],
+        [
+          1999,
+          50.0
+        ]
+      ],
+      "plotting_positions": [
+        [
+          50.0,
+          0.16666666666666666
+        ],
+        [
+          40.0,
+          0.3333333333333333
+        ],
+        [
+          30.0,
+          0.5
+        ],
+        [
+          20.0,
+          0.6666666666666666
+        ],
+        [
+          10.0,
+          0.8333333333333334
+        ]
+      ]
+    }
+  ],
+  "input_period": [
+    "1995-08",
+    "1999-08"
+  ],
+  "input_result": "",
+  "station_metadata": {
+    "weather_station": "",
+    "weather_station_country": "",
+    "weather_station_latitude": "",
+    "weather_station_longitude": "",
+    "weather_station_elevation": "",
+    "project_description": "",
+    "skip_rows": "1",
+    "source_file": "pet.csv",
+    "import_columns": [
+      {
+        "header": "Year",
+        "id": "Year"
+      },
+      {
+        "header": "Month",
+        "id": "Month"
+      },
+      {
+        "header": "Deficit",
+        "id": "Deficit"
+      }
+    ],
+    "decimal": ".",
+    "delimiter": "auto",
+    "format_version": 2,
+    "columns": [
+      "Year",
+      "Month",
+      "Deficit"
+    ]
+  },
+  "station": ""
+}

@@ -1,0 +1,13 @@
+﻿Krug,Praćenje redova,Jezik,Otvaranja,Početni broj,Završni broj,Dodatnih instanci,Povećanja za jedan,Najviše vidljivih nakon zatvaranja,Početni RSS MiB,Završni RSS MiB,Razlika RSS MiB,Prosječna razlika po otvaranju MiB,Izvor,SHA256
+Glavni,ne,ba,24,2,26,24,24,0,147.93,268.11,120.18,5.008,logovi/katalozi_ba_instance.csv,61d5be63cc73afb5ceec7a6fe9001d1576c724bb385a8ef637507564d3eddf70
+Glavni,ne,en,8,2,10,8,8,0,147.86,185.18,37.32,4.665,logovi/katalozi_en_instance.csv,e13fbd657c664bfe69892e24445f24e4d1a9355d99433a2bb6896eef32d4f32c
+Glavni,ne,fr,8,2,10,8,8,0,149.82,191.63,41.81,5.226,logovi/katalozi_fr_instance.csv,266b5c35c58f1873cb8482d9c01bb27b6c3435a001fe815520f06e54b1e0666a
+R1,ne,ba,24,2,26,24,24,0,148.09,268.24,120.15,5.006,ponavljanje/srclet_20261212_192045/logovi/katalozi_ba_instance.csv,37cd6d490c77633dcbaf2492602b33a2c0105d2d648ac424bbc214f8321eed17
+R1,ne,en,8,2,10,8,8,0,147.88,185.31,37.43,4.679,ponavljanje/srclet_20261212_192045/logovi/katalozi_en_instance.csv,6be3f4e7346451f756e1970b145573cb5441a34c53768bebc87b6f312a532bdc
+R1,ne,fr,8,2,10,8,8,0,150.05,191.89,41.84,5.230,ponavljanje/srclet_20261212_192045/logovi/katalozi_fr_instance.csv,99311965338493fd21a4d80340354d1e7bfecff1327ed6729ed2bcf5725bdf0e
+R2,da,ba,24,2,26,24,24,0,148.49,268.68,120.19,5.008,ponavljanje/srclet_20261212_200548/logovi/katalozi_ba_instance.csv,363540fc85000c04e46eb29061e07a8f60a806dd3d6fb09eaf0b03c6353f0352
+R2,da,en,8,2,10,8,8,0,148.02,185.43,37.41,4.676,ponavljanje/srclet_20261212_200548/logovi/katalozi_en_instance.csv,acf11df745abcd77ae56819bdc8665b0706d3ec6efb2de7df76057aa28496604
+R2,da,fr,8,2,10,8,8,0,150.4,192.24,41.84,5.230,ponavljanje/srclet_20261212_200548/logovi/katalozi_fr_instance.csv,5e78f52195879884a096caf1212b843bba64beb295440403e4270f8b866699d8
+R5,da,ba,24,2,26,24,24,0,148.27,268.45,120.18,5.008,ponavljanje/srclet_20261212_210430_854175/logovi/katalozi_ba_instance.csv,98fa9be5ebe8dfd8d4a3e53062a93a548d6f1037a058b17e8fee2c285b7f468e
+R5,da,en,8,2,10,8,8,0,148.05,185.41,37.36,4.670,ponavljanje/srclet_20261212_210430_854175/logovi/katalozi_en_instance.csv,ab6867344b36b758014a7a09cb1ddc34943866fab381250596266391c8ccfffa
+R5,da,fr,8,2,10,8,8,0,150.18,192.04,41.86,5.232,ponavljanje/srclet_20261212_210430_854175/logovi/katalozi_fr_instance.csv,a76eb4efee3f1b9e5d20fb66960eec2daf90c8bd171f0c7daccf7e7b227f56e5

@@ -1,0 +1,432 @@
+﻿ID,Period,Polje,Jedinica,Očekivano,Dobijeno,Aps. odstupanje,Rel. odstupanje,atol,rtol,Status,Status slučaja,Metoda,Varijanta,Jezik,Izvor,Ulaz
+NR-ba-isti-raniji,2023-02,value,L/s/ha,1,0.1,0.9,0.9,1e-11,1e-11,FAIL,FAIL,q24,raniji,ba,D53 (37),projekti/konflikti_ba/inputs.json
+NR-en-isti-raniji,2023-02,value,L/s/ha,1,0.1,0.9,0.9,1e-11,1e-11,FAIL,FAIL,q24,raniji,en,D53 (37),projekti/konflikti_en/inputs.json
+NR-fr-isti-raniji,2023-02,value,L/s/ha,1,0.1,0.9,0.9,1e-11,1e-11,FAIL,FAIL,q24,raniji,fr,D53 (37),projekti/konflikti_fr/inputs.json
+NG-ba-F-weibull_normal-weibull-ekstrem-08-20,zbir,RMSE,mm/mjesec,0.9658619678883842,0.9698738093670098,0.004011841478625655,0.00415363852393582,2e-06,1e-05,FAIL,FAIL,weibull_normal,weibull,ba,"D52–53 (32), QP",podaci/ucestalost/ekstrem.csv
+NG-ba-F-weibull_normal-weibull-ekstrem-08-20,zbir,"q24 (31 d, L/s/ha)",L/s/ha,0.06160075104051425,0.07807245504737689,0.016471704006862646,0.2673945321872676,2e-06,1e-05,FAIL,FAIL,weibull_normal,weibull,ba,"D52–53 (32), QP",podaci/ucestalost/ekstrem.csv
+NG-ba-F-weibull_normal-weibull-ekstrem-08-20,zbir,value,mm/mjesec,16.499145158691338,20.910926359889427,4.411781201198089,0.26739453218726744,2e-06,1e-05,FAIL,FAIL,weibull_normal,weibull,ba,"D52–53 (32), QP",podaci/ucestalost/ekstrem.csv
+NG-ba-F-adamowski-weibull-ekstrem-08-20,zbir,RMSE,mm/mjesec,0.965762621591251,0.9676612511592301,0.0018986295679790377,0.0019659381358648324,2e-06,1e-05,FAIL,FAIL,adamowski,weibull,ba,"D52–53 (35), QP",podaci/ucestalost/ekstrem.csv
+NG-ba-F-adamowski-weibull-ekstrem-08-20,zbir,"q24 (31 d, L/s/ha)",L/s/ha,0.012837012644198733,0.016236943891223626,0.0033999312470248937,0.26485377410307226,2e-06,1e-05,FAIL,FAIL,adamowski,weibull,ba,"D52–53 (35), QP",podaci/ucestalost/ekstrem.csv
+NG-ba-F-adamowski-weibull-ekstrem-08-20,zbir,value,mm/mjesec,3.438265466622189,4.348903051825336,0.9106375852031472,0.26485377410307215,2e-06,1e-05,FAIL,FAIL,adamowski,weibull,ba,"D52–53 (35), QP",podaci/ucestalost/ekstrem.csv
+NG-ba-F-sevruk-weibull-ekstrem-08-20,zbir,RMSE,mm/mjesec,0.9656343163873012,0.9671447310150428,0.0015104146277415964,0.0015641683421033187,2e-06,1e-05,FAIL,FAIL,sevruk,weibull,ba,"D52–53 (34), QP",podaci/ucestalost/ekstrem.csv
+NG-ba-F-sevruk-weibull-ekstrem-08-20,zbir,"q24 (31 d, L/s/ha)",L/s/ha,0.0050528057444036685,0.0063888903922492465,0.001336084647845578,0.26442430511511034,2e-06,1e-05,FAIL,FAIL,sevruk,weibull,ba,"D52–53 (34), QP",podaci/ucestalost/ekstrem.csv
+NG-ba-F-sevruk-weibull-ekstrem-08-20,zbir,value,mm/mjesec,1.3533434905810788,1.711200402660038,0.3578569120789592,0.26442430511511,2e-06,1e-05,FAIL,FAIL,sevruk,weibull,ba,"D52–53 (34), QP",podaci/ucestalost/ekstrem.csv
+NG-ba-F-hazen-weibull-ekstrem-08-20,zbir,RMSE,mm/mjesec,0.9655701189906171,0.9662658464730156,0.0006957274823985449,0.0007205354315705638,2e-06,1e-05,FAIL,FAIL,hazen,weibull,ba,"D52–53 (31), QP",podaci/ucestalost/ekstrem.csv
+NG-ba-F-hazen-weibull-ekstrem-08-20,zbir,"q24 (31 d, L/s/ha)",L/s/ha,0.0038237601300611696,0.004578403204477694,0.0007546430744165247,0.19735627987847987,2e-06,1e-05,FAIL,FAIL,hazen,weibull,ba,"D52–53 (31), QP",podaci/ucestalost/ekstrem.csv
+NG-ba-F-hazen-weibull-ekstrem-08-20,zbir,value,mm/mjesec,1.0241559132355837,1.2262795142873055,0.20212360105172178,0.19735627987847965,2e-06,1e-05,FAIL,FAIL,hazen,weibull,ba,"D52–53 (31), QP",podaci/ucestalost/ekstrem.csv
+NG-ba-F-california-weibull-ekstrem-08-20,zbir,RMSE,mm/mjesec,0.9646660646175654,0.9677273151292272,0.0030612505116617283,0.003173378461152086,2e-06,1e-05,FAIL,FAIL,california,weibull,ba,"D52–53 (30), QP",podaci/ucestalost/ekstrem.csv
+NG-ba-F-california-weibull-ekstrem-08-20,zbir,"q24 (31 d, L/s/ha)",L/s/ha,0.08688068986720443,0.10523879158788739,0.01835810172068296,0.21130243957251016,2e-06,1e-05,FAIL,FAIL,california,weibull,ba,"D52–53 (30), QP",podaci/ucestalost/ekstrem.csv
+NG-ba-F-california-weibull-ekstrem-08-20,zbir,value,mm/mjesec,23.27012397403204,28.18715793889976,4.91703396486772,0.21130243957250994,2e-06,1e-05,FAIL,FAIL,california,weibull,ba,"D52–53 (30), QP",podaci/ucestalost/ekstrem.csv
+NG-ba-F-cunnane-weibull-ekstrem-08-20,zbir,RMSE,mm/mjesec,0.9656698361706925,0.9670662094783468,0.0013963733076542972,0.0014460152480184473,2e-06,1e-05,FAIL,FAIL,cunnane,weibull,ba,"D52–53 (33), QP",podaci/ucestalost/ekstrem.csv
+NG-ba-F-cunnane-weibull-ekstrem-08-20,zbir,"q24 (31 d, L/s/ha)",L/s/ha,0.006147368017701964,0.007712127149877798,0.0015647591321758334,0.25454131388749657,2e-06,1e-05,FAIL,FAIL,cunnane,weibull,ba,"D52–53 (33), QP",podaci/ucestalost/ekstrem.csv
+NG-ba-F-cunnane-weibull-ekstrem-08-20,zbir,value,mm/mjesec,1.6465110498612943,2.0656161358232694,0.41910508596197515,0.2545413138874965,2e-06,1e-05,FAIL,FAIL,cunnane,weibull,ba,"D52–53 (33), QP",podaci/ucestalost/ekstrem.csv
+NG-ba-F-hazen-exponential-mnogo_nula-08-2,zbir,RMSE,mm/mjesec,1.1764860978450444,0.0,1.1764860978450444,1.0,1e-09,1e-10,FAIL,FAIL,hazen,exponential,ba,"D52–53 (31), QP",podaci/ucestalost/mnogo_nula.csv
+NG-ba-F-weibull_normal-normal-pola_nula-08-2,zbir,RMSE,mm/mjesec,0.06328697262575109,0.0,0.06328697262575109,1.0,1e-09,1e-10,FAIL,FAIL,weibull_normal,normal,ba,"D52–53 (32), QP",podaci/ucestalost/pola_nula.csv
+NG-en-F-weibull_normal-weibull-ekstrem-08-20,zbir,RMSE,mm/mjesec,0.9658619678883842,0.9698738093670098,0.004011841478625655,0.00415363852393582,2e-06,1e-05,FAIL,FAIL,weibull_normal,weibull,en,"D52–53 (32), QP",podaci/ucestalost/ekstrem.csv
+NG-en-F-weibull_normal-weibull-ekstrem-08-20,zbir,"q24 (31 d, L/s/ha)",L/s/ha,0.06160075104051425,0.07807245504737689,0.016471704006862646,0.2673945321872676,2e-06,1e-05,FAIL,FAIL,weibull_normal,weibull,en,"D52–53 (32), QP",podaci/ucestalost/ekstrem.csv
+NG-en-F-weibull_normal-weibull-ekstrem-08-20,zbir,value,mm/mjesec,16.499145158691338,20.910926359889427,4.411781201198089,0.26739453218726744,2e-06,1e-05,FAIL,FAIL,weibull_normal,weibull,en,"D52–53 (32), QP",podaci/ucestalost/ekstrem.csv
+NG-en-F-california-weibull-ekstrem-08-20,zbir,RMSE,mm/mjesec,0.9646660646175654,0.9677273151292272,0.0030612505116617283,0.003173378461152086,2e-06,1e-05,FAIL,FAIL,california,weibull,en,"D52–53 (30), QP",podaci/ucestalost/ekstrem.csv
+NG-en-F-california-weibull-ekstrem-08-20,zbir,"q24 (31 d, L/s/ha)",L/s/ha,0.08688068986720443,0.10523879158788739,0.01835810172068296,0.21130243957251016,2e-06,1e-05,FAIL,FAIL,california,weibull,en,"D52–53 (30), QP",podaci/ucestalost/ekstrem.csv
+NG-en-F-california-weibull-ekstrem-08-20,zbir,value,mm/mjesec,23.27012397403204,28.18715793889976,4.91703396486772,0.21130243957250994,2e-06,1e-05,FAIL,FAIL,california,weibull,en,"D52–53 (30), QP",podaci/ucestalost/ekstrem.csv
+NG-en-F-hazen-weibull-ekstrem-08-20,zbir,RMSE,mm/mjesec,0.9655701189906171,0.9662658464730156,0.0006957274823985449,0.0007205354315705638,2e-06,1e-05,FAIL,FAIL,hazen,weibull,en,"D52–53 (31), QP",podaci/ucestalost/ekstrem.csv
+NG-en-F-hazen-weibull-ekstrem-08-20,zbir,"q24 (31 d, L/s/ha)",L/s/ha,0.0038237601300611696,0.004578403204477694,0.0007546430744165247,0.19735627987847987,2e-06,1e-05,FAIL,FAIL,hazen,weibull,en,"D52–53 (31), QP",podaci/ucestalost/ekstrem.csv
+NG-en-F-hazen-weibull-ekstrem-08-20,zbir,value,mm/mjesec,1.0241559132355837,1.2262795142873055,0.20212360105172178,0.19735627987847965,2e-06,1e-05,FAIL,FAIL,hazen,weibull,en,"D52–53 (31), QP",podaci/ucestalost/ekstrem.csv
+NG-en-F-adamowski-weibull-ekstrem-08-20,zbir,RMSE,mm/mjesec,0.965762621591251,0.9676612511592301,0.0018986295679790377,0.0019659381358648324,2e-06,1e-05,FAIL,FAIL,adamowski,weibull,en,"D52–53 (35), QP",podaci/ucestalost/ekstrem.csv
+NG-en-F-adamowski-weibull-ekstrem-08-20,zbir,"q24 (31 d, L/s/ha)",L/s/ha,0.012837012644198733,0.016236943891223626,0.0033999312470248937,0.26485377410307226,2e-06,1e-05,FAIL,FAIL,adamowski,weibull,en,"D52–53 (35), QP",podaci/ucestalost/ekstrem.csv
+NG-en-F-adamowski-weibull-ekstrem-08-20,zbir,value,mm/mjesec,3.438265466622189,4.348903051825336,0.9106375852031472,0.26485377410307215,2e-06,1e-05,FAIL,FAIL,adamowski,weibull,en,"D52–53 (35), QP",podaci/ucestalost/ekstrem.csv
+NG-en-F-sevruk-weibull-ekstrem-08-20,zbir,RMSE,mm/mjesec,0.9656343163873012,0.9671447310150428,0.0015104146277415964,0.0015641683421033187,2e-06,1e-05,FAIL,FAIL,sevruk,weibull,en,"D52–53 (34), QP",podaci/ucestalost/ekstrem.csv
+NG-en-F-sevruk-weibull-ekstrem-08-20,zbir,"q24 (31 d, L/s/ha)",L/s/ha,0.0050528057444036685,0.0063888903922492465,0.001336084647845578,0.26442430511511034,2e-06,1e-05,FAIL,FAIL,sevruk,weibull,en,"D52–53 (34), QP",podaci/ucestalost/ekstrem.csv
+NG-en-F-sevruk-weibull-ekstrem-08-20,zbir,value,mm/mjesec,1.3533434905810788,1.711200402660038,0.3578569120789592,0.26442430511511,2e-06,1e-05,FAIL,FAIL,sevruk,weibull,en,"D52–53 (34), QP",podaci/ucestalost/ekstrem.csv
+NG-en-F-cunnane-weibull-ekstrem-08-20,zbir,RMSE,mm/mjesec,0.9656698361706925,0.9670662094783468,0.0013963733076542972,0.0014460152480184473,2e-06,1e-05,FAIL,FAIL,cunnane,weibull,en,"D52–53 (33), QP",podaci/ucestalost/ekstrem.csv
+NG-en-F-cunnane-weibull-ekstrem-08-20,zbir,"q24 (31 d, L/s/ha)",L/s/ha,0.006147368017701964,0.007712127149877798,0.0015647591321758334,0.25454131388749657,2e-06,1e-05,FAIL,FAIL,cunnane,weibull,en,"D52–53 (33), QP",podaci/ucestalost/ekstrem.csv
+NG-en-F-cunnane-weibull-ekstrem-08-20,zbir,value,mm/mjesec,1.6465110498612943,2.0656161358232694,0.41910508596197515,0.2545413138874965,2e-06,1e-05,FAIL,FAIL,cunnane,weibull,en,"D52–53 (33), QP",podaci/ucestalost/ekstrem.csv
+NG-en-F-hazen-exponential-mnogo_nula-08-2,zbir,RMSE,mm/mjesec,1.1764860978450444,0.0,1.1764860978450444,1.0,1e-09,1e-10,FAIL,FAIL,hazen,exponential,en,"D52–53 (31), QP",podaci/ucestalost/mnogo_nula.csv
+NG-en-F-weibull_normal-normal-pola_nula-08-2,zbir,RMSE,mm/mjesec,0.06328697262575109,0.0,0.06328697262575109,1.0,1e-09,1e-10,FAIL,FAIL,weibull_normal,normal,en,"D52–53 (32), QP",podaci/ucestalost/pola_nula.csv
+NG-fr-F-california-weibull-ekstrem-08-20,zbir,RMSE,mm/mjesec,0.9646660646175654,0.9677273151292272,0.0030612505116617283,0.003173378461152086,2e-06,1e-05,FAIL,FAIL,california,weibull,fr,"D52–53 (30), QP",podaci/ucestalost/ekstrem.csv
+NG-fr-F-california-weibull-ekstrem-08-20,zbir,"q24 (31 d, L/s/ha)",L/s/ha,0.08688068986720443,0.10523879158788739,0.01835810172068296,0.21130243957251016,2e-06,1e-05,FAIL,FAIL,california,weibull,fr,"D52–53 (30), QP",podaci/ucestalost/ekstrem.csv
+NG-fr-F-california-weibull-ekstrem-08-20,zbir,value,mm/mjesec,23.27012397403204,28.18715793889976,4.91703396486772,0.21130243957250994,2e-06,1e-05,FAIL,FAIL,california,weibull,fr,"D52–53 (30), QP",podaci/ucestalost/ekstrem.csv
+NG-fr-F-weibull_normal-weibull-ekstrem-08-20,zbir,RMSE,mm/mjesec,0.9658619678883842,0.9698738093670098,0.004011841478625655,0.00415363852393582,2e-06,1e-05,FAIL,FAIL,weibull_normal,weibull,fr,"D52–53 (32), QP",podaci/ucestalost/ekstrem.csv
+NG-fr-F-weibull_normal-weibull-ekstrem-08-20,zbir,"q24 (31 d, L/s/ha)",L/s/ha,0.06160075104051425,0.07807245504737689,0.016471704006862646,0.2673945321872676,2e-06,1e-05,FAIL,FAIL,weibull_normal,weibull,fr,"D52–53 (32), QP",podaci/ucestalost/ekstrem.csv
+NG-fr-F-weibull_normal-weibull-ekstrem-08-20,zbir,value,mm/mjesec,16.499145158691338,20.910926359889427,4.411781201198089,0.26739453218726744,2e-06,1e-05,FAIL,FAIL,weibull_normal,weibull,fr,"D52–53 (32), QP",podaci/ucestalost/ekstrem.csv
+NG-fr-F-hazen-weibull-ekstrem-08-20,zbir,RMSE,mm/mjesec,0.9655701189906171,0.9662658464730156,0.0006957274823985449,0.0007205354315705638,2e-06,1e-05,FAIL,FAIL,hazen,weibull,fr,"D52–53 (31), QP",podaci/ucestalost/ekstrem.csv
+NG-fr-F-hazen-weibull-ekstrem-08-20,zbir,"q24 (31 d, L/s/ha)",L/s/ha,0.0038237601300611696,0.004578403204477694,0.0007546430744165247,0.19735627987847987,2e-06,1e-05,FAIL,FAIL,hazen,weibull,fr,"D52–53 (31), QP",podaci/ucestalost/ekstrem.csv
+NG-fr-F-hazen-weibull-ekstrem-08-20,zbir,value,mm/mjesec,1.0241559132355837,1.2262795142873055,0.20212360105172178,0.19735627987847965,2e-06,1e-05,FAIL,FAIL,hazen,weibull,fr,"D52–53 (31), QP",podaci/ucestalost/ekstrem.csv
+NG-fr-F-cunnane-weibull-ekstrem-08-20,zbir,RMSE,mm/mjesec,0.9656698361706925,0.9670662094783468,0.0013963733076542972,0.0014460152480184473,2e-06,1e-05,FAIL,FAIL,cunnane,weibull,fr,"D52–53 (33), QP",podaci/ucestalost/ekstrem.csv
+NG-fr-F-cunnane-weibull-ekstrem-08-20,zbir,"q24 (31 d, L/s/ha)",L/s/ha,0.006147368017701964,0.007712127149877798,0.0015647591321758334,0.25454131388749657,2e-06,1e-05,FAIL,FAIL,cunnane,weibull,fr,"D52–53 (33), QP",podaci/ucestalost/ekstrem.csv
+NG-fr-F-cunnane-weibull-ekstrem-08-20,zbir,value,mm/mjesec,1.6465110498612943,2.0656161358232694,0.41910508596197515,0.2545413138874965,2e-06,1e-05,FAIL,FAIL,cunnane,weibull,fr,"D52–53 (33), QP",podaci/ucestalost/ekstrem.csv
+NG-fr-F-adamowski-weibull-ekstrem-08-20,zbir,RMSE,mm/mjesec,0.965762621591251,0.9676612511592301,0.0018986295679790377,0.0019659381358648324,2e-06,1e-05,FAIL,FAIL,adamowski,weibull,fr,"D52–53 (35), QP",podaci/ucestalost/ekstrem.csv
+NG-fr-F-adamowski-weibull-ekstrem-08-20,zbir,"q24 (31 d, L/s/ha)",L/s/ha,0.012837012644198733,0.016236943891223626,0.0033999312470248937,0.26485377410307226,2e-06,1e-05,FAIL,FAIL,adamowski,weibull,fr,"D52–53 (35), QP",podaci/ucestalost/ekstrem.csv
+NG-fr-F-adamowski-weibull-ekstrem-08-20,zbir,value,mm/mjesec,3.438265466622189,4.348903051825336,0.9106375852031472,0.26485377410307215,2e-06,1e-05,FAIL,FAIL,adamowski,weibull,fr,"D52–53 (35), QP",podaci/ucestalost/ekstrem.csv
+NG-fr-F-sevruk-weibull-ekstrem-08-20,zbir,RMSE,mm/mjesec,0.9656343163873012,0.9671447310150428,0.0015104146277415964,0.0015641683421033187,2e-06,1e-05,FAIL,FAIL,sevruk,weibull,fr,"D52–53 (34), QP",podaci/ucestalost/ekstrem.csv
+NG-fr-F-sevruk-weibull-ekstrem-08-20,zbir,"q24 (31 d, L/s/ha)",L/s/ha,0.0050528057444036685,0.0063888903922492465,0.001336084647845578,0.26442430511511034,2e-06,1e-05,FAIL,FAIL,sevruk,weibull,fr,"D52–53 (34), QP",podaci/ucestalost/ekstrem.csv
+NG-fr-F-sevruk-weibull-ekstrem-08-20,zbir,value,mm/mjesec,1.3533434905810788,1.711200402660038,0.3578569120789592,0.26442430511511,2e-06,1e-05,FAIL,FAIL,sevruk,weibull,fr,"D52–53 (34), QP",podaci/ucestalost/ekstrem.csv
+NG-fr-F-hazen-exponential-mnogo_nula-08-2,zbir,RMSE,mm/mjesec,1.1764860978450444,0.0,1.1764860978450444,1.0,1e-09,1e-10,FAIL,FAIL,hazen,exponential,fr,"D52–53 (31), QP",podaci/ucestalost/mnogo_nula.csv
+NG-fr-F-weibull_normal-normal-pola_nula-08-2,zbir,RMSE,mm/mjesec,0.06328697262575109,0.0,0.06328697262575109,1.0,1e-09,1e-10,FAIL,FAIL,weibull_normal,normal,fr,"D52–53 (32), QP",podaci/ucestalost/pola_nula.csv
+IZ-root-neparan,—,value,1,-2,ValueError · Root: math domain error,,,,,FAIL,FAIL,evaluator,MathJSON,—,"Elementarna aritmetika i identiteti, uglovi u radijanima",podaci/izrazi.json
+TAB-Bangkok-ulazi,2001-04,gamma,kPa/°C,0.0674,0.06734878003684622,5.1219963153784076e-05,0.0007599401061392296,5e-05,0,FAIL,FAIL,fao56,,—,"FAO 56, pogl. 4, primjer 17",podaci/kontrola/bangkok.csv
+DOM-HLAD-ahs,2024-07,primjenjivost,mm/mjesec,ET0 ≥ 0 ili upozorenje,-17.456006327226444,,,,,FAIL,FAIL,ahs,,—,"D47 (28), D83 T16",mraz-ahs
+DOM-HLAD-hs,2024-07,primjenjivost,mm/mjesec,ET0 ≥ 0 ili upozorenje,-17.456006327226444,,,,,FAIL,FAIL,hs,,—,D47 (28),mraz-hs
+DOM-HLAD-atraj,2024-07,primjenjivost,mm/mjesec,ET0 ≥ 0 ili upozorenje,-14.483457927514879,,,,,FAIL,FAIL,atraj,,—,"D47 (29), D83 T16",mraz-atraj
+DOM-HLAD-traj,2024-07,primjenjivost,mm/mjesec,ET0 ≥ 0 ili upozorenje,-14.483457927514879,,,,,FAIL,FAIL,traj,,—,D47 (29),mraz-traj
+LAN-kontinentalna.fao56.thor_wb.weibull_normal.ST,zbir,RMSE,mm,8.932821925491767,0.0,8.932821925491767,1.0,1e-09,1e-10,FAIL,FAIL,weibull_normal,normal,—,"D52–53 (32), QP",podaci/klima/kontinentalna.csv
+LAN-kontinentalna.fao56.thor_wb.hazen.ST,zbir,RMSE,mm,8.93282192549177,0.0,8.93282192549177,1.0,1e-09,1e-10,FAIL,FAIL,hazen,normal,—,"D52–53 (31), QP",podaci/klima/kontinentalna.csv
+LAN-kontinentalna.fao56.thor_wb.cunnane.ST,zbir,RMSE,mm,8.932821925491767,0.0,8.932821925491767,1.0,1e-09,1e-10,FAIL,FAIL,cunnane,normal,—,"D52–53 (33), QP",podaci/klima/kontinentalna.csv
+LAN-kontinentalna.fao56.thor_wb.sevruk.ST,zbir,RMSE,mm,8.93282192549177,0.0,8.93282192549177,1.0,1e-09,1e-10,FAIL,FAIL,sevruk,normal,—,"D52–53 (34), QP",podaci/klima/kontinentalna.csv
+LAN-kontinentalna.fao56.thor_wb.adamowski.ST,zbir,RMSE,mm,8.894458183662584,0.0,8.894458183662584,1.0,1e-09,1e-10,FAIL,FAIL,adamowski,normal,—,"D52–53 (35), QP",podaci/klima/kontinentalna.csv
+LAN-kontinentalna.fao56.palmer.california.SS,zbir,RMSE,mm,nema dovoljno unutrašnjih pozicija,0,,,,,FAIL,FAIL,california,normal,—,"D52–53 (30), QP",podaci/klima/kontinentalna.csv
+LAN-kontinentalna.hs.thor_wb.weibull_normal.ST,zbir,RMSE,mm,1.3879245378796126,0.0,1.3879245378796126,1.0,1e-09,1e-10,FAIL,FAIL,weibull_normal,normal,—,"D52–53 (32), QP",podaci/klima/kontinentalna.csv
+JED-weibull_normal-ST,kontinentalna.fao56.thor_wb.weibull_normal.ST,jedinica,—,mm,mm/mjesec,,,,,FAIL,FAIL,weibull_normal,,—,"D52–53 (32), QP",podaci/lanci.json
+JED-weibull_normal-ST,kontinentalna.fao56.palmer.weibull_normal.ST,jedinica,—,mm,mm/mjesec,,,,,FAIL,FAIL,weibull_normal,,—,"D52–53 (32), QP",podaci/lanci.json
+JED-weibull_normal-ST,kontinentalna.fao56.alley.weibull_normal.ST,jedinica,—,mm,mm/mjesec,,,,,FAIL,FAIL,weibull_normal,,—,"D52–53 (32), QP",podaci/lanci.json
+JED-weibull_normal-ST,kontinentalna.fao56.dingman.weibull_normal.ST,jedinica,—,mm,mm/mjesec,,,,,FAIL,FAIL,weibull_normal,,—,"D52–53 (32), QP",podaci/lanci.json
+JED-weibull_normal-ST,kontinentalna.fao56.mccabe2007.weibull_normal.ST,jedinica,—,mm,mm/mjesec,,,,,FAIL,FAIL,weibull_normal,,—,"D52–53 (32), QP",podaci/lanci.json
+JED-weibull_normal-ST,kontinentalna.thor.thor_wb.weibull_normal.ST,jedinica,—,mm,mm/mjesec,,,,,FAIL,FAIL,weibull_normal,,—,"D52–53 (32), QP",podaci/lanci.json
+JED-weibull_normal-ST,kontinentalna.thor.palmer.weibull_normal.ST,jedinica,—,mm,mm/mjesec,,,,,FAIL,FAIL,weibull_normal,,—,"D52–53 (32), QP",podaci/lanci.json
+JED-weibull_normal-ST,kontinentalna.thor.alley.weibull_normal.ST,jedinica,—,mm,mm/mjesec,,,,,FAIL,FAIL,weibull_normal,,—,"D52–53 (32), QP",podaci/lanci.json
+JED-weibull_normal-ST,kontinentalna.thor.dingman.weibull_normal.ST,jedinica,—,mm,mm/mjesec,,,,,FAIL,FAIL,weibull_normal,,—,"D52–53 (32), QP",podaci/lanci.json
+JED-weibull_normal-ST,kontinentalna.thor.mccabe2007.weibull_normal.ST,jedinica,—,mm,mm/mjesec,,,,,FAIL,FAIL,weibull_normal,,—,"D52–53 (32), QP",podaci/lanci.json
+JED-weibull_normal-ST,kontinentalna.thor_printed.thor_wb.weibull_normal.ST,jedinica,—,mm,mm/mjesec,,,,,FAIL,FAIL,weibull_normal,,—,"D52–53 (32), QP",podaci/lanci.json
+JED-weibull_normal-ST,kontinentalna.thor_printed.palmer.weibull_normal.ST,jedinica,—,mm,mm/mjesec,,,,,FAIL,FAIL,weibull_normal,,—,"D52–53 (32), QP",podaci/lanci.json
+JED-weibull_normal-ST,kontinentalna.thor_printed.alley.weibull_normal.ST,jedinica,—,mm,mm/mjesec,,,,,FAIL,FAIL,weibull_normal,,—,"D52–53 (32), QP",podaci/lanci.json
+JED-weibull_normal-ST,kontinentalna.thor_printed.dingman.weibull_normal.ST,jedinica,—,mm,mm/mjesec,,,,,FAIL,FAIL,weibull_normal,,—,"D52–53 (32), QP",podaci/lanci.json
+JED-weibull_normal-ST,kontinentalna.thor_printed.mccabe2007.weibull_normal.ST,jedinica,—,mm,mm/mjesec,,,,,FAIL,FAIL,weibull_normal,,—,"D52–53 (32), QP",podaci/lanci.json
+JED-weibull_normal-ST,kontinentalna.turc.thor_wb.weibull_normal.ST,jedinica,—,mm,mm/mjesec,,,,,FAIL,FAIL,weibull_normal,,—,"D52–53 (32), QP",podaci/lanci.json
+JED-weibull_normal-ST,kontinentalna.turc.palmer.weibull_normal.ST,jedinica,—,mm,mm/mjesec,,,,,FAIL,FAIL,weibull_normal,,—,"D52–53 (32), QP",podaci/lanci.json
+JED-weibull_normal-ST,kontinentalna.turc.alley.weibull_normal.ST,jedinica,—,mm,mm/mjesec,,,,,FAIL,FAIL,weibull_normal,,—,"D52–53 (32), QP",podaci/lanci.json
+JED-weibull_normal-ST,kontinentalna.turc.dingman.weibull_normal.ST,jedinica,—,mm,mm/mjesec,,,,,FAIL,FAIL,weibull_normal,,—,"D52–53 (32), QP",podaci/lanci.json
+JED-weibull_normal-ST,kontinentalna.turc.mccabe2007.weibull_normal.ST,jedinica,—,mm,mm/mjesec,,,,,FAIL,FAIL,weibull_normal,,—,"D52–53 (32), QP",podaci/lanci.json
+JED-weibull_normal-ST,kontinentalna.hs.thor_wb.weibull_normal.ST,jedinica,—,mm,mm/mjesec,,,,,FAIL,FAIL,weibull_normal,,—,"D52–53 (32), QP",podaci/lanci.json
+JED-weibull_normal-ST,kontinentalna.hs.palmer.weibull_normal.ST,jedinica,—,mm,mm/mjesec,,,,,FAIL,FAIL,weibull_normal,,—,"D52–53 (32), QP",podaci/lanci.json
+JED-weibull_normal-ST,kontinentalna.hs.alley.weibull_normal.ST,jedinica,—,mm,mm/mjesec,,,,,FAIL,FAIL,weibull_normal,,—,"D52–53 (32), QP",podaci/lanci.json
+JED-weibull_normal-ST,kontinentalna.hs.dingman.weibull_normal.ST,jedinica,—,mm,mm/mjesec,,,,,FAIL,FAIL,weibull_normal,,—,"D52–53 (32), QP",podaci/lanci.json
+JED-weibull_normal-ST,kontinentalna.hs.mccabe2007.weibull_normal.ST,jedinica,—,mm,mm/mjesec,,,,,FAIL,FAIL,weibull_normal,,—,"D52–53 (32), QP",podaci/lanci.json
+JED-weibull_normal-ST,kontinentalna.traj.thor_wb.weibull_normal.ST,jedinica,—,mm,mm/mjesec,,,,,FAIL,FAIL,weibull_normal,,—,"D52–53 (32), QP",podaci/lanci.json
+JED-weibull_normal-ST,kontinentalna.traj.palmer.weibull_normal.ST,jedinica,—,mm,mm/mjesec,,,,,FAIL,FAIL,weibull_normal,,—,"D52–53 (32), QP",podaci/lanci.json
+JED-weibull_normal-ST,kontinentalna.traj.alley.weibull_normal.ST,jedinica,—,mm,mm/mjesec,,,,,FAIL,FAIL,weibull_normal,,—,"D52–53 (32), QP",podaci/lanci.json
+JED-weibull_normal-ST,kontinentalna.traj.dingman.weibull_normal.ST,jedinica,—,mm,mm/mjesec,,,,,FAIL,FAIL,weibull_normal,,—,"D52–53 (32), QP",podaci/lanci.json
+JED-weibull_normal-ST,kontinentalna.traj.mccabe2007.weibull_normal.ST,jedinica,—,mm,mm/mjesec,,,,,FAIL,FAIL,weibull_normal,,—,"D52–53 (32), QP",podaci/lanci.json
+JED-weibull_normal-ST,kontinentalna.ahs.thor_wb.weibull_normal.ST,jedinica,—,mm,mm/mjesec,,,,,FAIL,FAIL,weibull_normal,,—,"D52–53 (32), QP",podaci/lanci.json
+JED-weibull_normal-ST,kontinentalna.ahs.palmer.weibull_normal.ST,jedinica,—,mm,mm/mjesec,,,,,FAIL,FAIL,weibull_normal,,—,"D52–53 (32), QP",podaci/lanci.json
+JED-weibull_normal-ST,kontinentalna.ahs.alley.weibull_normal.ST,jedinica,—,mm,mm/mjesec,,,,,FAIL,FAIL,weibull_normal,,—,"D52–53 (32), QP",podaci/lanci.json
+JED-weibull_normal-ST,kontinentalna.ahs.dingman.weibull_normal.ST,jedinica,—,mm,mm/mjesec,,,,,FAIL,FAIL,weibull_normal,,—,"D52–53 (32), QP",podaci/lanci.json
+JED-weibull_normal-ST,kontinentalna.ahs.mccabe2007.weibull_normal.ST,jedinica,—,mm,mm/mjesec,,,,,FAIL,FAIL,weibull_normal,,—,"D52–53 (32), QP",podaci/lanci.json
+JED-weibull_normal-ST,kontinentalna.atraj.thor_wb.weibull_normal.ST,jedinica,—,mm,mm/mjesec,,,,,FAIL,FAIL,weibull_normal,,—,"D52–53 (32), QP",podaci/lanci.json
+JED-weibull_normal-ST,kontinentalna.atraj.palmer.weibull_normal.ST,jedinica,—,mm,mm/mjesec,,,,,FAIL,FAIL,weibull_normal,,—,"D52–53 (32), QP",podaci/lanci.json
+JED-weibull_normal-ST,kontinentalna.atraj.alley.weibull_normal.ST,jedinica,—,mm,mm/mjesec,,,,,FAIL,FAIL,weibull_normal,,—,"D52–53 (32), QP",podaci/lanci.json
+JED-weibull_normal-ST,kontinentalna.atraj.dingman.weibull_normal.ST,jedinica,—,mm,mm/mjesec,,,,,FAIL,FAIL,weibull_normal,,—,"D52–53 (32), QP",podaci/lanci.json
+JED-weibull_normal-ST,kontinentalna.atraj.mccabe2007.weibull_normal.ST,jedinica,—,mm,mm/mjesec,,,,,FAIL,FAIL,weibull_normal,,—,"D52–53 (32), QP",podaci/lanci.json
+JED-weibull_normal-ST,suha.fao56.thor_wb.weibull_normal.ST,jedinica,—,mm,mm/mjesec,,,,,FAIL,FAIL,weibull_normal,,—,"D52–53 (32), QP",podaci/lanci.json
+JED-weibull_normal-ST,suha.fao56.palmer.weibull_normal.ST,jedinica,—,mm,mm/mjesec,,,,,FAIL,FAIL,weibull_normal,,—,"D52–53 (32), QP",podaci/lanci.json
+JED-weibull_normal-ST,suha.fao56.alley.weibull_normal.ST,jedinica,—,mm,mm/mjesec,,,,,FAIL,FAIL,weibull_normal,,—,"D52–53 (32), QP",podaci/lanci.json
+JED-weibull_normal-ST,suha.fao56.dingman.weibull_normal.ST,jedinica,—,mm,mm/mjesec,,,,,FAIL,FAIL,weibull_normal,,—,"D52–53 (32), QP",podaci/lanci.json
+JED-weibull_normal-ST,suha.fao56.mccabe2007.weibull_normal.ST,jedinica,—,mm,mm/mjesec,,,,,FAIL,FAIL,weibull_normal,,—,"D52–53 (32), QP",podaci/lanci.json
+JED-weibull_normal-ST,suha.thor.thor_wb.weibull_normal.ST,jedinica,—,mm,mm/mjesec,,,,,FAIL,FAIL,weibull_normal,,—,"D52–53 (32), QP",podaci/lanci.json
+JED-weibull_normal-ST,suha.thor.palmer.weibull_normal.ST,jedinica,—,mm,mm/mjesec,,,,,FAIL,FAIL,weibull_normal,,—,"D52–53 (32), QP",podaci/lanci.json
+JED-weibull_normal-ST,suha.thor.alley.weibull_normal.ST,jedinica,—,mm,mm/mjesec,,,,,FAIL,FAIL,weibull_normal,,—,"D52–53 (32), QP",podaci/lanci.json
+JED-weibull_normal-ST,suha.thor.dingman.weibull_normal.ST,jedinica,—,mm,mm/mjesec,,,,,FAIL,FAIL,weibull_normal,,—,"D52–53 (32), QP",podaci/lanci.json
+JED-weibull_normal-ST,suha.thor.mccabe2007.weibull_normal.ST,jedinica,—,mm,mm/mjesec,,,,,FAIL,FAIL,weibull_normal,,—,"D52–53 (32), QP",podaci/lanci.json
+JED-weibull_normal-ST,suha.thor_printed.thor_wb.weibull_normal.ST,jedinica,—,mm,mm/mjesec,,,,,FAIL,FAIL,weibull_normal,,—,"D52–53 (32), QP",podaci/lanci.json
+JED-weibull_normal-ST,suha.thor_printed.palmer.weibull_normal.ST,jedinica,—,mm,mm/mjesec,,,,,FAIL,FAIL,weibull_normal,,—,"D52–53 (32), QP",podaci/lanci.json
+JED-weibull_normal-ST,suha.thor_printed.alley.weibull_normal.ST,jedinica,—,mm,mm/mjesec,,,,,FAIL,FAIL,weibull_normal,,—,"D52–53 (32), QP",podaci/lanci.json
+JED-weibull_normal-ST,suha.thor_printed.dingman.weibull_normal.ST,jedinica,—,mm,mm/mjesec,,,,,FAIL,FAIL,weibull_normal,,—,"D52–53 (32), QP",podaci/lanci.json
+JED-weibull_normal-ST,suha.thor_printed.mccabe2007.weibull_normal.ST,jedinica,—,mm,mm/mjesec,,,,,FAIL,FAIL,weibull_normal,,—,"D52–53 (32), QP",podaci/lanci.json
+JED-weibull_normal-ST,suha.turc.thor_wb.weibull_normal.ST,jedinica,—,mm,mm/mjesec,,,,,FAIL,FAIL,weibull_normal,,—,"D52–53 (32), QP",podaci/lanci.json
+JED-weibull_normal-ST,suha.turc.palmer.weibull_normal.ST,jedinica,—,mm,mm/mjesec,,,,,FAIL,FAIL,weibull_normal,,—,"D52–53 (32), QP",podaci/lanci.json
+JED-weibull_normal-ST,suha.turc.alley.weibull_normal.ST,jedinica,—,mm,mm/mjesec,,,,,FAIL,FAIL,weibull_normal,,—,"D52–53 (32), QP",podaci/lanci.json
+JED-weibull_normal-ST,suha.turc.dingman.weibull_normal.ST,jedinica,—,mm,mm/mjesec,,,,,FAIL,FAIL,weibull_normal,,—,"D52–53 (32), QP",podaci/lanci.json
+JED-weibull_normal-ST,suha.turc.mccabe2007.weibull_normal.ST,jedinica,—,mm,mm/mjesec,,,,,FAIL,FAIL,weibull_normal,,—,"D52–53 (32), QP",podaci/lanci.json
+JED-weibull_normal-ST,suha.hs.thor_wb.weibull_normal.ST,jedinica,—,mm,mm/mjesec,,,,,FAIL,FAIL,weibull_normal,,—,"D52–53 (32), QP",podaci/lanci.json
+JED-weibull_normal-ST,suha.hs.palmer.weibull_normal.ST,jedinica,—,mm,mm/mjesec,,,,,FAIL,FAIL,weibull_normal,,—,"D52–53 (32), QP",podaci/lanci.json
+JED-weibull_normal-ST,suha.hs.alley.weibull_normal.ST,jedinica,—,mm,mm/mjesec,,,,,FAIL,FAIL,weibull_normal,,—,"D52–53 (32), QP",podaci/lanci.json
+JED-weibull_normal-ST,suha.hs.dingman.weibull_normal.ST,jedinica,—,mm,mm/mjesec,,,,,FAIL,FAIL,weibull_normal,,—,"D52–53 (32), QP",podaci/lanci.json
+JED-weibull_normal-ST,suha.hs.mccabe2007.weibull_normal.ST,jedinica,—,mm,mm/mjesec,,,,,FAIL,FAIL,weibull_normal,,—,"D52–53 (32), QP",podaci/lanci.json
+JED-weibull_normal-ST,suha.traj.thor_wb.weibull_normal.ST,jedinica,—,mm,mm/mjesec,,,,,FAIL,FAIL,weibull_normal,,—,"D52–53 (32), QP",podaci/lanci.json
+JED-weibull_normal-ST,suha.traj.palmer.weibull_normal.ST,jedinica,—,mm,mm/mjesec,,,,,FAIL,FAIL,weibull_normal,,—,"D52–53 (32), QP",podaci/lanci.json
+JED-weibull_normal-ST,suha.traj.alley.weibull_normal.ST,jedinica,—,mm,mm/mjesec,,,,,FAIL,FAIL,weibull_normal,,—,"D52–53 (32), QP",podaci/lanci.json
+JED-weibull_normal-ST,suha.traj.dingman.weibull_normal.ST,jedinica,—,mm,mm/mjesec,,,,,FAIL,FAIL,weibull_normal,,—,"D52–53 (32), QP",podaci/lanci.json
+JED-weibull_normal-ST,suha.traj.mccabe2007.weibull_normal.ST,jedinica,—,mm,mm/mjesec,,,,,FAIL,FAIL,weibull_normal,,—,"D52–53 (32), QP",podaci/lanci.json
+JED-weibull_normal-ST,suha.ahs.thor_wb.weibull_normal.ST,jedinica,—,mm,mm/mjesec,,,,,FAIL,FAIL,weibull_normal,,—,"D52–53 (32), QP",podaci/lanci.json
+JED-weibull_normal-ST,suha.ahs.palmer.weibull_normal.ST,jedinica,—,mm,mm/mjesec,,,,,FAIL,FAIL,weibull_normal,,—,"D52–53 (32), QP",podaci/lanci.json
+JED-weibull_normal-ST,suha.ahs.alley.weibull_normal.ST,jedinica,—,mm,mm/mjesec,,,,,FAIL,FAIL,weibull_normal,,—,"D52–53 (32), QP",podaci/lanci.json
+JED-weibull_normal-ST,suha.ahs.dingman.weibull_normal.ST,jedinica,—,mm,mm/mjesec,,,,,FAIL,FAIL,weibull_normal,,—,"D52–53 (32), QP",podaci/lanci.json
+JED-weibull_normal-ST,suha.ahs.mccabe2007.weibull_normal.ST,jedinica,—,mm,mm/mjesec,,,,,FAIL,FAIL,weibull_normal,,—,"D52–53 (32), QP",podaci/lanci.json
+JED-weibull_normal-ST,suha.atraj.thor_wb.weibull_normal.ST,jedinica,—,mm,mm/mjesec,,,,,FAIL,FAIL,weibull_normal,,—,"D52–53 (32), QP",podaci/lanci.json
+JED-weibull_normal-ST,suha.atraj.palmer.weibull_normal.ST,jedinica,—,mm,mm/mjesec,,,,,FAIL,FAIL,weibull_normal,,—,"D52–53 (32), QP",podaci/lanci.json
+JED-weibull_normal-ST,suha.atraj.alley.weibull_normal.ST,jedinica,—,mm,mm/mjesec,,,,,FAIL,FAIL,weibull_normal,,—,"D52–53 (32), QP",podaci/lanci.json
+JED-weibull_normal-ST,suha.atraj.dingman.weibull_normal.ST,jedinica,—,mm,mm/mjesec,,,,,FAIL,FAIL,weibull_normal,,—,"D52–53 (32), QP",podaci/lanci.json
+JED-weibull_normal-ST,suha.atraj.mccabe2007.weibull_normal.ST,jedinica,—,mm,mm/mjesec,,,,,FAIL,FAIL,weibull_normal,,—,"D52–53 (32), QP",podaci/lanci.json
+JED-weibull_normal-ST,planinska.fao56.thor_wb.weibull_normal.ST,jedinica,—,mm,mm/mjesec,,,,,FAIL,FAIL,weibull_normal,,—,"D52–53 (32), QP",podaci/lanci.json
+JED-weibull_normal-ST,planinska.fao56.palmer.weibull_normal.ST,jedinica,—,mm,mm/mjesec,,,,,FAIL,FAIL,weibull_normal,,—,"D52–53 (32), QP",podaci/lanci.json
+JED-weibull_normal-ST,planinska.fao56.alley.weibull_normal.ST,jedinica,—,mm,mm/mjesec,,,,,FAIL,FAIL,weibull_normal,,—,"D52–53 (32), QP",podaci/lanci.json
+JED-weibull_normal-ST,planinska.fao56.dingman.weibull_normal.ST,jedinica,—,mm,mm/mjesec,,,,,FAIL,FAIL,weibull_normal,,—,"D52–53 (32), QP",podaci/lanci.json
+JED-weibull_normal-ST,planinska.fao56.mccabe2007.weibull_normal.ST,jedinica,—,mm,mm/mjesec,,,,,FAIL,FAIL,weibull_normal,,—,"D52–53 (32), QP",podaci/lanci.json
+JED-weibull_normal-ST,planinska.thor.thor_wb.weibull_normal.ST,jedinica,—,mm,mm/mjesec,,,,,FAIL,FAIL,weibull_normal,,—,"D52–53 (32), QP",podaci/lanci.json
+JED-weibull_normal-ST,planinska.thor.palmer.weibull_normal.ST,jedinica,—,mm,mm/mjesec,,,,,FAIL,FAIL,weibull_normal,,—,"D52–53 (32), QP",podaci/lanci.json
+JED-weibull_normal-ST,planinska.thor.alley.weibull_normal.ST,jedinica,—,mm,mm/mjesec,,,,,FAIL,FAIL,weibull_normal,,—,"D52–53 (32), QP",podaci/lanci.json
+JED-weibull_normal-ST,planinska.thor.dingman.weibull_normal.ST,jedinica,—,mm,mm/mjesec,,,,,FAIL,FAIL,weibull_normal,,—,"D52–53 (32), QP",podaci/lanci.json
+JED-weibull_normal-ST,planinska.thor.mccabe2007.weibull_normal.ST,jedinica,—,mm,mm/mjesec,,,,,FAIL,FAIL,weibull_normal,,—,"D52–53 (32), QP",podaci/lanci.json
+JED-weibull_normal-ST,planinska.thor_printed.thor_wb.weibull_normal.ST,jedinica,—,mm,mm/mjesec,,,,,FAIL,FAIL,weibull_normal,,—,"D52–53 (32), QP",podaci/lanci.json
+JED-weibull_normal-ST,planinska.thor_printed.palmer.weibull_normal.ST,jedinica,—,mm,mm/mjesec,,,,,FAIL,FAIL,weibull_normal,,—,"D52–53 (32), QP",podaci/lanci.json
+JED-weibull_normal-ST,planinska.thor_printed.alley.weibull_normal.ST,jedinica,—,mm,mm/mjesec,,,,,FAIL,FAIL,weibull_normal,,—,"D52–53 (32), QP",podaci/lanci.json
+JED-weibull_normal-ST,planinska.thor_printed.dingman.weibull_normal.ST,jedinica,—,mm,mm/mjesec,,,,,FAIL,FAIL,weibull_normal,,—,"D52–53 (32), QP",podaci/lanci.json
+JED-weibull_normal-ST,planinska.thor_printed.mccabe2007.weibull_normal.ST,jedinica,—,mm,mm/mjesec,,,,,FAIL,FAIL,weibull_normal,,—,"D52–53 (32), QP",podaci/lanci.json
+JED-weibull_normal-ST,planinska.turc.thor_wb.weibull_normal.ST,jedinica,—,mm,mm/mjesec,,,,,FAIL,FAIL,weibull_normal,,—,"D52–53 (32), QP",podaci/lanci.json
+JED-weibull_normal-ST,planinska.turc.palmer.weibull_normal.ST,jedinica,—,mm,mm/mjesec,,,,,FAIL,FAIL,weibull_normal,,—,"D52–53 (32), QP",podaci/lanci.json
+JED-weibull_normal-ST,planinska.turc.alley.weibull_normal.ST,jedinica,—,mm,mm/mjesec,,,,,FAIL,FAIL,weibull_normal,,—,"D52–53 (32), QP",podaci/lanci.json
+JED-weibull_normal-ST,planinska.turc.dingman.weibull_normal.ST,jedinica,—,mm,mm/mjesec,,,,,FAIL,FAIL,weibull_normal,,—,"D52–53 (32), QP",podaci/lanci.json
+JED-weibull_normal-ST,planinska.turc.mccabe2007.weibull_normal.ST,jedinica,—,mm,mm/mjesec,,,,,FAIL,FAIL,weibull_normal,,—,"D52–53 (32), QP",podaci/lanci.json
+JED-weibull_normal-ST,planinska.hs.thor_wb.weibull_normal.ST,jedinica,—,mm,mm/mjesec,,,,,FAIL,FAIL,weibull_normal,,—,"D52–53 (32), QP",podaci/lanci.json
+JED-weibull_normal-ST,planinska.hs.palmer.weibull_normal.ST,jedinica,—,mm,mm/mjesec,,,,,FAIL,FAIL,weibull_normal,,—,"D52–53 (32), QP",podaci/lanci.json
+JED-weibull_normal-ST,planinska.hs.alley.weibull_normal.ST,jedinica,—,mm,mm/mjesec,,,,,FAIL,FAIL,weibull_normal,,—,"D52–53 (32), QP",podaci/lanci.json
+JED-weibull_normal-ST,planinska.hs.dingman.weibull_normal.ST,jedinica,—,mm,mm/mjesec,,,,,FAIL,FAIL,weibull_normal,,—,"D52–53 (32), QP",podaci/lanci.json
+JED-weibull_normal-ST,planinska.hs.mccabe2007.weibull_normal.ST,jedinica,—,mm,mm/mjesec,,,,,FAIL,FAIL,weibull_normal,,—,"D52–53 (32), QP",podaci/lanci.json
+JED-weibull_normal-ST,planinska.traj.thor_wb.weibull_normal.ST,jedinica,—,mm,mm/mjesec,,,,,FAIL,FAIL,weibull_normal,,—,"D52–53 (32), QP",podaci/lanci.json
+JED-weibull_normal-ST,planinska.traj.palmer.weibull_normal.ST,jedinica,—,mm,mm/mjesec,,,,,FAIL,FAIL,weibull_normal,,—,"D52–53 (32), QP",podaci/lanci.json
+JED-weibull_normal-ST,planinska.traj.alley.weibull_normal.ST,jedinica,—,mm,mm/mjesec,,,,,FAIL,FAIL,weibull_normal,,—,"D52–53 (32), QP",podaci/lanci.json
+JED-weibull_normal-ST,planinska.traj.dingman.weibull_normal.ST,jedinica,—,mm,mm/mjesec,,,,,FAIL,FAIL,weibull_normal,,—,"D52–53 (32), QP",podaci/lanci.json
+JED-weibull_normal-ST,planinska.traj.mccabe2007.weibull_normal.ST,jedinica,—,mm,mm/mjesec,,,,,FAIL,FAIL,weibull_normal,,—,"D52–53 (32), QP",podaci/lanci.json
+JED-weibull_normal-ST,planinska.ahs.thor_wb.weibull_normal.ST,jedinica,—,mm,mm/mjesec,,,,,FAIL,FAIL,weibull_normal,,—,"D52–53 (32), QP",podaci/lanci.json
+JED-weibull_normal-ST,planinska.ahs.palmer.weibull_normal.ST,jedinica,—,mm,mm/mjesec,,,,,FAIL,FAIL,weibull_normal,,—,"D52–53 (32), QP",podaci/lanci.json
+JED-weibull_normal-ST,planinska.ahs.alley.weibull_normal.ST,jedinica,—,mm,mm/mjesec,,,,,FAIL,FAIL,weibull_normal,,—,"D52–53 (32), QP",podaci/lanci.json
+JED-weibull_normal-ST,planinska.ahs.dingman.weibull_normal.ST,jedinica,—,mm,mm/mjesec,,,,,FAIL,FAIL,weibull_normal,,—,"D52–53 (32), QP",podaci/lanci.json
+JED-weibull_normal-ST,planinska.ahs.mccabe2007.weibull_normal.ST,jedinica,—,mm,mm/mjesec,,,,,FAIL,FAIL,weibull_normal,,—,"D52–53 (32), QP",podaci/lanci.json
+JED-weibull_normal-ST,planinska.atraj.thor_wb.weibull_normal.ST,jedinica,—,mm,mm/mjesec,,,,,FAIL,FAIL,weibull_normal,,—,"D52–53 (32), QP",podaci/lanci.json
+JED-weibull_normal-ST,planinska.atraj.palmer.weibull_normal.ST,jedinica,—,mm,mm/mjesec,,,,,FAIL,FAIL,weibull_normal,,—,"D52–53 (32), QP",podaci/lanci.json
+JED-weibull_normal-ST,planinska.atraj.alley.weibull_normal.ST,jedinica,—,mm,mm/mjesec,,,,,FAIL,FAIL,weibull_normal,,—,"D52–53 (32), QP",podaci/lanci.json
+JED-weibull_normal-ST,planinska.atraj.dingman.weibull_normal.ST,jedinica,—,mm,mm/mjesec,,,,,FAIL,FAIL,weibull_normal,,—,"D52–53 (32), QP",podaci/lanci.json
+JED-weibull_normal-ST,planinska.atraj.mccabe2007.weibull_normal.ST,jedinica,—,mm,mm/mjesec,,,,,FAIL,FAIL,weibull_normal,,—,"D52–53 (32), QP",podaci/lanci.json
+JED-california-ST,kontinentalna.fao56.thor_wb.california.ST,jedinica,—,mm,mm/mjesec,,,,,FAIL,FAIL,california,,—,"D52–53 (30), QP",podaci/lanci.json
+JED-california-ST,kontinentalna.fao56.palmer.california.ST,jedinica,—,mm,mm/mjesec,,,,,FAIL,FAIL,california,,—,"D52–53 (30), QP",podaci/lanci.json
+JED-california-ST,kontinentalna.fao56.alley.california.ST,jedinica,—,mm,mm/mjesec,,,,,FAIL,FAIL,california,,—,"D52–53 (30), QP",podaci/lanci.json
+JED-california-ST,kontinentalna.fao56.dingman.california.ST,jedinica,—,mm,mm/mjesec,,,,,FAIL,FAIL,california,,—,"D52–53 (30), QP",podaci/lanci.json
+JED-california-ST,kontinentalna.fao56.mccabe2007.california.ST,jedinica,—,mm,mm/mjesec,,,,,FAIL,FAIL,california,,—,"D52–53 (30), QP",podaci/lanci.json
+JED-hazen-ST,kontinentalna.fao56.thor_wb.hazen.ST,jedinica,—,mm,mm/mjesec,,,,,FAIL,FAIL,hazen,,—,"D52–53 (31), QP",podaci/lanci.json
+JED-hazen-ST,kontinentalna.fao56.palmer.hazen.ST,jedinica,—,mm,mm/mjesec,,,,,FAIL,FAIL,hazen,,—,"D52–53 (31), QP",podaci/lanci.json
+JED-hazen-ST,kontinentalna.fao56.alley.hazen.ST,jedinica,—,mm,mm/mjesec,,,,,FAIL,FAIL,hazen,,—,"D52–53 (31), QP",podaci/lanci.json
+JED-hazen-ST,kontinentalna.fao56.dingman.hazen.ST,jedinica,—,mm,mm/mjesec,,,,,FAIL,FAIL,hazen,,—,"D52–53 (31), QP",podaci/lanci.json
+JED-hazen-ST,kontinentalna.fao56.mccabe2007.hazen.ST,jedinica,—,mm,mm/mjesec,,,,,FAIL,FAIL,hazen,,—,"D52–53 (31), QP",podaci/lanci.json
+JED-cunnane-ST,kontinentalna.fao56.thor_wb.cunnane.ST,jedinica,—,mm,mm/mjesec,,,,,FAIL,FAIL,cunnane,,—,"D52–53 (33), QP",podaci/lanci.json
+JED-cunnane-ST,kontinentalna.fao56.palmer.cunnane.ST,jedinica,—,mm,mm/mjesec,,,,,FAIL,FAIL,cunnane,,—,"D52–53 (33), QP",podaci/lanci.json
+JED-cunnane-ST,kontinentalna.fao56.alley.cunnane.ST,jedinica,—,mm,mm/mjesec,,,,,FAIL,FAIL,cunnane,,—,"D52–53 (33), QP",podaci/lanci.json
+JED-cunnane-ST,kontinentalna.fao56.dingman.cunnane.ST,jedinica,—,mm,mm/mjesec,,,,,FAIL,FAIL,cunnane,,—,"D52–53 (33), QP",podaci/lanci.json
+JED-cunnane-ST,kontinentalna.fao56.mccabe2007.cunnane.ST,jedinica,—,mm,mm/mjesec,,,,,FAIL,FAIL,cunnane,,—,"D52–53 (33), QP",podaci/lanci.json
+JED-sevruk-ST,kontinentalna.fao56.thor_wb.sevruk.ST,jedinica,—,mm,mm/mjesec,,,,,FAIL,FAIL,sevruk,,—,"D52–53 (34), QP",podaci/lanci.json
+JED-sevruk-ST,kontinentalna.fao56.palmer.sevruk.ST,jedinica,—,mm,mm/mjesec,,,,,FAIL,FAIL,sevruk,,—,"D52–53 (34), QP",podaci/lanci.json
+JED-sevruk-ST,kontinentalna.fao56.alley.sevruk.ST,jedinica,—,mm,mm/mjesec,,,,,FAIL,FAIL,sevruk,,—,"D52–53 (34), QP",podaci/lanci.json
+JED-sevruk-ST,kontinentalna.fao56.dingman.sevruk.ST,jedinica,—,mm,mm/mjesec,,,,,FAIL,FAIL,sevruk,,—,"D52–53 (34), QP",podaci/lanci.json
+JED-sevruk-ST,kontinentalna.fao56.mccabe2007.sevruk.ST,jedinica,—,mm,mm/mjesec,,,,,FAIL,FAIL,sevruk,,—,"D52–53 (34), QP",podaci/lanci.json
+JED-adamowski-ST,kontinentalna.fao56.thor_wb.adamowski.ST,jedinica,—,mm,mm/mjesec,,,,,FAIL,FAIL,adamowski,,—,"D52–53 (35), QP",podaci/lanci.json
+JED-adamowski-ST,kontinentalna.fao56.palmer.adamowski.ST,jedinica,—,mm,mm/mjesec,,,,,FAIL,FAIL,adamowski,,—,"D52–53 (35), QP",podaci/lanci.json
+JED-adamowski-ST,kontinentalna.fao56.alley.adamowski.ST,jedinica,—,mm,mm/mjesec,,,,,FAIL,FAIL,adamowski,,—,"D52–53 (35), QP",podaci/lanci.json
+JED-adamowski-ST,kontinentalna.fao56.dingman.adamowski.ST,jedinica,—,mm,mm/mjesec,,,,,FAIL,FAIL,adamowski,,—,"D52–53 (35), QP",podaci/lanci.json
+JED-adamowski-ST,kontinentalna.fao56.mccabe2007.adamowski.ST,jedinica,—,mm,mm/mjesec,,,,,FAIL,FAIL,adamowski,,—,"D52–53 (35), QP",podaci/lanci.json
+JED-california-q24,kontinentalna.fao56.thor_wb.q24.california.q24,jedinica,—,L/s/ha,mm/mjesec,,,,,FAIL,FAIL,california,,—,"D52–53 (30), QP",podaci/lanci.json
+JED-california-q24,kontinentalna.fao56.palmer.q24.california.q24,jedinica,—,L/s/ha,mm/mjesec,,,,,FAIL,FAIL,california,,—,"D52–53 (30), QP",podaci/lanci.json
+JED-california-q24,kontinentalna.fao56.alley.q24.california.q24,jedinica,—,L/s/ha,mm/mjesec,,,,,FAIL,FAIL,california,,—,"D52–53 (30), QP",podaci/lanci.json
+JED-california-q24,kontinentalna.fao56.dingman.q24.california.q24,jedinica,—,L/s/ha,mm/mjesec,,,,,FAIL,FAIL,california,,—,"D52–53 (30), QP",podaci/lanci.json
+JED-california-q24,kontinentalna.fao56.mccabe2007.q24.california.q24,jedinica,—,L/s/ha,mm/mjesec,,,,,FAIL,FAIL,california,,—,"D52–53 (30), QP",podaci/lanci.json
+JED-hazen-q24,kontinentalna.fao56.thor_wb.q24.hazen.q24,jedinica,—,L/s/ha,mm/mjesec,,,,,FAIL,FAIL,hazen,,—,"D52–53 (31), QP",podaci/lanci.json
+JED-hazen-q24,kontinentalna.fao56.palmer.q24.hazen.q24,jedinica,—,L/s/ha,mm/mjesec,,,,,FAIL,FAIL,hazen,,—,"D52–53 (31), QP",podaci/lanci.json
+JED-hazen-q24,kontinentalna.fao56.alley.q24.hazen.q24,jedinica,—,L/s/ha,mm/mjesec,,,,,FAIL,FAIL,hazen,,—,"D52–53 (31), QP",podaci/lanci.json
+JED-hazen-q24,kontinentalna.fao56.dingman.q24.hazen.q24,jedinica,—,L/s/ha,mm/mjesec,,,,,FAIL,FAIL,hazen,,—,"D52–53 (31), QP",podaci/lanci.json
+JED-hazen-q24,kontinentalna.fao56.mccabe2007.q24.hazen.q24,jedinica,—,L/s/ha,mm/mjesec,,,,,FAIL,FAIL,hazen,,—,"D52–53 (31), QP",podaci/lanci.json
+JED-weibull_normal-q24,kontinentalna.fao56.thor_wb.q24.weibull_normal.q24,jedinica,—,L/s/ha,mm/mjesec,,,,,FAIL,FAIL,weibull_normal,,—,"D52–53 (32), QP",podaci/lanci.json
+JED-weibull_normal-q24,kontinentalna.fao56.palmer.q24.weibull_normal.q24,jedinica,—,L/s/ha,mm/mjesec,,,,,FAIL,FAIL,weibull_normal,,—,"D52–53 (32), QP",podaci/lanci.json
+JED-weibull_normal-q24,kontinentalna.fao56.alley.q24.weibull_normal.q24,jedinica,—,L/s/ha,mm/mjesec,,,,,FAIL,FAIL,weibull_normal,,—,"D52–53 (32), QP",podaci/lanci.json
+JED-weibull_normal-q24,kontinentalna.fao56.dingman.q24.weibull_normal.q24,jedinica,—,L/s/ha,mm/mjesec,,,,,FAIL,FAIL,weibull_normal,,—,"D52–53 (32), QP",podaci/lanci.json
+JED-weibull_normal-q24,kontinentalna.fao56.mccabe2007.q24.weibull_normal.q24,jedinica,—,L/s/ha,mm/mjesec,,,,,FAIL,FAIL,weibull_normal,,—,"D52–53 (32), QP",podaci/lanci.json
+JED-cunnane-q24,kontinentalna.fao56.thor_wb.q24.cunnane.q24,jedinica,—,L/s/ha,mm/mjesec,,,,,FAIL,FAIL,cunnane,,—,"D52–53 (33), QP",podaci/lanci.json
+JED-cunnane-q24,kontinentalna.fao56.palmer.q24.cunnane.q24,jedinica,—,L/s/ha,mm/mjesec,,,,,FAIL,FAIL,cunnane,,—,"D52–53 (33), QP",podaci/lanci.json
+JED-cunnane-q24,kontinentalna.fao56.alley.q24.cunnane.q24,jedinica,—,L/s/ha,mm/mjesec,,,,,FAIL,FAIL,cunnane,,—,"D52–53 (33), QP",podaci/lanci.json
+JED-cunnane-q24,kontinentalna.fao56.dingman.q24.cunnane.q24,jedinica,—,L/s/ha,mm/mjesec,,,,,FAIL,FAIL,cunnane,,—,"D52–53 (33), QP",podaci/lanci.json
+JED-cunnane-q24,kontinentalna.fao56.mccabe2007.q24.cunnane.q24,jedinica,—,L/s/ha,mm/mjesec,,,,,FAIL,FAIL,cunnane,,—,"D52–53 (33), QP",podaci/lanci.json
+JED-sevruk-q24,kontinentalna.fao56.thor_wb.q24.sevruk.q24,jedinica,—,L/s/ha,mm/mjesec,,,,,FAIL,FAIL,sevruk,,—,"D52–53 (34), QP",podaci/lanci.json
+JED-sevruk-q24,kontinentalna.fao56.palmer.q24.sevruk.q24,jedinica,—,L/s/ha,mm/mjesec,,,,,FAIL,FAIL,sevruk,,—,"D52–53 (34), QP",podaci/lanci.json
+JED-sevruk-q24,kontinentalna.fao56.alley.q24.sevruk.q24,jedinica,—,L/s/ha,mm/mjesec,,,,,FAIL,FAIL,sevruk,,—,"D52–53 (34), QP",podaci/lanci.json
+JED-sevruk-q24,kontinentalna.fao56.dingman.q24.sevruk.q24,jedinica,—,L/s/ha,mm/mjesec,,,,,FAIL,FAIL,sevruk,,—,"D52–53 (34), QP",podaci/lanci.json
+JED-sevruk-q24,kontinentalna.fao56.mccabe2007.q24.sevruk.q24,jedinica,—,L/s/ha,mm/mjesec,,,,,FAIL,FAIL,sevruk,,—,"D52–53 (34), QP",podaci/lanci.json
+JED-adamowski-q24,kontinentalna.fao56.thor_wb.q24.adamowski.q24,jedinica,—,L/s/ha,mm/mjesec,,,,,FAIL,FAIL,adamowski,,—,"D52–53 (35), QP",podaci/lanci.json
+JED-adamowski-q24,kontinentalna.fao56.palmer.q24.adamowski.q24,jedinica,—,L/s/ha,mm/mjesec,,,,,FAIL,FAIL,adamowski,,—,"D52–53 (35), QP",podaci/lanci.json
+JED-adamowski-q24,kontinentalna.fao56.alley.q24.adamowski.q24,jedinica,—,L/s/ha,mm/mjesec,,,,,FAIL,FAIL,adamowski,,—,"D52–53 (35), QP",podaci/lanci.json
+JED-adamowski-q24,kontinentalna.fao56.dingman.q24.adamowski.q24,jedinica,—,L/s/ha,mm/mjesec,,,,,FAIL,FAIL,adamowski,,—,"D52–53 (35), QP",podaci/lanci.json
+JED-adamowski-q24,kontinentalna.fao56.mccabe2007.q24.adamowski.q24,jedinica,—,L/s/ha,mm/mjesec,,,,,FAIL,FAIL,adamowski,,—,"D52–53 (35), QP",podaci/lanci.json
+JED-california-SS,kontinentalna.fao56.palmer.california.SS,jedinica,—,mm,mm/mjesec,,,,,FAIL,FAIL,california,,—,"D52–53 (30), QP",podaci/lanci.json
+JED-hazen-SS,kontinentalna.fao56.palmer.hazen.SS,jedinica,—,mm,mm/mjesec,,,,,FAIL,FAIL,hazen,,—,"D52–53 (31), QP",podaci/lanci.json
+JED-weibull_normal-SS,kontinentalna.fao56.palmer.weibull_normal.SS,jedinica,—,mm,mm/mjesec,,,,,FAIL,FAIL,weibull_normal,,—,"D52–53 (32), QP",podaci/lanci.json
+JED-cunnane-SS,kontinentalna.fao56.palmer.cunnane.SS,jedinica,—,mm,mm/mjesec,,,,,FAIL,FAIL,cunnane,,—,"D52–53 (33), QP",podaci/lanci.json
+JED-sevruk-SS,kontinentalna.fao56.palmer.sevruk.SS,jedinica,—,mm,mm/mjesec,,,,,FAIL,FAIL,sevruk,,—,"D52–53 (34), QP",podaci/lanci.json
+JED-adamowski-SS,kontinentalna.fao56.palmer.adamowski.SS,jedinica,—,mm,mm/mjesec,,,,,FAIL,FAIL,adamowski,,—,"D52–53 (35), QP",podaci/lanci.json
+JED-california-SU,kontinentalna.fao56.palmer.california.SU,jedinica,—,mm,mm/mjesec,,,,,FAIL,FAIL,california,,—,"D52–53 (30), QP",podaci/lanci.json
+JED-hazen-SU,kontinentalna.fao56.palmer.hazen.SU,jedinica,—,mm,mm/mjesec,,,,,FAIL,FAIL,hazen,,—,"D52–53 (31), QP",podaci/lanci.json
+JED-weibull_normal-SU,kontinentalna.fao56.palmer.weibull_normal.SU,jedinica,—,mm,mm/mjesec,,,,,FAIL,FAIL,weibull_normal,,—,"D52–53 (32), QP",podaci/lanci.json
+JED-cunnane-SU,kontinentalna.fao56.palmer.cunnane.SU,jedinica,—,mm,mm/mjesec,,,,,FAIL,FAIL,cunnane,,—,"D52–53 (33), QP",podaci/lanci.json
+JED-sevruk-SU,kontinentalna.fao56.palmer.sevruk.SU,jedinica,—,mm,mm/mjesec,,,,,FAIL,FAIL,sevruk,,—,"D52–53 (34), QP",podaci/lanci.json
+JED-adamowski-SU,kontinentalna.fao56.palmer.adamowski.SU,jedinica,—,mm,mm/mjesec,,,,,FAIL,FAIL,adamowski,,—,"D52–53 (35), QP",podaci/lanci.json
+JED-california-CARRY,kontinentalna.fao56.alley.california.CARRY,jedinica,—,mm,mm/mjesec,,,,,FAIL,FAIL,california,,—,"D52–53 (30), QP",podaci/lanci.json
+JED-california-CARRY,kontinentalna.fao56.mccabe2007.california.CARRY,jedinica,—,mm,mm/mjesec,,,,,FAIL,FAIL,california,,—,"D52–53 (30), QP",podaci/lanci.json
+JED-hazen-CARRY,kontinentalna.fao56.alley.hazen.CARRY,jedinica,—,mm,mm/mjesec,,,,,FAIL,FAIL,hazen,,—,"D52–53 (31), QP",podaci/lanci.json
+JED-hazen-CARRY,kontinentalna.fao56.mccabe2007.hazen.CARRY,jedinica,—,mm,mm/mjesec,,,,,FAIL,FAIL,hazen,,—,"D52–53 (31), QP",podaci/lanci.json
+JED-weibull_normal-CARRY,kontinentalna.fao56.alley.weibull_normal.CARRY,jedinica,—,mm,mm/mjesec,,,,,FAIL,FAIL,weibull_normal,,—,"D52–53 (32), QP",podaci/lanci.json
+JED-weibull_normal-CARRY,kontinentalna.fao56.mccabe2007.weibull_normal.CARRY,jedinica,—,mm,mm/mjesec,,,,,FAIL,FAIL,weibull_normal,,—,"D52–53 (32), QP",podaci/lanci.json
+JED-cunnane-CARRY,kontinentalna.fao56.alley.cunnane.CARRY,jedinica,—,mm,mm/mjesec,,,,,FAIL,FAIL,cunnane,,—,"D52–53 (33), QP",podaci/lanci.json
+JED-cunnane-CARRY,kontinentalna.fao56.mccabe2007.cunnane.CARRY,jedinica,—,mm,mm/mjesec,,,,,FAIL,FAIL,cunnane,,—,"D52–53 (33), QP",podaci/lanci.json
+JED-sevruk-CARRY,kontinentalna.fao56.alley.sevruk.CARRY,jedinica,—,mm,mm/mjesec,,,,,FAIL,FAIL,sevruk,,—,"D52–53 (34), QP",podaci/lanci.json
+JED-sevruk-CARRY,kontinentalna.fao56.mccabe2007.sevruk.CARRY,jedinica,—,mm,mm/mjesec,,,,,FAIL,FAIL,sevruk,,—,"D52–53 (34), QP",podaci/lanci.json
+JED-adamowski-CARRY,kontinentalna.fao56.alley.adamowski.CARRY,jedinica,—,mm,mm/mjesec,,,,,FAIL,FAIL,adamowski,,—,"D52–53 (35), QP",podaci/lanci.json
+JED-adamowski-CARRY,kontinentalna.fao56.mccabe2007.adamowski.CARRY,jedinica,—,mm,mm/mjesec,,,,,FAIL,FAIL,adamowski,,—,"D52–53 (35), QP",podaci/lanci.json
+JED-california-PACK,kontinentalna.fao56.dingman.california.PACK,jedinica,—,mm,mm/mjesec,,,,,FAIL,FAIL,california,,—,"D52–53 (30), QP",podaci/lanci.json
+JED-california-PACK,kontinentalna.fao56.mccabe2007.california.PACK,jedinica,—,mm,mm/mjesec,,,,,FAIL,FAIL,california,,—,"D52–53 (30), QP",podaci/lanci.json
+JED-hazen-PACK,kontinentalna.fao56.dingman.hazen.PACK,jedinica,—,mm,mm/mjesec,,,,,FAIL,FAIL,hazen,,—,"D52–53 (31), QP",podaci/lanci.json
+JED-hazen-PACK,kontinentalna.fao56.mccabe2007.hazen.PACK,jedinica,—,mm,mm/mjesec,,,,,FAIL,FAIL,hazen,,—,"D52–53 (31), QP",podaci/lanci.json
+JED-weibull_normal-PACK,kontinentalna.fao56.dingman.weibull_normal.PACK,jedinica,—,mm,mm/mjesec,,,,,FAIL,FAIL,weibull_normal,,—,"D52–53 (32), QP",podaci/lanci.json
+JED-weibull_normal-PACK,kontinentalna.fao56.mccabe2007.weibull_normal.PACK,jedinica,—,mm,mm/mjesec,,,,,FAIL,FAIL,weibull_normal,,—,"D52–53 (32), QP",podaci/lanci.json
+JED-cunnane-PACK,kontinentalna.fao56.dingman.cunnane.PACK,jedinica,—,mm,mm/mjesec,,,,,FAIL,FAIL,cunnane,,—,"D52–53 (33), QP",podaci/lanci.json
+JED-cunnane-PACK,kontinentalna.fao56.mccabe2007.cunnane.PACK,jedinica,—,mm,mm/mjesec,,,,,FAIL,FAIL,cunnane,,—,"D52–53 (33), QP",podaci/lanci.json
+JED-sevruk-PACK,kontinentalna.fao56.dingman.sevruk.PACK,jedinica,—,mm,mm/mjesec,,,,,FAIL,FAIL,sevruk,,—,"D52–53 (34), QP",podaci/lanci.json
+JED-sevruk-PACK,kontinentalna.fao56.mccabe2007.sevruk.PACK,jedinica,—,mm,mm/mjesec,,,,,FAIL,FAIL,sevruk,,—,"D52–53 (34), QP",podaci/lanci.json
+JED-adamowski-PACK,kontinentalna.fao56.dingman.adamowski.PACK,jedinica,—,mm,mm/mjesec,,,,,FAIL,FAIL,adamowski,,—,"D52–53 (35), QP",podaci/lanci.json
+JED-adamowski-PACK,kontinentalna.fao56.mccabe2007.adamowski.PACK,jedinica,—,mm,mm/mjesec,,,,,FAIL,FAIL,adamowski,,—,"D52–53 (35), QP",podaci/lanci.json
+JED-california-qDay,dnevni.q_daily.california.qDay,jedinica,—,L/s/ha,mm/mjesec,,,,,FAIL,FAIL,california,,—,"D52–53 (30), QP",podaci/lanci.json
+JED-hazen-qDay,dnevni.q_daily.hazen.qDay,jedinica,—,L/s/ha,mm/mjesec,,,,,FAIL,FAIL,hazen,,—,"D52–53 (31), QP",podaci/lanci.json
+JED-weibull_normal-qDay,dnevni.q_daily.weibull_normal.qDay,jedinica,—,L/s/ha,mm/mjesec,,,,,FAIL,FAIL,weibull_normal,,—,"D52–53 (32), QP",podaci/lanci.json
+JED-cunnane-qDay,dnevni.q_daily.cunnane.qDay,jedinica,—,L/s/ha,mm/mjesec,,,,,FAIL,FAIL,cunnane,,—,"D52–53 (33), QP",podaci/lanci.json
+JED-sevruk-qDay,dnevni.q_daily.sevruk.qDay,jedinica,—,L/s/ha,mm/mjesec,,,,,FAIL,FAIL,sevruk,,—,"D52–53 (34), QP",podaci/lanci.json
+JED-adamowski-qDay,dnevni.q_daily.adamowski.qDay,jedinica,—,L/s/ha,mm/mjesec,,,,,FAIL,FAIL,adamowski,,—,"D52–53 (35), QP",podaci/lanci.json
+NUM-FAO-zracenje,2024-02,domena,—,Odbiti ulaz,Prihvaćeno · 63.923572017870185,,,,,FAIL,FAIL,fao56,,—,"D40–45 (2–23), FAO 56 pogl. 3–4",fao-zracenje
+NUM-BAD-param-hs,2024-02,domena,—,Odbiti ulaz,Prihvaćeno · -209.46780194585742,,,,,FAIL,FAIL,hs,,—,D47 (28),podaci/minimalni/hs.csv
+NUM-BAD-param-rs_est,2024-02,domena,—,Odbiti ulaz,Prihvaćeno · -38.79793808954285,,,,,FAIL,FAIL,rs_est,,—,D56 (44),podaci/minimalni/rs_est.csv
+NUM-WB-dingman-otisak,2020-04,MELT,mm,113.894,113.66666666666667,0.22733333333333405,0.0019960079840319425,1e-08,1e-10,FAIL,N/A,dingman,DG-otisak,—,"D50–51 sl. 14, DG315 7B3-2…11",voda-snijeg
+NUM-WB-dingman-otisak,2020-04,PACK,mm,106.106,106.33333333333333,0.22733333333333405,0.0021425115764738475,1e-08,1e-10,FAIL,N/A,dingman,DG-otisak,—,"D50–51 sl. 14, DG315 7B3-2…11",voda-snijeg
+NUM-WB-dingman-otisak,2020-04,W,mm,113.894,113.66666666666667,0.22733333333333405,0.0019960079840319425,1e-08,1e-10,FAIL,N/A,dingman,DG-otisak,—,"D50–51 sl. 14, DG315 7B3-2…11",voda-snijeg
+NUM-WB-dingman-otisak,2020-04,ST,mm,82.96743306373547,82.74009973040214,0.22733333333333405,0.0027400309367013546,1e-08,1e-10,FAIL,N/A,dingman,DG-otisak,—,"D50–51 sl. 14, DG315 7B3-2…11",voda-snijeg
+NUM-WB-dingman-otisak,2020-05,ST0,mm,82.96743306373547,82.74009973040214,0.22733333333333405,0.0027400309367013546,1e-08,1e-10,FAIL,N/A,dingman,DG-otisak,—,"D50–51 sl. 14, DG315 7B3-2…11",voda-snijeg
+NUM-WB-dingman-otisak,2020-05,PACK0,mm,106.106,106.33333333333333,0.22733333333333405,0.0021425115764738475,1e-08,1e-10,FAIL,N/A,dingman,DG-otisak,—,"D50–51 sl. 14, DG315 7B3-2…11",voda-snijeg
+NUM-WB-dingman-otisak,2020-05,MELT,mm,106.106,106.33333333333333,0.22733333333333405,0.0021425115764738475,1e-08,1e-10,FAIL,N/A,dingman,DG-otisak,—,"D50–51 sl. 14, DG315 7B3-2…11",voda-snijeg
+NUM-WB-dingman-otisak,2020-05,W,mm,106.106,106.33333333333333,0.22733333333333405,0.0021425115764738475,1e-08,1e-10,FAIL,N/A,dingman,DG-otisak,—,"D50–51 sl. 14, DG315 7B3-2…11",voda-snijeg
+NUM-WB-alley-linearna,2024-03,ST,mm,19.999999999999996,44.932896411722155,24.932896411722158,1.246644820586108,1e-08,1e-10,FAIL,N/A,alley,linearno,—,"D49–50 sl. 13, TM i A84",podaci/kontrola/bilans.csv
+NUM-WB-alley-linearna,2024-03,AET,mm,80.0,55.067103588277845,24.932896411722155,0.31166120514652695,1e-08,1e-10,FAIL,N/A,alley,linearno,—,"D49–50 sl. 13, TM i A84",podaci/kontrola/bilans.csv
+NUM-WB-alley-linearna,2024-03,kraj,mm,49.264150120400004,74.19704653212216,24.932896411722155,0.5061062933347465,1e-08,1e-10,FAIL,N/A,alley,linearno,—,"D49–50 sl. 13, TM i A84",podaci/kontrola/bilans.csv
+NUM-WB-alley-linearna,2024-03,value,mm/mjesec,0.0,24.932896411722155,24.932896411722155,,1e-08,1e-10,FAIL,N/A,alley,linearno,—,"D49–50 sl. 13, TM i A84",podaci/kontrola/bilans.csv
+NUM-WB-alley-linearna,2024-04,ST0,mm,19.999999999999996,44.932896411722155,24.932896411722158,1.246644820586108,1e-08,1e-10,FAIL,N/A,alley,linearno,—,"D49–50 sl. 13, TM i A84",podaci/kontrola/bilans.csv
+NUM-WB-alley-linearna,2024-04,početak,mm,49.264150120400004,74.19704653212216,24.932896411722155,0.5061062933347465,1e-08,1e-10,FAIL,N/A,alley,linearno,—,"D49–50 sl. 13, TM i A84",podaci/kontrola/bilans.csv
+NUM-WB-alley-linearna,2024-04,ST,mm,0.0,2.237077185616563,2.237077185616563,,1e-08,1e-10,FAIL,N/A,alley,linearno,—,"D49–50 sl. 13, TM i A84",podaci/kontrola/bilans.csv
+NUM-WB-alley-linearna,2024-04,AET,mm,20.0,42.69581922610559,22.69581922610559,1.1347909613052796,1e-08,1e-10,FAIL,N/A,alley,linearno,—,"D49–50 sl. 13, TM i A84",podaci/kontrola/bilans.csv
+NUM-WB-alley-linearna,2024-04,kraj,mm,11.413018546956003,13.650095732572566,2.237077185616563,0.196011000631662,1e-08,1e-10,FAIL,N/A,alley,linearno,—,"D49–50 sl. 13, TM i A84",podaci/kontrola/bilans.csv
+NUM-WB-alley-linearna,2024-04,value,mm/mjesec,280.0,257.3041807738944,22.695819226105584,0.08105649723609137,1e-08,1e-10,FAIL,N/A,alley,linearno,—,"D49–50 sl. 13, TM i A84",podaci/kontrola/bilans.csv
+NUM-WB-alley-linearna,2024-05,ST0,mm,0.0,2.237077185616563,2.237077185616563,,1e-08,1e-10,FAIL,N/A,alley,linearno,—,"D49–50 sl. 13, TM i A84",podaci/kontrola/bilans.csv
+NUM-WB-alley-linearna,2024-05,početak,mm,11.413018546956003,13.650095732572566,2.237077185616563,0.196011000631662,1e-08,1e-10,FAIL,N/A,alley,linearno,—,"D49–50 sl. 13, TM i A84",podaci/kontrola/bilans.csv
+NUM-WB-alley-linearna,2024-05,SURPLUS,mm,213.39999999999998,215.63707718561653,2.237077185616556,0.01048302336277674,1e-08,1e-10,FAIL,N/A,alley,linearno,—,"D49–50 sl. 13, TM i A84",podaci/kontrola/bilans.csv
+NUM-WB-alley-linearna,2024-05,CARRY,mm,87.67707723331284,88.54953733570329,0.8724601023904484,0.009950834698433102,1e-08,1e-10,FAIL,N/A,alley,linearno,—,"D49–50 sl. 13, TM i A84",podaci/kontrola/bilans.csv
+NUM-WB-alley-linearna,2024-05,RO,mm,163.73594131364314,165.10055839686925,1.3646170832261078,0.0083342549734522,1e-08,1e-10,FAIL,N/A,alley,linearno,—,"D49–50 sl. 13, TM i A84",podaci/kontrola/bilans.csv
+NUM-WB-alley-linearna,2024-05,kraj,mm,187.67707723331284,188.5495373357033,0.8724601023904484,0.004648730229882256,1e-08,1e-10,FAIL,N/A,alley,linearno,—,"D49–50 sl. 13, TM i A84",podaci/kontrola/bilans.csv
+NUM-Q-q_daily--1,2023-02 – 2024-07,domena,—,Odbiti ulaz,Prihvaćeno · -0.11574074074074074,,,,,FAIL,FAIL,q_daily,,—,D53 (36),D-1
+NUM-Q-sec-86401,2024-02,domena,—,Odbiti ulaz,Prihvaćeno · 0.28934850291084596,,,,,FAIL,FAIL,q_daily,,—,D53 (36),podaci/minimalni/q_daily.csv
+NUM-PAIR-dupli-mbe,2024-01 – 2024-03,domena,—,Odbiti ulaz,Prihvaćeno · 0.25,,,,,FAIL,FAIL,mbe,,—,D55 (38),parovi-dupli
+NUM-PAIR-dupli-sd2,2024-01 – 2024-03,domena,—,Odbiti ulaz,Prihvaćeno · 1.25,,,,,FAIL,FAIL,sd2,,—,D55 (38–39),parovi-dupli
+NUM-PAIR-dupli-mae,2024-01 – 2024-03,domena,—,Odbiti ulaz,Prihvaćeno · 0.75,,,,,FAIL,FAIL,mae,,—,D55 (41),parovi-dupli
+NUM-PAIR-dupli-rmse,2024-01 – 2024-03,domena,—,Odbiti ulaz,Prihvaćeno · 0.8660254037844386,,,,,FAIL,FAIL,rmse,,—,D55 (40),parovi-dupli
+NUM-PAIR-dupli-r2,2024-01 – 2024-03,domena,—,Odbiti ulaz,Prihvaćeno · 0.6666666666666666,,,,,FAIL,FAIL,r2,,—,D55 (42),parovi-dupli
+NUM-F-california-normal-mnogo_nula-08-2,zbir,RMSE,mm/mjesec,nema dovoljno unutrašnjih pozicija,0,,,,,FAIL,FAIL,california,normal,—,"D52–53 (30), QP",podaci/ucestalost/mnogo_nula.csv
+NUM-F-california-normal-pola_nula-08-2,zbir,RMSE,mm/mjesec,0.03281602335386153,0.0,0.03281602335386153,1.0,1e-09,1e-10,FAIL,FAIL,california,normal,—,"D52–53 (30), QP",podaci/ucestalost/pola_nula.csv
+NUM-F-california-lognormal-mnogo_nula-08-2,zbir,RMSE,mm/mjesec,nema dovoljno unutrašnjih pozicija,0,,,,,FAIL,FAIL,california,lognormal,—,"D52–53 (30), QP",podaci/ucestalost/mnogo_nula.csv
+NUM-F-california-lognormal-pola_nula-08-2,zbir,RMSE,mm/mjesec,0.1732264573644138,0.0,0.1732264573644138,1.0,1e-09,1e-10,FAIL,FAIL,california,lognormal,—,"D52–53 (30), QP",podaci/ucestalost/pola_nula.csv
+NUM-F-california-weibull-ekstrem-08-20,zbir,konvergencija SRCLET,1,True,False,,,,,FAIL,FAIL,california,weibull,—,"D52–53 (30), QP",podaci/ucestalost/ekstrem.csv
+NUM-F-california-weibull-ekstrem-08-20,zbir,RMSE,mm/mjesec,0.9646660646175654,0.9677273151292272,0.0030612505116617283,0.003173378461152086,2e-06,1e-05,FAIL,FAIL,california,weibull,—,"D52–53 (30), QP",podaci/ucestalost/ekstrem.csv
+NUM-F-california-weibull-ekstrem-08-20,zbir,"q24 (31 d, L/s/ha)",L/s/ha,0.08688068986720443,0.10523879158788739,0.01835810172068296,0.21130243957251016,2e-06,1e-05,FAIL,FAIL,california,weibull,—,"D52–53 (30), QP",podaci/ucestalost/ekstrem.csv
+NUM-F-california-weibull-ekstrem-08-20,zbir,value,mm/mjesec,23.27012397403204,28.18715793889976,4.91703396486772,0.21130243957250994,2e-06,1e-05,FAIL,FAIL,california,weibull,—,"D52–53 (30), QP",podaci/ucestalost/ekstrem.csv
+NUM-F-california-weibull-mnogo_nula-08-2,zbir,RMSE,mm/mjesec,nema dovoljno unutrašnjih pozicija,0,,,,,FAIL,FAIL,california,weibull,—,"D52–53 (30), QP",podaci/ucestalost/mnogo_nula.csv
+NUM-F-california-weibull-pola_nula-08-2,zbir,RMSE,mm/mjesec,0.05912678112872646,0.0,0.05912678112872646,1.0,2e-06,1e-05,FAIL,FAIL,california,weibull,—,"D52–53 (30), QP",podaci/ucestalost/pola_nula.csv
+NUM-F-california-gamma-mnogo_nula-08-2,zbir,RMSE,mm/mjesec,nema dovoljno unutrašnjih pozicija,0,,,,,FAIL,FAIL,california,gamma,—,"D52–53 (30), QP",podaci/ucestalost/mnogo_nula.csv
+NUM-F-california-gamma-pola_nula-08-2,zbir,RMSE,mm/mjesec,0.10622011835055918,0.0,0.10622011835055918,1.0,2e-06,1e-05,FAIL,FAIL,california,gamma,—,"D52–53 (30), QP",podaci/ucestalost/pola_nula.csv
+NUM-F-california-gumbel-mnogo_nula-08-2,zbir,RMSE,mm/mjesec,nema dovoljno unutrašnjih pozicija,0,,,,,FAIL,FAIL,california,gumbel,—,"D52–53 (30), QP",podaci/ucestalost/mnogo_nula.csv
+NUM-F-california-gumbel-pola_nula-08-2,zbir,RMSE,mm/mjesec,0.10815592056568236,0.0,0.10815592056568236,1.0,1e-09,1e-10,FAIL,FAIL,california,gumbel,—,"D52–53 (30), QP",podaci/ucestalost/pola_nula.csv
+NUM-F-california-exponential-mnogo_nula-08-2,zbir,RMSE,mm/mjesec,nema dovoljno unutrašnjih pozicija,0,,,,,FAIL,FAIL,california,exponential,—,"D52–53 (30), QP",podaci/ucestalost/mnogo_nula.csv
+NUM-F-california-exponential-pola_nula-08-2,zbir,RMSE,mm/mjesec,0.9860031958999923,0.0,0.9860031958999923,1.0,1e-09,1e-10,FAIL,FAIL,california,exponential,—,"D52–53 (30), QP",podaci/ucestalost/pola_nula.csv
+NUM-F-hazen-normal-pola_nula-08-2,zbir,RMSE,mm/mjesec,0.10630842739853798,0.0,0.10630842739853798,1.0,1e-09,1e-10,FAIL,FAIL,hazen,normal,—,"D52–53 (31), QP",podaci/ucestalost/pola_nula.csv
+NUM-F-hazen-lognormal-pola_nula-08-2,zbir,RMSE,mm/mjesec,0.46380366068325785,0.0,0.46380366068325785,1.0,1e-09,1e-10,FAIL,FAIL,hazen,lognormal,—,"D52–53 (31), QP",podaci/ucestalost/pola_nula.csv
+NUM-F-hazen-weibull-ekstrem-08-20,zbir,konvergencija SRCLET,1,True,False,,,,,FAIL,FAIL,hazen,weibull,—,"D52–53 (31), QP",podaci/ucestalost/ekstrem.csv
+NUM-F-hazen-weibull-ekstrem-08-20,zbir,RMSE,mm/mjesec,0.9655701189906171,0.9662658464730156,0.0006957274823985449,0.0007205354315705638,2e-06,1e-05,FAIL,FAIL,hazen,weibull,—,"D52–53 (31), QP",podaci/ucestalost/ekstrem.csv
+NUM-F-hazen-weibull-ekstrem-08-20,zbir,"q24 (31 d, L/s/ha)",L/s/ha,0.0038237601300611696,0.004578403204477694,0.0007546430744165247,0.19735627987847987,2e-06,1e-05,FAIL,FAIL,hazen,weibull,—,"D52–53 (31), QP",podaci/ucestalost/ekstrem.csv
+NUM-F-hazen-weibull-ekstrem-08-20,zbir,value,mm/mjesec,1.0241559132355837,1.2262795142873055,0.20212360105172178,0.19735627987847965,2e-06,1e-05,FAIL,FAIL,hazen,weibull,—,"D52–53 (31), QP",podaci/ucestalost/ekstrem.csv
+NUM-F-hazen-weibull-pola_nula-08-2,zbir,RMSE,mm/mjesec,0.15837478507860717,0.0,0.15837478507860717,1.0,2e-06,1e-05,FAIL,FAIL,hazen,weibull,—,"D52–53 (31), QP",podaci/ucestalost/pola_nula.csv
+NUM-F-hazen-gamma-pola_nula-08-2,zbir,RMSE,mm/mjesec,0.2370274314912653,0.0,0.2370274314912653,1.0,2e-06,1e-05,FAIL,FAIL,hazen,gamma,—,"D52–53 (31), QP",podaci/ucestalost/pola_nula.csv
+NUM-F-hazen-gumbel-pola_nula-08-2,zbir,RMSE,mm/mjesec,0.23551527798945432,0.0,0.23551527798945432,1.0,1e-09,1e-10,FAIL,FAIL,hazen,gumbel,—,"D52–53 (31), QP",podaci/ucestalost/pola_nula.csv
+NUM-F-hazen-exponential-mnogo_nula-08-2,zbir,RMSE,mm/mjesec,1.1764860978450444,0.0,1.1764860978450444,1.0,1e-09,1e-10,FAIL,FAIL,hazen,exponential,—,"D52–53 (31), QP",podaci/ucestalost/mnogo_nula.csv
+NUM-F-hazen-exponential-pola_nula-08-2,zbir,RMSE,mm/mjesec,0.984061402467463,0.0,0.984061402467463,1.0,1e-09,1e-10,FAIL,FAIL,hazen,exponential,—,"D52–53 (31), QP",podaci/ucestalost/pola_nula.csv
+NUM-F-weibull_normal-normal-pola_nula-08-2,zbir,RMSE,mm/mjesec,0.06328697262575109,0.0,0.06328697262575109,1.0,1e-09,1e-10,FAIL,FAIL,weibull_normal,normal,—,"D52–53 (32), QP",podaci/ucestalost/pola_nula.csv
+NUM-F-weibull_normal-lognormal-pola_nula-08-2,zbir,RMSE,mm/mjesec,0.43219191690872805,0.0,0.43219191690872805,1.0,1e-09,1e-10,FAIL,FAIL,weibull_normal,lognormal,—,"D52–53 (32), QP",podaci/ucestalost/pola_nula.csv
+NUM-F-weibull_normal-weibull-ekstrem-08-20,zbir,konvergencija SRCLET,1,True,False,,,,,FAIL,FAIL,weibull_normal,weibull,—,"D52–53 (32), QP",podaci/ucestalost/ekstrem.csv
+NUM-F-weibull_normal-weibull-ekstrem-08-20,zbir,RMSE,mm/mjesec,0.9658619678883842,0.9698738093670098,0.004011841478625655,0.00415363852393582,2e-06,1e-05,FAIL,FAIL,weibull_normal,weibull,—,"D52–53 (32), QP",podaci/ucestalost/ekstrem.csv
+NUM-F-weibull_normal-weibull-ekstrem-08-20,zbir,"q24 (31 d, L/s/ha)",L/s/ha,0.06160075104051425,0.07807245504737689,0.016471704006862646,0.2673945321872676,2e-06,1e-05,FAIL,FAIL,weibull_normal,weibull,—,"D52–53 (32), QP",podaci/ucestalost/ekstrem.csv
+NUM-F-weibull_normal-weibull-ekstrem-08-20,zbir,value,mm/mjesec,16.499145158691338,20.910926359889427,4.411781201198089,0.26739453218726744,2e-06,1e-05,FAIL,FAIL,weibull_normal,weibull,—,"D52–53 (32), QP",podaci/ucestalost/ekstrem.csv
+NUM-F-weibull_normal-weibull-pola_nula-08-2,zbir,RMSE,mm/mjesec,0.1705203392336585,0.0,0.1705203392336585,1.0,2e-06,1e-05,FAIL,FAIL,weibull_normal,weibull,—,"D52–53 (32), QP",podaci/ucestalost/pola_nula.csv
+NUM-F-weibull_normal-gamma-pola_nula-08-2,zbir,RMSE,mm/mjesec,0.21413024761032803,0.0,0.21413024761032803,1.0,2e-06,1e-05,FAIL,FAIL,weibull_normal,gamma,—,"D52–53 (32), QP",podaci/ucestalost/pola_nula.csv
+NUM-F-weibull_normal-gumbel-pola_nula-08-2,zbir,RMSE,mm/mjesec,0.16579998365098791,0.0,0.16579998365098791,1.0,1e-09,1e-10,FAIL,FAIL,weibull_normal,gumbel,—,"D52–53 (32), QP",podaci/ucestalost/pola_nula.csv
+NUM-F-weibull_normal-exponential-mnogo_nula-08-2,zbir,RMSE,mm/mjesec,3.159500280399345,0.0,3.159500280399345,1.0,1e-09,1e-10,FAIL,FAIL,weibull_normal,exponential,—,"D52–53 (32), QP",podaci/ucestalost/mnogo_nula.csv
+NUM-F-weibull_normal-exponential-pola_nula-08-2,zbir,RMSE,mm/mjesec,0.6400801723736371,0.0,0.6400801723736371,1.0,1e-09,1e-10,FAIL,FAIL,weibull_normal,exponential,—,"D52–53 (32), QP",podaci/ucestalost/pola_nula.csv
+NUM-F-cunnane-normal-pola_nula-08-2,zbir,RMSE,mm/mjesec,0.09421639600166803,0.0,0.09421639600166803,1.0,1e-09,1e-10,FAIL,FAIL,cunnane,normal,—,"D52–53 (33), QP",podaci/ucestalost/pola_nula.csv
+NUM-F-cunnane-lognormal-pola_nula-08-2,zbir,RMSE,mm/mjesec,0.45481517403861915,0.0,0.45481517403861915,1.0,1e-09,1e-10,FAIL,FAIL,cunnane,lognormal,—,"D52–53 (33), QP",podaci/ucestalost/pola_nula.csv
+NUM-F-cunnane-weibull-ekstrem-08-20,zbir,konvergencija SRCLET,1,True,False,,,,,FAIL,FAIL,cunnane,weibull,—,"D52–53 (33), QP",podaci/ucestalost/ekstrem.csv
+NUM-F-cunnane-weibull-ekstrem-08-20,zbir,RMSE,mm/mjesec,0.9656698361706925,0.9670662094783468,0.0013963733076542972,0.0014460152480184473,2e-06,1e-05,FAIL,FAIL,cunnane,weibull,—,"D52–53 (33), QP",podaci/ucestalost/ekstrem.csv
+NUM-F-cunnane-weibull-ekstrem-08-20,zbir,"q24 (31 d, L/s/ha)",L/s/ha,0.006147368017701964,0.007712127149877798,0.0015647591321758334,0.25454131388749657,2e-06,1e-05,FAIL,FAIL,cunnane,weibull,—,"D52–53 (33), QP",podaci/ucestalost/ekstrem.csv
+NUM-F-cunnane-weibull-ekstrem-08-20,zbir,value,mm/mjesec,1.6465110498612943,2.0656161358232694,0.41910508596197515,0.2545413138874965,2e-06,1e-05,FAIL,FAIL,cunnane,weibull,—,"D52–53 (33), QP",podaci/ucestalost/ekstrem.csv
+NUM-F-cunnane-weibull-pola_nula-08-2,zbir,RMSE,mm/mjesec,0.1598886568686675,0.0,0.1598886568686675,1.0,2e-06,1e-05,FAIL,FAIL,cunnane,weibull,—,"D52–53 (33), QP",podaci/ucestalost/pola_nula.csv
+NUM-F-cunnane-gamma-pola_nula-08-2,zbir,RMSE,mm/mjesec,0.22998895231907618,0.0,0.22998895231907618,1.0,2e-06,1e-05,FAIL,FAIL,cunnane,gamma,—,"D52–53 (33), QP",podaci/ucestalost/pola_nula.csv
+NUM-F-cunnane-gumbel-pola_nula-08-2,zbir,RMSE,mm/mjesec,0.21640272479935518,0.0,0.21640272479935518,1.0,1e-09,1e-10,FAIL,FAIL,cunnane,gumbel,—,"D52–53 (33), QP",podaci/ucestalost/pola_nula.csv
+NUM-F-cunnane-exponential-mnogo_nula-08-2,zbir,RMSE,mm/mjesec,0.13461983601009703,0.0,0.13461983601009703,1.0,1e-09,1e-10,FAIL,FAIL,cunnane,exponential,—,"D52–53 (33), QP",podaci/ucestalost/mnogo_nula.csv
+NUM-F-cunnane-exponential-pola_nula-08-2,zbir,RMSE,mm/mjesec,0.9021436804930999,0.0,0.9021436804930999,1.0,1e-09,1e-10,FAIL,FAIL,cunnane,exponential,—,"D52–53 (33), QP",podaci/ucestalost/pola_nula.csv
+NUM-F-sevruk-normal-pola_nula-08-2,zbir,RMSE,mm/mjesec,0.09874352318376474,0.0,0.09874352318376474,1.0,1e-09,1e-10,FAIL,FAIL,sevruk,normal,—,"D52–53 (34), QP",podaci/ucestalost/pola_nula.csv
+NUM-F-sevruk-lognormal-pola_nula-08-2,zbir,RMSE,mm/mjesec,0.4581732663288913,0.0,0.4581732663288913,1.0,1e-09,1e-10,FAIL,FAIL,sevruk,lognormal,—,"D52–53 (34), QP",podaci/ucestalost/pola_nula.csv
+NUM-F-sevruk-weibull-ekstrem-08-20,zbir,konvergencija SRCLET,1,True,False,,,,,FAIL,FAIL,sevruk,weibull,—,"D52–53 (34), QP",podaci/ucestalost/ekstrem.csv
+NUM-F-sevruk-weibull-ekstrem-08-20,zbir,RMSE,mm/mjesec,0.9656343163873012,0.9671447310150428,0.0015104146277415964,0.0015641683421033187,2e-06,1e-05,FAIL,FAIL,sevruk,weibull,—,"D52–53 (34), QP",podaci/ucestalost/ekstrem.csv
+NUM-F-sevruk-weibull-ekstrem-08-20,zbir,"q24 (31 d, L/s/ha)",L/s/ha,0.0050528057444036685,0.0063888903922492465,0.001336084647845578,0.26442430511511034,2e-06,1e-05,FAIL,FAIL,sevruk,weibull,—,"D52–53 (34), QP",podaci/ucestalost/ekstrem.csv
+NUM-F-sevruk-weibull-ekstrem-08-20,zbir,value,mm/mjesec,1.3533434905810788,1.711200402660038,0.3578569120789592,0.26442430511511,2e-06,1e-05,FAIL,FAIL,sevruk,weibull,—,"D52–53 (34), QP",podaci/ucestalost/ekstrem.csv
+NUM-F-sevruk-weibull-pola_nula-08-2,zbir,RMSE,mm/mjesec,0.15915637106847974,0.0,0.15915637106847974,1.0,2e-06,1e-05,FAIL,FAIL,sevruk,weibull,—,"D52–53 (34), QP",podaci/ucestalost/pola_nula.csv
+NUM-F-sevruk-gamma-pola_nula-08-2,zbir,RMSE,mm/mjesec,0.2325766645588774,0.0,0.2325766645588774,1.0,2e-06,1e-05,FAIL,FAIL,sevruk,gamma,—,"D52–53 (34), QP",podaci/ucestalost/pola_nula.csv
+NUM-F-sevruk-gumbel-pola_nula-08-2,zbir,RMSE,mm/mjesec,0.2235901864097261,0.0,0.2235901864097261,1.0,1e-09,1e-10,FAIL,FAIL,sevruk,gumbel,—,"D52–53 (34), QP",podaci/ucestalost/pola_nula.csv
+NUM-F-sevruk-exponential-mnogo_nula-08-2,zbir,RMSE,mm/mjesec,0.5399312457506517,0.0,0.5399312457506517,1.0,1e-09,1e-10,FAIL,FAIL,sevruk,exponential,—,"D52–53 (34), QP",podaci/ucestalost/mnogo_nula.csv
+NUM-F-sevruk-exponential-pola_nula-08-2,zbir,RMSE,mm/mjesec,0.9338527809087533,0.0,0.9338527809087533,1.0,1e-09,1e-10,FAIL,FAIL,sevruk,exponential,—,"D52–53 (34), QP",podaci/ucestalost/pola_nula.csv
+NUM-F-adamowski-normal-pola_nula-08-2,zbir,RMSE,mm/mjesec,0.08015120770891551,0.0,0.08015120770891551,1.0,1e-09,1e-10,FAIL,FAIL,adamowski,normal,—,"D52–53 (35), QP",podaci/ucestalost/pola_nula.csv
+NUM-F-adamowski-lognormal-pola_nula-08-2,zbir,RMSE,mm/mjesec,0.4481331868349843,0.0,0.4481331868349843,1.0,1e-09,1e-10,FAIL,FAIL,adamowski,lognormal,—,"D52–53 (35), QP",podaci/ucestalost/pola_nula.csv
+NUM-F-adamowski-weibull-ekstrem-08-20,zbir,konvergencija SRCLET,1,True,False,,,,,FAIL,FAIL,adamowski,weibull,—,"D52–53 (35), QP",podaci/ucestalost/ekstrem.csv
+NUM-F-adamowski-weibull-ekstrem-08-20,zbir,RMSE,mm/mjesec,0.965762621591251,0.9676612511592301,0.0018986295679790377,0.0019659381358648324,2e-06,1e-05,FAIL,FAIL,adamowski,weibull,—,"D52–53 (35), QP",podaci/ucestalost/ekstrem.csv
+NUM-F-adamowski-weibull-ekstrem-08-20,zbir,"q24 (31 d, L/s/ha)",L/s/ha,0.012837012644198733,0.016236943891223626,0.0033999312470248937,0.26485377410307226,2e-06,1e-05,FAIL,FAIL,adamowski,weibull,—,"D52–53 (35), QP",podaci/ucestalost/ekstrem.csv
+NUM-F-adamowski-weibull-ekstrem-08-20,zbir,value,mm/mjesec,3.438265466622189,4.348903051825336,0.9106375852031472,0.26485377410307215,2e-06,1e-05,FAIL,FAIL,adamowski,weibull,—,"D52–53 (35), QP",podaci/ucestalost/ekstrem.csv
+NUM-F-adamowski-weibull-pola_nula-08-2,zbir,RMSE,mm/mjesec,0.1661248805604746,0.0,0.1661248805604746,1.0,2e-06,1e-05,FAIL,FAIL,adamowski,weibull,—,"D52–53 (35), QP",podaci/ucestalost/pola_nula.csv
+NUM-F-adamowski-gamma-pola_nula-08-2,zbir,RMSE,mm/mjesec,0.22495503533958985,0.0,0.22495503533958985,1.0,2e-06,1e-05,FAIL,FAIL,adamowski,gamma,—,"D52–53 (35), QP",podaci/ucestalost/pola_nula.csv
+NUM-F-adamowski-gumbel-pola_nula-08-2,zbir,RMSE,mm/mjesec,0.1967207664974094,0.0,0.1967207664974094,1.0,1e-09,1e-10,FAIL,FAIL,adamowski,gumbel,—,"D52–53 (35), QP",podaci/ucestalost/pola_nula.csv
+NUM-F-adamowski-exponential-mnogo_nula-08-2,zbir,RMSE,mm/mjesec,1.2927880277695276,0.0,1.2927880277695276,1.0,1e-09,1e-10,FAIL,FAIL,adamowski,exponential,—,"D52–53 (35), QP",podaci/ucestalost/mnogo_nula.csv
+NUM-F-adamowski-exponential-pola_nula-08-2,zbir,RMSE,mm/mjesec,0.7946292881392684,0.0,0.7946292881392684,1.0,1e-09,1e-10,FAIL,FAIL,adamowski,exponential,—,"D52–53 (35), QP",podaci/ucestalost/pola_nula.csv
+NUM-NEG-fao-ea,2024-07,domena,—,Odbiti ulaz,Prihvaćeno · 226.61596983363427,,,,,FAIL,FAIL,fao56,,—,"D40–45 (2–23), FAO 56 pogl. 3–4",fao-rn-ea
+NUM-NEG-ahs,2024-07,domena,—,Odbiti ulaz,Prihvaćeno · -559.7846431311706,,,,,FAIL,FAIL,ahs,,—,"D47 (28), D83 T16",pogresno-ahs
+NUM-NEG-hs,2024-07,domena,—,Odbiti ulaz,Prihvaćeno · -16.99346238076768,,,,,FAIL,FAIL,hs,,—,D47 (28),pogresno-hs
+NUM-NEG-atraj,2024-07,domena,—,Odbiti ulaz,Prihvaćeno · -14.09967966445861,,,,,FAIL,FAIL,atraj,,—,"D47 (29), D83 T16",pogresno-atraj
+NUM-NEG-traj,2024-07,domena,—,Odbiti ulaz,Prihvaćeno · -14.09967966445861,,,,,FAIL,FAIL,traj,,—,D47 (29),pogresno-traj
+NUM-NEG-turc,2024-07,domena,—,Odbiti ulaz,Prihvaćeno · 2.28040381574344,,,,,FAIL,FAIL,turc,,—,D46 (27),pogresno-turc
+NUM-NEG-rs_est,2024-07,domena,—,Odbiti ulaz,Prihvaćeno · -2.944486372867092,,,,,FAIL,FAIL,rs_est,,—,D56 (44),pogresno-rs_est
+NUM-NEG-thor,2024-07,domena,—,Odbiti ulaz,Prihvaćeno · -10.80430922225073,,,,,FAIL,FAIL,thor,,—,"D59 §5.1.5, PyETo 0.2",pogresno-thor
+NUM-NEG-thor_printed,2024-07,domena,—,Odbiti ulaz,Prihvaćeno · 0.0,,,,,FAIL,FAIL,thor_printed,,—,D46 (24–26),pogresno-thor_printed
+NUM-FRAC-month-california,"1995-01 – 2024-12 · M=8.75, T=10",domena,—,Odbiti ulaz,Prihvaćeno · 52.09787721134363,,,,,FAIL,FAIL,california,normal,—,"D52–53 (30), QP",podaci/ucestalost/pozitivan.csv
+NUM-FRAC-month-hazen,"1995-01 – 2024-12 · M=8.75, T=10",domena,—,Odbiti ulaz,Prihvaćeno · 50.5345841612681,,,,,FAIL,FAIL,hazen,normal,—,"D52–53 (31), QP",podaci/ucestalost/pozitivan.csv
+NUM-FRAC-month-weibull_normal,"1995-01 – 2024-12 · M=8.75, T=10",domena,—,Odbiti ulaz,Prihvaćeno · 51.92054106847327,,,,,FAIL,FAIL,weibull_normal,normal,—,"D52–53 (32), QP",podaci/ucestalost/pozitivan.csv
+NUM-FRAC-month-cunnane,"1995-01 – 2024-12 · M=8.75, T=10",domena,—,Odbiti ulaz,Prihvaćeno · 50.848605809734046,,,,,FAIL,FAIL,cunnane,normal,—,"D52–53 (33), QP",podaci/ucestalost/pozitivan.csv
+NUM-FRAC-month-sevruk,"1995-01 – 2024-12 · M=8.75, T=10",domena,—,Odbiti ulaz,Prihvaćeno · 50.72623613951344,,,,,FAIL,FAIL,sevruk,normal,—,"D52–53 (34), QP",podaci/ucestalost/pozitivan.csv
+NUM-FRAC-month-adamowski,"1995-01 – 2024-12 · M=8.75, T=10",domena,—,Odbiti ulaz,Prihvaćeno · 51.25884016680911,,,,,FAIL,FAIL,adamowski,normal,—,"D52–53 (35), QP",podaci/ucestalost/pozitivan.csv
+NUM-DUP-thor,1995-01,domena,—,Odbiti ulaz,Prihvaćeno · 23.16292772911325,,,,,FAIL,FAIL,thor,,—,"D59 §5.1.5, PyETo 0.2",isti-period
+NUM-DUP-thor_printed,1995-01,domena,—,Odbiti ulaz,Prihvaćeno · 0.9974809255406192,,,,,FAIL,FAIL,thor_printed,,—,D46 (24–26),isti-period
+NUM-DUP-hs,1995-01,domena,—,Odbiti ulaz,Prihvaćeno · 46.22230550847596,,,,,FAIL,FAIL,hs,,—,D47 (28),isti-period
+NUM-DUP-q24,1995-01,domena,—,Odbiti ulaz,Prihvaćeno · 0.0037335722819593787,,,,,FAIL,FAIL,q24,,—,D53 (37),isti-period
+NUM-DUP-q_daily,1995-01,domena,—,Odbiti ulaz,Prihvaćeno · 0.11574074074074074,,,,,FAIL,FAIL,q_daily,,—,D53 (36),isti-period
+NUM-DUP-ea_tmin,1995-01,domena,—,Odbiti ulaz,Prihvaćeno · 0.7534147812651064,,,,,FAIL,FAIL,ea_tmin,,—,D56 (43),isti-period
+RNG-ba-QAFLAT-5,avgust T5,domena,—,odbijanje,upisano 64.83012770754594,,,,,FAIL,FAIL,QAFLAT,normalna,ba,"reference/pozicije.py · pet različitih vrijednosti, simetrija normalne raspodjele, §8",podaci/ucestalost/pet.csv
+RNG-ba-QAREV-2,avgust T2,domena,—,odbijanje,upisano 30.00000000000001,,,,,FAIL,FAIL,QAREV,normalna,ba,"reference/pozicije.py · pet različitih vrijednosti, simetrija normalne raspodjele, §8",podaci/ucestalost/pet.csv
+RNG-ba-QAFLAT-2,avgust T2,domena,—,odbijanje,upisano 14.999999999999998,,,,,FAIL,FAIL,QAFLAT,normalna,ba,"reference/pozicije.py · pet različitih vrijednosti, simetrija normalne raspodjele, §8",podaci/ucestalost/pet.csv
+RNG-ba-QAREV-5,avgust T5,domena,—,odbijanje,upisano 12.24665445396457,,,,,FAIL,FAIL,QAREV,normalna,ba,"reference/pozicije.py · pet različitih vrijednosti, simetrija normalne raspodjele, §8",podaci/ucestalost/pet.csv
+RNG-en-QAFLAT-2,avgust T2,domena,—,odbijanje,upisano 14.999999999999998,,,,,FAIL,FAIL,QAFLAT,normalna,en,"reference/pozicije.py · pet različitih vrijednosti, simetrija normalne raspodjele, §8",podaci/ucestalost/pet.csv
+RNG-en-QAFLAT-5,avgust T5,domena,—,odbijanje,upisano 64.83012770754594,,,,,FAIL,FAIL,QAFLAT,normalna,en,"reference/pozicije.py · pet različitih vrijednosti, simetrija normalne raspodjele, §8",podaci/ucestalost/pet.csv
+RNG-en-QAREV-5,avgust T5,domena,—,odbijanje,upisano 12.24665445396457,,,,,FAIL,FAIL,QAREV,normalna,en,"reference/pozicije.py · pet različitih vrijednosti, simetrija normalne raspodjele, §8",podaci/ucestalost/pet.csv
+RNG-en-QAREV-2,avgust T2,domena,—,odbijanje,upisano 30.00000000000001,,,,,FAIL,FAIL,QAREV,normalna,en,"reference/pozicije.py · pet različitih vrijednosti, simetrija normalne raspodjele, §8",podaci/ucestalost/pet.csv
+RNG-fr-QAFLAT-5,avgust T5,domena,—,odbijanje,upisano 64.83012770754594,,,,,FAIL,FAIL,QAFLAT,normalna,fr,"reference/pozicije.py · pet različitih vrijednosti, simetrija normalne raspodjele, §8",podaci/ucestalost/pet.csv
+RNG-fr-QAREV-2,avgust T2,domena,—,odbijanje,upisano 30.00000000000001,,,,,FAIL,FAIL,QAREV,normalna,fr,"reference/pozicije.py · pet različitih vrijednosti, simetrija normalne raspodjele, §8",podaci/ucestalost/pet.csv
+RNG-fr-QAREV-5,avgust T5,domena,—,odbijanje,upisano 12.24665445396457,,,,,FAIL,FAIL,QAREV,normalna,fr,"reference/pozicije.py · pet različitih vrijednosti, simetrija normalne raspodjele, §8",podaci/ucestalost/pet.csv
+RNG-fr-QAFLAT-2,avgust T2,domena,—,odbijanje,upisano 14.999999999999998,,,,,FAIL,FAIL,QAFLAT,normalna,fr,"reference/pozicije.py · pet različitih vrijednosti, simetrija normalne raspodjele, §8",podaci/ucestalost/pet.csv

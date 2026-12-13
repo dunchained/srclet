@@ -1,0 +1,1432 @@
+﻿Jezik,Stanje,Prozor,Tip,Indeks,Ključ,Prikaz,Aktivna,Položaj,Snimak
+ba,glavni,MainWindow,QLabel,0,,,True,"[560, 464, 800, 204]",snimci/ekran_1920_100_ba/glavni.png
+ba,meni-datoteka-0,QMenu,QMenu,0,&File,,True,"[6, 52, 233, 90]",snimci/ekran_1920_100_ba/meni-datoteka-0.png
+ba,postavke,SettingsWindow,QLabel,0,Menu font size,Veličina slova u menijima,True,"[12, 33, 247, 34]",snimci/ekran_1920_100_ba/postavke.png
+ba,postavke,SettingsWindow,QComboBox,1,,Srednja,True,"[327, 33, 108, 34]",snimci/ekran_1920_100_ba/postavke.png
+ba,postavke,SettingsWindow,QLabel,2,Text font size,Veličina teksta,True,"[12, 73, 141, 34]",snimci/ekran_1920_100_ba/postavke.png
+ba,postavke,SettingsWindow,QComboBox,3,,Velika,True,"[327, 73, 108, 34]",snimci/ekran_1920_100_ba/postavke.png
+ba,postavke,SettingsWindow,QLabel,4,Input font size,Veličina slova u poljima za unos,True,"[12, 113, 309, 34]",snimci/ekran_1920_100_ba/postavke.png
+ba,postavke,SettingsWindow,QComboBox,5,,Srednja,True,"[327, 113, 108, 34]",snimci/ekran_1920_100_ba/postavke.png
+ba,postavke,SettingsWindow,QLabel,6,Icon size,Veličina ikona,True,"[12, 153, 135, 47]",snimci/ekran_1920_100_ba/postavke.png
+ba,postavke,SettingsWindow,QLineEdit,7,,40 px,True,"[330, 156, 88, 41]",snimci/ekran_1920_100_ba/postavke.png
+ba,postavke,SettingsWindow,QLabel,8,Language,Jezik,True,"[12, 206, 45, 34]",snimci/ekran_1920_100_ba/postavke.png
+ba,postavke,SettingsWindow,LanguagePicker,9,,Bosanski,True,"[327, 206, 108, 34]",snimci/ekran_1920_100_ba/postavke.png
+ba,postavke,SettingsWindow,QPushButton,10,Close,Zatvori,True,"[12, 246, 423, 37]",snimci/ekran_1920_100_ba/postavke.png
+ba,meni-projekat-0,QMenu,QMenu,0,&Project,,True,"[102, 52, 417, 88]",snimci/ekran_1920_100_ba/meni-projekat-0.png
+ba,otvori,OpenProjectWindow,QGroupBox,0,Select project from the list:,Izaberite projekat s liste,True,"[572, 323, 350, 247]",snimci/ekran_1920_100_ba/otvori.png
+ba,otvori,OpenProjectWindow,QListWidget,1,,,True,"[584, 366, 326, 192]",snimci/ekran_1920_100_ba/otvori.png
+ba,otvori,OpenProjectWindow,QGroupBox,2,Short project description:,Opis projekta,True,"[928, 323, 422, 247]",snimci/ekran_1920_100_ba/otvori.png
+ba,otvori,OpenProjectWindow,QLabel,3,,,True,"[940, 366, 398, 192]",snimci/ekran_1920_100_ba/otvori.png
+ba,otvori,OpenProjectWindow,QGroupBox,4,Do something with selected project...,Rad s projektom,True,"[572, 576, 778, 225]",snimci/ekran_1920_100_ba/otvori.png
+ba,otvori,OpenProjectWindow,QPushButton,5,Open selected project...,Otvori projekat,True,"[584, 619, 754, 37]",snimci/ekran_1920_100_ba/otvori.png
+ba,otvori,OpenProjectWindow,QPushButton,6,Open folder…,Otvori folder…,True,"[584, 662, 754, 37]",snimci/ekran_1920_100_ba/otvori.png
+ba,otvori,OpenProjectWindow,QPushButton,7,Delete selected project...,Obriši projekat,True,"[584, 705, 754, 37]",snimci/ekran_1920_100_ba/otvori.png
+ba,otvori,OpenProjectWindow,QPushButton,8,Cancel,Odustani,True,"[584, 748, 754, 37]",snimci/ekran_1920_100_ba/otvori.png
+ba,meni-pomoc-0,QMenu,QMenu,0,&Help,,True,"[284, 52, 275, 88]",snimci/ekran_1920_100_ba/meni-pomoc-0.png
+ba,o-programu-0,AboutWindow,QTabWidget,0,,,True,"[570, 271, 782, 582]",snimci/ekran_1920_100_ba/o-programu-0.png
+ba,o-programu-0,AboutWindow,QGroupBox,1,,,True,"[581, 320, 760, 522]",snimci/ekran_1920_100_ba/o-programu-0.png
+ba,o-programu-0,AboutWindow,QLabel,2,,,True,"[593, 335, 736, 178]",snimci/ekran_1920_100_ba/o-programu-0.png
+ba,o-programu-0,AboutWindow,QLabel,3,Version:,Verzija,True,"[593, 519, 66, 29]",snimci/ekran_1920_100_ba/o-programu-0.png
+ba,o-programu-0,AboutWindow,QLabel,4,1.0,1.0,True,"[742, 519, 587, 29]",snimci/ekran_1920_100_ba/o-programu-0.png
+ba,o-programu-0,AboutWindow,QLabel,5,Released:,Datum izdanja,True,"[593, 554, 143, 29]",snimci/ekran_1920_100_ba/o-programu-0.png
+ba,o-programu-0,AboutWindow,QLabel,6,October 2022,Oktobar 2022.,True,"[742, 554, 587, 29]",snimci/ekran_1920_100_ba/o-programu-0.png
+ba,o-programu-0,AboutWindow,QLabel,7,Developed by:,Autori,True,"[593, 589, 61, 29]",snimci/ekran_1920_100_ba/o-programu-0.png
+ba,o-programu-0,AboutWindow,QLabel,8,"Sabrija Čadro, Mirza Uzunović","Sabrija Čadro, Mirza Uzunović",True,"[742, 589, 587, 29]",snimci/ekran_1920_100_ba/o-programu-0.png
+ba,o-programu-0,AboutWindow,QLabel,9,Contact:,Kontakt,True,"[593, 624, 77, 29]",snimci/ekran_1920_100_ba/o-programu-0.png
+ba,o-programu-0,AboutWindow,QLabel,10,meet.jeanmonnet@gmail.com,meet.jeanmonnet@gmail.com,True,"[742, 624, 587, 29]",snimci/ekran_1920_100_ba/o-programu-0.png
+ba,o-programu-0,AboutWindow,QLabel,11,Web:,Web-stranica,True,"[593, 659, 129, 29]",snimci/ekran_1920_100_ba/o-programu-0.png
+ba,o-programu-0,AboutWindow,QLabel,12,https://meet.motherlandia.org/srclet/,https://meet.motherlandia.org/srclet/,True,"[742, 659, 587, 29]",snimci/ekran_1920_100_ba/o-programu-0.png
+ba,o-programu-1,AboutWindow,QTabWidget,0,,,True,"[570, 271, 782, 582]",snimci/ekran_1920_100_ba/o-programu-1.png
+ba,o-programu-1,AboutWindow,QGroupBox,1,,,True,"[581, 320, 760, 522]",snimci/ekran_1920_100_ba/o-programu-1.png
+ba,o-programu-1,AboutWindow,QLabel,2,,,True,"[593, 335, 736, 119]",snimci/ekran_1920_100_ba/o-programu-1.png
+ba,o-programu-1,AboutWindow,QLabel,3,SRCLET 1.0 was developed as part of Jean Monnet project Modern techniques to ensure environmental sustainability in Eastern Europe - MEET (Project Reference: 621118-EPP-1-2020-1-BA-EPPJMO-MODULE) with the support of the Erasmus+ Programme of the European Union.,"SRCLET 1.0 razvijen je u okviru projekta Jean Monnet „Savremene tehnike za okolišnu održivost u istočnoj Evropi – MEET“ (621118-EPP-1-2020-1-BA-EPPJMO-MODULE), uz podršku programa Erasmus+ Evropske unije.",True,"[593, 460, 736, 120]",snimci/ekran_1920_100_ba/o-programu-1.png
+ba,o-programu-1,AboutWindow,QLabel,4,"Authors: Sabrija Čadro and Mirza Uzunović, University of Sarajevo (https://www.unsa.ba/), Faculty of Agriculture and Food scenes (https://www.ppf.unsa.ba/), Bosnia and Herzegovina","Autori su Sabrija Čadro i Mirza Uzunović, Univerzitet u Sarajevu (https://www.unsa.ba/), Poljoprivredno-prehrambeni fakultet (https://www.ppf.unsa.ba/), Bosna i Hercegovina.",True,"[593, 586, 736, 119]",snimci/ekran_1920_100_ba/o-programu-1.png
+ba,o-programu-1,AboutWindow,QLabel,5,"Procedures, methods, algorithms and documentation were developed and/or tested by Mirza Uzunović, Sabrija Čadro, Ognjen Žurovec, Monika Marković and Milan Gocić.","Procedure, metode, algoritme i dokumentaciju razvili su ili testirali Mirza Uzunović, Sabrija Čadro, Ognjen Žurovec, Monika Marković i Milan Gocić.",True,"[593, 711, 736, 119]",snimci/ekran_1920_100_ba/o-programu-1.png
+ba,o-programu-2,AboutWindow,QTabWidget,0,,,True,"[570, 271, 782, 582]",snimci/ekran_1920_100_ba/o-programu-2.png
+ba,o-programu-2,AboutWindow,QGroupBox,1,,,True,"[581, 320, 760, 522]",snimci/ekran_1920_100_ba/o-programu-2.png
+ba,o-programu-2,AboutWindow,QLabel,2,All rights reserved.,Sva prava zadržana.,True,"[593, 335, 736, 76]",snimci/ekran_1920_100_ba/o-programu-2.png
+ba,o-programu-2,AboutWindow,QLabel,3,"Reproduction and dissemination of material related to this computer software for educational, research or other non-commercial purposes are authorized without any prior written permission from the copyright holders provided the source is fully acknowledged.","Umnožavanje i širenje materijala ovog softvera u obrazovne, istraživačke i druge nekomercijalne svrhe dozvoljeno je bez prethodne pisane dozvole nosilaca prava uz potpuno navođenje izvora.",True,"[593, 417, 736, 87]",snimci/ekran_1920_100_ba/o-programu-2.png
+ba,o-programu-2,AboutWindow,QLabel,4,"The authors hope that this software tool, with God's help, will be useful to all people.","Autori se nadaju da će, uz Božiju pomoć, ovaj program koristiti svim ljudima.",True,"[593, 510, 736, 75]",snimci/ekran_1920_100_ba/o-programu-2.png
+ba,o-programu-2,AboutWindow,QLabel,5,Reproduction of material in this information product for resale or other commercial purposes is prohibited without written permission of the copyright holders.,Za umnožavanje materijala radi preprodaje ili druge komercijalne upotrebe potrebna je pisana dozvola nosilaca prava.,True,"[593, 591, 736, 76]",snimci/ekran_1920_100_ba/o-programu-2.png
+ba,o-programu-2,AboutWindow,QLabel,6,Applications for such permission should be addressed to the softwere developer Mirza Uzunović by e-mail meet.jeanmonnet@gmail.com,Za dozvolu se obratite programeru Mirzi Uzunoviću na meet.jeanmonnet@gmail.com.,True,"[593, 673, 736, 75]",snimci/ekran_1920_100_ba/o-programu-2.png
+ba,o-programu-2,AboutWindow,QLabel,7,Authors [2022],Autori [2022],True,"[593, 754, 736, 76]",snimci/ekran_1920_100_ba/o-programu-2.png
+ba,o-programu-3,AboutWindow,QTabWidget,0,,,True,"[570, 271, 782, 582]",snimci/ekran_1920_100_ba/o-programu-3.png
+ba,o-programu-3,AboutWindow,QGroupBox,1,,,True,"[581, 320, 760, 522]",snimci/ekran_1920_100_ba/o-programu-3.png
+ba,o-programu-3,AboutWindow,QLabel,2,Authors decline all responsibility for errors or deficiencies in the database or in the files and documents that come with the SRCLET softwere.,"Autori ne preuzimaju odgovornost za greške ili nedostatke u bazi podataka, datotekama ili dokumentaciji priloženoj uz SRCLET.",True,"[593, 335, 736, 161]",snimci/ekran_1920_100_ba/o-programu-3.png
+ba,o-programu-3,AboutWindow,QLabel,3,"Authors also declines any responsibility for updating the data and assumes no responsibility for errors and omissions in the data provided. Users are, however, kindly asked to report any errors or deficiencies at: meet.jeanmonnet@gmail.com.",Autori ne preuzimaju obavezu ažuriranja podataka niti odgovornost za njihove greške ili propuste. Molimo da ih prijavite na meet.jeanmonnet@gmail.com.,True,"[593, 502, 736, 161]",snimci/ekran_1920_100_ba/o-programu-3.png
+ba,o-programu-3,AboutWindow,QLabel,4,"The European Commission support for the production of this prodact does not constitute an endorsement of the contents which reflects the views only of the authors, and the Commission cannot be held responsible for any use which may be made of the information contained therein.",Podrška Evropske komisije izradi ovog proizvoda ne podrazumijeva odobravanje sadržaja. Sadržaj odražava stavove autora. Komisija ne odgovara za upotrebu navedenih informacija.,True,"[593, 669, 736, 161]",snimci/ekran_1920_100_ba/o-programu-3.png
+ba,uputstvo,ManualWindow,QLabel,0,,"Videouputstvo · <a href=""https://www.youtube.com/watch?v=ECTLzJow1Wo&amp;list=PLBO2iP5zSYD7CbGOXEnMsUoWSkyxRsXTd"">https://www.youtube.com/watch?v=ECTLzJow1Wo&amp;list=PLBO2iP5zSYD7CbGOXEnMsUoWSkyxRsXTd</a>",True,"[12, 723, 1058, 58]",snimci/ekran_1920_100_ba/uputstvo.png
+ba,meni-osnovni-0,QMenu,QMenu,0,&Customize,,True,"[190, 52, 184, 88]",snimci/ekran_1920_100_ba/meni-osnovni-0.png
+ba,meni-osnovni-1,QMenu,QMenu,0,&Parameters,,True,"[372, 52, 387, 88]",snimci/ekran_1920_100_ba/meni-osnovni-1.png
+ba,osnovni,ParameterCatalog,QListWidget,0,,,True,"[561, 286, 386, 448]",snimci/ekran_1920_100_ba/osnovni.png
+ba,osnovni,ParameterCatalog,QLabel,1,Name,Naziv,True,"[953, 286, 54, 46]",snimci/ekran_1920_100_ba/osnovni.png
+ba,osnovni,ParameterCatalog,QLineEdit,2,,Manjak vode,True,"[1061, 286, 278, 46]",snimci/ekran_1920_100_ba/osnovni.png
+ba,osnovni,ParameterCatalog,QLabel,3,Symbol,Oznaka,True,"[953, 338, 74, 46]",snimci/ekran_1920_100_ba/osnovni.png
+ba,osnovni,ParameterCatalog,QLineEdit,4,,Deficit,True,"[1061, 338, 278, 46]",snimci/ekran_1920_100_ba/osnovni.png
+ba,osnovni,ParameterCatalog,QLabel,5,Unit,Jedinica,True,"[953, 390, 77, 46]",snimci/ekran_1920_100_ba/osnovni.png
+ba,osnovni,ParameterCatalog,QLineEdit,6,,mm/month,True,"[1061, 390, 278, 46]",snimci/ekran_1920_100_ba/osnovni.png
+ba,osnovni,ParameterCatalog,QLabel,7,Description,Opis,True,"[953, 442, 45, 46]",snimci/ekran_1920_100_ba/osnovni.png
+ba,osnovni,ParameterCatalog,QLineEdit,8,,Manjak vode,True,"[1061, 442, 278, 46]",snimci/ekran_1920_100_ba/osnovni.png
+ba,osnovni,ParameterCatalog,QLabel,9,Category,Kategorija,True,"[953, 494, 102, 34]",snimci/ekran_1920_100_ba/osnovni.png
+ba,osnovni,ParameterCatalog,QComboBox,10,,Kiša,True,"[1061, 494, 278, 34]",snimci/ekran_1920_100_ba/osnovni.png
+ba,osnovni,ParameterCatalog,QPushButton,11,New parameter,Novi parametar,True,"[953, 534, 386, 37]",snimci/ekran_1920_100_ba/osnovni.png
+ba,osnovni,ParameterCatalog,QPushButton,12,Save changes,Sačuvaj izmjene,True,"[953, 577, 386, 37]",snimci/ekran_1920_100_ba/osnovni.png
+ba,osnovni,ParameterCatalog,QPushButton,13,Delete selected parameter,Obriši odabrani parametar,True,"[953, 620, 386, 37]",snimci/ekran_1920_100_ba/osnovni.png
+ba,osnovni,ParameterCatalog,QPushButton,14,Close,Zatvori,True,"[953, 663, 386, 37]",snimci/ekran_1920_100_ba/osnovni.png
+ba,osnovni,ParameterCatalog,QLabel,15,,,True,"[953, 706, 386, 28]",snimci/ekran_1920_100_ba/osnovni.png
+ba,meni-promjenjivi-0,QMenu,QMenu,0,&Customize,,True,"[190, 52, 184, 88]",snimci/ekran_1920_100_ba/meni-promjenjivi-0.png
+ba,meni-promjenjivi-1,QMenu,QMenu,0,&Parameters,,True,"[372, 52, 387, 88]",snimci/ekran_1920_100_ba/meni-promjenjivi-1.png
+ba,promjenjivi,ParameterCatalog,QListWidget,0,,,True,"[561, 260, 386, 500]",snimci/ekran_1920_100_ba/promjenjivi.png
+ba,promjenjivi,ParameterCatalog,QLabel,1,Name,Naziv,True,"[953, 260, 54, 46]",snimci/ekran_1920_100_ba/promjenjivi.png
+ba,promjenjivi,ParameterCatalog,QLineEdit,2,,Ångström aₛ,True,"[1143, 260, 196, 46]",snimci/ekran_1920_100_ba/promjenjivi.png
+ba,promjenjivi,ParameterCatalog,QLabel,3,Symbol,Oznaka,True,"[953, 312, 74, 46]",snimci/ekran_1920_100_ba/promjenjivi.png
+ba,promjenjivi,ParameterCatalog,QLineEdit,4,,as,True,"[1143, 312, 196, 46]",snimci/ekran_1920_100_ba/promjenjivi.png
+ba,promjenjivi,ParameterCatalog,QLabel,5,Unit,Jedinica,True,"[953, 364, 77, 46]",snimci/ekran_1920_100_ba/promjenjivi.png
+ba,promjenjivi,ParameterCatalog,QLineEdit,6,,,True,"[1143, 364, 196, 46]",snimci/ekran_1920_100_ba/promjenjivi.png
+ba,promjenjivi,ParameterCatalog,QLabel,7,Description,Opis,True,"[953, 416, 45, 46]",snimci/ekran_1920_100_ba/promjenjivi.png
+ba,promjenjivi,ParameterCatalog,QLineEdit,8,,Ångström aₛ,True,"[1143, 416, 196, 46]",snimci/ekran_1920_100_ba/promjenjivi.png
+ba,promjenjivi,ParameterCatalog,QLabel,9,Default value,Početna vrijednost,True,"[953, 468, 184, 46]",snimci/ekran_1920_100_ba/promjenjivi.png
+ba,promjenjivi,ParameterCatalog,QLineEdit,10,,0.25,True,"[1143, 468, 196, 46]",snimci/ekran_1920_100_ba/promjenjivi.png
+ba,promjenjivi,ParameterCatalog,QLabel,11,Category,Kategorija,True,"[953, 520, 102, 34]",snimci/ekran_1920_100_ba/promjenjivi.png
+ba,promjenjivi,ParameterCatalog,QComboBox,12,,ET0,True,"[1143, 520, 196, 34]",snimci/ekran_1920_100_ba/promjenjivi.png
+ba,promjenjivi,ParameterCatalog,QPushButton,13,New parameter,Novi parametar,True,"[953, 560, 386, 37]",snimci/ekran_1920_100_ba/promjenjivi.png
+ba,promjenjivi,ParameterCatalog,QPushButton,14,Save changes,Sačuvaj izmjene,True,"[953, 603, 386, 37]",snimci/ekran_1920_100_ba/promjenjivi.png
+ba,promjenjivi,ParameterCatalog,QPushButton,15,Delete selected parameter,Obriši odabrani parametar,True,"[953, 646, 386, 37]",snimci/ekran_1920_100_ba/promjenjivi.png
+ba,promjenjivi,ParameterCatalog,QPushButton,16,Close,Zatvori,True,"[953, 689, 386, 37]",snimci/ekran_1920_100_ba/promjenjivi.png
+ba,promjenjivi,ParameterCatalog,QLabel,17,,,True,"[953, 732, 386, 28]",snimci/ekran_1920_100_ba/promjenjivi.png
+ba,meni-metode-0,QMenu,QMenu,0,&Customize,,True,"[190, 52, 184, 88]",snimci/ekran_1920_100_ba/meni-metode-0.png
+ba,meni-metode-1,QMenu,QMenu,0,&Methods,,True,"[372, 96, 406, 132]",snimci/ekran_1920_100_ba/meni-metode-1.png
+ba,katalog,MethodCatalog,QComboBox,0,,Sve metode,True,"[451, 147, 271, 34]",snimci/ekran_1920_100_ba/katalog.png
+ba,katalog,MethodCatalog,QListWidget,1,,,True,"[451, 187, 271, 558]",snimci/ekran_1920_100_ba/katalog.png
+ba,katalog,MethodCatalog,QPushButton,2,New method,Nova metoda,True,"[451, 751, 271, 37]",snimci/ekran_1920_100_ba/katalog.png
+ba,katalog,MethodCatalog,QPushButton,3,Duplicate method,Kopiraj metodu,True,"[451, 794, 271, 37]",snimci/ekran_1920_100_ba/katalog.png
+ba,katalog,MethodCatalog,QPushButton,4,Delete selected method,Obriši odabranu metodu,True,"[451, 837, 271, 37]",snimci/ekran_1920_100_ba/katalog.png
+ba,katalog,MethodCatalog,QLabel,5,Name,Naziv,True,"[728, 147, 54, 46]",snimci/ekran_1920_100_ba/katalog.png
+ba,katalog,MethodCatalog,QLineEdit,6,,Hidromodul navodnjavanja,True,"[924, 147, 526, 46]",snimci/ekran_1920_100_ba/katalog.png
+ba,katalog,MethodCatalog,QLabel,7,Symbol,Oznaka,True,"[728, 199, 74, 46]",snimci/ekran_1920_100_ba/katalog.png
+ba,katalog,MethodCatalog,QLineEdit,8,,q24,True,"[924, 199, 526, 46]",snimci/ekran_1920_100_ba/katalog.png
+ba,katalog,MethodCatalog,QLabel,9,Unit,Jedinica,True,"[728, 251, 77, 46]",snimci/ekran_1920_100_ba/katalog.png
+ba,katalog,MethodCatalog,QLineEdit,10,,L/s/ha,True,"[924, 251, 526, 46]",snimci/ekran_1920_100_ba/katalog.png
+ba,katalog,MethodCatalog,QLabel,11,Output,Izlazna veličina,True,"[728, 303, 148, 46]",snimci/ekran_1920_100_ba/katalog.png
+ba,katalog,MethodCatalog,QLineEdit,12,,q24,True,"[924, 303, 526, 46]",snimci/ekran_1920_100_ba/katalog.png
+ba,katalog,MethodCatalog,QLabel,13,Description,Opis,True,"[728, 355, 45, 46]",snimci/ekran_1920_100_ba/katalog.png
+ba,katalog,MethodCatalog,QLineEdit,14,,"Čadro (2019), §5.1.2.3, (37)",True,"[924, 355, 526, 46]",snimci/ekran_1920_100_ba/katalog.png
+ba,katalog,MethodCatalog,QLabel,15,Method group,Grupa metoda,True,"[728, 407, 144, 34]",snimci/ekran_1920_100_ba/katalog.png
+ba,katalog,MethodCatalog,QComboBox,16,,Hidromodul navodnjavanja,True,"[924, 407, 526, 34]",snimci/ekran_1920_100_ba/katalog.png
+ba,katalog,MethodCatalog,QLabel,17,Input preparation,Priprema podataka,True,"[728, 447, 190, 34]",snimci/ekran_1920_100_ba/katalog.png
+ba,katalog,MethodCatalog,QComboBox,18,,Mjesečni podaci,True,"[924, 447, 526, 34]",snimci/ekran_1920_100_ba/katalog.png
+ba,katalog,MethodCatalog,QLabel,19,Distribution,Raspodjela,True,"[728, 487, 108, 34]",snimci/ekran_1920_100_ba/katalog.png
+ba,katalog,MethodCatalog,QComboBox,20,,Normalna,False,"[924, 487, 526, 34]",snimci/ekran_1920_100_ba/katalog.png
+ba,katalog,MethodCatalog,QTabWidget,21,,,True,"[728, 527, 722, 270]",snimci/ekran_1920_100_ba/katalog.png
+ba,katalog,MethodCatalog,QLineEdit,22,,\frac{\left(10000\cdot D\right)}{\left(86400\cdot d\right)},True,"[739, 576, 700, 46]",snimci/ekran_1920_100_ba/katalog.png
+ba,katalog,MethodCatalog,QPushButton,23,Edit formula…,Uredi formulu…,True,"[739, 628, 700, 37]",snimci/ekran_1920_100_ba/katalog.png
+ba,katalog,MethodCatalog,QListWidget,24,,,True,"[739, 671, 700, 72]",snimci/ekran_1920_100_ba/katalog.png
+ba,katalog,MethodCatalog,QPushButton,25,Add formula step,Dodaj korak formule,True,"[739, 749, 229, 37]",snimci/ekran_1920_100_ba/katalog.png
+ba,katalog,MethodCatalog,QPushButton,26,Edit step,Uredi korak,True,"[974, 749, 230, 37]",snimci/ekran_1920_100_ba/katalog.png
+ba,katalog,MethodCatalog,QPushButton,27,Remove row,Ukloni red,True,"[1210, 749, 229, 37]",snimci/ekran_1920_100_ba/katalog.png
+ba,katalog,MethodCatalog,QLabel,28,,,True,"[728, 803, 722, 28]",snimci/ekran_1920_100_ba/katalog.png
+ba,katalog,MethodCatalog,QPushButton,29,Export example data…,Izvezi primjer podataka…,True,"[728, 837, 262, 37]",snimci/ekran_1920_100_ba/katalog.png
+ba,katalog,MethodCatalog,QPushButton,30,Save changes,Sačuvaj izmjene,True,"[996, 837, 224, 37]",snimci/ekran_1920_100_ba/katalog.png
+ba,katalog,MethodCatalog,QPushButton,31,Close,Zatvori,True,"[1226, 837, 224, 37]",snimci/ekran_1920_100_ba/katalog.png
+ba,katalog-1,MethodCatalog,QComboBox,0,,Sve metode,True,"[451, 147, 271, 34]",snimci/ekran_1920_100_ba/katalog-1.png
+ba,katalog-1,MethodCatalog,QListWidget,1,,,True,"[451, 187, 271, 558]",snimci/ekran_1920_100_ba/katalog-1.png
+ba,katalog-1,MethodCatalog,QPushButton,2,New method,Nova metoda,True,"[451, 751, 271, 37]",snimci/ekran_1920_100_ba/katalog-1.png
+ba,katalog-1,MethodCatalog,QPushButton,3,Duplicate method,Kopiraj metodu,True,"[451, 794, 271, 37]",snimci/ekran_1920_100_ba/katalog-1.png
+ba,katalog-1,MethodCatalog,QPushButton,4,Delete selected method,Obriši odabranu metodu,True,"[451, 837, 271, 37]",snimci/ekran_1920_100_ba/katalog-1.png
+ba,katalog-1,MethodCatalog,QLabel,5,Name,Naziv,True,"[728, 147, 54, 46]",snimci/ekran_1920_100_ba/katalog-1.png
+ba,katalog-1,MethodCatalog,QLineEdit,6,,Hidromodul navodnjavanja,True,"[924, 147, 526, 46]",snimci/ekran_1920_100_ba/katalog-1.png
+ba,katalog-1,MethodCatalog,QLabel,7,Symbol,Oznaka,True,"[728, 199, 74, 46]",snimci/ekran_1920_100_ba/katalog-1.png
+ba,katalog-1,MethodCatalog,QLineEdit,8,,q24,True,"[924, 199, 526, 46]",snimci/ekran_1920_100_ba/katalog-1.png
+ba,katalog-1,MethodCatalog,QLabel,9,Unit,Jedinica,True,"[728, 251, 77, 46]",snimci/ekran_1920_100_ba/katalog-1.png
+ba,katalog-1,MethodCatalog,QLineEdit,10,,L/s/ha,True,"[924, 251, 526, 46]",snimci/ekran_1920_100_ba/katalog-1.png
+ba,katalog-1,MethodCatalog,QLabel,11,Output,Izlazna veličina,True,"[728, 303, 148, 46]",snimci/ekran_1920_100_ba/katalog-1.png
+ba,katalog-1,MethodCatalog,QLineEdit,12,,q24,True,"[924, 303, 526, 46]",snimci/ekran_1920_100_ba/katalog-1.png
+ba,katalog-1,MethodCatalog,QLabel,13,Description,Opis,True,"[728, 355, 45, 46]",snimci/ekran_1920_100_ba/katalog-1.png
+ba,katalog-1,MethodCatalog,QLineEdit,14,,"Čadro (2019), §5.1.2.3, (37)",True,"[924, 355, 526, 46]",snimci/ekran_1920_100_ba/katalog-1.png
+ba,katalog-1,MethodCatalog,QLabel,15,Method group,Grupa metoda,True,"[728, 407, 144, 34]",snimci/ekran_1920_100_ba/katalog-1.png
+ba,katalog-1,MethodCatalog,QComboBox,16,,Hidromodul navodnjavanja,True,"[924, 407, 526, 34]",snimci/ekran_1920_100_ba/katalog-1.png
+ba,katalog-1,MethodCatalog,QLabel,17,Input preparation,Priprema podataka,True,"[728, 447, 190, 34]",snimci/ekran_1920_100_ba/katalog-1.png
+ba,katalog-1,MethodCatalog,QComboBox,18,,Mjesečni podaci,True,"[924, 447, 526, 34]",snimci/ekran_1920_100_ba/katalog-1.png
+ba,katalog-1,MethodCatalog,QLabel,19,Distribution,Raspodjela,True,"[728, 487, 108, 34]",snimci/ekran_1920_100_ba/katalog-1.png
+ba,katalog-1,MethodCatalog,QComboBox,20,,Normalna,False,"[924, 487, 526, 34]",snimci/ekran_1920_100_ba/katalog-1.png
+ba,katalog-1,MethodCatalog,QTabWidget,21,,,True,"[728, 527, 722, 270]",snimci/ekran_1920_100_ba/katalog-1.png
+ba,katalog-1,MethodCatalog,QTableWidget,22,,,True,"[739, 576, 700, 124]",snimci/ekran_1920_100_ba/katalog-1.png
+ba,katalog-1,MethodCatalog,QAbstractButton,23,,,True,"[740, 577, 0, 30]",snimci/ekran_1920_100_ba/katalog-1.png
+ba,katalog-1,MethodCatalog,QPushButton,24,Add row,Dodaj red,True,"[739, 706, 347, 37]",snimci/ekran_1920_100_ba/katalog-1.png
+ba,katalog-1,MethodCatalog,QPushButton,25,Remove row,Ukloni red,True,"[1092, 706, 347, 37]",snimci/ekran_1920_100_ba/katalog-1.png
+ba,katalog-1,MethodCatalog,QComboBox,26,,as · Ångström aₛ,True,"[739, 750, 380, 34]",snimci/ekran_1920_100_ba/katalog-1.png
+ba,katalog-1,MethodCatalog,QPushButton,27,Use catalog coefficient,Preuzmi koeficijent iz kataloga,True,"[1125, 749, 314, 37]",snimci/ekran_1920_100_ba/katalog-1.png
+ba,katalog-1,MethodCatalog,QLabel,28,,,True,"[728, 803, 722, 28]",snimci/ekran_1920_100_ba/katalog-1.png
+ba,katalog-1,MethodCatalog,QPushButton,29,Export example data…,Izvezi primjer podataka…,True,"[728, 837, 262, 37]",snimci/ekran_1920_100_ba/katalog-1.png
+ba,katalog-1,MethodCatalog,QPushButton,30,Save changes,Sačuvaj izmjene,True,"[996, 837, 224, 37]",snimci/ekran_1920_100_ba/katalog-1.png
+ba,katalog-1,MethodCatalog,QPushButton,31,Close,Zatvori,True,"[1226, 837, 224, 37]",snimci/ekran_1920_100_ba/katalog-1.png
+ba,katalog-2,MethodCatalog,QComboBox,0,,Sve metode,True,"[451, 147, 271, 34]",snimci/ekran_1920_100_ba/katalog-2.png
+ba,katalog-2,MethodCatalog,QListWidget,1,,,True,"[451, 187, 271, 558]",snimci/ekran_1920_100_ba/katalog-2.png
+ba,katalog-2,MethodCatalog,QPushButton,2,New method,Nova metoda,True,"[451, 751, 271, 37]",snimci/ekran_1920_100_ba/katalog-2.png
+ba,katalog-2,MethodCatalog,QPushButton,3,Duplicate method,Kopiraj metodu,True,"[451, 794, 271, 37]",snimci/ekran_1920_100_ba/katalog-2.png
+ba,katalog-2,MethodCatalog,QPushButton,4,Delete selected method,Obriši odabranu metodu,True,"[451, 837, 271, 37]",snimci/ekran_1920_100_ba/katalog-2.png
+ba,katalog-2,MethodCatalog,QLabel,5,Name,Naziv,True,"[728, 147, 54, 46]",snimci/ekran_1920_100_ba/katalog-2.png
+ba,katalog-2,MethodCatalog,QLineEdit,6,,Hidromodul navodnjavanja,True,"[924, 147, 526, 46]",snimci/ekran_1920_100_ba/katalog-2.png
+ba,katalog-2,MethodCatalog,QLabel,7,Symbol,Oznaka,True,"[728, 199, 74, 46]",snimci/ekran_1920_100_ba/katalog-2.png
+ba,katalog-2,MethodCatalog,QLineEdit,8,,q24,True,"[924, 199, 526, 46]",snimci/ekran_1920_100_ba/katalog-2.png
+ba,katalog-2,MethodCatalog,QLabel,9,Unit,Jedinica,True,"[728, 251, 77, 46]",snimci/ekran_1920_100_ba/katalog-2.png
+ba,katalog-2,MethodCatalog,QLineEdit,10,,L/s/ha,True,"[924, 251, 526, 46]",snimci/ekran_1920_100_ba/katalog-2.png
+ba,katalog-2,MethodCatalog,QLabel,11,Output,Izlazna veličina,True,"[728, 303, 148, 46]",snimci/ekran_1920_100_ba/katalog-2.png
+ba,katalog-2,MethodCatalog,QLineEdit,12,,q24,True,"[924, 303, 526, 46]",snimci/ekran_1920_100_ba/katalog-2.png
+ba,katalog-2,MethodCatalog,QLabel,13,Description,Opis,True,"[728, 355, 45, 46]",snimci/ekran_1920_100_ba/katalog-2.png
+ba,katalog-2,MethodCatalog,QLineEdit,14,,"Čadro (2019), §5.1.2.3, (37)",True,"[924, 355, 526, 46]",snimci/ekran_1920_100_ba/katalog-2.png
+ba,katalog-2,MethodCatalog,QLabel,15,Method group,Grupa metoda,True,"[728, 407, 144, 34]",snimci/ekran_1920_100_ba/katalog-2.png
+ba,katalog-2,MethodCatalog,QComboBox,16,,Hidromodul navodnjavanja,True,"[924, 407, 526, 34]",snimci/ekran_1920_100_ba/katalog-2.png
+ba,katalog-2,MethodCatalog,QLabel,17,Input preparation,Priprema podataka,True,"[728, 447, 190, 34]",snimci/ekran_1920_100_ba/katalog-2.png
+ba,katalog-2,MethodCatalog,QComboBox,18,,Mjesečni podaci,True,"[924, 447, 526, 34]",snimci/ekran_1920_100_ba/katalog-2.png
+ba,katalog-2,MethodCatalog,QLabel,19,Distribution,Raspodjela,True,"[728, 487, 108, 34]",snimci/ekran_1920_100_ba/katalog-2.png
+ba,katalog-2,MethodCatalog,QComboBox,20,,Normalna,False,"[924, 487, 526, 34]",snimci/ekran_1920_100_ba/katalog-2.png
+ba,katalog-2,MethodCatalog,QTabWidget,21,,,True,"[728, 527, 722, 270]",snimci/ekran_1920_100_ba/katalog-2.png
+ba,katalog-2,MethodCatalog,QTableWidget,22,,,True,"[739, 576, 700, 167]",snimci/ekran_1920_100_ba/katalog-2.png
+ba,katalog-2,MethodCatalog,QAbstractButton,23,,,True,"[740, 577, 0, 30]",snimci/ekran_1920_100_ba/katalog-2.png
+ba,katalog-2,MethodCatalog,QPushButton,24,Add row,Dodaj red,True,"[739, 749, 347, 37]",snimci/ekran_1920_100_ba/katalog-2.png
+ba,katalog-2,MethodCatalog,QPushButton,25,Remove row,Ukloni red,True,"[1092, 749, 347, 37]",snimci/ekran_1920_100_ba/katalog-2.png
+ba,katalog-2,MethodCatalog,QLabel,26,,,True,"[728, 803, 722, 28]",snimci/ekran_1920_100_ba/katalog-2.png
+ba,katalog-2,MethodCatalog,QPushButton,27,Export example data…,Izvezi primjer podataka…,True,"[728, 837, 262, 37]",snimci/ekran_1920_100_ba/katalog-2.png
+ba,katalog-2,MethodCatalog,QPushButton,28,Save changes,Sačuvaj izmjene,True,"[996, 837, 224, 37]",snimci/ekran_1920_100_ba/katalog-2.png
+ba,katalog-2,MethodCatalog,QPushButton,29,Close,Zatvori,True,"[1226, 837, 224, 37]",snimci/ekran_1920_100_ba/katalog-2.png
+ba,katalog-3,MethodCatalog,QComboBox,0,,Sve metode,True,"[451, 147, 271, 34]",snimci/ekran_1920_100_ba/katalog-3.png
+ba,katalog-3,MethodCatalog,QListWidget,1,,,True,"[451, 187, 271, 558]",snimci/ekran_1920_100_ba/katalog-3.png
+ba,katalog-3,MethodCatalog,QPushButton,2,New method,Nova metoda,True,"[451, 751, 271, 37]",snimci/ekran_1920_100_ba/katalog-3.png
+ba,katalog-3,MethodCatalog,QPushButton,3,Duplicate method,Kopiraj metodu,True,"[451, 794, 271, 37]",snimci/ekran_1920_100_ba/katalog-3.png
+ba,katalog-3,MethodCatalog,QPushButton,4,Delete selected method,Obriši odabranu metodu,True,"[451, 837, 271, 37]",snimci/ekran_1920_100_ba/katalog-3.png
+ba,katalog-3,MethodCatalog,QLabel,5,Name,Naziv,True,"[728, 147, 54, 42]",snimci/ekran_1920_100_ba/katalog-3.png
+ba,katalog-3,MethodCatalog,QLineEdit,6,,Hidromodul navodnjavanja,True,"[924, 147, 526, 42]",snimci/ekran_1920_100_ba/katalog-3.png
+ba,katalog-3,MethodCatalog,QLabel,7,Symbol,Oznaka,True,"[728, 195, 74, 42]",snimci/ekran_1920_100_ba/katalog-3.png
+ba,katalog-3,MethodCatalog,QLineEdit,8,,q24,True,"[924, 195, 526, 42]",snimci/ekran_1920_100_ba/katalog-3.png
+ba,katalog-3,MethodCatalog,QLabel,9,Unit,Jedinica,True,"[728, 243, 77, 42]",snimci/ekran_1920_100_ba/katalog-3.png
+ba,katalog-3,MethodCatalog,QLineEdit,10,,L/s/ha,True,"[924, 243, 526, 42]",snimci/ekran_1920_100_ba/katalog-3.png
+ba,katalog-3,MethodCatalog,QLabel,11,Output,Izlazna veličina,True,"[728, 291, 148, 42]",snimci/ekran_1920_100_ba/katalog-3.png
+ba,katalog-3,MethodCatalog,QLineEdit,12,,q24,True,"[924, 291, 526, 42]",snimci/ekran_1920_100_ba/katalog-3.png
+ba,katalog-3,MethodCatalog,QLabel,13,Description,Opis,True,"[728, 339, 45, 43]",snimci/ekran_1920_100_ba/katalog-3.png
+ba,katalog-3,MethodCatalog,QLineEdit,14,,"Čadro (2019), §5.1.2.3, (37)",True,"[924, 339, 526, 43]",snimci/ekran_1920_100_ba/katalog-3.png
+ba,katalog-3,MethodCatalog,QLabel,15,Method group,Grupa metoda,True,"[728, 388, 144, 34]",snimci/ekran_1920_100_ba/katalog-3.png
+ba,katalog-3,MethodCatalog,QComboBox,16,,Hidromodul navodnjavanja,True,"[924, 388, 526, 34]",snimci/ekran_1920_100_ba/katalog-3.png
+ba,katalog-3,MethodCatalog,QLabel,17,Input preparation,Priprema podataka,True,"[728, 428, 190, 34]",snimci/ekran_1920_100_ba/katalog-3.png
+ba,katalog-3,MethodCatalog,QComboBox,18,,Mjesečni podaci,True,"[924, 428, 526, 34]",snimci/ekran_1920_100_ba/katalog-3.png
+ba,katalog-3,MethodCatalog,QLabel,19,Distribution,Raspodjela,True,"[728, 468, 108, 34]",snimci/ekran_1920_100_ba/katalog-3.png
+ba,katalog-3,MethodCatalog,QComboBox,20,,Normalna,False,"[924, 468, 526, 34]",snimci/ekran_1920_100_ba/katalog-3.png
+ba,katalog-3,MethodCatalog,QTabWidget,21,,,True,"[728, 508, 722, 289]",snimci/ekran_1920_100_ba/katalog-3.png
+ba,katalog-3,MethodCatalog,QLabel,22,,"Ulazi formule · D, d",True,"[739, 557, 700, 29]",snimci/ekran_1920_100_ba/katalog-3.png
+ba,katalog-3,MethodCatalog,QTableWidget,23,,,True,"[739, 592, 700, 194]",snimci/ekran_1920_100_ba/katalog-3.png
+ba,katalog-3,MethodCatalog,QAbstractButton,24,,,True,"[740, 593, 26, 30]",snimci/ekran_1920_100_ba/katalog-3.png
+ba,katalog-3,MethodCatalog,QLabel,25,,,True,"[728, 803, 722, 28]",snimci/ekran_1920_100_ba/katalog-3.png
+ba,katalog-3,MethodCatalog,QPushButton,26,Export example data…,Izvezi primjer podataka…,True,"[728, 837, 262, 37]",snimci/ekran_1920_100_ba/katalog-3.png
+ba,katalog-3,MethodCatalog,QPushButton,27,Save changes,Sačuvaj izmjene,True,"[996, 837, 224, 37]",snimci/ekran_1920_100_ba/katalog-3.png
+ba,katalog-3,MethodCatalog,QPushButton,28,Close,Zatvori,True,"[1226, 837, 224, 37]",snimci/ekran_1920_100_ba/katalog-3.png
+ba,korak,QDialog,QLabel,0,Symbol,Oznaka,True,"[817, 359, 74, 46]",snimci/ekran_1920_100_ba/korak.png
+ba,korak,QDialog,QLineEdit,1,,,True,"[906, 359, 176, 46]",snimci/ekran_1920_100_ba/korak.png
+ba,korak,QDialog,QLabel,2,Formula,Formula,True,"[817, 411, 83, 46]",snimci/ekran_1920_100_ba/korak.png
+ba,korak,QDialog,QLineEdit,3,,,True,"[906, 411, 176, 46]",snimci/ekran_1920_100_ba/korak.png
+ba,korak,QDialog,QCheckBox,4,Publish as a result,Ponudi kao rezultat,True,"[817, 463, 265, 34]",snimci/ekran_1920_100_ba/korak.png
+ba,korak,QDialog,QLabel,5,,,True,"[817, 503, 265, 28]",snimci/ekran_1920_100_ba/korak.png
+ba,korak,QDialog,QPushButton,6,Edit formula…,Uredi formulu…,True,"[817, 537, 265, 37]",snimci/ekran_1920_100_ba/korak.png
+ba,korak,QDialog,QPushButton,7,Apply,Primijeni,True,"[817, 580, 265, 37]",snimci/ekran_1920_100_ba/korak.png
+ba,formula,FormulaEditor,LanguagePicker,0,,Bosanski,True,"[560, 235, 108, 34]",snimci/ekran_1920_100_ba/formula.png
+ba,formula,FormulaEditor,QComboBox,1,,Deficit  ·  Thornthwaite (1948) · vodni bilans,True,"[674, 235, 499, 34]",snimci/ekran_1920_100_ba/formula.png
+ba,formula,FormulaEditor,QPushButton,2,Insert symbol,Umetni simbol,True,"[1179, 234, 159, 37]",snimci/ekran_1920_100_ba/formula.png
+ba,formula,FormulaEditor,QPushButton,3,Fraction,Razlomak,True,"[560, 277, 113, 37]",snimci/ekran_1920_100_ba/formula.png
+ba,formula,FormulaEditor,QPushButton,4,Root,Korijen,True,"[679, 277, 113, 37]",snimci/ekran_1920_100_ba/formula.png
+ba,formula,FormulaEditor,QPushButton,5,Power,Stepen,True,"[798, 277, 114, 37]",snimci/ekran_1920_100_ba/formula.png
+ba,formula,FormulaEditor,QPushButton,6,Subscript,Indeks,True,"[918, 277, 113, 37]",snimci/ekran_1920_100_ba/formula.png
+ba,formula,FormulaEditor,QPushButton,7,Braces,Vitičaste zagrade,True,"[1037, 277, 182, 37]",snimci/ekran_1920_100_ba/formula.png
+ba,formula,FormulaEditor,QPushButton,8,Cases,Uslovi,True,"[1225, 277, 113, 37]",snimci/ekran_1920_100_ba/formula.png
+ba,formula,FormulaEditor,QTableWidget,9,,,True,"[560, 552, 778, 113]",snimci/ekran_1920_100_ba/formula.png
+ba,formula,FormulaEditor,QLabel,10,,,True,"[560, 671, 778, 28]",snimci/ekran_1920_100_ba/formula.png
+ba,formula,FormulaEditor,QPushButton,11,Test formula,Isprobaj formulu,True,"[560, 705, 255, 37]",snimci/ekran_1920_100_ba/formula.png
+ba,formula,FormulaEditor,QPushButton,12,Apply,Primijeni,True,"[821, 705, 256, 37]",snimci/ekran_1920_100_ba/formula.png
+ba,formula,FormulaEditor,QPushButton,13,Cancel,Odustani,True,"[1083, 705, 255, 37]",snimci/ekran_1920_100_ba/formula.png
+ba,novi,ProjectImport,LanguagePicker,0,,Bosanski,True,"[474, 238, 953, 34]",snimci/ekran_1920_100_ba/novi.png
+ba,novi,ProjectImport,QLabel,1,Name,Naziv,True,"[483, 287, 54, 46]",snimci/ekran_1920_100_ba/novi.png
+ba,novi,ProjectImport,QLineEdit,2,,Izgled ba,True,"[704, 287, 714, 46]",snimci/ekran_1920_100_ba/novi.png
+ba,novi,ProjectImport,QLabel,3,Folder,Folder,True,"[483, 339, 63, 46]",snimci/ekran_1920_100_ba/novi.png
+ba,novi,ProjectImport,QLineEdit,4,,/var/tmp/srcletQA-a47zrg0m/ekran_1920_100_ba_vo8cjdnl/srclet/projects,True,"[704, 339, 584, 46]",snimci/ekran_1920_100_ba/novi.png
+ba,novi,ProjectImport,QPushButton,5,Browse…,Pregledaj…,True,"[1294, 343, 124, 37]",snimci/ekran_1920_100_ba/novi.png
+ba,novi,ProjectImport,QLabel,6,Station,Stanica,True,"[483, 391, 72, 46]",snimci/ekran_1920_100_ba/novi.png
+ba,novi,ProjectImport,QLineEdit,7,,Sintetički niz · Φ čćžšđ,True,"[704, 391, 714, 46]",snimci/ekran_1920_100_ba/novi.png
+ba,novi,ProjectImport,QLabel,8,Country,Država,True,"[483, 443, 69, 46]",snimci/ekran_1920_100_ba/novi.png
+ba,novi,ProjectImport,QLineEdit,9,,,True,"[704, 443, 714, 46]",snimci/ekran_1920_100_ba/novi.png
+ba,novi,ProjectImport,QLabel,10,Latitude (°),Geografska širina (°),True,"[483, 495, 200, 46]",snimci/ekran_1920_100_ba/novi.png
+ba,novi,ProjectImport,QLineEdit,11,,,True,"[704, 495, 714, 46]",snimci/ekran_1920_100_ba/novi.png
+ba,novi,ProjectImport,QLabel,12,Longitude (°),Geografska dužina (°),True,"[483, 547, 212, 46]",snimci/ekran_1920_100_ba/novi.png
+ba,novi,ProjectImport,QLineEdit,13,,,True,"[704, 547, 714, 46]",snimci/ekran_1920_100_ba/novi.png
+ba,novi,ProjectImport,QLabel,14,Elevation (m),Nadmorska visina (m),True,"[483, 599, 215, 46]",snimci/ekran_1920_100_ba/novi.png
+ba,novi,ProjectImport,QLineEdit,15,,,True,"[704, 599, 714, 46]",snimci/ekran_1920_100_ba/novi.png
+ba,novi,ProjectImport,QLabel,16,Description,Opis,True,"[483, 651, 45, 46]",snimci/ekran_1920_100_ba/novi.png
+ba,novi,ProjectImport,QLineEdit,17,,,True,"[704, 651, 714, 46]",snimci/ekran_1920_100_ba/novi.png
+ba,novi,ProjectImport,QLabel,18,,,True,"[474, 712, 953, 28]",snimci/ekran_1920_100_ba/novi.png
+ba,novi,ProjectImport,QPushButton,19,Next,Dalje,True,"[474, 746, 474, 37]",snimci/ekran_1920_100_ba/novi.png
+ba,novi,ProjectImport,QPushButton,20,Cancel,Odustani,True,"[954, 746, 473, 37]",snimci/ekran_1920_100_ba/novi.png
+ba,folder,QFileDialog,QLabel,0,,Folder,True,"[629, 265, 144, 48]",snimci/ekran_1920_100_ba/folder.png
+ba,folder,QFileDialog,QComboBox,1,,/var/tmp/srcletQA-a47zrg0m/ekran_1920_100_ba_vo8cjdnl/srclet/projects,True,"[779, 265, 179, 48]",snimci/ekran_1920_100_ba/folder.png
+ba,folder,QFileDialog,QToolButton,2,,,False,"[964, 266, 46, 46]",snimci/ekran_1920_100_ba/folder.png
+ba,folder,QFileDialog,QToolButton,3,,,False,"[1016, 266, 46, 46]",snimci/ekran_1920_100_ba/folder.png
+ba,folder,QFileDialog,QToolButton,4,,,True,"[1068, 266, 46, 46]",snimci/ekran_1920_100_ba/folder.png
+ba,folder,QFileDialog,QToolButton,5,,,True,"[1120, 266, 46, 46]",snimci/ekran_1920_100_ba/folder.png
+ba,folder,QFileDialog,QToolButton,6,,,True,"[1172, 266, 46, 46]",snimci/ekran_1920_100_ba/folder.png
+ba,folder,QFileDialog,QToolButton,7,,,True,"[1224, 266, 46, 46]",snimci/ekran_1920_100_ba/folder.png
+ba,folder,QFileDialog,QLabel,8,,Folder,True,"[629, 625, 144, 46]",snimci/ekran_1920_100_ba/folder.png
+ba,folder,QFileDialog,QLineEdit,9,,,True,"[779, 625, 360, 46]",snimci/ekran_1920_100_ba/folder.png
+ba,folder,QFileDialog,QPushButton,10,,Odaberi,True,"[1145, 625, 125, 37]",snimci/ekran_1920_100_ba/folder.png
+ba,folder,QFileDialog,QPushButton,11,,Odustani,True,"[1145, 668, 125, 37]",snimci/ekran_1920_100_ba/folder.png
+ba,folder,QFileDialog,QLabel,12,,Vrsta datoteke,True,"[629, 679, 144, 29]",snimci/ekran_1920_100_ba/folder.png
+ba,folder,QFileDialog,QComboBox,13,,Directories,True,"[779, 677, 360, 34]",snimci/ekran_1920_100_ba/folder.png
+ba,rucni,DataEditor,QTableWidget,0,,,True,"[529, 224, 841, 408]",snimci/ekran_1920_100_ba/rucni.png
+ba,rucni,DataEditor,QAbstractButton,1,,,True,"[530, 225, 15, 30]",snimci/ekran_1920_100_ba/rucni.png
+ba,rucni,DataEditor,QComboBox,2,,Manjak vode · Deficit mm/month,True,"[529, 639, 450, 34]",snimci/ekran_1920_100_ba/rucni.png
+ba,rucni,DataEditor,QPushButton,3,Add column,Dodaj kolonu,True,"[985, 638, 146, 37]",snimci/ekran_1920_100_ba/rucni.png
+ba,rucni,DataEditor,QPushButton,4,Add row,Dodaj red,True,"[1137, 638, 111, 37]",snimci/ekran_1920_100_ba/rucni.png
+ba,rucni,DataEditor,QPushButton,5,Remove row,Ukloni red,True,"[1254, 638, 116, 37]",snimci/ekran_1920_100_ba/rucni.png
+ba,rucni,DataEditor,QLabel,6,,,True,"[529, 681, 841, 28]",snimci/ekran_1920_100_ba/rucni.png
+ba,rucni,DataEditor,QPushButton,7,Save data,Sačuvaj podatke,True,"[529, 715, 841, 37]",snimci/ekran_1920_100_ba/rucni.png
+ba,fajl,QFileDialog,QLabel,0,,Folder,True,"[629, 265, 147, 48]",snimci/ekran_1920_100_ba/fajl.png
+ba,fajl,QFileDialog,QComboBox,1,,/var/tmp/srcletQA-a47zrg0m/ekran_1920_100_ba_vo8cjdnl/srclet/projects,True,"[782, 265, 176, 48]",snimci/ekran_1920_100_ba/fajl.png
+ba,fajl,QFileDialog,QToolButton,2,,,False,"[964, 266, 46, 46]",snimci/ekran_1920_100_ba/fajl.png
+ba,fajl,QFileDialog,QToolButton,3,,,False,"[1016, 266, 46, 46]",snimci/ekran_1920_100_ba/fajl.png
+ba,fajl,QFileDialog,QToolButton,4,,,True,"[1068, 266, 46, 46]",snimci/ekran_1920_100_ba/fajl.png
+ba,fajl,QFileDialog,QToolButton,5,,,True,"[1120, 266, 46, 46]",snimci/ekran_1920_100_ba/fajl.png
+ba,fajl,QFileDialog,QToolButton,6,,,True,"[1172, 266, 46, 46]",snimci/ekran_1920_100_ba/fajl.png
+ba,fajl,QFileDialog,QToolButton,7,,,True,"[1224, 266, 46, 46]",snimci/ekran_1920_100_ba/fajl.png
+ba,fajl,QFileDialog,QLabel,8,,&Naziv datoteke,True,"[629, 625, 147, 46]",snimci/ekran_1920_100_ba/fajl.png
+ba,fajl,QFileDialog,QLineEdit,9,,,True,"[782, 625, 357, 46]",snimci/ekran_1920_100_ba/fajl.png
+ba,fajl,QFileDialog,QPushButton,10,,&Otvori,False,"[1145, 625, 125, 37]",snimci/ekran_1920_100_ba/fajl.png
+ba,fajl,QFileDialog,QPushButton,11,,Odustani,True,"[1145, 668, 125, 37]",snimci/ekran_1920_100_ba/fajl.png
+ba,fajl,QFileDialog,QLabel,12,,Vrsta datoteke,True,"[629, 679, 147, 29]",snimci/ekran_1920_100_ba/fajl.png
+ba,fajl,QFileDialog,QComboBox,13,,TXT / CSV / Excel (*.txt *.tsv *.csv *.xlsx),True,"[782, 677, 357, 34]",snimci/ekran_1920_100_ba/fajl.png
+ba,uvoz,ProjectImport,LanguagePicker,0,,Bosanski,True,"[474, 238, 985, 34]",snimci/ekran_1920_100_ba/uvoz.png
+ba,uvoz,ProjectImport,QPushButton,1,Choose data file…,Izaberi datoteku…,True,"[483, 287, 193, 37]",snimci/ekran_1920_100_ba/uvoz.png
+ba,uvoz,ProjectImport,QPushButton,2,Enter data manually,Ručni unos podataka,True,"[682, 287, 221, 37]",snimci/ekran_1920_100_ba/uvoz.png
+ba,uvoz,ProjectImport,QLabel,3,Delimiter,Razdjelnik kolona,True,"[909, 287, 173, 37]",snimci/ekran_1920_100_ba/uvoz.png
+ba,uvoz,ProjectImport,QComboBox,4,,Automatski,True,"[1088, 288, 133, 34]",snimci/ekran_1920_100_ba/uvoz.png
+ba,uvoz,ProjectImport,QLabel,5,Decimal,Decimalni znak,True,"[1227, 287, 151, 37]",snimci/ekran_1920_100_ba/uvoz.png
+ba,uvoz,ProjectImport,QComboBox,6,,.,True,"[1384, 288, 66, 34]",snimci/ekran_1920_100_ba/uvoz.png
+ba,uvoz,ProjectImport,QLabel,7,,/var/tmp/srcletQA-a47zrg0m/ekran_1920_100_ba_vo8cjdnl/srclet/examples/methods/workflow.csv,True,"[483, 330, 967, 29]",snimci/ekran_1920_100_ba/uvoz.png
+ba,uvoz,ProjectImport,QTableWidget,8,,,True,"[483, 365, 967, 332]",snimci/ekran_1920_100_ba/uvoz.png
+ba,uvoz,ProjectImport,QComboBox,9,,Godina,True,"[510, 396, 382, 29]",snimci/ekran_1920_100_ba/uvoz.png
+ba,uvoz,ProjectImport,QComboBox,10,,Mjesec,True,"[893, 396, 382, 29]",snimci/ekran_1920_100_ba/uvoz.png
+ba,uvoz,ProjectImport,QComboBox,11,,Minimalna temperatura (°C),True,"[1276, 396, 382, 29]",snimci/ekran_1920_100_ba/uvoz.png
+ba,uvoz,ProjectImport,QComboBox,12,,Maksimalna temperatura (°C),True,"[1659, 396, 382, 29]",snimci/ekran_1920_100_ba/uvoz.png
+ba,uvoz,ProjectImport,QComboBox,13,,Srednja temperatura (°C),True,"[2042, 396, 382, 29]",snimci/ekran_1920_100_ba/uvoz.png
+ba,uvoz,ProjectImport,QComboBox,14,,Padavine (mm),True,"[2425, 396, 382, 29]",snimci/ekran_1920_100_ba/uvoz.png
+ba,uvoz,ProjectImport,QComboBox,15,,Nadmorska visina (m),True,"[2808, 396, 382, 29]",snimci/ekran_1920_100_ba/uvoz.png
+ba,uvoz,ProjectImport,QComboBox,16,,Geografska širina (decimal degrees),True,"[3191, 396, 382, 29]",snimci/ekran_1920_100_ba/uvoz.png
+ba,uvoz,ProjectImport,QComboBox,17,,Brzina vjetra na 2 m (m/s),True,"[3574, 396, 382, 29]",snimci/ekran_1920_100_ba/uvoz.png
+ba,uvoz,ProjectImport,QComboBox,18,,Srednja relativna vlažnost zraka (%),True,"[3957, 396, 382, 29]",snimci/ekran_1920_100_ba/uvoz.png
+ba,uvoz,ProjectImport,QComboBox,19,,Sunčevo zračenje (MJ/㎡/day),True,"[4340, 396, 382, 29]",snimci/ekran_1920_100_ba/uvoz.png
+ba,uvoz,ProjectImport,QComboBox,20,,Neto zračenje (MJ/m²/day),True,"[4723, 396, 382, 29]",snimci/ekran_1920_100_ba/uvoz.png
+ba,uvoz,ProjectImport,QComboBox,21,,Toplotni tok u tlu (MJ/m²/day),True,"[5106, 396, 382, 29]",snimci/ekran_1920_100_ba/uvoz.png
+ba,uvoz,ProjectImport,QAbstractButton,22,,,True,"[484, 366, 26, 30]",snimci/ekran_1920_100_ba/uvoz.png
+ba,uvoz,ProjectImport,QLabel,23,,,True,"[474, 712, 985, 28]",snimci/ekran_1920_100_ba/uvoz.png
+ba,uvoz,ProjectImport,QPushButton,24,Back,Nazad,True,"[474, 746, 242, 37]",snimci/ekran_1920_100_ba/uvoz.png
+ba,uvoz,ProjectImport,QPushButton,25,Save and close,Sačuvaj i zatvori,True,"[722, 746, 242, 37]",snimci/ekran_1920_100_ba/uvoz.png
+ba,uvoz,ProjectImport,QPushButton,26,Save and open,Sačuvaj i otvori,True,"[970, 746, 241, 37]",snimci/ekran_1920_100_ba/uvoz.png
+ba,uvoz,ProjectImport,QPushButton,27,Cancel,Odustani,True,"[1217, 746, 242, 37]",snimci/ekran_1920_100_ba/uvoz.png
+ba,izbor,ProjectWindow,QTabWidget,0,,,True,"[0, 52, 1920, 1028]",snimci/ekran_1920_100_ba/izbor.png
+ba,izbor,ProjectWindow,QLabel,1,,"Izgled ba  ·  Ulazne kolone  ·  Year, Month, Tmin, Tmax, Tmean, PRCP, z, Φ, u2, RHmean, Rs, Rn, G",True,"[11, 101, 1898, 29]",snimci/ekran_1920_100_ba/izbor.png
+ba,izbor,ProjectWindow,QLabel,2,Working data,Radni podaci,True,"[11, 136, 128, 34]",snimci/ekran_1920_100_ba/izbor.png
+ba,izbor,ProjectWindow,QComboBox,3,,Izvorni podaci,True,"[145, 136, 1402, 34]",snimci/ekran_1920_100_ba/izbor.png
+ba,izbor,ProjectWindow,QLabel,4,Series for frequency analysis,Niz za analizu učestalosti,True,"[1553, 136, 245, 34]",snimci/ekran_1920_100_ba/izbor.png
+ba,izbor,ProjectWindow,QComboBox,5,,Tmin,True,"[1804, 136, 105, 34]",snimci/ekran_1920_100_ba/izbor.png
+ba,izbor,ProjectWindow,QLabel,6,From month,Od mjeseca,True,"[11, 176, 470, 34]",snimci/ekran_1920_100_ba/izbor.png
+ba,izbor,ProjectWindow,QComboBox,7,,2000-01,True,"[487, 176, 470, 34]",snimci/ekran_1920_100_ba/izbor.png
+ba,izbor,ProjectWindow,QLabel,8,To month,Do mjeseca,True,"[963, 176, 470, 34]",snimci/ekran_1920_100_ba/izbor.png
+ba,izbor,ProjectWindow,QComboBox,9,,2011-12,True,"[1439, 176, 470, 34]",snimci/ekran_1920_100_ba/izbor.png
+ba,izbor,ProjectWindow,QTreeWidget,10,,,True,"[11, 216, 1898, 487]",snimci/ekran_1920_100_ba/izbor.png
+ba,izbor,ProjectWindow,QPushButton,11,Method catalog,Katalog metoda,True,"[11, 709, 946, 37]",snimci/ekran_1920_100_ba/izbor.png
+ba,izbor,ProjectWindow,QPushButton,12,Edit project data,Uredi podatke projekta,True,"[963, 709, 946, 37]",snimci/ekran_1920_100_ba/izbor.png
+ba,izbor,ProjectWindow,QPushButton,13,Method parameters,Koeficijenti metode,False,"[11, 752, 946, 37]",snimci/ekran_1920_100_ba/izbor.png
+ba,izbor,ProjectWindow,QPushButton,14,Select method,Odaberi metodu,False,"[963, 752, 946, 37]",snimci/ekran_1920_100_ba/izbor.png
+ba,izbor,ProjectWindow,QLabel,15,Selected calculation sequence,Redoslijed odabranih metoda,True,"[11, 795, 1898, 29]",snimci/ekran_1920_100_ba/izbor.png
+ba,izbor,ProjectWindow,QListWidget,16,,,True,"[11, 830, 1898, 162]",snimci/ekran_1920_100_ba/izbor.png
+ba,izbor,ProjectWindow,QLabel,17,,,True,"[11, 998, 1898, 28]",snimci/ekran_1920_100_ba/izbor.png
+ba,izbor,ProjectWindow,QPushButton,18,Remove last method,Ukloni posljednju metodu,False,"[11, 1032, 946, 37]",snimci/ekran_1920_100_ba/izbor.png
+ba,izbor,ProjectWindow,QPushButton,19,Calculate and save,Izračunaj i sačuvaj,False,"[963, 1032, 946, 37]",snimci/ekran_1920_100_ba/izbor.png
+ba,uredi,DataEditor,QLabel,0,Latitude (°),Geografska širina (°),True,"[530, 246, 200, 46]",snimci/ekran_1920_100_ba/uredi.png
+ba,uredi,DataEditor,QLineEdit,1,,,True,"[751, 246, 620, 46]",snimci/ekran_1920_100_ba/uredi.png
+ba,uredi,DataEditor,QLabel,2,Elevation (m),Nadmorska visina (m),True,"[530, 298, 215, 46]",snimci/ekran_1920_100_ba/uredi.png
+ba,uredi,DataEditor,QLineEdit,3,,,True,"[751, 298, 620, 46]",snimci/ekran_1920_100_ba/uredi.png
+ba,uredi,DataEditor,QTableWidget,4,,,True,"[530, 350, 841, 304]",snimci/ekran_1920_100_ba/uredi.png
+ba,uredi,DataEditor,QAbstractButton,5,,,True,"[531, 351, 37, 30]",snimci/ekran_1920_100_ba/uredi.png
+ba,uredi,DataEditor,QComboBox,6,,Manjak vode · Deficit mm/month,True,"[530, 661, 450, 34]",snimci/ekran_1920_100_ba/uredi.png
+ba,uredi,DataEditor,QPushButton,7,Add column,Dodaj kolonu,True,"[986, 660, 146, 37]",snimci/ekran_1920_100_ba/uredi.png
+ba,uredi,DataEditor,QPushButton,8,Add row,Dodaj red,True,"[1138, 660, 111, 37]",snimci/ekran_1920_100_ba/uredi.png
+ba,uredi,DataEditor,QPushButton,9,Remove row,Ukloni red,True,"[1255, 660, 116, 37]",snimci/ekran_1920_100_ba/uredi.png
+ba,uredi,DataEditor,QLabel,10,,,True,"[530, 703, 841, 28]",snimci/ekran_1920_100_ba/uredi.png
+ba,uredi,DataEditor,QPushButton,11,Save data,Sačuvaj podatke,True,"[530, 737, 841, 37]",snimci/ekran_1920_100_ba/uredi.png
+ba,koeficijenti,QDialog,QLabel,0,Soil capacity (mm),Kapacitet tla (mm),True,"[692, 289, 180, 47]",snimci/ekran_1920_100_ba/koeficijenti.png
+ba,koeficijenti,QDialog,QLineEdit,1,,"100,000000",True,"[989, 292, 202, 41]",snimci/ekran_1920_100_ba/koeficijenti.png
+ba,koeficijenti,QDialog,QLabel,2,Initial soil water (mm),Početna zaliha vode (mm),True,"[692, 342, 254, 47]",snimci/ekran_1920_100_ba/koeficijenti.png
+ba,koeficijenti,QDialog,QLineEdit,3,,"100,000000",True,"[989, 345, 202, 41]",snimci/ekran_1920_100_ba/koeficijenti.png
+ba,koeficijenti,QDialog,QLabel,4,Direct runoff fraction,Koeficijent direktnog oticaja,True,"[692, 395, 275, 47]",snimci/ekran_1920_100_ba/koeficijenti.png
+ba,koeficijenti,QDialog,QLineEdit,5,,"0,076000",True,"[989, 398, 202, 41]",snimci/ekran_1920_100_ba/koeficijenti.png
+ba,koeficijenti,QDialog,QLabel,6,Surplus runoff fraction,Koeficijent oticanja viška,True,"[692, 448, 242, 47]",snimci/ekran_1920_100_ba/koeficijenti.png
+ba,koeficijenti,QDialog,QLineEdit,7,,"0,750000",True,"[989, 451, 202, 41]",snimci/ekran_1920_100_ba/koeficijenti.png
+ba,koeficijenti,QDialog,QLabel,8,Snow temperature (°C),Temperatura snijega (°C),True,"[692, 501, 244, 47]",snimci/ekran_1920_100_ba/koeficijenti.png
+ba,koeficijenti,QDialog,QLineEdit,9,,"-10,000000",True,"[989, 504, 202, 41]",snimci/ekran_1920_100_ba/koeficijenti.png
+ba,koeficijenti,QDialog,QLabel,10,Rain temperature (°C),Temperatura kiše (°C),True,"[692, 554, 212, 47]",snimci/ekran_1920_100_ba/koeficijenti.png
+ba,koeficijenti,QDialog,QLineEdit,11,,"3,300000",True,"[989, 557, 202, 41]",snimci/ekran_1920_100_ba/koeficijenti.png
+ba,koeficijenti,QDialog,QLabel,12,Maximum melt fraction,Najveći udio topljenja snijega,True,"[692, 607, 288, 47]",snimci/ekran_1920_100_ba/koeficijenti.png
+ba,koeficijenti,QDialog,QLineEdit,13,,"0,500000",True,"[989, 610, 202, 41]",snimci/ekran_1920_100_ba/koeficijenti.png
+ba,koeficijenti,QDialog,QLabel,14,,,True,"[692, 660, 516, 28]",snimci/ekran_1920_100_ba/koeficijenti.png
+ba,koeficijenti,QDialog,QPushButton,15,Apply,Primijeni,True,"[692, 694, 516, 37]",snimci/ekran_1920_100_ba/koeficijenti.png
+ba,raspodjela,QDialog,QLabel,0,Critical month,Kritični mjesec,True,"[741, 402, 143, 47]",snimci/ekran_1920_100_ba/raspodjela.png
+ba,raspodjela,QDialog,QLineEdit,1,,8,True,"[989, 405, 153, 41]",snimci/ekran_1920_100_ba/raspodjela.png
+ba,raspodjela,QDialog,QLabel,2,Return period (years),Povratni period (godine),True,"[741, 455, 239, 47]",snimci/ekran_1920_100_ba/raspodjela.png
+ba,raspodjela,QDialog,QLineEdit,3,,10,True,"[989, 458, 153, 41]",snimci/ekran_1920_100_ba/raspodjela.png
+ba,raspodjela,QDialog,QLabel,4,Distribution,Raspodjela,True,"[741, 508, 108, 34]",snimci/ekran_1920_100_ba/raspodjela.png
+ba,raspodjela,QDialog,QComboBox,5,,Normalna,True,"[986, 508, 173, 34]",snimci/ekran_1920_100_ba/raspodjela.png
+ba,raspodjela,QDialog,QLabel,6,,,True,"[741, 548, 418, 28]",snimci/ekran_1920_100_ba/raspodjela.png
+ba,raspodjela,QDialog,QPushButton,7,Apply,Primijeni,True,"[741, 582, 418, 37]",snimci/ekran_1920_100_ba/raspodjela.png
+ba,lanac,ProjectWindow,QTabWidget,0,,,True,"[0, 52, 1920, 1028]",snimci/ekran_1920_100_ba/lanac.png
+ba,lanac,ProjectWindow,QLabel,1,,"Izgled ba  ·  Ulazne kolone  ·  Year, Month, Tmin, Tmax, Tmean, PRCP, z, Φ, u2, RHmean, Rs, Rn, G, ET0, FAOPM, Deficit, MCCABE, DRO, MELT, CARRY, RO, ST, PACK, W, SURPLUS, AET, SNOW",True,"[11, 101, 1898, 29]",snimci/ekran_1920_100_ba/lanac.png
+ba,lanac,ProjectWindow,QLabel,2,Working data,Radni podaci,True,"[11, 136, 128, 34]",snimci/ekran_1920_100_ba/lanac.png
+ba,lanac,ProjectWindow,QComboBox,3,,Izvorni podaci,True,"[145, 136, 1402, 34]",snimci/ekran_1920_100_ba/lanac.png
+ba,lanac,ProjectWindow,QLabel,4,Series for frequency analysis,Niz za analizu učestalosti,True,"[1553, 136, 245, 34]",snimci/ekran_1920_100_ba/lanac.png
+ba,lanac,ProjectWindow,QComboBox,5,,Deficit,True,"[1804, 136, 105, 34]",snimci/ekran_1920_100_ba/lanac.png
+ba,lanac,ProjectWindow,QLabel,6,From month,Od mjeseca,True,"[11, 176, 470, 34]",snimci/ekran_1920_100_ba/lanac.png
+ba,lanac,ProjectWindow,QComboBox,7,,2000-01,True,"[487, 176, 470, 34]",snimci/ekran_1920_100_ba/lanac.png
+ba,lanac,ProjectWindow,QLabel,8,To month,Do mjeseca,True,"[963, 176, 470, 34]",snimci/ekran_1920_100_ba/lanac.png
+ba,lanac,ProjectWindow,QComboBox,9,,2011-12,True,"[1439, 176, 470, 34]",snimci/ekran_1920_100_ba/lanac.png
+ba,lanac,ProjectWindow,QTreeWidget,10,,,True,"[11, 216, 1898, 487]",snimci/ekran_1920_100_ba/lanac.png
+ba,lanac,ProjectWindow,QPushButton,11,Method catalog,Katalog metoda,True,"[11, 709, 946, 37]",snimci/ekran_1920_100_ba/lanac.png
+ba,lanac,ProjectWindow,QPushButton,12,Edit project data,Uredi podatke projekta,True,"[963, 709, 946, 37]",snimci/ekran_1920_100_ba/lanac.png
+ba,lanac,ProjectWindow,QPushButton,13,Method parameters,Koeficijenti metode,True,"[11, 752, 946, 37]",snimci/ekran_1920_100_ba/lanac.png
+ba,lanac,ProjectWindow,QPushButton,14,Select method,Odaberi metodu,True,"[963, 752, 946, 37]",snimci/ekran_1920_100_ba/lanac.png
+ba,lanac,ProjectWindow,QLabel,15,Selected calculation sequence,Redoslijed odabranih metoda,True,"[11, 795, 1898, 29]",snimci/ekran_1920_100_ba/lanac.png
+ba,lanac,ProjectWindow,QListWidget,16,,,True,"[11, 830, 1898, 162]",snimci/ekran_1920_100_ba/lanac.png
+ba,lanac,ProjectWindow,QLabel,17,,,True,"[11, 998, 1898, 28]",snimci/ekran_1920_100_ba/lanac.png
+ba,lanac,ProjectWindow,QPushButton,18,Remove last method,Ukloni posljednju metodu,True,"[11, 1032, 946, 37]",snimci/ekran_1920_100_ba/lanac.png
+ba,lanac,ProjectWindow,QPushButton,19,Calculate and save,Izračunaj i sačuvaj,True,"[963, 1032, 946, 37]",snimci/ekran_1920_100_ba/lanac.png
+ba,rezultati,ProjectWindow,QTabWidget,0,,,True,"[0, 52, 1920, 1028]",snimci/ekran_1920_100_ba/rezultati.png
+ba,rezultati,ProjectWindow,QLabel,1,,Izgled ba  ·  Sintetički niz · Φ čćžšđ,True,"[11, 101, 1784, 34]",snimci/ekran_1920_100_ba/rezultati.png
+ba,rezultati,ProjectWindow,LanguagePicker,2,,Bosanski,True,"[1801, 101, 108, 34]",snimci/ekran_1920_100_ba/rezultati.png
+ba,rezultati,ProjectWindow,QLabel,3,,"Ulazne kolone · Year, Month, Tmin, Tmax, Tmean, PRCP, z, Φ, u2, RHmean, Rs, Rn, G, ET0, FAOPM, Deficit, MCCABE, DRO, MELT, CARRY, RO, ST, PACK, W, SURPLUS, AET, SNOW",True,"[11, 141, 1898, 29]",snimci/ekran_1920_100_ba/rezultati.png
+ba,rezultati,ProjectWindow,QLabel,4,,,True,"[11, 176, 1898, 0]",snimci/ekran_1920_100_ba/rezultati.png
+ba,rezultati,ProjectWindow,QLabel,5,Saved results,Sačuvani rezultati,True,"[11, 182, 174, 37]",snimci/ekran_1920_100_ba/rezultati.png
+ba,rezultati,ProjectWindow,QComboBox,6,,2026-12-12T18:54:46+00:00  ·  McCabe–Markstrom (2007),True,"[191, 183, 1626, 34]",snimci/ekran_1920_100_ba/rezultati.png
+ba,rezultati,ProjectWindow,QPushButton,7,Export…,Izvezi…,True,"[1823, 182, 86, 37]",snimci/ekran_1920_100_ba/rezultati.png
+ba,rezultati,ProjectWindow,QLabel,8,,"McCabe–Markstrom (2007) · mm/mjesec · capacity=100, initial=100, direct=0.076, runoff=0.75, snow_temp=-10, rain_temp=3.3, melt=0.5 · Čadro (2019), §5.1.2.2, 15",True,"[11, 225, 1898, 29]",snimci/ekran_1920_100_ba/rezultati.png
+ba,rezultati,ProjectWindow,QTableWidget,9,,,True,"[11, 260, 1898, 809]",snimci/ekran_1920_100_ba/rezultati.png
+ba,rezultati,ProjectWindow,QAbstractButton,10,,,True,"[12, 261, 37, 30]",snimci/ekran_1920_100_ba/rezultati.png
+ba,izvoz,QFileDialog,QLabel,0,,Folder,True,"[630, 287, 147, 48]",snimci/ekran_1920_100_ba/izvoz.png
+ba,izvoz,QFileDialog,QComboBox,1,,/var/tmp/srcletQA-a47zrg0m/ekran_1920_100_ba_vo8cjdnl/srclet/projects/Izgled ba,True,"[783, 287, 176, 48]",snimci/ekran_1920_100_ba/izvoz.png
+ba,izvoz,QFileDialog,QToolButton,2,,,True,"[965, 288, 46, 46]",snimci/ekran_1920_100_ba/izvoz.png
+ba,izvoz,QFileDialog,QToolButton,3,,,False,"[1017, 288, 46, 46]",snimci/ekran_1920_100_ba/izvoz.png
+ba,izvoz,QFileDialog,QToolButton,4,,,True,"[1069, 288, 46, 46]",snimci/ekran_1920_100_ba/izvoz.png
+ba,izvoz,QFileDialog,QToolButton,5,,,True,"[1121, 288, 46, 46]",snimci/ekran_1920_100_ba/izvoz.png
+ba,izvoz,QFileDialog,QToolButton,6,,,True,"[1173, 288, 46, 46]",snimci/ekran_1920_100_ba/izvoz.png
+ba,izvoz,QFileDialog,QToolButton,7,,,True,"[1225, 288, 46, 46]",snimci/ekran_1920_100_ba/izvoz.png
+ba,izvoz,QFileDialog,QLabel,8,,&Naziv datoteke,True,"[630, 647, 147, 46]",snimci/ekran_1920_100_ba/izvoz.png
+ba,izvoz,QFileDialog,QLineEdit,9,,results.xlsx,True,"[783, 647, 357, 46]",snimci/ekran_1920_100_ba/izvoz.png
+ba,izvoz,QFileDialog,QPushButton,10,,&Sačuvaj,True,"[1146, 647, 125, 37]",snimci/ekran_1920_100_ba/izvoz.png
+ba,izvoz,QFileDialog,QPushButton,11,,Odustani,True,"[1146, 690, 125, 37]",snimci/ekran_1920_100_ba/izvoz.png
+ba,izvoz,QFileDialog,QLabel,12,,Vrsta datoteke,True,"[630, 701, 147, 29]",snimci/ekran_1920_100_ba/izvoz.png
+ba,izvoz,QFileDialog,QComboBox,13,,Excel (*.xlsx),True,"[783, 699, 357, 34]",snimci/ekran_1920_100_ba/izvoz.png
+ba,brisanje,QMessageBox,QLabel,0,,,True,"[843, 473, 48, 48]",snimci/ekran_1920_100_ba/brisanje.png
+ba,brisanje,QMessageBox,QLabel,1,,Obrisati projekat,True,"[910, 473, 166, 29]",snimci/ekran_1920_100_ba/brisanje.png
+ba,brisanje,QMessageBox,QPushButton,2,Yes,Da,True,"[910, 527, 80, 37]",snimci/ekran_1920_100_ba/brisanje.png
+ba,brisanje,QMessageBox,QPushButton,3,No,Ne,True,"[996, 527, 80, 37]",snimci/ekran_1920_100_ba/brisanje.png
+ba,+potvrda-parametra,QMessageBox,QLabel,0,,,True,"[770, 443, 48, 48]",snimci/dodatni_1920_ba/potvrda-parametra.png
+ba,+potvrda-parametra,QMessageBox,QLabel,1,,Obrisati odabrani parametar?,True,"[837, 443, 292, 29]",snimci/dodatni_1920_ba/potvrda-parametra.png
+ba,+potvrda-parametra,QMessageBox,QPushButton,2,,&Da,True,"[963, 497, 80, 37]",snimci/dodatni_1920_ba/potvrda-parametra.png
+ba,+potvrda-parametra,QMessageBox,QPushButton,3,,&Ne,True,"[1049, 497, 80, 37]",snimci/dodatni_1920_ba/potvrda-parametra.png
+ba,+primjer,QFileDialog,QLabel,0,,Folder,True,"[629, 265, 147, 48]",snimci/dodatni_1920_ba/primjer.png
+ba,+primjer,QFileDialog,QComboBox,1,,/var/tmp/srcletQA-a47zrg0m/dodatni_1920_ba_kg45sl_h/srclet,True,"[782, 265, 176, 48]",snimci/dodatni_1920_ba/primjer.png
+ba,+primjer,QFileDialog,QToolButton,2,,,False,"[964, 266, 46, 46]",snimci/dodatni_1920_ba/primjer.png
+ba,+primjer,QFileDialog,QToolButton,3,,,False,"[1016, 266, 46, 46]",snimci/dodatni_1920_ba/primjer.png
+ba,+primjer,QFileDialog,QToolButton,4,,,True,"[1068, 266, 46, 46]",snimci/dodatni_1920_ba/primjer.png
+ba,+primjer,QFileDialog,QToolButton,5,,,True,"[1120, 266, 46, 46]",snimci/dodatni_1920_ba/primjer.png
+ba,+primjer,QFileDialog,QToolButton,6,,,True,"[1172, 266, 46, 46]",snimci/dodatni_1920_ba/primjer.png
+ba,+primjer,QFileDialog,QToolButton,7,,,True,"[1224, 266, 46, 46]",snimci/dodatni_1920_ba/primjer.png
+ba,+primjer,QFileDialog,QLabel,8,,&Naziv datoteke,True,"[629, 625, 147, 46]",snimci/dodatni_1920_ba/primjer.png
+ba,+primjer,QFileDialog,QLineEdit,9,,q24.csv,True,"[782, 625, 357, 46]",snimci/dodatni_1920_ba/primjer.png
+ba,+primjer,QFileDialog,QPushButton,10,,&Sačuvaj,True,"[1145, 625, 125, 37]",snimci/dodatni_1920_ba/primjer.png
+ba,+primjer,QFileDialog,QPushButton,11,,Odustani,True,"[1145, 668, 125, 37]",snimci/dodatni_1920_ba/primjer.png
+ba,+primjer,QFileDialog,QLabel,12,,Vrsta datoteke,True,"[629, 679, 147, 29]",snimci/dodatni_1920_ba/primjer.png
+ba,+primjer,QFileDialog,QComboBox,13,,CSV (*.csv),True,"[782, 677, 357, 34]",snimci/dodatni_1920_ba/primjer.png
+ba,+potvrda-metode,QMessageBox,QLabel,0,,,True,"[779, 443, 48, 48]",snimci/dodatni_1920_ba/potvrda-metode.png
+ba,+potvrda-metode,QMessageBox,QLabel,1,,Obrisati odabranu metodu?,True,"[846, 443, 273, 29]",snimci/dodatni_1920_ba/potvrda-metode.png
+ba,+potvrda-metode,QMessageBox,QPushButton,2,,&Da,True,"[953, 497, 80, 37]",snimci/dodatni_1920_ba/potvrda-metode.png
+ba,+potvrda-metode,QMessageBox,QPushButton,3,,&Ne,True,"[1039, 497, 80, 37]",snimci/dodatni_1920_ba/potvrda-metode.png
+ba,+vanjski,QFileDialog,QLabel,0,,Folder,True,"[640, 317, 144, 48]",snimci/dodatni_1920_ba/vanjski.png
+ba,+vanjski,QFileDialog,QComboBox,1,,/var/tmp/srcletQA-a47zrg0m/dodatni_1920_ba_kg45sl_h/srclet,True,"[790, 317, 179, 48]",snimci/dodatni_1920_ba/vanjski.png
+ba,+vanjski,QFileDialog,QToolButton,2,,,False,"[975, 318, 46, 46]",snimci/dodatni_1920_ba/vanjski.png
+ba,+vanjski,QFileDialog,QToolButton,3,,,False,"[1027, 318, 46, 46]",snimci/dodatni_1920_ba/vanjski.png
+ba,+vanjski,QFileDialog,QToolButton,4,,,True,"[1079, 318, 46, 46]",snimci/dodatni_1920_ba/vanjski.png
+ba,+vanjski,QFileDialog,QToolButton,5,,,True,"[1131, 318, 46, 46]",snimci/dodatni_1920_ba/vanjski.png
+ba,+vanjski,QFileDialog,QToolButton,6,,,True,"[1183, 318, 46, 46]",snimci/dodatni_1920_ba/vanjski.png
+ba,+vanjski,QFileDialog,QToolButton,7,,,True,"[1235, 318, 46, 46]",snimci/dodatni_1920_ba/vanjski.png
+ba,+vanjski,QFileDialog,QLabel,8,,Folder,True,"[640, 677, 144, 46]",snimci/dodatni_1920_ba/vanjski.png
+ba,+vanjski,QFileDialog,QLineEdit,9,,,True,"[790, 677, 360, 46]",snimci/dodatni_1920_ba/vanjski.png
+ba,+vanjski,QFileDialog,QPushButton,10,,Odaberi,True,"[1156, 677, 125, 37]",snimci/dodatni_1920_ba/vanjski.png
+ba,+vanjski,QFileDialog,QPushButton,11,,Odustani,True,"[1156, 720, 125, 37]",snimci/dodatni_1920_ba/vanjski.png
+ba,+vanjski,QFileDialog,QLabel,12,,Vrsta datoteke,True,"[640, 731, 144, 29]",snimci/dodatni_1920_ba/vanjski.png
+ba,+vanjski,QFileDialog,QComboBox,13,,Directories,True,"[790, 729, 360, 34]",snimci/dodatni_1920_ba/vanjski.png
+ba,+upozorenje,QMessageBox,QLabel,0,,,True,"[721, 458, 48, 48]",snimci/dodatni_1920_ba/upozorenje.png
+ba,+upozorenje,QMessageBox,QLabel,1,,[Errno 2] No such file or directory: '/var/tmp/srcletQA-a47zrg0m/dodatni_1920_ba_kg45sl_h/srclet/prazan/data.json',True,"[788, 458, 411, 116]",snimci/dodatni_1920_ba/upozorenje.png
+ba,+upozorenje,QMessageBox,QPushButton,2,,OK,True,"[1119, 586, 80, 37]",snimci/dodatni_1920_ba/upozorenje.png
+ba,+prepisivanje,QMessageBox,QLabel,0,,,True,"[768, 435, 48, 48]",snimci/dodatni_1920_ba/prepisivanje.png
+ba,+prepisivanje,QMessageBox,QLabel,1,,"ponavljanje.csv already exists.
+Do you want to replace it?",True,"[835, 435, 295, 58]",snimci/dodatni_1920_ba/prepisivanje.png
+ba,+prepisivanje,QMessageBox,QPushButton,2,,&Da,True,"[964, 505, 80, 37]",snimci/dodatni_1920_ba/prepisivanje.png
+ba,+prepisivanje,QMessageBox,QPushButton,3,,&Ne,True,"[1050, 505, 80, 37]",snimci/dodatni_1920_ba/prepisivanje.png
+ba,+meni-zatvori-0,QMenu,QMenu,0,File,,True,"[6, 52, 177, 34]",snimci/dodatni_1920_ba/meni-zatvori-0.png
+en,glavni,MainWindow,QLabel,0,,,True,"[560, 464, 800, 204]",snimci/ekran_1920_100_en/glavni.png
+en,meni-datoteka-0,QMenu,QMenu,0,&File,,True,"[6, 52, 226, 90]",snimci/ekran_1920_100_en/meni-datoteka-0.png
+en,postavke,SettingsWindow,QLabel,0,Menu font size,Menu font size,True,"[12, 33, 146, 34]",snimci/ekran_1920_100_en/postavke.png
+en,postavke,SettingsWindow,QComboBox,1,,Medium,True,"[164, 33, 108, 34]",snimci/ekran_1920_100_en/postavke.png
+en,postavke,SettingsWindow,QLabel,2,Text font size,Text font size,True,"[12, 73, 129, 34]",snimci/ekran_1920_100_en/postavke.png
+en,postavke,SettingsWindow,QComboBox,3,,Large,True,"[164, 73, 108, 34]",snimci/ekran_1920_100_en/postavke.png
+en,postavke,SettingsWindow,QLabel,4,Input font size,Input font size,True,"[12, 113, 143, 34]",snimci/ekran_1920_100_en/postavke.png
+en,postavke,SettingsWindow,QComboBox,5,,Medium,True,"[164, 113, 108, 34]",snimci/ekran_1920_100_en/postavke.png
+en,postavke,SettingsWindow,QLabel,6,Icon size,Icon size,True,"[12, 153, 86, 47]",snimci/ekran_1920_100_en/postavke.png
+en,postavke,SettingsWindow,QLineEdit,7,,40 px,True,"[167, 156, 88, 41]",snimci/ekran_1920_100_en/postavke.png
+en,postavke,SettingsWindow,QLabel,8,Language,Language,True,"[12, 206, 99, 34]",snimci/ekran_1920_100_en/postavke.png
+en,postavke,SettingsWindow,LanguagePicker,9,,English,True,"[164, 206, 108, 34]",snimci/ekran_1920_100_en/postavke.png
+en,postavke,SettingsWindow,QPushButton,10,Close,Close,True,"[12, 246, 260, 37]",snimci/ekran_1920_100_en/postavke.png
+en,meni-projekat-0,QMenu,QMenu,0,&Project,,True,"[51, 52, 388, 88]",snimci/ekran_1920_100_en/meni-projekat-0.png
+en,otvori,OpenProjectWindow,QGroupBox,0,Select project from the list:,Select project from the list:,True,"[572, 323, 350, 247]",snimci/ekran_1920_100_en/otvori.png
+en,otvori,OpenProjectWindow,QListWidget,1,,,True,"[584, 366, 326, 192]",snimci/ekran_1920_100_en/otvori.png
+en,otvori,OpenProjectWindow,QGroupBox,2,Short project description:,Short project description:,True,"[928, 323, 422, 247]",snimci/ekran_1920_100_en/otvori.png
+en,otvori,OpenProjectWindow,QLabel,3,,,True,"[940, 366, 398, 192]",snimci/ekran_1920_100_en/otvori.png
+en,otvori,OpenProjectWindow,QGroupBox,4,Do something with selected project...,Do something with selected project...,True,"[572, 576, 778, 225]",snimci/ekran_1920_100_en/otvori.png
+en,otvori,OpenProjectWindow,QPushButton,5,Open selected project...,Open selected project...,True,"[584, 619, 754, 37]",snimci/ekran_1920_100_en/otvori.png
+en,otvori,OpenProjectWindow,QPushButton,6,Open folder…,Open folder…,True,"[584, 662, 754, 37]",snimci/ekran_1920_100_en/otvori.png
+en,otvori,OpenProjectWindow,QPushButton,7,Delete selected project...,Delete selected project...,True,"[584, 705, 754, 37]",snimci/ekran_1920_100_en/otvori.png
+en,otvori,OpenProjectWindow,QPushButton,8,Cancel,Cancel,True,"[584, 748, 754, 37]",snimci/ekran_1920_100_en/otvori.png
+en,meni-pomoc-0,QMenu,QMenu,0,&Help,,True,"[235, 52, 260, 88]",snimci/ekran_1920_100_en/meni-pomoc-0.png
+en,o-programu-0,AboutWindow,QTabWidget,0,,,True,"[570, 271, 782, 582]",snimci/ekran_1920_100_en/o-programu-0.png
+en,o-programu-0,AboutWindow,QGroupBox,1,,,True,"[581, 320, 760, 522]",snimci/ekran_1920_100_en/o-programu-0.png
+en,o-programu-0,AboutWindow,QLabel,2,,,True,"[593, 335, 736, 178]",snimci/ekran_1920_100_en/o-programu-0.png
+en,o-programu-0,AboutWindow,QLabel,3,Version:,Version:,True,"[593, 519, 80, 29]",snimci/ekran_1920_100_en/o-programu-0.png
+en,o-programu-0,AboutWindow,QLabel,4,1.0,1.0,True,"[739, 519, 590, 29]",snimci/ekran_1920_100_en/o-programu-0.png
+en,o-programu-0,AboutWindow,QLabel,5,Released:,Released:,True,"[593, 554, 95, 29]",snimci/ekran_1920_100_en/o-programu-0.png
+en,o-programu-0,AboutWindow,QLabel,6,October 2022,October 2022,True,"[739, 554, 590, 29]",snimci/ekran_1920_100_en/o-programu-0.png
+en,o-programu-0,AboutWindow,QLabel,7,Developed by:,Developed by:,True,"[593, 589, 140, 29]",snimci/ekran_1920_100_en/o-programu-0.png
+en,o-programu-0,AboutWindow,QLabel,8,"Sabrija Čadro, Mirza Uzunović","Sabrija Čadro, Mirza Uzunović",True,"[739, 589, 590, 29]",snimci/ekran_1920_100_en/o-programu-0.png
+en,o-programu-0,AboutWindow,QLabel,9,Contact:,Contact:,True,"[593, 624, 82, 29]",snimci/ekran_1920_100_en/o-programu-0.png
+en,o-programu-0,AboutWindow,QLabel,10,meet.jeanmonnet@gmail.com,meet.jeanmonnet@gmail.com,True,"[739, 624, 590, 29]",snimci/ekran_1920_100_en/o-programu-0.png
+en,o-programu-0,AboutWindow,QLabel,11,Web:,Web:,True,"[593, 659, 50, 29]",snimci/ekran_1920_100_en/o-programu-0.png
+en,o-programu-0,AboutWindow,QLabel,12,https://meet.motherlandia.org/srclet/,https://meet.motherlandia.org/srclet/,True,"[739, 659, 590, 29]",snimci/ekran_1920_100_en/o-programu-0.png
+en,o-programu-1,AboutWindow,QTabWidget,0,,,True,"[570, 271, 782, 582]",snimci/ekran_1920_100_en/o-programu-1.png
+en,o-programu-1,AboutWindow,QGroupBox,1,,,True,"[581, 320, 760, 522]",snimci/ekran_1920_100_en/o-programu-1.png
+en,o-programu-1,AboutWindow,QLabel,2,,,True,"[593, 335, 736, 119]",snimci/ekran_1920_100_en/o-programu-1.png
+en,o-programu-1,AboutWindow,QLabel,3,SRCLET 1.0 was developed as part of Jean Monnet project Modern techniques to ensure environmental sustainability in Eastern Europe - MEET (Project Reference: 621118-EPP-1-2020-1-BA-EPPJMO-MODULE) with the support of the Erasmus+ Programme of the European Union.,SRCLET 1.0 was developed as part of Jean Monnet project Modern techniques to ensure environmental sustainability in Eastern Europe - MEET (Project Reference: 621118-EPP-1-2020-1-BA-EPPJMO-MODULE) with the support of the Erasmus+ Programme of the European Union.,True,"[593, 460, 736, 120]",snimci/ekran_1920_100_en/o-programu-1.png
+en,o-programu-1,AboutWindow,QLabel,4,"Authors: Sabrija Čadro and Mirza Uzunović, University of Sarajevo (https://www.unsa.ba/), Faculty of Agriculture and Food scenes (https://www.ppf.unsa.ba/), Bosnia and Herzegovina","Authors: Sabrija Čadro and Mirza Uzunović, University of Sarajevo (https://www.unsa.ba/), Faculty of Agriculture and Food Sciences (https://www.ppf.unsa.ba/), Bosnia and Herzegovina",True,"[593, 586, 736, 119]",snimci/ekran_1920_100_en/o-programu-1.png
+en,o-programu-1,AboutWindow,QLabel,5,"Procedures, methods, algorithms and documentation were developed and/or tested by Mirza Uzunović, Sabrija Čadro, Ognjen Žurovec, Monika Marković and Milan Gocić.","Procedures, methods, algorithms and documentation were developed and/or tested by Mirza Uzunović, Sabrija Čadro, Ognjen Žurovec, Monika Marković and Milan Gocić.",True,"[593, 711, 736, 119]",snimci/ekran_1920_100_en/o-programu-1.png
+en,o-programu-2,AboutWindow,QTabWidget,0,,,True,"[570, 271, 782, 582]",snimci/ekran_1920_100_en/o-programu-2.png
+en,o-programu-2,AboutWindow,QGroupBox,1,,,True,"[581, 320, 760, 522]",snimci/ekran_1920_100_en/o-programu-2.png
+en,o-programu-2,AboutWindow,QLabel,2,All rights reserved.,All rights reserved.,True,"[593, 335, 736, 66]",snimci/ekran_1920_100_en/o-programu-2.png
+en,o-programu-2,AboutWindow,QLabel,3,"Reproduction and dissemination of material related to this computer software for educational, research or other non-commercial purposes are authorized without any prior written permission from the copyright holders provided the source is fully acknowledged.","Reproduction and dissemination of material related to this computer software for educational, research or other non-commercial purposes are authorized without any prior written permission from the copyright holders provided the source is fully acknowledged.",True,"[593, 407, 736, 116]",snimci/ekran_1920_100_en/o-programu-2.png
+en,o-programu-2,AboutWindow,QLabel,4,"The authors hope that this software tool, with God's help, will be useful to all people.","The authors hope that this software tool, with God's help, will be useful to all people.",True,"[593, 529, 736, 65]",snimci/ekran_1920_100_en/o-programu-2.png
+en,o-programu-2,AboutWindow,QLabel,5,Reproduction of material in this information product for resale or other commercial purposes is prohibited without written permission of the copyright holders.,Reproduction of material in this information product for resale or other commercial purposes is prohibited without written permission of the copyright holders.,True,"[593, 600, 736, 87]",snimci/ekran_1920_100_en/o-programu-2.png
+en,o-programu-2,AboutWindow,QLabel,6,Applications for such permission should be addressed to the softwere developer Mirza Uzunović by e-mail meet.jeanmonnet@gmail.com,Applications for such permission should be addressed to the software developer Mirza Uzunović by e-mail meet.jeanmonnet@gmail.com,True,"[593, 693, 736, 66]",snimci/ekran_1920_100_en/o-programu-2.png
+en,o-programu-2,AboutWindow,QLabel,7,Authors [2022],Authors [2022],True,"[593, 765, 736, 65]",snimci/ekran_1920_100_en/o-programu-2.png
+en,o-programu-3,AboutWindow,QTabWidget,0,,,True,"[570, 271, 782, 582]",snimci/ekran_1920_100_en/o-programu-3.png
+en,o-programu-3,AboutWindow,QGroupBox,1,,,True,"[581, 320, 760, 522]",snimci/ekran_1920_100_en/o-programu-3.png
+en,o-programu-3,AboutWindow,QLabel,2,Authors decline all responsibility for errors or deficiencies in the database or in the files and documents that come with the SRCLET softwere.,Authors decline all responsibility for errors or deficiencies in the database or in the files and documents that come with the SRCLET software.,True,"[593, 335, 736, 161]",snimci/ekran_1920_100_en/o-programu-3.png
+en,o-programu-3,AboutWindow,QLabel,3,"Authors also declines any responsibility for updating the data and assumes no responsibility for errors and omissions in the data provided. Users are, however, kindly asked to report any errors or deficiencies at: meet.jeanmonnet@gmail.com.","The authors also decline any responsibility for updating the data and assume no responsibility for errors and omissions in the data provided. Users are, however, kindly asked to report any errors or deficiencies at: meet.jeanmonnet@gmail.com.",True,"[593, 502, 736, 161]",snimci/ekran_1920_100_en/o-programu-3.png
+en,o-programu-3,AboutWindow,QLabel,4,"The European Commission support for the production of this prodact does not constitute an endorsement of the contents which reflects the views only of the authors, and the Commission cannot be held responsible for any use which may be made of the information contained therein.","The European Commission support for the production of this product does not constitute an endorsement of the contents which reflects the views only of the authors, and the Commission cannot be held responsible for any use which may be made of the information contained therein.",True,"[593, 669, 736, 161]",snimci/ekran_1920_100_en/o-programu-3.png
+en,uputstvo,ManualWindow,QLabel,0,,"Video guide · <a href=""https://www.youtube.com/watch?v=ECTLzJow1Wo&amp;list=PLBO2iP5zSYD7CbGOXEnMsUoWSkyxRsXTd"">https://www.youtube.com/watch?v=ECTLzJow1Wo&amp;list=PLBO2iP5zSYD7CbGOXEnMsUoWSkyxRsXTd</a>",True,"[12, 723, 1058, 58]",snimci/ekran_1920_100_en/uputstvo.png
+en,meni-osnovni-0,QMenu,QMenu,0,&Customize,,True,"[127, 52, 199, 88]",snimci/ekran_1920_100_en/meni-osnovni-0.png
+en,meni-osnovni-1,QMenu,QMenu,0,&Parameters,,True,"[324, 52, 396, 88]",snimci/ekran_1920_100_en/meni-osnovni-1.png
+en,osnovni,ParameterCatalog,QListWidget,0,,,True,"[561, 286, 386, 448]",snimci/ekran_1920_100_en/osnovni.png
+en,osnovni,ParameterCatalog,QLabel,1,Name,Name,True,"[953, 286, 60, 46]",snimci/ekran_1920_100_en/osnovni.png
+en,osnovni,ParameterCatalog,QLineEdit,2,,Water deficit,True,"[1072, 286, 267, 46]",snimci/ekran_1920_100_en/osnovni.png
+en,osnovni,ParameterCatalog,QLabel,3,Symbol,Symbol,True,"[953, 338, 73, 46]",snimci/ekran_1920_100_en/osnovni.png
+en,osnovni,ParameterCatalog,QLineEdit,4,,Deficit,True,"[1072, 338, 267, 46]",snimci/ekran_1920_100_en/osnovni.png
+en,osnovni,ParameterCatalog,QLabel,5,Unit,Unit,True,"[953, 390, 42, 46]",snimci/ekran_1920_100_en/osnovni.png
+en,osnovni,ParameterCatalog,QLineEdit,6,,mm/month,True,"[1072, 390, 267, 46]",snimci/ekran_1920_100_en/osnovni.png
+en,osnovni,ParameterCatalog,QLabel,7,Description,Description,True,"[953, 442, 113, 46]",snimci/ekran_1920_100_en/osnovni.png
+en,osnovni,ParameterCatalog,QLineEdit,8,,Water deficit,True,"[1072, 442, 267, 46]",snimci/ekran_1920_100_en/osnovni.png
+en,osnovni,ParameterCatalog,QLabel,9,Category,Category,True,"[953, 494, 90, 34]",snimci/ekran_1920_100_en/osnovni.png
+en,osnovni,ParameterCatalog,QComboBox,10,,Rain,True,"[1072, 494, 267, 34]",snimci/ekran_1920_100_en/osnovni.png
+en,osnovni,ParameterCatalog,QPushButton,11,New parameter,New parameter,True,"[953, 534, 386, 37]",snimci/ekran_1920_100_en/osnovni.png
+en,osnovni,ParameterCatalog,QPushButton,12,Save changes,Save changes,True,"[953, 577, 386, 37]",snimci/ekran_1920_100_en/osnovni.png
+en,osnovni,ParameterCatalog,QPushButton,13,Delete selected parameter,Delete selected parameter,True,"[953, 620, 386, 37]",snimci/ekran_1920_100_en/osnovni.png
+en,osnovni,ParameterCatalog,QPushButton,14,Close,Close,True,"[953, 663, 386, 37]",snimci/ekran_1920_100_en/osnovni.png
+en,osnovni,ParameterCatalog,QLabel,15,,,True,"[953, 706, 386, 28]",snimci/ekran_1920_100_en/osnovni.png
+en,meni-promjenjivi-0,QMenu,QMenu,0,&Customize,,True,"[127, 52, 199, 88]",snimci/ekran_1920_100_en/meni-promjenjivi-0.png
+en,meni-promjenjivi-1,QMenu,QMenu,0,&Parameters,,True,"[324, 52, 396, 88]",snimci/ekran_1920_100_en/meni-promjenjivi-1.png
+en,promjenjivi,ParameterCatalog,QListWidget,0,,,True,"[561, 260, 386, 500]",snimci/ekran_1920_100_en/promjenjivi.png
+en,promjenjivi,ParameterCatalog,QLabel,1,Name,Name,True,"[953, 260, 60, 46]",snimci/ekran_1920_100_en/promjenjivi.png
+en,promjenjivi,ParameterCatalog,QLineEdit,2,,Ångström aₛ,True,"[1090, 260, 249, 46]",snimci/ekran_1920_100_en/promjenjivi.png
+en,promjenjivi,ParameterCatalog,QLabel,3,Symbol,Symbol,True,"[953, 312, 73, 46]",snimci/ekran_1920_100_en/promjenjivi.png
+en,promjenjivi,ParameterCatalog,QLineEdit,4,,as,True,"[1090, 312, 249, 46]",snimci/ekran_1920_100_en/promjenjivi.png
+en,promjenjivi,ParameterCatalog,QLabel,5,Unit,Unit,True,"[953, 364, 42, 46]",snimci/ekran_1920_100_en/promjenjivi.png
+en,promjenjivi,ParameterCatalog,QLineEdit,6,,,True,"[1090, 364, 249, 46]",snimci/ekran_1920_100_en/promjenjivi.png
+en,promjenjivi,ParameterCatalog,QLabel,7,Description,Description,True,"[953, 416, 113, 46]",snimci/ekran_1920_100_en/promjenjivi.png
+en,promjenjivi,ParameterCatalog,QLineEdit,8,,Ångström aₛ,True,"[1090, 416, 249, 46]",snimci/ekran_1920_100_en/promjenjivi.png
+en,promjenjivi,ParameterCatalog,QLabel,9,Default value,Default value,True,"[953, 468, 131, 46]",snimci/ekran_1920_100_en/promjenjivi.png
+en,promjenjivi,ParameterCatalog,QLineEdit,10,,0.25,True,"[1090, 468, 249, 46]",snimci/ekran_1920_100_en/promjenjivi.png
+en,promjenjivi,ParameterCatalog,QLabel,11,Category,Category,True,"[953, 520, 90, 34]",snimci/ekran_1920_100_en/promjenjivi.png
+en,promjenjivi,ParameterCatalog,QComboBox,12,,ET0,True,"[1090, 520, 249, 34]",snimci/ekran_1920_100_en/promjenjivi.png
+en,promjenjivi,ParameterCatalog,QPushButton,13,New parameter,New parameter,True,"[953, 560, 386, 37]",snimci/ekran_1920_100_en/promjenjivi.png
+en,promjenjivi,ParameterCatalog,QPushButton,14,Save changes,Save changes,True,"[953, 603, 386, 37]",snimci/ekran_1920_100_en/promjenjivi.png
+en,promjenjivi,ParameterCatalog,QPushButton,15,Delete selected parameter,Delete selected parameter,True,"[953, 646, 386, 37]",snimci/ekran_1920_100_en/promjenjivi.png
+en,promjenjivi,ParameterCatalog,QPushButton,16,Close,Close,True,"[953, 689, 386, 37]",snimci/ekran_1920_100_en/promjenjivi.png
+en,promjenjivi,ParameterCatalog,QLabel,17,,,True,"[953, 732, 386, 28]",snimci/ekran_1920_100_en/promjenjivi.png
+en,meni-metode-0,QMenu,QMenu,0,&Customize,,True,"[127, 52, 199, 88]",snimci/ekran_1920_100_en/meni-metode-0.png
+en,meni-metode-1,QMenu,QMenu,0,&Methods,,True,"[324, 96, 408, 132]",snimci/ekran_1920_100_en/meni-metode-1.png
+en,katalog,MethodCatalog,QComboBox,0,,All methods,True,"[460, 147, 283, 34]",snimci/ekran_1920_100_en/katalog.png
+en,katalog,MethodCatalog,QListWidget,1,,,True,"[460, 187, 283, 558]",snimci/ekran_1920_100_en/katalog.png
+en,katalog,MethodCatalog,QPushButton,2,New method,New method,True,"[460, 751, 283, 37]",snimci/ekran_1920_100_en/katalog.png
+en,katalog,MethodCatalog,QPushButton,3,Duplicate method,Duplicate method,True,"[460, 794, 283, 37]",snimci/ekran_1920_100_en/katalog.png
+en,katalog,MethodCatalog,QPushButton,4,Delete selected method,Delete selected method,True,"[460, 837, 283, 37]",snimci/ekran_1920_100_en/katalog.png
+en,katalog,MethodCatalog,QLabel,5,Name,Name,True,"[749, 147, 60, 46]",snimci/ekran_1920_100_en/katalog.png
+en,katalog,MethodCatalog,QLineEdit,6,,Irrigation hydromodule,True,"[931, 147, 510, 46]",snimci/ekran_1920_100_en/katalog.png
+en,katalog,MethodCatalog,QLabel,7,Symbol,Symbol,True,"[749, 199, 73, 46]",snimci/ekran_1920_100_en/katalog.png
+en,katalog,MethodCatalog,QLineEdit,8,,q24,True,"[931, 199, 510, 46]",snimci/ekran_1920_100_en/katalog.png
+en,katalog,MethodCatalog,QLabel,9,Unit,Unit,True,"[749, 251, 42, 46]",snimci/ekran_1920_100_en/katalog.png
+en,katalog,MethodCatalog,QLineEdit,10,,L/s/ha,True,"[931, 251, 510, 46]",snimci/ekran_1920_100_en/katalog.png
+en,katalog,MethodCatalog,QLabel,11,Output,Output,True,"[749, 303, 71, 46]",snimci/ekran_1920_100_en/katalog.png
+en,katalog,MethodCatalog,QLineEdit,12,,q24,True,"[931, 303, 510, 46]",snimci/ekran_1920_100_en/katalog.png
+en,katalog,MethodCatalog,QLabel,13,Description,Description,True,"[749, 355, 113, 46]",snimci/ekran_1920_100_en/katalog.png
+en,katalog,MethodCatalog,QLineEdit,14,,"Čadro (2019), §5.1.2.3, (37)",True,"[931, 355, 510, 46]",snimci/ekran_1920_100_en/katalog.png
+en,katalog,MethodCatalog,QLabel,15,Method group,Method group,True,"[749, 407, 143, 34]",snimci/ekran_1920_100_en/katalog.png
+en,katalog,MethodCatalog,QComboBox,16,,Irrigation hydromodule,True,"[931, 407, 510, 34]",snimci/ekran_1920_100_en/katalog.png
+en,katalog,MethodCatalog,QLabel,17,Input preparation,Input preparation,True,"[749, 447, 176, 34]",snimci/ekran_1920_100_en/katalog.png
+en,katalog,MethodCatalog,QComboBox,18,,Monthly inputs,True,"[931, 447, 510, 34]",snimci/ekran_1920_100_en/katalog.png
+en,katalog,MethodCatalog,QLabel,19,Distribution,Distribution,True,"[749, 487, 117, 34]",snimci/ekran_1920_100_en/katalog.png
+en,katalog,MethodCatalog,QComboBox,20,,Normal,False,"[931, 487, 510, 34]",snimci/ekran_1920_100_en/katalog.png
+en,katalog,MethodCatalog,QTabWidget,21,,,True,"[749, 527, 692, 270]",snimci/ekran_1920_100_en/katalog.png
+en,katalog,MethodCatalog,QLineEdit,22,,\frac{\left(10000\cdot D\right)}{\left(86400\cdot d\right)},True,"[760, 576, 670, 46]",snimci/ekran_1920_100_en/katalog.png
+en,katalog,MethodCatalog,QPushButton,23,Edit formula…,Edit formula…,True,"[760, 628, 670, 37]",snimci/ekran_1920_100_en/katalog.png
+en,katalog,MethodCatalog,QListWidget,24,,,True,"[760, 671, 670, 72]",snimci/ekran_1920_100_en/katalog.png
+en,katalog,MethodCatalog,QPushButton,25,Add formula step,Add formula step,True,"[760, 749, 219, 37]",snimci/ekran_1920_100_en/katalog.png
+en,katalog,MethodCatalog,QPushButton,26,Edit step,Edit step,True,"[985, 749, 220, 37]",snimci/ekran_1920_100_en/katalog.png
+en,katalog,MethodCatalog,QPushButton,27,Remove row,Remove row,True,"[1211, 749, 219, 37]",snimci/ekran_1920_100_en/katalog.png
+en,katalog,MethodCatalog,QLabel,28,,,True,"[749, 803, 692, 28]",snimci/ekran_1920_100_en/katalog.png
+en,katalog,MethodCatalog,QPushButton,29,Export example data…,Export example data…,True,"[749, 837, 235, 37]",snimci/ekran_1920_100_en/katalog.png
+en,katalog,MethodCatalog,QPushButton,30,Save changes,Save changes,True,"[990, 837, 223, 37]",snimci/ekran_1920_100_en/katalog.png
+en,katalog,MethodCatalog,QPushButton,31,Close,Close,True,"[1219, 837, 222, 37]",snimci/ekran_1920_100_en/katalog.png
+en,katalog-1,MethodCatalog,QComboBox,0,,All methods,True,"[460, 147, 283, 34]",snimci/ekran_1920_100_en/katalog-1.png
+en,katalog-1,MethodCatalog,QListWidget,1,,,True,"[460, 187, 283, 558]",snimci/ekran_1920_100_en/katalog-1.png
+en,katalog-1,MethodCatalog,QPushButton,2,New method,New method,True,"[460, 751, 283, 37]",snimci/ekran_1920_100_en/katalog-1.png
+en,katalog-1,MethodCatalog,QPushButton,3,Duplicate method,Duplicate method,True,"[460, 794, 283, 37]",snimci/ekran_1920_100_en/katalog-1.png
+en,katalog-1,MethodCatalog,QPushButton,4,Delete selected method,Delete selected method,True,"[460, 837, 283, 37]",snimci/ekran_1920_100_en/katalog-1.png
+en,katalog-1,MethodCatalog,QLabel,5,Name,Name,True,"[749, 147, 60, 46]",snimci/ekran_1920_100_en/katalog-1.png
+en,katalog-1,MethodCatalog,QLineEdit,6,,Irrigation hydromodule,True,"[931, 147, 510, 46]",snimci/ekran_1920_100_en/katalog-1.png
+en,katalog-1,MethodCatalog,QLabel,7,Symbol,Symbol,True,"[749, 199, 73, 46]",snimci/ekran_1920_100_en/katalog-1.png
+en,katalog-1,MethodCatalog,QLineEdit,8,,q24,True,"[931, 199, 510, 46]",snimci/ekran_1920_100_en/katalog-1.png
+en,katalog-1,MethodCatalog,QLabel,9,Unit,Unit,True,"[749, 251, 42, 46]",snimci/ekran_1920_100_en/katalog-1.png
+en,katalog-1,MethodCatalog,QLineEdit,10,,L/s/ha,True,"[931, 251, 510, 46]",snimci/ekran_1920_100_en/katalog-1.png
+en,katalog-1,MethodCatalog,QLabel,11,Output,Output,True,"[749, 303, 71, 46]",snimci/ekran_1920_100_en/katalog-1.png
+en,katalog-1,MethodCatalog,QLineEdit,12,,q24,True,"[931, 303, 510, 46]",snimci/ekran_1920_100_en/katalog-1.png
+en,katalog-1,MethodCatalog,QLabel,13,Description,Description,True,"[749, 355, 113, 46]",snimci/ekran_1920_100_en/katalog-1.png
+en,katalog-1,MethodCatalog,QLineEdit,14,,"Čadro (2019), §5.1.2.3, (37)",True,"[931, 355, 510, 46]",snimci/ekran_1920_100_en/katalog-1.png
+en,katalog-1,MethodCatalog,QLabel,15,Method group,Method group,True,"[749, 407, 143, 34]",snimci/ekran_1920_100_en/katalog-1.png
+en,katalog-1,MethodCatalog,QComboBox,16,,Irrigation hydromodule,True,"[931, 407, 510, 34]",snimci/ekran_1920_100_en/katalog-1.png
+en,katalog-1,MethodCatalog,QLabel,17,Input preparation,Input preparation,True,"[749, 447, 176, 34]",snimci/ekran_1920_100_en/katalog-1.png
+en,katalog-1,MethodCatalog,QComboBox,18,,Monthly inputs,True,"[931, 447, 510, 34]",snimci/ekran_1920_100_en/katalog-1.png
+en,katalog-1,MethodCatalog,QLabel,19,Distribution,Distribution,True,"[749, 487, 117, 34]",snimci/ekran_1920_100_en/katalog-1.png
+en,katalog-1,MethodCatalog,QComboBox,20,,Normal,False,"[931, 487, 510, 34]",snimci/ekran_1920_100_en/katalog-1.png
+en,katalog-1,MethodCatalog,QTabWidget,21,,,True,"[749, 527, 692, 270]",snimci/ekran_1920_100_en/katalog-1.png
+en,katalog-1,MethodCatalog,QTableWidget,22,,,True,"[760, 576, 670, 124]",snimci/ekran_1920_100_en/katalog-1.png
+en,katalog-1,MethodCatalog,QAbstractButton,23,,,True,"[761, 577, 0, 30]",snimci/ekran_1920_100_en/katalog-1.png
+en,katalog-1,MethodCatalog,QPushButton,24,Add row,Add row,True,"[760, 706, 332, 37]",snimci/ekran_1920_100_en/katalog-1.png
+en,katalog-1,MethodCatalog,QPushButton,25,Remove row,Remove row,True,"[1098, 706, 332, 37]",snimci/ekran_1920_100_en/katalog-1.png
+en,katalog-1,MethodCatalog,QComboBox,26,,as · Ångström aₛ,True,"[760, 750, 427, 34]",snimci/ekran_1920_100_en/katalog-1.png
+en,katalog-1,MethodCatalog,QPushButton,27,Use catalog coefficient,Use catalog coefficient,True,"[1193, 749, 237, 37]",snimci/ekran_1920_100_en/katalog-1.png
+en,katalog-1,MethodCatalog,QLabel,28,,,True,"[749, 803, 692, 28]",snimci/ekran_1920_100_en/katalog-1.png
+en,katalog-1,MethodCatalog,QPushButton,29,Export example data…,Export example data…,True,"[749, 837, 235, 37]",snimci/ekran_1920_100_en/katalog-1.png
+en,katalog-1,MethodCatalog,QPushButton,30,Save changes,Save changes,True,"[990, 837, 223, 37]",snimci/ekran_1920_100_en/katalog-1.png
+en,katalog-1,MethodCatalog,QPushButton,31,Close,Close,True,"[1219, 837, 222, 37]",snimci/ekran_1920_100_en/katalog-1.png
+en,katalog-2,MethodCatalog,QComboBox,0,,All methods,True,"[460, 147, 283, 34]",snimci/ekran_1920_100_en/katalog-2.png
+en,katalog-2,MethodCatalog,QListWidget,1,,,True,"[460, 187, 283, 558]",snimci/ekran_1920_100_en/katalog-2.png
+en,katalog-2,MethodCatalog,QPushButton,2,New method,New method,True,"[460, 751, 283, 37]",snimci/ekran_1920_100_en/katalog-2.png
+en,katalog-2,MethodCatalog,QPushButton,3,Duplicate method,Duplicate method,True,"[460, 794, 283, 37]",snimci/ekran_1920_100_en/katalog-2.png
+en,katalog-2,MethodCatalog,QPushButton,4,Delete selected method,Delete selected method,True,"[460, 837, 283, 37]",snimci/ekran_1920_100_en/katalog-2.png
+en,katalog-2,MethodCatalog,QLabel,5,Name,Name,True,"[749, 147, 60, 46]",snimci/ekran_1920_100_en/katalog-2.png
+en,katalog-2,MethodCatalog,QLineEdit,6,,Irrigation hydromodule,True,"[931, 147, 510, 46]",snimci/ekran_1920_100_en/katalog-2.png
+en,katalog-2,MethodCatalog,QLabel,7,Symbol,Symbol,True,"[749, 199, 73, 46]",snimci/ekran_1920_100_en/katalog-2.png
+en,katalog-2,MethodCatalog,QLineEdit,8,,q24,True,"[931, 199, 510, 46]",snimci/ekran_1920_100_en/katalog-2.png
+en,katalog-2,MethodCatalog,QLabel,9,Unit,Unit,True,"[749, 251, 42, 46]",snimci/ekran_1920_100_en/katalog-2.png
+en,katalog-2,MethodCatalog,QLineEdit,10,,L/s/ha,True,"[931, 251, 510, 46]",snimci/ekran_1920_100_en/katalog-2.png
+en,katalog-2,MethodCatalog,QLabel,11,Output,Output,True,"[749, 303, 71, 46]",snimci/ekran_1920_100_en/katalog-2.png
+en,katalog-2,MethodCatalog,QLineEdit,12,,q24,True,"[931, 303, 510, 46]",snimci/ekran_1920_100_en/katalog-2.png
+en,katalog-2,MethodCatalog,QLabel,13,Description,Description,True,"[749, 355, 113, 46]",snimci/ekran_1920_100_en/katalog-2.png
+en,katalog-2,MethodCatalog,QLineEdit,14,,"Čadro (2019), §5.1.2.3, (37)",True,"[931, 355, 510, 46]",snimci/ekran_1920_100_en/katalog-2.png
+en,katalog-2,MethodCatalog,QLabel,15,Method group,Method group,True,"[749, 407, 143, 34]",snimci/ekran_1920_100_en/katalog-2.png
+en,katalog-2,MethodCatalog,QComboBox,16,,Irrigation hydromodule,True,"[931, 407, 510, 34]",snimci/ekran_1920_100_en/katalog-2.png
+en,katalog-2,MethodCatalog,QLabel,17,Input preparation,Input preparation,True,"[749, 447, 176, 34]",snimci/ekran_1920_100_en/katalog-2.png
+en,katalog-2,MethodCatalog,QComboBox,18,,Monthly inputs,True,"[931, 447, 510, 34]",snimci/ekran_1920_100_en/katalog-2.png
+en,katalog-2,MethodCatalog,QLabel,19,Distribution,Distribution,True,"[749, 487, 117, 34]",snimci/ekran_1920_100_en/katalog-2.png
+en,katalog-2,MethodCatalog,QComboBox,20,,Normal,False,"[931, 487, 510, 34]",snimci/ekran_1920_100_en/katalog-2.png
+en,katalog-2,MethodCatalog,QTabWidget,21,,,True,"[749, 527, 692, 270]",snimci/ekran_1920_100_en/katalog-2.png
+en,katalog-2,MethodCatalog,QTableWidget,22,,,True,"[760, 576, 670, 167]",snimci/ekran_1920_100_en/katalog-2.png
+en,katalog-2,MethodCatalog,QAbstractButton,23,,,True,"[761, 577, 0, 30]",snimci/ekran_1920_100_en/katalog-2.png
+en,katalog-2,MethodCatalog,QPushButton,24,Add row,Add row,True,"[760, 749, 332, 37]",snimci/ekran_1920_100_en/katalog-2.png
+en,katalog-2,MethodCatalog,QPushButton,25,Remove row,Remove row,True,"[1098, 749, 332, 37]",snimci/ekran_1920_100_en/katalog-2.png
+en,katalog-2,MethodCatalog,QLabel,26,,,True,"[749, 803, 692, 28]",snimci/ekran_1920_100_en/katalog-2.png
+en,katalog-2,MethodCatalog,QPushButton,27,Export example data…,Export example data…,True,"[749, 837, 235, 37]",snimci/ekran_1920_100_en/katalog-2.png
+en,katalog-2,MethodCatalog,QPushButton,28,Save changes,Save changes,True,"[990, 837, 223, 37]",snimci/ekran_1920_100_en/katalog-2.png
+en,katalog-2,MethodCatalog,QPushButton,29,Close,Close,True,"[1219, 837, 222, 37]",snimci/ekran_1920_100_en/katalog-2.png
+en,katalog-3,MethodCatalog,QComboBox,0,,All methods,True,"[460, 147, 283, 34]",snimci/ekran_1920_100_en/katalog-3.png
+en,katalog-3,MethodCatalog,QListWidget,1,,,True,"[460, 187, 283, 558]",snimci/ekran_1920_100_en/katalog-3.png
+en,katalog-3,MethodCatalog,QPushButton,2,New method,New method,True,"[460, 751, 283, 37]",snimci/ekran_1920_100_en/katalog-3.png
+en,katalog-3,MethodCatalog,QPushButton,3,Duplicate method,Duplicate method,True,"[460, 794, 283, 37]",snimci/ekran_1920_100_en/katalog-3.png
+en,katalog-3,MethodCatalog,QPushButton,4,Delete selected method,Delete selected method,True,"[460, 837, 283, 37]",snimci/ekran_1920_100_en/katalog-3.png
+en,katalog-3,MethodCatalog,QLabel,5,Name,Name,True,"[749, 147, 60, 42]",snimci/ekran_1920_100_en/katalog-3.png
+en,katalog-3,MethodCatalog,QLineEdit,6,,Irrigation hydromodule,True,"[931, 147, 510, 42]",snimci/ekran_1920_100_en/katalog-3.png
+en,katalog-3,MethodCatalog,QLabel,7,Symbol,Symbol,True,"[749, 195, 73, 42]",snimci/ekran_1920_100_en/katalog-3.png
+en,katalog-3,MethodCatalog,QLineEdit,8,,q24,True,"[931, 195, 510, 42]",snimci/ekran_1920_100_en/katalog-3.png
+en,katalog-3,MethodCatalog,QLabel,9,Unit,Unit,True,"[749, 243, 42, 42]",snimci/ekran_1920_100_en/katalog-3.png
+en,katalog-3,MethodCatalog,QLineEdit,10,,L/s/ha,True,"[931, 243, 510, 42]",snimci/ekran_1920_100_en/katalog-3.png
+en,katalog-3,MethodCatalog,QLabel,11,Output,Output,True,"[749, 291, 71, 42]",snimci/ekran_1920_100_en/katalog-3.png
+en,katalog-3,MethodCatalog,QLineEdit,12,,q24,True,"[931, 291, 510, 42]",snimci/ekran_1920_100_en/katalog-3.png
+en,katalog-3,MethodCatalog,QLabel,13,Description,Description,True,"[749, 339, 113, 43]",snimci/ekran_1920_100_en/katalog-3.png
+en,katalog-3,MethodCatalog,QLineEdit,14,,"Čadro (2019), §5.1.2.3, (37)",True,"[931, 339, 510, 43]",snimci/ekran_1920_100_en/katalog-3.png
+en,katalog-3,MethodCatalog,QLabel,15,Method group,Method group,True,"[749, 388, 143, 34]",snimci/ekran_1920_100_en/katalog-3.png
+en,katalog-3,MethodCatalog,QComboBox,16,,Irrigation hydromodule,True,"[931, 388, 510, 34]",snimci/ekran_1920_100_en/katalog-3.png
+en,katalog-3,MethodCatalog,QLabel,17,Input preparation,Input preparation,True,"[749, 428, 176, 34]",snimci/ekran_1920_100_en/katalog-3.png
+en,katalog-3,MethodCatalog,QComboBox,18,,Monthly inputs,True,"[931, 428, 510, 34]",snimci/ekran_1920_100_en/katalog-3.png
+en,katalog-3,MethodCatalog,QLabel,19,Distribution,Distribution,True,"[749, 468, 117, 34]",snimci/ekran_1920_100_en/katalog-3.png
+en,katalog-3,MethodCatalog,QComboBox,20,,Normal,False,"[931, 468, 510, 34]",snimci/ekran_1920_100_en/katalog-3.png
+en,katalog-3,MethodCatalog,QTabWidget,21,,,True,"[749, 508, 692, 289]",snimci/ekran_1920_100_en/katalog-3.png
+en,katalog-3,MethodCatalog,QLabel,22,,"Inputs to formula · D, d",True,"[760, 557, 670, 29]",snimci/ekran_1920_100_en/katalog-3.png
+en,katalog-3,MethodCatalog,QTableWidget,23,,,True,"[760, 592, 670, 194]",snimci/ekran_1920_100_en/katalog-3.png
+en,katalog-3,MethodCatalog,QAbstractButton,24,,,True,"[761, 593, 26, 30]",snimci/ekran_1920_100_en/katalog-3.png
+en,katalog-3,MethodCatalog,QLabel,25,,,True,"[749, 803, 692, 28]",snimci/ekran_1920_100_en/katalog-3.png
+en,katalog-3,MethodCatalog,QPushButton,26,Export example data…,Export example data…,True,"[749, 837, 235, 37]",snimci/ekran_1920_100_en/katalog-3.png
+en,katalog-3,MethodCatalog,QPushButton,27,Save changes,Save changes,True,"[990, 837, 223, 37]",snimci/ekran_1920_100_en/katalog-3.png
+en,katalog-3,MethodCatalog,QPushButton,28,Close,Close,True,"[1219, 837, 222, 37]",snimci/ekran_1920_100_en/katalog-3.png
+en,korak,QDialog,QLabel,0,Symbol,Symbol,True,"[817, 359, 73, 46]",snimci/ekran_1920_100_en/korak.png
+en,korak,QDialog,QLineEdit,1,,,True,"[906, 359, 176, 46]",snimci/ekran_1920_100_en/korak.png
+en,korak,QDialog,QLabel,2,Formula,Formula,True,"[817, 411, 83, 46]",snimci/ekran_1920_100_en/korak.png
+en,korak,QDialog,QLineEdit,3,,,True,"[906, 411, 176, 46]",snimci/ekran_1920_100_en/korak.png
+en,korak,QDialog,QCheckBox,4,Publish as a result,Publish as a result,True,"[817, 463, 265, 34]",snimci/ekran_1920_100_en/korak.png
+en,korak,QDialog,QLabel,5,,,True,"[817, 503, 265, 28]",snimci/ekran_1920_100_en/korak.png
+en,korak,QDialog,QPushButton,6,Edit formula…,Edit formula…,True,"[817, 537, 265, 37]",snimci/ekran_1920_100_en/korak.png
+en,korak,QDialog,QPushButton,7,Apply,Apply,True,"[817, 580, 265, 37]",snimci/ekran_1920_100_en/korak.png
+en,formula,FormulaEditor,LanguagePicker,0,,English,True,"[560, 235, 108, 34]",snimci/ekran_1920_100_en/formula.png
+en,formula,FormulaEditor,QComboBox,1,,Deficit  ·  Thornthwaite (1948) · WB,True,"[674, 235, 508, 34]",snimci/ekran_1920_100_en/formula.png
+en,formula,FormulaEditor,QPushButton,2,Insert symbol,Insert symbol,True,"[1188, 234, 150, 37]",snimci/ekran_1920_100_en/formula.png
+en,formula,FormulaEditor,QPushButton,3,Fraction,Fraction,True,"[560, 277, 125, 37]",snimci/ekran_1920_100_en/formula.png
+en,formula,FormulaEditor,QPushButton,4,Root,Root,True,"[691, 277, 124, 37]",snimci/ekran_1920_100_en/formula.png
+en,formula,FormulaEditor,QPushButton,5,Power,Power,True,"[821, 277, 125, 37]",snimci/ekran_1920_100_en/formula.png
+en,formula,FormulaEditor,QPushButton,6,Subscript,Subscript,True,"[952, 277, 125, 37]",snimci/ekran_1920_100_en/formula.png
+en,formula,FormulaEditor,QPushButton,7,Braces,Braces,True,"[1083, 277, 124, 37]",snimci/ekran_1920_100_en/formula.png
+en,formula,FormulaEditor,QPushButton,8,Cases,Cases,True,"[1213, 277, 125, 37]",snimci/ekran_1920_100_en/formula.png
+en,formula,FormulaEditor,QTableWidget,9,,,True,"[560, 552, 778, 113]",snimci/ekran_1920_100_en/formula.png
+en,formula,FormulaEditor,QLabel,10,,,True,"[560, 671, 778, 28]",snimci/ekran_1920_100_en/formula.png
+en,formula,FormulaEditor,QPushButton,11,Test formula,Test formula,True,"[560, 705, 255, 37]",snimci/ekran_1920_100_en/formula.png
+en,formula,FormulaEditor,QPushButton,12,Apply,Apply,True,"[821, 705, 256, 37]",snimci/ekran_1920_100_en/formula.png
+en,formula,FormulaEditor,QPushButton,13,Cancel,Cancel,True,"[1083, 705, 255, 37]",snimci/ekran_1920_100_en/formula.png
+en,novi,ProjectImport,LanguagePicker,0,,English,True,"[551, 238, 798, 34]",snimci/ekran_1920_100_en/novi.png
+en,novi,ProjectImport,QLabel,1,Name,Name,True,"[560, 287, 60, 46]",snimci/ekran_1920_100_en/novi.png
+en,novi,ProjectImport,QLineEdit,2,,Izgled en,True,"[694, 287, 646, 46]",snimci/ekran_1920_100_en/novi.png
+en,novi,ProjectImport,QLabel,3,Folder,Folder,True,"[560, 339, 63, 46]",snimci/ekran_1920_100_en/novi.png
+en,novi,ProjectImport,QLineEdit,4,,/var/tmp/srcletQA-a47zrg0m/ekran_1920_100_en_6j_oklor/srclet/projects,True,"[694, 339, 536, 46]",snimci/ekran_1920_100_en/novi.png
+en,novi,ProjectImport,QPushButton,5,Browse…,Browse…,True,"[1236, 343, 104, 37]",snimci/ekran_1920_100_en/novi.png
+en,novi,ProjectImport,QLabel,6,Station,Station,True,"[560, 391, 70, 46]",snimci/ekran_1920_100_en/novi.png
+en,novi,ProjectImport,QLineEdit,7,,Sintetički niz · Φ čćžšđ,True,"[694, 391, 646, 46]",snimci/ekran_1920_100_en/novi.png
+en,novi,ProjectImport,QLabel,8,Country,Country,True,"[560, 443, 79, 46]",snimci/ekran_1920_100_en/novi.png
+en,novi,ProjectImport,QLineEdit,9,,,True,"[694, 443, 646, 46]",snimci/ekran_1920_100_en/novi.png
+en,novi,ProjectImport,QLabel,10,Latitude (°),Latitude (°),True,"[560, 495, 109, 46]",snimci/ekran_1920_100_en/novi.png
+en,novi,ProjectImport,QLineEdit,11,,,True,"[694, 495, 646, 46]",snimci/ekran_1920_100_en/novi.png
+en,novi,ProjectImport,QLabel,12,Longitude (°),Longitude (°),True,"[560, 547, 128, 46]",snimci/ekran_1920_100_en/novi.png
+en,novi,ProjectImport,QLineEdit,13,,,True,"[694, 547, 646, 46]",snimci/ekran_1920_100_en/novi.png
+en,novi,ProjectImport,QLabel,14,Elevation (m),Elevation (m),True,"[560, 599, 128, 46]",snimci/ekran_1920_100_en/novi.png
+en,novi,ProjectImport,QLineEdit,15,,,True,"[694, 599, 646, 46]",snimci/ekran_1920_100_en/novi.png
+en,novi,ProjectImport,QLabel,16,Description,Description,True,"[560, 651, 113, 46]",snimci/ekran_1920_100_en/novi.png
+en,novi,ProjectImport,QLineEdit,17,,,True,"[694, 651, 646, 46]",snimci/ekran_1920_100_en/novi.png
+en,novi,ProjectImport,QLabel,18,,,True,"[551, 712, 798, 28]",snimci/ekran_1920_100_en/novi.png
+en,novi,ProjectImport,QPushButton,19,Next,Next,True,"[551, 746, 396, 37]",snimci/ekran_1920_100_en/novi.png
+en,novi,ProjectImport,QPushButton,20,Cancel,Cancel,True,"[953, 746, 396, 37]",snimci/ekran_1920_100_en/novi.png
+en,folder,QFileDialog,QLabel,0,,&Look in:,True,"[629, 265, 124, 48]",snimci/ekran_1920_100_en/folder.png
+en,folder,QFileDialog,QComboBox,1,,/var/tmp/srcletQA-a47zrg0m/ekran_1920_100_en_6j_oklor/srclet/projects,True,"[759, 265, 199, 48]",snimci/ekran_1920_100_en/folder.png
+en,folder,QFileDialog,QToolButton,2,,,False,"[964, 266, 46, 46]",snimci/ekran_1920_100_en/folder.png
+en,folder,QFileDialog,QToolButton,3,,,False,"[1016, 266, 46, 46]",snimci/ekran_1920_100_en/folder.png
+en,folder,QFileDialog,QToolButton,4,,,True,"[1068, 266, 46, 46]",snimci/ekran_1920_100_en/folder.png
+en,folder,QFileDialog,QToolButton,5,,,True,"[1120, 266, 46, 46]",snimci/ekran_1920_100_en/folder.png
+en,folder,QFileDialog,QToolButton,6,,,True,"[1172, 266, 46, 46]",snimci/ekran_1920_100_en/folder.png
+en,folder,QFileDialog,QToolButton,7,,,True,"[1224, 266, 46, 46]",snimci/ekran_1920_100_en/folder.png
+en,folder,QFileDialog,QLabel,8,,Directory:,True,"[629, 625, 124, 46]",snimci/ekran_1920_100_en/folder.png
+en,folder,QFileDialog,QLineEdit,9,,,True,"[759, 625, 397, 46]",snimci/ekran_1920_100_en/folder.png
+en,folder,QFileDialog,QPushButton,10,,&Choose,True,"[1162, 625, 108, 37]",snimci/ekran_1920_100_en/folder.png
+en,folder,QFileDialog,QPushButton,11,,Cancel,True,"[1162, 668, 108, 37]",snimci/ekran_1920_100_en/folder.png
+en,folder,QFileDialog,QLabel,12,,Files of &type:,True,"[629, 679, 124, 29]",snimci/ekran_1920_100_en/folder.png
+en,folder,QFileDialog,QComboBox,13,,Directories,True,"[759, 677, 397, 34]",snimci/ekran_1920_100_en/folder.png
+en,rucni,DataEditor,QTableWidget,0,,,True,"[535, 224, 828, 408]",snimci/ekran_1920_100_en/rucni.png
+en,rucni,DataEditor,QAbstractButton,1,,,True,"[536, 225, 15, 30]",snimci/ekran_1920_100_en/rucni.png
+en,rucni,DataEditor,QComboBox,2,,Water deficit · Deficit mm/month,True,"[535, 639, 410, 34]",snimci/ekran_1920_100_en/rucni.png
+en,rucni,DataEditor,QPushButton,3,Add column,Add column,True,"[951, 638, 133, 37]",snimci/ekran_1920_100_en/rucni.png
+en,rucni,DataEditor,QPushButton,4,Add row,Add row,True,"[1090, 638, 131, 37]",snimci/ekran_1920_100_en/rucni.png
+en,rucni,DataEditor,QPushButton,5,Remove row,Remove row,True,"[1227, 638, 136, 37]",snimci/ekran_1920_100_en/rucni.png
+en,rucni,DataEditor,QLabel,6,,,True,"[535, 681, 828, 28]",snimci/ekran_1920_100_en/rucni.png
+en,rucni,DataEditor,QPushButton,7,Save data,Save data,True,"[535, 715, 828, 37]",snimci/ekran_1920_100_en/rucni.png
+en,fajl,QFileDialog,QLabel,0,,&Look in:,True,"[629, 265, 124, 48]",snimci/ekran_1920_100_en/fajl.png
+en,fajl,QFileDialog,QComboBox,1,,/var/tmp/srcletQA-a47zrg0m/ekran_1920_100_en_6j_oklor/srclet/projects,True,"[759, 265, 199, 48]",snimci/ekran_1920_100_en/fajl.png
+en,fajl,QFileDialog,QToolButton,2,,,False,"[964, 266, 46, 46]",snimci/ekran_1920_100_en/fajl.png
+en,fajl,QFileDialog,QToolButton,3,,,False,"[1016, 266, 46, 46]",snimci/ekran_1920_100_en/fajl.png
+en,fajl,QFileDialog,QToolButton,4,,,True,"[1068, 266, 46, 46]",snimci/ekran_1920_100_en/fajl.png
+en,fajl,QFileDialog,QToolButton,5,,,True,"[1120, 266, 46, 46]",snimci/ekran_1920_100_en/fajl.png
+en,fajl,QFileDialog,QToolButton,6,,,True,"[1172, 266, 46, 46]",snimci/ekran_1920_100_en/fajl.png
+en,fajl,QFileDialog,QToolButton,7,,,True,"[1224, 266, 46, 46]",snimci/ekran_1920_100_en/fajl.png
+en,fajl,QFileDialog,QLabel,8,,File &name:,True,"[629, 625, 124, 46]",snimci/ekran_1920_100_en/fajl.png
+en,fajl,QFileDialog,QLineEdit,9,,,True,"[759, 625, 405, 46]",snimci/ekran_1920_100_en/fajl.png
+en,fajl,QFileDialog,QPushButton,10,,&Open,False,"[1170, 625, 100, 37]",snimci/ekran_1920_100_en/fajl.png
+en,fajl,QFileDialog,QPushButton,11,,Cancel,True,"[1170, 668, 100, 37]",snimci/ekran_1920_100_en/fajl.png
+en,fajl,QFileDialog,QLabel,12,,Files of &type:,True,"[629, 679, 124, 29]",snimci/ekran_1920_100_en/fajl.png
+en,fajl,QFileDialog,QComboBox,13,,TXT / CSV / Excel (*.txt *.tsv *.csv *.xlsx),True,"[759, 677, 405, 34]",snimci/ekran_1920_100_en/fajl.png
+en,uvoz,ProjectImport,LanguagePicker,0,,English,True,"[551, 238, 981, 34]",snimci/ekran_1920_100_en/uvoz.png
+en,uvoz,ProjectImport,QPushButton,1,Choose data file…,Choose data file…,True,"[560, 287, 189, 37]",snimci/ekran_1920_100_en/uvoz.png
+en,uvoz,ProjectImport,QPushButton,2,Enter data manually,Enter data manually,True,"[755, 287, 213, 37]",snimci/ekran_1920_100_en/uvoz.png
+en,uvoz,ProjectImport,QLabel,3,Delimiter,Delimiter,True,"[974, 287, 133, 37]",snimci/ekran_1920_100_en/uvoz.png
+en,uvoz,ProjectImport,QComboBox,4,,Automatic,True,"[1113, 288, 133, 34]",snimci/ekran_1920_100_en/uvoz.png
+en,uvoz,ProjectImport,QLabel,5,Decimal,Decimal,True,"[1252, 287, 132, 37]",snimci/ekran_1920_100_en/uvoz.png
+en,uvoz,ProjectImport,QComboBox,6,,.,True,"[1390, 288, 133, 34]",snimci/ekran_1920_100_en/uvoz.png
+en,uvoz,ProjectImport,QLabel,7,,/var/tmp/srcletQA-a47zrg0m/ekran_1920_100_en_6j_oklor/srclet/examples/methods/workflow.csv,True,"[560, 330, 963, 29]",snimci/ekran_1920_100_en/uvoz.png
+en,uvoz,ProjectImport,QTableWidget,8,,,True,"[560, 365, 963, 332]",snimci/ekran_1920_100_en/uvoz.png
+en,uvoz,ProjectImport,QComboBox,9,,Year,True,"[587, 396, 357, 29]",snimci/ekran_1920_100_en/uvoz.png
+en,uvoz,ProjectImport,QComboBox,10,,Month,True,"[945, 396, 357, 29]",snimci/ekran_1920_100_en/uvoz.png
+en,uvoz,ProjectImport,QComboBox,11,,Minimum temperature (°C),True,"[1303, 396, 357, 29]",snimci/ekran_1920_100_en/uvoz.png
+en,uvoz,ProjectImport,QComboBox,12,,Maximum temperature (°C),True,"[1661, 396, 357, 29]",snimci/ekran_1920_100_en/uvoz.png
+en,uvoz,ProjectImport,QComboBox,13,,Mean temperature (°C),True,"[2019, 396, 357, 29]",snimci/ekran_1920_100_en/uvoz.png
+en,uvoz,ProjectImport,QComboBox,14,,Precipitation (mm),True,"[2377, 396, 357, 29]",snimci/ekran_1920_100_en/uvoz.png
+en,uvoz,ProjectImport,QComboBox,15,,Elevation (m),True,"[2735, 396, 357, 29]",snimci/ekran_1920_100_en/uvoz.png
+en,uvoz,ProjectImport,QComboBox,16,,Latitude (decimal degrees),True,"[3093, 396, 357, 29]",snimci/ekran_1920_100_en/uvoz.png
+en,uvoz,ProjectImport,QComboBox,17,,Wind speed at 2 m (m/s),True,"[3451, 396, 357, 29]",snimci/ekran_1920_100_en/uvoz.png
+en,uvoz,ProjectImport,QComboBox,18,,Mean relative air humidity (%),True,"[3809, 396, 357, 29]",snimci/ekran_1920_100_en/uvoz.png
+en,uvoz,ProjectImport,QComboBox,19,,Solar radiation (MJ/㎡/day),True,"[4167, 396, 357, 29]",snimci/ekran_1920_100_en/uvoz.png
+en,uvoz,ProjectImport,QComboBox,20,,Net radiation (MJ/m²/day),True,"[4525, 396, 357, 29]",snimci/ekran_1920_100_en/uvoz.png
+en,uvoz,ProjectImport,QComboBox,21,,Soil heat flux (MJ/m²/day),True,"[4883, 396, 357, 29]",snimci/ekran_1920_100_en/uvoz.png
+en,uvoz,ProjectImport,QAbstractButton,22,,,True,"[561, 366, 26, 30]",snimci/ekran_1920_100_en/uvoz.png
+en,uvoz,ProjectImport,QLabel,23,,,True,"[551, 712, 981, 28]",snimci/ekran_1920_100_en/uvoz.png
+en,uvoz,ProjectImport,QPushButton,24,Back,Back,True,"[551, 746, 241, 37]",snimci/ekran_1920_100_en/uvoz.png
+en,uvoz,ProjectImport,QPushButton,25,Save and close,Save and close,True,"[798, 746, 241, 37]",snimci/ekran_1920_100_en/uvoz.png
+en,uvoz,ProjectImport,QPushButton,26,Save and open,Save and open,True,"[1045, 746, 240, 37]",snimci/ekran_1920_100_en/uvoz.png
+en,uvoz,ProjectImport,QPushButton,27,Cancel,Cancel,True,"[1291, 746, 241, 37]",snimci/ekran_1920_100_en/uvoz.png
+en,izbor,ProjectWindow,QTabWidget,0,,,True,"[0, 52, 1920, 1028]",snimci/ekran_1920_100_en/izbor.png
+en,izbor,ProjectWindow,QLabel,1,,"Izgled en  ·  Input columns  ·  Year, Month, Tmin, Tmax, Tmean, PRCP, z, Φ, u2, RHmean, Rs, Rn, G",True,"[11, 101, 1898, 29]",snimci/ekran_1920_100_en/izbor.png
+en,izbor,ProjectWindow,QLabel,2,Working data,Working data,True,"[11, 136, 133, 34]",snimci/ekran_1920_100_en/izbor.png
+en,izbor,ProjectWindow,QComboBox,3,,Original inputs,True,"[150, 136, 1360, 34]",snimci/ekran_1920_100_en/izbor.png
+en,izbor,ProjectWindow,QLabel,4,Series for frequency analysis,Series for frequency analysis,True,"[1516, 136, 282, 34]",snimci/ekran_1920_100_en/izbor.png
+en,izbor,ProjectWindow,QComboBox,5,,Tmin,True,"[1804, 136, 105, 34]",snimci/ekran_1920_100_en/izbor.png
+en,izbor,ProjectWindow,QLabel,6,From month,From month,True,"[11, 176, 470, 34]",snimci/ekran_1920_100_en/izbor.png
+en,izbor,ProjectWindow,QComboBox,7,,2000-01,True,"[487, 176, 470, 34]",snimci/ekran_1920_100_en/izbor.png
+en,izbor,ProjectWindow,QLabel,8,To month,To month,True,"[963, 176, 470, 34]",snimci/ekran_1920_100_en/izbor.png
+en,izbor,ProjectWindow,QComboBox,9,,2011-12,True,"[1439, 176, 470, 34]",snimci/ekran_1920_100_en/izbor.png
+en,izbor,ProjectWindow,QTreeWidget,10,,,True,"[11, 216, 1898, 487]",snimci/ekran_1920_100_en/izbor.png
+en,izbor,ProjectWindow,QPushButton,11,Method catalog,Method catalog,True,"[11, 709, 946, 37]",snimci/ekran_1920_100_en/izbor.png
+en,izbor,ProjectWindow,QPushButton,12,Edit project data,Edit project data,True,"[963, 709, 946, 37]",snimci/ekran_1920_100_en/izbor.png
+en,izbor,ProjectWindow,QPushButton,13,Method parameters,Method parameters,False,"[11, 752, 946, 37]",snimci/ekran_1920_100_en/izbor.png
+en,izbor,ProjectWindow,QPushButton,14,Select method,Select method,False,"[963, 752, 946, 37]",snimci/ekran_1920_100_en/izbor.png
+en,izbor,ProjectWindow,QLabel,15,Selected calculation sequence,Selected calculation sequence,True,"[11, 795, 1898, 29]",snimci/ekran_1920_100_en/izbor.png
+en,izbor,ProjectWindow,QListWidget,16,,,True,"[11, 830, 1898, 162]",snimci/ekran_1920_100_en/izbor.png
+en,izbor,ProjectWindow,QLabel,17,,,True,"[11, 998, 1898, 28]",snimci/ekran_1920_100_en/izbor.png
+en,izbor,ProjectWindow,QPushButton,18,Remove last method,Remove last method,False,"[11, 1032, 946, 37]",snimci/ekran_1920_100_en/izbor.png
+en,izbor,ProjectWindow,QPushButton,19,Calculate and save,Calculate and save,False,"[963, 1032, 946, 37]",snimci/ekran_1920_100_en/izbor.png
+en,uredi,DataEditor,QLabel,0,Latitude (°),Latitude (°),True,"[536, 246, 109, 46]",snimci/ekran_1920_100_en/uredi.png
+en,uredi,DataEditor,QLineEdit,1,,,True,"[670, 246, 694, 46]",snimci/ekran_1920_100_en/uredi.png
+en,uredi,DataEditor,QLabel,2,Elevation (m),Elevation (m),True,"[536, 298, 128, 46]",snimci/ekran_1920_100_en/uredi.png
+en,uredi,DataEditor,QLineEdit,3,,,True,"[670, 298, 694, 46]",snimci/ekran_1920_100_en/uredi.png
+en,uredi,DataEditor,QTableWidget,4,,,True,"[536, 350, 828, 304]",snimci/ekran_1920_100_en/uredi.png
+en,uredi,DataEditor,QAbstractButton,5,,,True,"[537, 351, 37, 30]",snimci/ekran_1920_100_en/uredi.png
+en,uredi,DataEditor,QComboBox,6,,Water deficit · Deficit mm/month,True,"[536, 661, 410, 34]",snimci/ekran_1920_100_en/uredi.png
+en,uredi,DataEditor,QPushButton,7,Add column,Add column,True,"[952, 660, 133, 37]",snimci/ekran_1920_100_en/uredi.png
+en,uredi,DataEditor,QPushButton,8,Add row,Add row,True,"[1091, 660, 131, 37]",snimci/ekran_1920_100_en/uredi.png
+en,uredi,DataEditor,QPushButton,9,Remove row,Remove row,True,"[1228, 660, 136, 37]",snimci/ekran_1920_100_en/uredi.png
+en,uredi,DataEditor,QLabel,10,,,True,"[536, 703, 828, 28]",snimci/ekran_1920_100_en/uredi.png
+en,uredi,DataEditor,QPushButton,11,Save data,Save data,True,"[536, 737, 828, 37]",snimci/ekran_1920_100_en/uredi.png
+en,koeficijenti,QDialog,QLabel,0,Soil capacity (mm),Soil capacity (mm),True,"[721, 289, 179, 47]",snimci/ekran_1920_100_en/koeficijenti.png
+en,koeficijenti,QDialog,QLineEdit,1,,100.000000,True,"[961, 292, 202, 41]",snimci/ekran_1920_100_en/koeficijenti.png
+en,koeficijenti,QDialog,QLabel,2,Initial soil water (mm),Initial soil water (mm),True,"[721, 342, 214, 47]",snimci/ekran_1920_100_en/koeficijenti.png
+en,koeficijenti,QDialog,QLineEdit,3,,100.000000,True,"[961, 345, 202, 41]",snimci/ekran_1920_100_en/koeficijenti.png
+en,koeficijenti,QDialog,QLabel,4,Direct runoff fraction,Direct runoff fraction,True,"[721, 395, 208, 47]",snimci/ekran_1920_100_en/koeficijenti.png
+en,koeficijenti,QDialog,QLineEdit,5,,0.076000,True,"[961, 398, 202, 41]",snimci/ekran_1920_100_en/koeficijenti.png
+en,koeficijenti,QDialog,QLabel,6,Surplus runoff fraction,Surplus runoff fraction,True,"[721, 448, 224, 47]",snimci/ekran_1920_100_en/koeficijenti.png
+en,koeficijenti,QDialog,QLineEdit,7,,0.750000,True,"[961, 451, 202, 41]",snimci/ekran_1920_100_en/koeficijenti.png
+en,koeficijenti,QDialog,QLabel,8,Snow temperature (°C),Snow temperature (°C),True,"[721, 501, 224, 47]",snimci/ekran_1920_100_en/koeficijenti.png
+en,koeficijenti,QDialog,QLineEdit,9,,-10.000000,True,"[961, 504, 202, 41]",snimci/ekran_1920_100_en/koeficijenti.png
+en,koeficijenti,QDialog,QLabel,10,Rain temperature (°C),Rain temperature (°C),True,"[721, 554, 214, 47]",snimci/ekran_1920_100_en/koeficijenti.png
+en,koeficijenti,QDialog,QLineEdit,11,,3.300000,True,"[961, 557, 202, 41]",snimci/ekran_1920_100_en/koeficijenti.png
+en,koeficijenti,QDialog,QLabel,12,Maximum melt fraction,Maximum melt fraction,True,"[721, 607, 231, 47]",snimci/ekran_1920_100_en/koeficijenti.png
+en,koeficijenti,QDialog,QLineEdit,13,,0.500000,True,"[961, 610, 202, 41]",snimci/ekran_1920_100_en/koeficijenti.png
+en,koeficijenti,QDialog,QLabel,14,,,True,"[721, 660, 459, 28]",snimci/ekran_1920_100_en/koeficijenti.png
+en,koeficijenti,QDialog,QPushButton,15,Apply,Apply,True,"[721, 694, 459, 37]",snimci/ekran_1920_100_en/koeficijenti.png
+en,raspodjela,QDialog,QLabel,0,Critical month,Critical month,True,"[770, 402, 139, 47]",snimci/ekran_1920_100_en/raspodjela.png
+en,raspodjela,QDialog,QLineEdit,1,,8,True,"[988, 405, 126, 41]",snimci/ekran_1920_100_en/raspodjela.png
+en,raspodjela,QDialog,QLabel,2,Return period (years),Return period (years),True,"[770, 455, 209, 47]",snimci/ekran_1920_100_en/raspodjela.png
+en,raspodjela,QDialog,QLineEdit,3,,10,True,"[988, 458, 126, 41]",snimci/ekran_1920_100_en/raspodjela.png
+en,raspodjela,QDialog,QLabel,4,Distribution,Distribution,True,"[770, 508, 117, 34]",snimci/ekran_1920_100_en/raspodjela.png
+en,raspodjela,QDialog,QComboBox,5,,Normal,True,"[985, 508, 146, 34]",snimci/ekran_1920_100_en/raspodjela.png
+en,raspodjela,QDialog,QLabel,6,,,True,"[770, 548, 361, 28]",snimci/ekran_1920_100_en/raspodjela.png
+en,raspodjela,QDialog,QPushButton,7,Apply,Apply,True,"[770, 582, 361, 37]",snimci/ekran_1920_100_en/raspodjela.png
+en,lanac,ProjectWindow,QTabWidget,0,,,True,"[0, 52, 1920, 1028]",snimci/ekran_1920_100_en/lanac.png
+en,lanac,ProjectWindow,QLabel,1,,"Izgled en  ·  Input columns  ·  Year, Month, Tmin, Tmax, Tmean, PRCP, z, Φ, u2, RHmean, Rs, Rn, G, ET0, FAOPM, Deficit, MCCABE, DRO, MELT, CARRY, RO, ST, PACK, W, SURPLUS, AET, SNOW",True,"[11, 101, 1898, 29]",snimci/ekran_1920_100_en/lanac.png
+en,lanac,ProjectWindow,QLabel,2,Working data,Working data,True,"[11, 136, 133, 34]",snimci/ekran_1920_100_en/lanac.png
+en,lanac,ProjectWindow,QComboBox,3,,Original inputs,True,"[150, 136, 1360, 34]",snimci/ekran_1920_100_en/lanac.png
+en,lanac,ProjectWindow,QLabel,4,Series for frequency analysis,Series for frequency analysis,True,"[1516, 136, 282, 34]",snimci/ekran_1920_100_en/lanac.png
+en,lanac,ProjectWindow,QComboBox,5,,Deficit,True,"[1804, 136, 105, 34]",snimci/ekran_1920_100_en/lanac.png
+en,lanac,ProjectWindow,QLabel,6,From month,From month,True,"[11, 176, 470, 34]",snimci/ekran_1920_100_en/lanac.png
+en,lanac,ProjectWindow,QComboBox,7,,2000-01,True,"[487, 176, 470, 34]",snimci/ekran_1920_100_en/lanac.png
+en,lanac,ProjectWindow,QLabel,8,To month,To month,True,"[963, 176, 470, 34]",snimci/ekran_1920_100_en/lanac.png
+en,lanac,ProjectWindow,QComboBox,9,,2011-12,True,"[1439, 176, 470, 34]",snimci/ekran_1920_100_en/lanac.png
+en,lanac,ProjectWindow,QTreeWidget,10,,,True,"[11, 216, 1898, 487]",snimci/ekran_1920_100_en/lanac.png
+en,lanac,ProjectWindow,QPushButton,11,Method catalog,Method catalog,True,"[11, 709, 946, 37]",snimci/ekran_1920_100_en/lanac.png
+en,lanac,ProjectWindow,QPushButton,12,Edit project data,Edit project data,True,"[963, 709, 946, 37]",snimci/ekran_1920_100_en/lanac.png
+en,lanac,ProjectWindow,QPushButton,13,Method parameters,Method parameters,True,"[11, 752, 946, 37]",snimci/ekran_1920_100_en/lanac.png
+en,lanac,ProjectWindow,QPushButton,14,Select method,Select method,True,"[963, 752, 946, 37]",snimci/ekran_1920_100_en/lanac.png
+en,lanac,ProjectWindow,QLabel,15,Selected calculation sequence,Selected calculation sequence,True,"[11, 795, 1898, 29]",snimci/ekran_1920_100_en/lanac.png
+en,lanac,ProjectWindow,QListWidget,16,,,True,"[11, 830, 1898, 162]",snimci/ekran_1920_100_en/lanac.png
+en,lanac,ProjectWindow,QLabel,17,,,True,"[11, 998, 1898, 28]",snimci/ekran_1920_100_en/lanac.png
+en,lanac,ProjectWindow,QPushButton,18,Remove last method,Remove last method,True,"[11, 1032, 946, 37]",snimci/ekran_1920_100_en/lanac.png
+en,lanac,ProjectWindow,QPushButton,19,Calculate and save,Calculate and save,True,"[963, 1032, 946, 37]",snimci/ekran_1920_100_en/lanac.png
+en,rezultati,ProjectWindow,QTabWidget,0,,,True,"[0, 52, 1920, 1028]",snimci/ekran_1920_100_en/rezultati.png
+en,rezultati,ProjectWindow,QLabel,1,,Izgled en  ·  Sintetički niz · Φ čćžšđ,True,"[11, 101, 1784, 34]",snimci/ekran_1920_100_en/rezultati.png
+en,rezultati,ProjectWindow,LanguagePicker,2,,English,True,"[1801, 101, 108, 34]",snimci/ekran_1920_100_en/rezultati.png
+en,rezultati,ProjectWindow,QLabel,3,,"Input columns · Year, Month, Tmin, Tmax, Tmean, PRCP, z, Φ, u2, RHmean, Rs, Rn, G, ET0, FAOPM, Deficit, MCCABE, DRO, MELT, CARRY, RO, ST, PACK, W, SURPLUS, AET, SNOW",True,"[11, 141, 1898, 29]",snimci/ekran_1920_100_en/rezultati.png
+en,rezultati,ProjectWindow,QLabel,4,,,True,"[11, 176, 1898, 0]",snimci/ekran_1920_100_en/rezultati.png
+en,rezultati,ProjectWindow,QLabel,5,Saved results,Saved results,True,"[11, 182, 131, 37]",snimci/ekran_1920_100_en/rezultati.png
+en,rezultati,ProjectWindow,QComboBox,6,,2026-12-12T18:46:00+00:00  ·  McCabe–Markstrom (2007),True,"[148, 183, 1659, 34]",snimci/ekran_1920_100_en/rezultati.png
+en,rezultati,ProjectWindow,QPushButton,7,Export…,Export…,True,"[1813, 182, 96, 37]",snimci/ekran_1920_100_en/rezultati.png
+en,rezultati,ProjectWindow,QLabel,8,,"McCabe–Markstrom (2007) · mm/month · capacity=100, initial=100, direct=0.076, runoff=0.75, snow_temp=-10, rain_temp=3.3, melt=0.5 · Čadro (2019), §5.1.2.2, 15",True,"[11, 225, 1898, 29]",snimci/ekran_1920_100_en/rezultati.png
+en,rezultati,ProjectWindow,QTableWidget,9,,,True,"[11, 260, 1898, 809]",snimci/ekran_1920_100_en/rezultati.png
+en,rezultati,ProjectWindow,QAbstractButton,10,,,True,"[12, 261, 37, 30]",snimci/ekran_1920_100_en/rezultati.png
+en,izvoz,QFileDialog,QLabel,0,,&Look in:,True,"[630, 287, 124, 48]",snimci/ekran_1920_100_en/izvoz.png
+en,izvoz,QFileDialog,QComboBox,1,,/var/tmp/srcletQA-a47zrg0m/ekran_1920_100_en_6j_oklor/srclet/projects/Izgled en,True,"[760, 287, 199, 48]",snimci/ekran_1920_100_en/izvoz.png
+en,izvoz,QFileDialog,QToolButton,2,,,True,"[965, 288, 46, 46]",snimci/ekran_1920_100_en/izvoz.png
+en,izvoz,QFileDialog,QToolButton,3,,,False,"[1017, 288, 46, 46]",snimci/ekran_1920_100_en/izvoz.png
+en,izvoz,QFileDialog,QToolButton,4,,,True,"[1069, 288, 46, 46]",snimci/ekran_1920_100_en/izvoz.png
+en,izvoz,QFileDialog,QToolButton,5,,,True,"[1121, 288, 46, 46]",snimci/ekran_1920_100_en/izvoz.png
+en,izvoz,QFileDialog,QToolButton,6,,,True,"[1173, 288, 46, 46]",snimci/ekran_1920_100_en/izvoz.png
+en,izvoz,QFileDialog,QToolButton,7,,,True,"[1225, 288, 46, 46]",snimci/ekran_1920_100_en/izvoz.png
+en,izvoz,QFileDialog,QLabel,8,,File &name:,True,"[630, 647, 124, 46]",snimci/ekran_1920_100_en/izvoz.png
+en,izvoz,QFileDialog,QLineEdit,9,,results.xlsx,True,"[760, 647, 405, 46]",snimci/ekran_1920_100_en/izvoz.png
+en,izvoz,QFileDialog,QPushButton,10,,&Save,True,"[1171, 647, 100, 37]",snimci/ekran_1920_100_en/izvoz.png
+en,izvoz,QFileDialog,QPushButton,11,,Cancel,True,"[1171, 690, 100, 37]",snimci/ekran_1920_100_en/izvoz.png
+en,izvoz,QFileDialog,QLabel,12,,Files of &type:,True,"[630, 701, 124, 29]",snimci/ekran_1920_100_en/izvoz.png
+en,izvoz,QFileDialog,QComboBox,13,,Excel (*.xlsx),True,"[760, 699, 405, 34]",snimci/ekran_1920_100_en/izvoz.png
+en,brisanje,QMessageBox,QLabel,0,,,True,"[729, 473, 48, 48]",snimci/ekran_1920_100_en/brisanje.png
+en,brisanje,QMessageBox,QLabel,1,,Are you sure you want to delete project:,True,"[796, 473, 393, 29]",snimci/ekran_1920_100_en/brisanje.png
+en,brisanje,QMessageBox,QPushButton,2,Yes,Yes,True,"[1023, 527, 80, 37]",snimci/ekran_1920_100_en/brisanje.png
+en,brisanje,QMessageBox,QPushButton,3,No,No,True,"[1109, 527, 80, 37]",snimci/ekran_1920_100_en/brisanje.png
+en,+potvrda-parametra,QMessageBox,QLabel,0,,,True,"[710, 435, 48, 48]",snimci/dodatni_1920_en/potvrda-parametra.png
+en,+potvrda-parametra,QMessageBox,QLabel,1,,Are you sure you want to delete selected parameter?,True,"[777, 435, 411, 58]",snimci/dodatni_1920_en/potvrda-parametra.png
+en,+potvrda-parametra,QMessageBox,QPushButton,2,,&Yes,True,"[1022, 505, 80, 37]",snimci/dodatni_1920_en/potvrda-parametra.png
+en,+potvrda-parametra,QMessageBox,QPushButton,3,,&No,True,"[1108, 505, 80, 37]",snimci/dodatni_1920_en/potvrda-parametra.png
+en,+primjer,QFileDialog,QLabel,0,,&Look in:,True,"[629, 265, 124, 48]",snimci/dodatni_1920_en/primjer.png
+en,+primjer,QFileDialog,QComboBox,1,,/var/tmp/srcletQA-a47zrg0m/dodatni_1920_en_5hnof6rx/srclet,True,"[759, 265, 199, 48]",snimci/dodatni_1920_en/primjer.png
+en,+primjer,QFileDialog,QToolButton,2,,,False,"[964, 266, 46, 46]",snimci/dodatni_1920_en/primjer.png
+en,+primjer,QFileDialog,QToolButton,3,,,False,"[1016, 266, 46, 46]",snimci/dodatni_1920_en/primjer.png
+en,+primjer,QFileDialog,QToolButton,4,,,True,"[1068, 266, 46, 46]",snimci/dodatni_1920_en/primjer.png
+en,+primjer,QFileDialog,QToolButton,5,,,True,"[1120, 266, 46, 46]",snimci/dodatni_1920_en/primjer.png
+en,+primjer,QFileDialog,QToolButton,6,,,True,"[1172, 266, 46, 46]",snimci/dodatni_1920_en/primjer.png
+en,+primjer,QFileDialog,QToolButton,7,,,True,"[1224, 266, 46, 46]",snimci/dodatni_1920_en/primjer.png
+en,+primjer,QFileDialog,QLabel,8,,File &name:,True,"[629, 625, 124, 46]",snimci/dodatni_1920_en/primjer.png
+en,+primjer,QFileDialog,QLineEdit,9,,q24.csv,True,"[759, 625, 405, 46]",snimci/dodatni_1920_en/primjer.png
+en,+primjer,QFileDialog,QPushButton,10,,&Save,True,"[1170, 625, 100, 37]",snimci/dodatni_1920_en/primjer.png
+en,+primjer,QFileDialog,QPushButton,11,,Cancel,True,"[1170, 668, 100, 37]",snimci/dodatni_1920_en/primjer.png
+en,+primjer,QFileDialog,QLabel,12,,Files of &type:,True,"[629, 679, 124, 29]",snimci/dodatni_1920_en/primjer.png
+en,+primjer,QFileDialog,QComboBox,13,,CSV (*.csv),True,"[759, 677, 405, 34]",snimci/dodatni_1920_en/primjer.png
+en,+potvrda-metode,QMessageBox,QLabel,0,,,True,"[710, 435, 48, 48]",snimci/dodatni_1920_en/potvrda-metode.png
+en,+potvrda-metode,QMessageBox,QLabel,1,,Are you sure you want to delete selected method?,True,"[777, 435, 411, 58]",snimci/dodatni_1920_en/potvrda-metode.png
+en,+potvrda-metode,QMessageBox,QPushButton,2,,&Yes,True,"[1022, 505, 80, 37]",snimci/dodatni_1920_en/potvrda-metode.png
+en,+potvrda-metode,QMessageBox,QPushButton,3,,&No,True,"[1108, 505, 80, 37]",snimci/dodatni_1920_en/potvrda-metode.png
+en,+vanjski,QFileDialog,QLabel,0,,&Look in:,True,"[640, 317, 124, 48]",snimci/dodatni_1920_en/vanjski.png
+en,+vanjski,QFileDialog,QComboBox,1,,/var/tmp/srcletQA-a47zrg0m/dodatni_1920_en_5hnof6rx/srclet,True,"[770, 317, 199, 48]",snimci/dodatni_1920_en/vanjski.png
+en,+vanjski,QFileDialog,QToolButton,2,,,False,"[975, 318, 46, 46]",snimci/dodatni_1920_en/vanjski.png
+en,+vanjski,QFileDialog,QToolButton,3,,,False,"[1027, 318, 46, 46]",snimci/dodatni_1920_en/vanjski.png
+en,+vanjski,QFileDialog,QToolButton,4,,,True,"[1079, 318, 46, 46]",snimci/dodatni_1920_en/vanjski.png
+en,+vanjski,QFileDialog,QToolButton,5,,,True,"[1131, 318, 46, 46]",snimci/dodatni_1920_en/vanjski.png
+en,+vanjski,QFileDialog,QToolButton,6,,,True,"[1183, 318, 46, 46]",snimci/dodatni_1920_en/vanjski.png
+en,+vanjski,QFileDialog,QToolButton,7,,,True,"[1235, 318, 46, 46]",snimci/dodatni_1920_en/vanjski.png
+en,+vanjski,QFileDialog,QLabel,8,,Directory:,True,"[640, 677, 124, 46]",snimci/dodatni_1920_en/vanjski.png
+en,+vanjski,QFileDialog,QLineEdit,9,,,True,"[770, 677, 397, 46]",snimci/dodatni_1920_en/vanjski.png
+en,+vanjski,QFileDialog,QPushButton,10,,&Choose,True,"[1173, 677, 108, 37]",snimci/dodatni_1920_en/vanjski.png
+en,+vanjski,QFileDialog,QPushButton,11,,Cancel,True,"[1173, 720, 108, 37]",snimci/dodatni_1920_en/vanjski.png
+en,+vanjski,QFileDialog,QLabel,12,,Files of &type:,True,"[640, 731, 124, 29]",snimci/dodatni_1920_en/vanjski.png
+en,+vanjski,QFileDialog,QComboBox,13,,Directories,True,"[770, 729, 397, 34]",snimci/dodatni_1920_en/vanjski.png
+en,+upozorenje,QMessageBox,QLabel,0,,,True,"[721, 458, 48, 48]",snimci/dodatni_1920_en/upozorenje.png
+en,+upozorenje,QMessageBox,QLabel,1,,[Errno 2] No such file or directory: '/var/tmp/srcletQA-a47zrg0m/dodatni_1920_en_5hnof6rx/srclet/prazan/data.json',True,"[788, 458, 411, 116]",snimci/dodatni_1920_en/upozorenje.png
+en,+upozorenje,QMessageBox,QPushButton,2,,OK,True,"[1119, 586, 80, 37]",snimci/dodatni_1920_en/upozorenje.png
+en,+prepisivanje,QMessageBox,QLabel,0,,,True,"[768, 435, 48, 48]",snimci/dodatni_1920_en/prepisivanje.png
+en,+prepisivanje,QMessageBox,QLabel,1,,"ponavljanje.csv already exists.
+Do you want to replace it?",True,"[835, 435, 295, 58]",snimci/dodatni_1920_en/prepisivanje.png
+en,+prepisivanje,QMessageBox,QPushButton,2,,&Yes,True,"[964, 505, 80, 37]",snimci/dodatni_1920_en/prepisivanje.png
+en,+prepisivanje,QMessageBox,QPushButton,3,,&No,True,"[1050, 505, 80, 37]",snimci/dodatni_1920_en/prepisivanje.png
+en,+meni-zatvori-0,QMenu,QMenu,0,File,,True,"[6, 52, 177, 34]",snimci/dodatni_1920_en/meni-zatvori-0.png
+fr,glavni,MainWindow,QLabel,0,,,True,"[560, 464, 800, 204]",snimci/ekran_1920_100_fr/glavni.png
+fr,meni-datoteka-0,QMenu,QMenu,0,&File,,True,"[6, 52, 257, 90]",snimci/ekran_1920_100_fr/meni-datoteka-0.png
+fr,postavke,SettingsWindow,QLabel,0,Menu font size,Taille du texte des menus,True,"[12, 33, 250, 34]",snimci/ekran_1920_100_fr/postavke.png
+fr,postavke,SettingsWindow,QComboBox,1,,Moyenne,True,"[278, 33, 112, 34]",snimci/ekran_1920_100_fr/postavke.png
+fr,postavke,SettingsWindow,QLabel,2,Text font size,Taille du texte,True,"[12, 73, 137, 34]",snimci/ekran_1920_100_fr/postavke.png
+fr,postavke,SettingsWindow,QComboBox,3,,Grande,True,"[278, 73, 112, 34]",snimci/ekran_1920_100_fr/postavke.png
+fr,postavke,SettingsWindow,QLabel,4,Input font size,Taille du texte des champs,True,"[12, 113, 260, 34]",snimci/ekran_1920_100_fr/postavke.png
+fr,postavke,SettingsWindow,QComboBox,5,,Moyenne,True,"[278, 113, 112, 34]",snimci/ekran_1920_100_fr/postavke.png
+fr,postavke,SettingsWindow,QLabel,6,Icon size,Taille des icônes,True,"[12, 153, 159, 47]",snimci/ekran_1920_100_fr/postavke.png
+fr,postavke,SettingsWindow,QLineEdit,7,,40 px,True,"[281, 156, 92, 41]",snimci/ekran_1920_100_fr/postavke.png
+fr,postavke,SettingsWindow,QLabel,8,Language,Langue,True,"[12, 206, 74, 34]",snimci/ekran_1920_100_fr/postavke.png
+fr,postavke,SettingsWindow,LanguagePicker,9,,Français,True,"[278, 206, 112, 34]",snimci/ekran_1920_100_fr/postavke.png
+fr,postavke,SettingsWindow,QPushButton,10,Close,Fermer,True,"[12, 246, 378, 37]",snimci/ekran_1920_100_fr/postavke.png
+fr,meni-projekat-0,QMenu,QMenu,0,&Project,,True,"[80, 52, 341, 88]",snimci/ekran_1920_100_fr/meni-projekat-0.png
+fr,otvori,OpenProjectWindow,QGroupBox,0,Select project from the list:,Sélectionner un projet,True,"[572, 323, 350, 247]",snimci/ekran_1920_100_fr/otvori.png
+fr,otvori,OpenProjectWindow,QListWidget,1,,,True,"[584, 366, 326, 192]",snimci/ekran_1920_100_fr/otvori.png
+fr,otvori,OpenProjectWindow,QGroupBox,2,Short project description:,Description du projet,True,"[928, 323, 422, 247]",snimci/ekran_1920_100_fr/otvori.png
+fr,otvori,OpenProjectWindow,QLabel,3,,,True,"[940, 366, 398, 192]",snimci/ekran_1920_100_fr/otvori.png
+fr,otvori,OpenProjectWindow,QGroupBox,4,Do something with selected project...,Actions,True,"[572, 576, 778, 225]",snimci/ekran_1920_100_fr/otvori.png
+fr,otvori,OpenProjectWindow,QPushButton,5,Open selected project...,Ouvrir le projet,True,"[584, 619, 754, 37]",snimci/ekran_1920_100_fr/otvori.png
+fr,otvori,OpenProjectWindow,QPushButton,6,Open folder…,Ouvrir un dossier…,True,"[584, 662, 754, 37]",snimci/ekran_1920_100_fr/otvori.png
+fr,otvori,OpenProjectWindow,QPushButton,7,Delete selected project...,Supprimer le projet,True,"[584, 705, 754, 37]",snimci/ekran_1920_100_fr/otvori.png
+fr,otvori,OpenProjectWindow,QPushButton,8,Cancel,Annuler,True,"[584, 748, 754, 37]",snimci/ekran_1920_100_fr/otvori.png
+fr,meni-pomoc-0,QMenu,QMenu,0,&Help,,True,"[284, 52, 260, 88]",snimci/ekran_1920_100_fr/meni-pomoc-0.png
+fr,o-programu-0,AboutWindow,QTabWidget,0,,,True,"[570, 271, 782, 582]",snimci/ekran_1920_100_fr/o-programu-0.png
+fr,o-programu-0,AboutWindow,QGroupBox,1,,,True,"[581, 320, 760, 522]",snimci/ekran_1920_100_fr/o-programu-0.png
+fr,o-programu-0,AboutWindow,QLabel,2,,,True,"[593, 335, 736, 178]",snimci/ekran_1920_100_fr/o-programu-0.png
+fr,o-programu-0,AboutWindow,QLabel,3,Version:,Version,True,"[593, 519, 74, 29]",snimci/ekran_1920_100_fr/o-programu-0.png
+fr,o-programu-0,AboutWindow,QLabel,4,1.0,1.0,True,"[792, 519, 537, 29]",snimci/ekran_1920_100_fr/o-programu-0.png
+fr,o-programu-0,AboutWindow,QLabel,5,Released:,Date de publication,True,"[593, 554, 193, 29]",snimci/ekran_1920_100_fr/o-programu-0.png
+fr,o-programu-0,AboutWindow,QLabel,6,October 2022,Octobre 2022,True,"[792, 554, 537, 29]",snimci/ekran_1920_100_fr/o-programu-0.png
+fr,o-programu-0,AboutWindow,QLabel,7,Developed by:,Développé par,True,"[593, 589, 144, 29]",snimci/ekran_1920_100_fr/o-programu-0.png
+fr,o-programu-0,AboutWindow,QLabel,8,"Sabrija Čadro, Mirza Uzunović","Sabrija Čadro, Mirza Uzunović",True,"[792, 589, 537, 29]",snimci/ekran_1920_100_fr/o-programu-0.png
+fr,o-programu-0,AboutWindow,QLabel,9,Contact:,Contact,True,"[593, 624, 76, 29]",snimci/ekran_1920_100_fr/o-programu-0.png
+fr,o-programu-0,AboutWindow,QLabel,10,meet.jeanmonnet@gmail.com,meet.jeanmonnet@gmail.com,True,"[792, 624, 537, 29]",snimci/ekran_1920_100_fr/o-programu-0.png
+fr,o-programu-0,AboutWindow,QLabel,11,Web:,Site web,True,"[593, 659, 84, 29]",snimci/ekran_1920_100_fr/o-programu-0.png
+fr,o-programu-0,AboutWindow,QLabel,12,https://meet.motherlandia.org/srclet/,https://meet.motherlandia.org/srclet/,True,"[792, 659, 537, 29]",snimci/ekran_1920_100_fr/o-programu-0.png
+fr,o-programu-1,AboutWindow,QTabWidget,0,,,True,"[570, 271, 782, 582]",snimci/ekran_1920_100_fr/o-programu-1.png
+fr,o-programu-1,AboutWindow,QGroupBox,1,,,True,"[581, 320, 760, 522]",snimci/ekran_1920_100_fr/o-programu-1.png
+fr,o-programu-1,AboutWindow,QLabel,2,,,True,"[593, 335, 736, 119]",snimci/ekran_1920_100_fr/o-programu-1.png
+fr,o-programu-1,AboutWindow,QLabel,3,SRCLET 1.0 was developed as part of Jean Monnet project Modern techniques to ensure environmental sustainability in Eastern Europe - MEET (Project Reference: 621118-EPP-1-2020-1-BA-EPPJMO-MODULE) with the support of the Erasmus+ Programme of the European Union.,"SRCLET 1.0 a été développé dans le cadre du projet Jean Monnet « Techniques modernes pour la durabilité environnementale en Europe de l’Est – MEET » (621118-EPP-1-2020-1-BA-EPPJMO-MODULE), avec le soutien du programme Erasmus+ de l’Union européenne.",True,"[593, 460, 736, 120]",snimci/ekran_1920_100_fr/o-programu-1.png
+fr,o-programu-1,AboutWindow,QLabel,4,"Authors: Sabrija Čadro and Mirza Uzunović, University of Sarajevo (https://www.unsa.ba/), Faculty of Agriculture and Food scenes (https://www.ppf.unsa.ba/), Bosnia and Herzegovina","Auteurs : Sabrija Čadro et Mirza Uzunović, Université de Sarajevo (https://www.unsa.ba/), Faculté d’agriculture et des sciences de l’alimentation (https://www.ppf.unsa.ba/), Bosnie-Herzégovine.",True,"[593, 586, 736, 119]",snimci/ekran_1920_100_fr/o-programu-1.png
+fr,o-programu-1,AboutWindow,QLabel,5,"Procedures, methods, algorithms and documentation were developed and/or tested by Mirza Uzunović, Sabrija Čadro, Ognjen Žurovec, Monika Marković and Milan Gocić.","Les procédures, méthodes, algorithmes et documents ont été développés ou testés par Mirza Uzunović, Sabrija Čadro, Ognjen Žurovec, Monika Marković et Milan Gocić.",True,"[593, 711, 736, 119]",snimci/ekran_1920_100_fr/o-programu-1.png
+fr,o-programu-2,AboutWindow,QTabWidget,0,,,True,"[570, 271, 782, 582]",snimci/ekran_1920_100_fr/o-programu-2.png
+fr,o-programu-2,AboutWindow,QGroupBox,1,,,True,"[581, 320, 760, 522]",snimci/ekran_1920_100_fr/o-programu-2.png
+fr,o-programu-2,AboutWindow,QLabel,2,All rights reserved.,Tous droits réservés.,True,"[593, 335, 736, 70]",snimci/ekran_1920_100_fr/o-programu-2.png
+fr,o-programu-2,AboutWindow,QLabel,3,"Reproduction and dissemination of material related to this computer software for educational, research or other non-commercial purposes are authorized without any prior written permission from the copyright holders provided the source is fully acknowledged.","La reproduction et la diffusion des documents de ce logiciel à des fins pédagogiques, scientifiques ou non commerciales sont autorisées sans accord écrit préalable des titulaires des droits, sous réserve de citer intégralement la source.",True,"[593, 411, 736, 116]",snimci/ekran_1920_100_fr/o-programu-2.png
+fr,o-programu-2,AboutWindow,QLabel,4,"The authors hope that this software tool, with God's help, will be useful to all people.",Les auteurs espèrent qu’avec l’aide de Dieu ce logiciel sera utile à tous.,True,"[593, 533, 736, 70]",snimci/ekran_1920_100_fr/o-programu-2.png
+fr,o-programu-2,AboutWindow,QLabel,5,Reproduction of material in this information product for resale or other commercial purposes is prohibited without written permission of the copyright holders.,La reproduction de ce contenu pour la revente ou à toute autre fin commerciale nécessite l’autorisation écrite des titulaires des droits.,True,"[593, 609, 736, 69]",snimci/ekran_1920_100_fr/o-programu-2.png
+fr,o-programu-2,AboutWindow,QLabel,6,Applications for such permission should be addressed to the softwere developer Mirza Uzunović by e-mail meet.jeanmonnet@gmail.com,Les demandes d’autorisation doivent être adressées au développeur Mirza Uzunović à meet.jeanmonnet@gmail.com.,True,"[593, 684, 736, 70]",snimci/ekran_1920_100_fr/o-programu-2.png
+fr,o-programu-2,AboutWindow,QLabel,7,Authors [2022],Auteurs [2022],True,"[593, 760, 736, 70]",snimci/ekran_1920_100_fr/o-programu-2.png
+fr,o-programu-3,AboutWindow,QTabWidget,0,,,True,"[570, 271, 782, 582]",snimci/ekran_1920_100_fr/o-programu-3.png
+fr,o-programu-3,AboutWindow,QGroupBox,1,,,True,"[581, 320, 760, 522]",snimci/ekran_1920_100_fr/o-programu-3.png
+fr,o-programu-3,AboutWindow,QLabel,2,Authors decline all responsibility for errors or deficiencies in the database or in the files and documents that come with the SRCLET softwere.,"Les auteurs déclinent toute responsabilité pour les erreurs ou lacunes de la base de données, des fichiers ou des documents fournis avec SRCLET.",True,"[593, 335, 736, 161]",snimci/ekran_1920_100_fr/o-programu-3.png
+fr,o-programu-3,AboutWindow,QLabel,3,"Authors also declines any responsibility for updating the data and assumes no responsibility for errors and omissions in the data provided. Users are, however, kindly asked to report any errors or deficiencies at: meet.jeanmonnet@gmail.com.",Les auteurs ne s’engagent pas à mettre les données à jour et déclinent toute responsabilité pour les erreurs ou omissions. Merci de les signaler à meet.jeanmonnet@gmail.com.,True,"[593, 502, 736, 161]",snimci/ekran_1920_100_fr/o-programu-3.png
+fr,o-programu-3,AboutWindow,QLabel,4,"The European Commission support for the production of this prodact does not constitute an endorsement of the contents which reflects the views only of the authors, and the Commission cannot be held responsible for any use which may be made of the information contained therein.","Le soutien de la Commission européenne à la réalisation de ce produit ne vaut pas approbation de son contenu, qui reflète le point de vue des auteurs. La Commission ne peut être tenue responsable de l’utilisation des informations qu’il contient.",True,"[593, 669, 736, 161]",snimci/ekran_1920_100_fr/o-programu-3.png
+fr,uputstvo,ManualWindow,QLabel,0,,"Guide vidéo · <a href=""https://www.youtube.com/watch?v=ECTLzJow1Wo&amp;list=PLBO2iP5zSYD7CbGOXEnMsUoWSkyxRsXTd"">https://www.youtube.com/watch?v=ECTLzJow1Wo&amp;list=PLBO2iP5zSYD7CbGOXEnMsUoWSkyxRsXTd</a>",True,"[12, 723, 1058, 58]",snimci/ekran_1920_100_fr/uputstvo.png
+fr,meni-osnovni-0,QMenu,QMenu,0,&Customize,,True,"[147, 52, 198, 88]",snimci/ekran_1920_100_fr/meni-osnovni-0.png
+fr,meni-osnovni-1,QMenu,QMenu,0,&Parameters,,True,"[343, 52, 406, 88]",snimci/ekran_1920_100_fr/meni-osnovni-1.png
+fr,osnovni,ParameterCatalog,QListWidget,0,,,True,"[561, 286, 345, 448]",snimci/ekran_1920_100_fr/osnovni.png
+fr,osnovni,ParameterCatalog,QLabel,1,Name,Nom,True,"[912, 286, 49, 46]",snimci/ekran_1920_100_fr/osnovni.png
+fr,osnovni,ParameterCatalog,QLineEdit,2,,Déficit hydrique,True,"[1031, 286, 308, 46]",snimci/ekran_1920_100_fr/osnovni.png
+fr,osnovni,ParameterCatalog,QLabel,3,Symbol,Symbole,True,"[912, 338, 85, 46]",snimci/ekran_1920_100_fr/osnovni.png
+fr,osnovni,ParameterCatalog,QLineEdit,4,,Deficit,True,"[1031, 338, 308, 46]",snimci/ekran_1920_100_fr/osnovni.png
+fr,osnovni,ParameterCatalog,QLabel,5,Unit,Unité,True,"[912, 390, 54, 46]",snimci/ekran_1920_100_fr/osnovni.png
+fr,osnovni,ParameterCatalog,QLineEdit,6,,mm/month,True,"[1031, 390, 308, 46]",snimci/ekran_1920_100_fr/osnovni.png
+fr,osnovni,ParameterCatalog,QLabel,7,Description,Description,True,"[912, 442, 113, 46]",snimci/ekran_1920_100_fr/osnovni.png
+fr,osnovni,ParameterCatalog,QLineEdit,8,,Déficit hydrique,True,"[1031, 442, 308, 46]",snimci/ekran_1920_100_fr/osnovni.png
+fr,osnovni,ParameterCatalog,QLabel,9,Category,Catégorie,True,"[912, 494, 96, 34]",snimci/ekran_1920_100_fr/osnovni.png
+fr,osnovni,ParameterCatalog,QComboBox,10,,Pluie,True,"[1031, 494, 308, 34]",snimci/ekran_1920_100_fr/osnovni.png
+fr,osnovni,ParameterCatalog,QPushButton,11,New parameter,Nouveau paramètre,True,"[912, 534, 427, 37]",snimci/ekran_1920_100_fr/osnovni.png
+fr,osnovni,ParameterCatalog,QPushButton,12,Save changes,Enregistrer les modifications,True,"[912, 577, 427, 37]",snimci/ekran_1920_100_fr/osnovni.png
+fr,osnovni,ParameterCatalog,QPushButton,13,Delete selected parameter,Supprimer le paramètre sélectionné,True,"[912, 620, 427, 37]",snimci/ekran_1920_100_fr/osnovni.png
+fr,osnovni,ParameterCatalog,QPushButton,14,Close,Fermer,True,"[912, 663, 427, 37]",snimci/ekran_1920_100_fr/osnovni.png
+fr,osnovni,ParameterCatalog,QLabel,15,,,True,"[912, 706, 427, 28]",snimci/ekran_1920_100_fr/osnovni.png
+fr,meni-promjenjivi-0,QMenu,QMenu,0,&Customize,,True,"[147, 52, 198, 88]",snimci/ekran_1920_100_fr/meni-promjenjivi-0.png
+fr,meni-promjenjivi-1,QMenu,QMenu,0,&Parameters,,True,"[343, 52, 406, 88]",snimci/ekran_1920_100_fr/meni-promjenjivi-1.png
+fr,promjenjivi,ParameterCatalog,QListWidget,0,,,True,"[561, 260, 386, 500]",snimci/ekran_1920_100_fr/promjenjivi.png
+fr,promjenjivi,ParameterCatalog,QLabel,1,Name,Nom,True,"[953, 260, 49, 46]",snimci/ekran_1920_100_fr/promjenjivi.png
+fr,promjenjivi,ParameterCatalog,QLineEdit,2,,Ångström aₛ,True,"[1131, 260, 208, 46]",snimci/ekran_1920_100_fr/promjenjivi.png
+fr,promjenjivi,ParameterCatalog,QLabel,3,Symbol,Symbole,True,"[953, 312, 85, 46]",snimci/ekran_1920_100_fr/promjenjivi.png
+fr,promjenjivi,ParameterCatalog,QLineEdit,4,,as,True,"[1131, 312, 208, 46]",snimci/ekran_1920_100_fr/promjenjivi.png
+fr,promjenjivi,ParameterCatalog,QLabel,5,Unit,Unité,True,"[953, 364, 54, 46]",snimci/ekran_1920_100_fr/promjenjivi.png
+fr,promjenjivi,ParameterCatalog,QLineEdit,6,,,True,"[1131, 364, 208, 46]",snimci/ekran_1920_100_fr/promjenjivi.png
+fr,promjenjivi,ParameterCatalog,QLabel,7,Description,Description,True,"[953, 416, 113, 46]",snimci/ekran_1920_100_fr/promjenjivi.png
+fr,promjenjivi,ParameterCatalog,QLineEdit,8,,Ångström aₛ,True,"[1131, 416, 208, 46]",snimci/ekran_1920_100_fr/promjenjivi.png
+fr,promjenjivi,ParameterCatalog,QLabel,9,Default value,Valeur par défaut,True,"[953, 468, 172, 46]",snimci/ekran_1920_100_fr/promjenjivi.png
+fr,promjenjivi,ParameterCatalog,QLineEdit,10,,0.25,True,"[1131, 468, 208, 46]",snimci/ekran_1920_100_fr/promjenjivi.png
+fr,promjenjivi,ParameterCatalog,QLabel,11,Category,Catégorie,True,"[953, 520, 96, 34]",snimci/ekran_1920_100_fr/promjenjivi.png
+fr,promjenjivi,ParameterCatalog,QComboBox,12,,ET0,True,"[1131, 520, 208, 34]",snimci/ekran_1920_100_fr/promjenjivi.png
+fr,promjenjivi,ParameterCatalog,QPushButton,13,New parameter,Nouveau paramètre,True,"[953, 560, 386, 37]",snimci/ekran_1920_100_fr/promjenjivi.png
+fr,promjenjivi,ParameterCatalog,QPushButton,14,Save changes,Enregistrer les modifications,True,"[953, 603, 386, 37]",snimci/ekran_1920_100_fr/promjenjivi.png
+fr,promjenjivi,ParameterCatalog,QPushButton,15,Delete selected parameter,Supprimer le paramètre sélectionné,True,"[953, 646, 386, 37]",snimci/ekran_1920_100_fr/promjenjivi.png
+fr,promjenjivi,ParameterCatalog,QPushButton,16,Close,Fermer,True,"[953, 689, 386, 37]",snimci/ekran_1920_100_fr/promjenjivi.png
+fr,promjenjivi,ParameterCatalog,QLabel,17,,,True,"[953, 732, 386, 28]",snimci/ekran_1920_100_fr/promjenjivi.png
+fr,meni-metode-0,QMenu,QMenu,0,&Customize,,True,"[147, 52, 198, 88]",snimci/ekran_1920_100_fr/meni-metode-0.png
+fr,meni-metode-1,QMenu,QMenu,0,&Methods,,True,"[343, 96, 447, 132]",snimci/ekran_1920_100_fr/meni-metode-1.png
+fr,katalog,MethodCatalog,QComboBox,0,,Toutes les méthodes,True,"[350, 147, 367, 34]",snimci/ekran_1920_100_fr/katalog.png
+fr,katalog,MethodCatalog,QListWidget,1,,,True,"[350, 187, 367, 558]",snimci/ekran_1920_100_fr/katalog.png
+fr,katalog,MethodCatalog,QPushButton,2,New method,Nouvelle méthode,True,"[350, 751, 367, 37]",snimci/ekran_1920_100_fr/katalog.png
+fr,katalog,MethodCatalog,QPushButton,3,Duplicate method,Dupliquer la méthode,True,"[350, 794, 367, 37]",snimci/ekran_1920_100_fr/katalog.png
+fr,katalog,MethodCatalog,QPushButton,4,Delete selected method,Supprimer la méthode sélectionnée,True,"[350, 837, 367, 37]",snimci/ekran_1920_100_fr/katalog.png
+fr,katalog,MethodCatalog,QLabel,5,Name,Nom,True,"[723, 147, 49, 46]",snimci/ekran_1920_100_fr/katalog.png
+fr,katalog,MethodCatalog,QLineEdit,6,,Débit spécifique d’irrigation,True,"[977, 147, 573, 46]",snimci/ekran_1920_100_fr/katalog.png
+fr,katalog,MethodCatalog,QLabel,7,Symbol,Symbole,True,"[723, 199, 85, 46]",snimci/ekran_1920_100_fr/katalog.png
+fr,katalog,MethodCatalog,QLineEdit,8,,q24,True,"[977, 199, 573, 46]",snimci/ekran_1920_100_fr/katalog.png
+fr,katalog,MethodCatalog,QLabel,9,Unit,Unité,True,"[723, 251, 54, 46]",snimci/ekran_1920_100_fr/katalog.png
+fr,katalog,MethodCatalog,QLineEdit,10,,L/s/ha,True,"[977, 251, 573, 46]",snimci/ekran_1920_100_fr/katalog.png
+fr,katalog,MethodCatalog,QLabel,11,Output,Variable de sortie,True,"[723, 303, 172, 46]",snimci/ekran_1920_100_fr/katalog.png
+fr,katalog,MethodCatalog,QLineEdit,12,,q24,True,"[977, 303, 573, 46]",snimci/ekran_1920_100_fr/katalog.png
+fr,katalog,MethodCatalog,QLabel,13,Description,Description,True,"[723, 355, 113, 46]",snimci/ekran_1920_100_fr/katalog.png
+fr,katalog,MethodCatalog,QLineEdit,14,,"Čadro (2019), §5.1.2.3, (37)",True,"[977, 355, 573, 46]",snimci/ekran_1920_100_fr/katalog.png
+fr,katalog,MethodCatalog,QLabel,15,Method group,Famille de méthodes,True,"[723, 407, 206, 34]",snimci/ekran_1920_100_fr/katalog.png
+fr,katalog,MethodCatalog,QComboBox,16,,Débit spécifique d’irrigation,True,"[977, 407, 573, 34]",snimci/ekran_1920_100_fr/katalog.png
+fr,katalog,MethodCatalog,QLabel,17,Input preparation,Préparation des données,True,"[723, 447, 248, 34]",snimci/ekran_1920_100_fr/katalog.png
+fr,katalog,MethodCatalog,QComboBox,18,,Données mensuelles,True,"[977, 447, 573, 34]",snimci/ekran_1920_100_fr/katalog.png
+fr,katalog,MethodCatalog,QLabel,19,Distribution,Distribution,True,"[723, 487, 117, 34]",snimci/ekran_1920_100_fr/katalog.png
+fr,katalog,MethodCatalog,QComboBox,20,,Normale,False,"[977, 487, 573, 34]",snimci/ekran_1920_100_fr/katalog.png
+fr,katalog,MethodCatalog,QTabWidget,21,,,True,"[723, 527, 827, 270]",snimci/ekran_1920_100_fr/katalog.png
+fr,katalog,MethodCatalog,QLineEdit,22,,\frac{\left(10000\cdot D\right)}{\left(86400\cdot d\right)},True,"[734, 576, 805, 46]",snimci/ekran_1920_100_fr/katalog.png
+fr,katalog,MethodCatalog,QPushButton,23,Edit formula…,Modifier la formule…,True,"[734, 628, 805, 37]",snimci/ekran_1920_100_fr/katalog.png
+fr,katalog,MethodCatalog,QListWidget,24,,,True,"[734, 671, 805, 72]",snimci/ekran_1920_100_fr/katalog.png
+fr,katalog,MethodCatalog,QPushButton,25,Add formula step,Ajouter une étape de calcul,True,"[734, 749, 283, 37]",snimci/ekran_1920_100_fr/katalog.png
+fr,katalog,MethodCatalog,QPushButton,26,Edit step,Modifier l’étape,True,"[1023, 749, 255, 37]",snimci/ekran_1920_100_fr/katalog.png
+fr,katalog,MethodCatalog,QPushButton,27,Remove row,Supprimer la ligne,True,"[1284, 749, 255, 37]",snimci/ekran_1920_100_fr/katalog.png
+fr,katalog,MethodCatalog,QLabel,28,,,True,"[723, 803, 827, 28]",snimci/ekran_1920_100_fr/katalog.png
+fr,katalog,MethodCatalog,QPushButton,29,Export example data…,Exporter les données d’exemple…,True,"[723, 837, 344, 37]",snimci/ekran_1920_100_fr/katalog.png
+fr,katalog,MethodCatalog,QPushButton,30,Save changes,Enregistrer les modifications,True,"[1073, 837, 296, 37]",snimci/ekran_1920_100_fr/katalog.png
+fr,katalog,MethodCatalog,QPushButton,31,Close,Fermer,True,"[1375, 837, 175, 37]",snimci/ekran_1920_100_fr/katalog.png
+fr,katalog-1,MethodCatalog,QComboBox,0,,Toutes les méthodes,True,"[350, 147, 367, 34]",snimci/ekran_1920_100_fr/katalog-1.png
+fr,katalog-1,MethodCatalog,QListWidget,1,,,True,"[350, 187, 367, 558]",snimci/ekran_1920_100_fr/katalog-1.png
+fr,katalog-1,MethodCatalog,QPushButton,2,New method,Nouvelle méthode,True,"[350, 751, 367, 37]",snimci/ekran_1920_100_fr/katalog-1.png
+fr,katalog-1,MethodCatalog,QPushButton,3,Duplicate method,Dupliquer la méthode,True,"[350, 794, 367, 37]",snimci/ekran_1920_100_fr/katalog-1.png
+fr,katalog-1,MethodCatalog,QPushButton,4,Delete selected method,Supprimer la méthode sélectionnée,True,"[350, 837, 367, 37]",snimci/ekran_1920_100_fr/katalog-1.png
+fr,katalog-1,MethodCatalog,QLabel,5,Name,Nom,True,"[723, 147, 49, 46]",snimci/ekran_1920_100_fr/katalog-1.png
+fr,katalog-1,MethodCatalog,QLineEdit,6,,Débit spécifique d’irrigation,True,"[977, 147, 573, 46]",snimci/ekran_1920_100_fr/katalog-1.png
+fr,katalog-1,MethodCatalog,QLabel,7,Symbol,Symbole,True,"[723, 199, 85, 46]",snimci/ekran_1920_100_fr/katalog-1.png
+fr,katalog-1,MethodCatalog,QLineEdit,8,,q24,True,"[977, 199, 573, 46]",snimci/ekran_1920_100_fr/katalog-1.png
+fr,katalog-1,MethodCatalog,QLabel,9,Unit,Unité,True,"[723, 251, 54, 46]",snimci/ekran_1920_100_fr/katalog-1.png
+fr,katalog-1,MethodCatalog,QLineEdit,10,,L/s/ha,True,"[977, 251, 573, 46]",snimci/ekran_1920_100_fr/katalog-1.png
+fr,katalog-1,MethodCatalog,QLabel,11,Output,Variable de sortie,True,"[723, 303, 172, 46]",snimci/ekran_1920_100_fr/katalog-1.png
+fr,katalog-1,MethodCatalog,QLineEdit,12,,q24,True,"[977, 303, 573, 46]",snimci/ekran_1920_100_fr/katalog-1.png
+fr,katalog-1,MethodCatalog,QLabel,13,Description,Description,True,"[723, 355, 113, 46]",snimci/ekran_1920_100_fr/katalog-1.png
+fr,katalog-1,MethodCatalog,QLineEdit,14,,"Čadro (2019), §5.1.2.3, (37)",True,"[977, 355, 573, 46]",snimci/ekran_1920_100_fr/katalog-1.png
+fr,katalog-1,MethodCatalog,QLabel,15,Method group,Famille de méthodes,True,"[723, 407, 206, 34]",snimci/ekran_1920_100_fr/katalog-1.png
+fr,katalog-1,MethodCatalog,QComboBox,16,,Débit spécifique d’irrigation,True,"[977, 407, 573, 34]",snimci/ekran_1920_100_fr/katalog-1.png
+fr,katalog-1,MethodCatalog,QLabel,17,Input preparation,Préparation des données,True,"[723, 447, 248, 34]",snimci/ekran_1920_100_fr/katalog-1.png
+fr,katalog-1,MethodCatalog,QComboBox,18,,Données mensuelles,True,"[977, 447, 573, 34]",snimci/ekran_1920_100_fr/katalog-1.png
+fr,katalog-1,MethodCatalog,QLabel,19,Distribution,Distribution,True,"[723, 487, 117, 34]",snimci/ekran_1920_100_fr/katalog-1.png
+fr,katalog-1,MethodCatalog,QComboBox,20,,Normale,False,"[977, 487, 573, 34]",snimci/ekran_1920_100_fr/katalog-1.png
+fr,katalog-1,MethodCatalog,QTabWidget,21,,,True,"[723, 527, 827, 270]",snimci/ekran_1920_100_fr/katalog-1.png
+fr,katalog-1,MethodCatalog,QTableWidget,22,,,True,"[734, 576, 805, 124]",snimci/ekran_1920_100_fr/katalog-1.png
+fr,katalog-1,MethodCatalog,QAbstractButton,23,,,True,"[735, 577, 0, 30]",snimci/ekran_1920_100_fr/katalog-1.png
+fr,katalog-1,MethodCatalog,QPushButton,24,Add row,Ajouter une ligne,True,"[734, 706, 400, 37]",snimci/ekran_1920_100_fr/katalog-1.png
+fr,katalog-1,MethodCatalog,QPushButton,25,Remove row,Supprimer la ligne,True,"[1140, 706, 399, 37]",snimci/ekran_1920_100_fr/katalog-1.png
+fr,katalog-1,MethodCatalog,QComboBox,26,,as · Ångström aₛ,True,"[734, 750, 450, 34]",snimci/ekran_1920_100_fr/katalog-1.png
+fr,katalog-1,MethodCatalog,QPushButton,27,Use catalog coefficient,Utiliser le coefficient du catalogue,True,"[1190, 749, 349, 37]",snimci/ekran_1920_100_fr/katalog-1.png
+fr,katalog-1,MethodCatalog,QLabel,28,,,True,"[723, 803, 827, 28]",snimci/ekran_1920_100_fr/katalog-1.png
+fr,katalog-1,MethodCatalog,QPushButton,29,Export example data…,Exporter les données d’exemple…,True,"[723, 837, 344, 37]",snimci/ekran_1920_100_fr/katalog-1.png
+fr,katalog-1,MethodCatalog,QPushButton,30,Save changes,Enregistrer les modifications,True,"[1073, 837, 296, 37]",snimci/ekran_1920_100_fr/katalog-1.png
+fr,katalog-1,MethodCatalog,QPushButton,31,Close,Fermer,True,"[1375, 837, 175, 37]",snimci/ekran_1920_100_fr/katalog-1.png
+fr,katalog-2,MethodCatalog,QComboBox,0,,Toutes les méthodes,True,"[350, 147, 367, 34]",snimci/ekran_1920_100_fr/katalog-2.png
+fr,katalog-2,MethodCatalog,QListWidget,1,,,True,"[350, 187, 367, 558]",snimci/ekran_1920_100_fr/katalog-2.png
+fr,katalog-2,MethodCatalog,QPushButton,2,New method,Nouvelle méthode,True,"[350, 751, 367, 37]",snimci/ekran_1920_100_fr/katalog-2.png
+fr,katalog-2,MethodCatalog,QPushButton,3,Duplicate method,Dupliquer la méthode,True,"[350, 794, 367, 37]",snimci/ekran_1920_100_fr/katalog-2.png
+fr,katalog-2,MethodCatalog,QPushButton,4,Delete selected method,Supprimer la méthode sélectionnée,True,"[350, 837, 367, 37]",snimci/ekran_1920_100_fr/katalog-2.png
+fr,katalog-2,MethodCatalog,QLabel,5,Name,Nom,True,"[723, 147, 49, 46]",snimci/ekran_1920_100_fr/katalog-2.png
+fr,katalog-2,MethodCatalog,QLineEdit,6,,Débit spécifique d’irrigation,True,"[977, 147, 573, 46]",snimci/ekran_1920_100_fr/katalog-2.png
+fr,katalog-2,MethodCatalog,QLabel,7,Symbol,Symbole,True,"[723, 199, 85, 46]",snimci/ekran_1920_100_fr/katalog-2.png
+fr,katalog-2,MethodCatalog,QLineEdit,8,,q24,True,"[977, 199, 573, 46]",snimci/ekran_1920_100_fr/katalog-2.png
+fr,katalog-2,MethodCatalog,QLabel,9,Unit,Unité,True,"[723, 251, 54, 46]",snimci/ekran_1920_100_fr/katalog-2.png
+fr,katalog-2,MethodCatalog,QLineEdit,10,,L/s/ha,True,"[977, 251, 573, 46]",snimci/ekran_1920_100_fr/katalog-2.png
+fr,katalog-2,MethodCatalog,QLabel,11,Output,Variable de sortie,True,"[723, 303, 172, 46]",snimci/ekran_1920_100_fr/katalog-2.png
+fr,katalog-2,MethodCatalog,QLineEdit,12,,q24,True,"[977, 303, 573, 46]",snimci/ekran_1920_100_fr/katalog-2.png
+fr,katalog-2,MethodCatalog,QLabel,13,Description,Description,True,"[723, 355, 113, 46]",snimci/ekran_1920_100_fr/katalog-2.png
+fr,katalog-2,MethodCatalog,QLineEdit,14,,"Čadro (2019), §5.1.2.3, (37)",True,"[977, 355, 573, 46]",snimci/ekran_1920_100_fr/katalog-2.png
+fr,katalog-2,MethodCatalog,QLabel,15,Method group,Famille de méthodes,True,"[723, 407, 206, 34]",snimci/ekran_1920_100_fr/katalog-2.png
+fr,katalog-2,MethodCatalog,QComboBox,16,,Débit spécifique d’irrigation,True,"[977, 407, 573, 34]",snimci/ekran_1920_100_fr/katalog-2.png
+fr,katalog-2,MethodCatalog,QLabel,17,Input preparation,Préparation des données,True,"[723, 447, 248, 34]",snimci/ekran_1920_100_fr/katalog-2.png
+fr,katalog-2,MethodCatalog,QComboBox,18,,Données mensuelles,True,"[977, 447, 573, 34]",snimci/ekran_1920_100_fr/katalog-2.png
+fr,katalog-2,MethodCatalog,QLabel,19,Distribution,Distribution,True,"[723, 487, 117, 34]",snimci/ekran_1920_100_fr/katalog-2.png
+fr,katalog-2,MethodCatalog,QComboBox,20,,Normale,False,"[977, 487, 573, 34]",snimci/ekran_1920_100_fr/katalog-2.png
+fr,katalog-2,MethodCatalog,QTabWidget,21,,,True,"[723, 527, 827, 270]",snimci/ekran_1920_100_fr/katalog-2.png
+fr,katalog-2,MethodCatalog,QTableWidget,22,,,True,"[734, 576, 805, 167]",snimci/ekran_1920_100_fr/katalog-2.png
+fr,katalog-2,MethodCatalog,QAbstractButton,23,,,True,"[735, 577, 0, 30]",snimci/ekran_1920_100_fr/katalog-2.png
+fr,katalog-2,MethodCatalog,QPushButton,24,Add row,Ajouter une ligne,True,"[734, 749, 400, 37]",snimci/ekran_1920_100_fr/katalog-2.png
+fr,katalog-2,MethodCatalog,QPushButton,25,Remove row,Supprimer la ligne,True,"[1140, 749, 399, 37]",snimci/ekran_1920_100_fr/katalog-2.png
+fr,katalog-2,MethodCatalog,QLabel,26,,,True,"[723, 803, 827, 28]",snimci/ekran_1920_100_fr/katalog-2.png
+fr,katalog-2,MethodCatalog,QPushButton,27,Export example data…,Exporter les données d’exemple…,True,"[723, 837, 344, 37]",snimci/ekran_1920_100_fr/katalog-2.png
+fr,katalog-2,MethodCatalog,QPushButton,28,Save changes,Enregistrer les modifications,True,"[1073, 837, 296, 37]",snimci/ekran_1920_100_fr/katalog-2.png
+fr,katalog-2,MethodCatalog,QPushButton,29,Close,Fermer,True,"[1375, 837, 175, 37]",snimci/ekran_1920_100_fr/katalog-2.png
+fr,katalog-3,MethodCatalog,QComboBox,0,,Toutes les méthodes,True,"[350, 147, 367, 34]",snimci/ekran_1920_100_fr/katalog-3.png
+fr,katalog-3,MethodCatalog,QListWidget,1,,,True,"[350, 187, 367, 558]",snimci/ekran_1920_100_fr/katalog-3.png
+fr,katalog-3,MethodCatalog,QPushButton,2,New method,Nouvelle méthode,True,"[350, 751, 367, 37]",snimci/ekran_1920_100_fr/katalog-3.png
+fr,katalog-3,MethodCatalog,QPushButton,3,Duplicate method,Dupliquer la méthode,True,"[350, 794, 367, 37]",snimci/ekran_1920_100_fr/katalog-3.png
+fr,katalog-3,MethodCatalog,QPushButton,4,Delete selected method,Supprimer la méthode sélectionnée,True,"[350, 837, 367, 37]",snimci/ekran_1920_100_fr/katalog-3.png
+fr,katalog-3,MethodCatalog,QLabel,5,Name,Nom,True,"[723, 147, 49, 42]",snimci/ekran_1920_100_fr/katalog-3.png
+fr,katalog-3,MethodCatalog,QLineEdit,6,,Débit spécifique d’irrigation,True,"[977, 147, 573, 42]",snimci/ekran_1920_100_fr/katalog-3.png
+fr,katalog-3,MethodCatalog,QLabel,7,Symbol,Symbole,True,"[723, 195, 85, 42]",snimci/ekran_1920_100_fr/katalog-3.png
+fr,katalog-3,MethodCatalog,QLineEdit,8,,q24,True,"[977, 195, 573, 42]",snimci/ekran_1920_100_fr/katalog-3.png
+fr,katalog-3,MethodCatalog,QLabel,9,Unit,Unité,True,"[723, 243, 54, 42]",snimci/ekran_1920_100_fr/katalog-3.png
+fr,katalog-3,MethodCatalog,QLineEdit,10,,L/s/ha,True,"[977, 243, 573, 42]",snimci/ekran_1920_100_fr/katalog-3.png
+fr,katalog-3,MethodCatalog,QLabel,11,Output,Variable de sortie,True,"[723, 291, 172, 42]",snimci/ekran_1920_100_fr/katalog-3.png
+fr,katalog-3,MethodCatalog,QLineEdit,12,,q24,True,"[977, 291, 573, 42]",snimci/ekran_1920_100_fr/katalog-3.png
+fr,katalog-3,MethodCatalog,QLabel,13,Description,Description,True,"[723, 339, 113, 43]",snimci/ekran_1920_100_fr/katalog-3.png
+fr,katalog-3,MethodCatalog,QLineEdit,14,,"Čadro (2019), §5.1.2.3, (37)",True,"[977, 339, 573, 43]",snimci/ekran_1920_100_fr/katalog-3.png
+fr,katalog-3,MethodCatalog,QLabel,15,Method group,Famille de méthodes,True,"[723, 388, 206, 34]",snimci/ekran_1920_100_fr/katalog-3.png
+fr,katalog-3,MethodCatalog,QComboBox,16,,Débit spécifique d’irrigation,True,"[977, 388, 573, 34]",snimci/ekran_1920_100_fr/katalog-3.png
+fr,katalog-3,MethodCatalog,QLabel,17,Input preparation,Préparation des données,True,"[723, 428, 248, 34]",snimci/ekran_1920_100_fr/katalog-3.png
+fr,katalog-3,MethodCatalog,QComboBox,18,,Données mensuelles,True,"[977, 428, 573, 34]",snimci/ekran_1920_100_fr/katalog-3.png
+fr,katalog-3,MethodCatalog,QLabel,19,Distribution,Distribution,True,"[723, 468, 117, 34]",snimci/ekran_1920_100_fr/katalog-3.png
+fr,katalog-3,MethodCatalog,QComboBox,20,,Normale,False,"[977, 468, 573, 34]",snimci/ekran_1920_100_fr/katalog-3.png
+fr,katalog-3,MethodCatalog,QTabWidget,21,,,True,"[723, 508, 827, 289]",snimci/ekran_1920_100_fr/katalog-3.png
+fr,katalog-3,MethodCatalog,QLabel,22,,"Variables de la formule · D, d",True,"[734, 557, 805, 29]",snimci/ekran_1920_100_fr/katalog-3.png
+fr,katalog-3,MethodCatalog,QTableWidget,23,,,True,"[734, 592, 805, 194]",snimci/ekran_1920_100_fr/katalog-3.png
+fr,katalog-3,MethodCatalog,QAbstractButton,24,,,True,"[735, 593, 26, 30]",snimci/ekran_1920_100_fr/katalog-3.png
+fr,katalog-3,MethodCatalog,QLabel,25,,,True,"[723, 803, 827, 28]",snimci/ekran_1920_100_fr/katalog-3.png
+fr,katalog-3,MethodCatalog,QPushButton,26,Export example data…,Exporter les données d’exemple…,True,"[723, 837, 344, 37]",snimci/ekran_1920_100_fr/katalog-3.png
+fr,katalog-3,MethodCatalog,QPushButton,27,Save changes,Enregistrer les modifications,True,"[1073, 837, 296, 37]",snimci/ekran_1920_100_fr/katalog-3.png
+fr,katalog-3,MethodCatalog,QPushButton,28,Close,Fermer,True,"[1375, 837, 175, 37]",snimci/ekran_1920_100_fr/katalog-3.png
+fr,korak,QDialog,QLabel,0,Symbol,Symbole,True,"[802, 359, 85, 46]",snimci/ekran_1920_100_fr/korak.png
+fr,korak,QDialog,QLineEdit,1,,,True,"[893, 359, 204, 46]",snimci/ekran_1920_100_fr/korak.png
+fr,korak,QDialog,QLabel,2,Formula,Formule,True,"[802, 411, 83, 46]",snimci/ekran_1920_100_fr/korak.png
+fr,korak,QDialog,QLineEdit,3,,,True,"[893, 411, 204, 46]",snimci/ekran_1920_100_fr/korak.png
+fr,korak,QDialog,QCheckBox,4,Publish as a result,Rendre disponible en sortie,True,"[802, 463, 295, 34]",snimci/ekran_1920_100_fr/korak.png
+fr,korak,QDialog,QLabel,5,,,True,"[802, 503, 295, 28]",snimci/ekran_1920_100_fr/korak.png
+fr,korak,QDialog,QPushButton,6,Edit formula…,Modifier la formule…,True,"[802, 537, 295, 37]",snimci/ekran_1920_100_fr/korak.png
+fr,korak,QDialog,QPushButton,7,Apply,Appliquer,True,"[802, 580, 295, 37]",snimci/ekran_1920_100_fr/korak.png
+fr,formula,FormulaEditor,LanguagePicker,0,,Français,True,"[502, 235, 108, 34]",snimci/ekran_1920_100_fr/formula.png
+fr,formula,FormulaEditor,QComboBox,1,,Deficit  ·  Thornthwaite (1948) · bilan hydrique,True,"[616, 235, 569, 34]",snimci/ekran_1920_100_fr/formula.png
+fr,formula,FormulaEditor,QPushButton,2,Insert symbol,Insérer un symbole,True,"[1191, 234, 205, 37]",snimci/ekran_1920_100_fr/formula.png
+fr,formula,FormulaEditor,QPushButton,3,Fraction,Fraction,True,"[502, 277, 144, 37]",snimci/ekran_1920_100_fr/formula.png
+fr,formula,FormulaEditor,QPushButton,4,Root,Racine,True,"[652, 277, 144, 37]",snimci/ekran_1920_100_fr/formula.png
+fr,formula,FormulaEditor,QPushButton,5,Power,Puissance,True,"[802, 277, 144, 37]",snimci/ekran_1920_100_fr/formula.png
+fr,formula,FormulaEditor,QPushButton,6,Subscript,Indice,True,"[952, 277, 144, 37]",snimci/ekran_1920_100_fr/formula.png
+fr,formula,FormulaEditor,QPushButton,7,Braces,Accolades,True,"[1102, 277, 144, 37]",snimci/ekran_1920_100_fr/formula.png
+fr,formula,FormulaEditor,QPushButton,8,Cases,Cas,True,"[1252, 277, 144, 37]",snimci/ekran_1920_100_fr/formula.png
+fr,formula,FormulaEditor,QTableWidget,9,,,True,"[502, 552, 894, 113]",snimci/ekran_1920_100_fr/formula.png
+fr,formula,FormulaEditor,QLabel,10,,,True,"[502, 671, 894, 28]",snimci/ekran_1920_100_fr/formula.png
+fr,formula,FormulaEditor,QPushButton,11,Test formula,Tester la formule,True,"[502, 705, 294, 37]",snimci/ekran_1920_100_fr/formula.png
+fr,formula,FormulaEditor,QPushButton,12,Apply,Appliquer,True,"[802, 705, 294, 37]",snimci/ekran_1920_100_fr/formula.png
+fr,formula,FormulaEditor,QPushButton,13,Cancel,Annuler,True,"[1102, 705, 294, 37]",snimci/ekran_1920_100_fr/formula.png
+fr,novi,ProjectImport,LanguagePicker,0,,Français,True,"[492, 238, 916, 34]",snimci/ekran_1920_100_fr/novi.png
+fr,novi,ProjectImport,QLabel,1,Name,Nom,True,"[501, 287, 49, 46]",snimci/ekran_1920_100_fr/novi.png
+fr,novi,ProjectImport,QLineEdit,2,,Izgled fr,True,"[635, 287, 764, 46]",snimci/ekran_1920_100_fr/novi.png
+fr,novi,ProjectImport,QLabel,3,Folder,Dossier,True,"[501, 339, 75, 46]",snimci/ekran_1920_100_fr/novi.png
+fr,novi,ProjectImport,QLineEdit,4,,/var/tmp/srcletQA-a47zrg0m/ekran_1920_100_fr_eblkeahm/srclet/projects,True,"[635, 339, 639, 46]",snimci/ekran_1920_100_fr/novi.png
+fr,novi,ProjectImport,QPushButton,5,Browse…,Parcourir…,True,"[1280, 343, 119, 37]",snimci/ekran_1920_100_fr/novi.png
+fr,novi,ProjectImport,QLabel,6,Station,Station,True,"[501, 391, 70, 46]",snimci/ekran_1920_100_fr/novi.png
+fr,novi,ProjectImport,QLineEdit,7,,Sintetički niz · Φ čćžšđ,True,"[635, 391, 764, 46]",snimci/ekran_1920_100_fr/novi.png
+fr,novi,ProjectImport,QLabel,8,Country,Pays,True,"[501, 443, 46, 46]",snimci/ekran_1920_100_fr/novi.png
+fr,novi,ProjectImport,QLineEdit,9,,,True,"[635, 443, 764, 46]",snimci/ekran_1920_100_fr/novi.png
+fr,novi,ProjectImport,QLabel,10,Latitude (°),Latitude (°),True,"[501, 495, 109, 46]",snimci/ekran_1920_100_fr/novi.png
+fr,novi,ProjectImport,QLineEdit,11,,,True,"[635, 495, 764, 46]",snimci/ekran_1920_100_fr/novi.png
+fr,novi,ProjectImport,QLabel,12,Longitude (°),Longitude (°),True,"[501, 547, 128, 46]",snimci/ekran_1920_100_fr/novi.png
+fr,novi,ProjectImport,QLineEdit,13,,,True,"[635, 547, 764, 46]",snimci/ekran_1920_100_fr/novi.png
+fr,novi,ProjectImport,QLabel,14,Elevation (m),Altitude (m),True,"[501, 599, 115, 46]",snimci/ekran_1920_100_fr/novi.png
+fr,novi,ProjectImport,QLineEdit,15,,,True,"[635, 599, 764, 46]",snimci/ekran_1920_100_fr/novi.png
+fr,novi,ProjectImport,QLabel,16,Description,Description,True,"[501, 651, 113, 46]",snimci/ekran_1920_100_fr/novi.png
+fr,novi,ProjectImport,QLineEdit,17,,,True,"[635, 651, 764, 46]",snimci/ekran_1920_100_fr/novi.png
+fr,novi,ProjectImport,QLabel,18,,,True,"[492, 712, 916, 28]",snimci/ekran_1920_100_fr/novi.png
+fr,novi,ProjectImport,QPushButton,19,Next,Suivant,True,"[492, 746, 455, 37]",snimci/ekran_1920_100_fr/novi.png
+fr,novi,ProjectImport,QPushButton,20,Cancel,Annuler,True,"[953, 746, 455, 37]",snimci/ekran_1920_100_fr/novi.png
+fr,folder,QFileDialog,QLabel,0,,Dossier,True,"[625, 265, 144, 48]",snimci/ekran_1920_100_fr/folder.png
+fr,folder,QFileDialog,QComboBox,1,,/var/tmp/srcletQA-a47zrg0m/ekran_1920_100_fr_eblkeahm/srclet/projects,True,"[775, 265, 187, 48]",snimci/ekran_1920_100_fr/folder.png
+fr,folder,QFileDialog,QToolButton,2,,,False,"[968, 266, 46, 46]",snimci/ekran_1920_100_fr/folder.png
+fr,folder,QFileDialog,QToolButton,3,,,False,"[1020, 266, 46, 46]",snimci/ekran_1920_100_fr/folder.png
+fr,folder,QFileDialog,QToolButton,4,,,True,"[1072, 266, 46, 46]",snimci/ekran_1920_100_fr/folder.png
+fr,folder,QFileDialog,QToolButton,5,,,True,"[1124, 266, 46, 46]",snimci/ekran_1920_100_fr/folder.png
+fr,folder,QFileDialog,QToolButton,6,,,True,"[1176, 266, 46, 46]",snimci/ekran_1920_100_fr/folder.png
+fr,folder,QFileDialog,QToolButton,7,,,True,"[1228, 266, 46, 46]",snimci/ekran_1920_100_fr/folder.png
+fr,folder,QFileDialog,QLabel,8,,Dossier,True,"[625, 625, 144, 46]",snimci/ekran_1920_100_fr/folder.png
+fr,folder,QFileDialog,QLineEdit,9,,,True,"[775, 625, 380, 46]",snimci/ekran_1920_100_fr/folder.png
+fr,folder,QFileDialog,QPushButton,10,,Choisir,True,"[1161, 625, 113, 37]",snimci/ekran_1920_100_fr/folder.png
+fr,folder,QFileDialog,QPushButton,11,,Annuler,True,"[1161, 668, 113, 37]",snimci/ekran_1920_100_fr/folder.png
+fr,folder,QFileDialog,QLabel,12,,Type de fichier,True,"[625, 679, 144, 29]",snimci/ekran_1920_100_fr/folder.png
+fr,folder,QFileDialog,QComboBox,13,,Dossiers,True,"[775, 677, 380, 34]",snimci/ekran_1920_100_fr/folder.png
+fr,rucni,DataEditor,QTableWidget,0,,,True,"[399, 224, 1100, 408]",snimci/ekran_1920_100_fr/rucni.png
+fr,rucni,DataEditor,QAbstractButton,1,,,True,"[400, 225, 15, 30]",snimci/ekran_1920_100_fr/rucni.png
+fr,rucni,DataEditor,QComboBox,2,,Déficit hydrique · Deficit mm/month,True,"[399, 639, 488, 34]",snimci/ekran_1920_100_fr/rucni.png
+fr,rucni,DataEditor,QPushButton,3,Add column,Ajouter une colonne,True,"[893, 638, 214, 37]",snimci/ekran_1920_100_fr/rucni.png
+fr,rucni,DataEditor,QPushButton,4,Add row,Ajouter une ligne,True,"[1113, 638, 184, 37]",snimci/ekran_1920_100_fr/rucni.png
+fr,rucni,DataEditor,QPushButton,5,Remove row,Supprimer la ligne,True,"[1303, 638, 196, 37]",snimci/ekran_1920_100_fr/rucni.png
+fr,rucni,DataEditor,QLabel,6,,,True,"[399, 681, 1100, 28]",snimci/ekran_1920_100_fr/rucni.png
+fr,rucni,DataEditor,QPushButton,7,Save data,Enregistrer les données,True,"[399, 715, 1100, 37]",snimci/ekran_1920_100_fr/rucni.png
+fr,fajl,QFileDialog,QLabel,0,,Dossier,True,"[625, 265, 147, 48]",snimci/ekran_1920_100_fr/fajl.png
+fr,fajl,QFileDialog,QComboBox,1,,/var/tmp/srcletQA-a47zrg0m/ekran_1920_100_fr_eblkeahm/srclet/projects,True,"[778, 265, 184, 48]",snimci/ekran_1920_100_fr/fajl.png
+fr,fajl,QFileDialog,QToolButton,2,,,False,"[968, 266, 46, 46]",snimci/ekran_1920_100_fr/fajl.png
+fr,fajl,QFileDialog,QToolButton,3,,,False,"[1020, 266, 46, 46]",snimci/ekran_1920_100_fr/fajl.png
+fr,fajl,QFileDialog,QToolButton,4,,,True,"[1072, 266, 46, 46]",snimci/ekran_1920_100_fr/fajl.png
+fr,fajl,QFileDialog,QToolButton,5,,,True,"[1124, 266, 46, 46]",snimci/ekran_1920_100_fr/fajl.png
+fr,fajl,QFileDialog,QToolButton,6,,,True,"[1176, 266, 46, 46]",snimci/ekran_1920_100_fr/fajl.png
+fr,fajl,QFileDialog,QToolButton,7,,,True,"[1228, 266, 46, 46]",snimci/ekran_1920_100_fr/fajl.png
+fr,fajl,QFileDialog,QLabel,8,,&Nom du fichier,True,"[625, 625, 147, 46]",snimci/ekran_1920_100_fr/fajl.png
+fr,fajl,QFileDialog,QLineEdit,9,,,True,"[778, 625, 377, 46]",snimci/ekran_1920_100_fr/fajl.png
+fr,fajl,QFileDialog,QPushButton,10,,&Ouvrir,False,"[1161, 625, 113, 37]",snimci/ekran_1920_100_fr/fajl.png
+fr,fajl,QFileDialog,QPushButton,11,,Annuler,True,"[1161, 668, 113, 37]",snimci/ekran_1920_100_fr/fajl.png
+fr,fajl,QFileDialog,QLabel,12,,Type de fichier,True,"[625, 679, 147, 29]",snimci/ekran_1920_100_fr/fajl.png
+fr,fajl,QFileDialog,QComboBox,13,,TXT / CSV / Excel (*.txt *.tsv *.csv *.xlsx),True,"[778, 677, 377, 34]",snimci/ekran_1920_100_fr/fajl.png
+fr,uvoz,ProjectImport,LanguagePicker,0,,Français,True,"[492, 238, 992, 34]",snimci/ekran_1920_100_fr/uvoz.png
+fr,uvoz,ProjectImport,QPushButton,1,Choose data file…,Choisir un fichier…,True,"[501, 287, 195, 37]",snimci/ekran_1920_100_fr/uvoz.png
+fr,uvoz,ProjectImport,QPushButton,2,Enter data manually,Saisir les données,True,"[702, 287, 191, 37]",snimci/ekran_1920_100_fr/uvoz.png
+fr,uvoz,ProjectImport,QLabel,3,Delimiter,Séparateur,True,"[899, 287, 110, 37]",snimci/ekran_1920_100_fr/uvoz.png
+fr,uvoz,ProjectImport,QComboBox,4,,Automatique,True,"[1015, 288, 146, 34]",snimci/ekran_1920_100_fr/uvoz.png
+fr,uvoz,ProjectImport,QLabel,5,Decimal,Séparateur décimal,True,"[1167, 287, 192, 37]",snimci/ekran_1920_100_fr/uvoz.png
+fr,uvoz,ProjectImport,QComboBox,6,,.,True,"[1365, 288, 110, 34]",snimci/ekran_1920_100_fr/uvoz.png
+fr,uvoz,ProjectImport,QLabel,7,,/var/tmp/srcletQA-a47zrg0m/ekran_1920_100_fr_eblkeahm/srclet/examples/methods/workflow.csv,True,"[501, 330, 974, 29]",snimci/ekran_1920_100_fr/uvoz.png
+fr,uvoz,ProjectImport,QTableWidget,8,,,True,"[501, 365, 974, 332]",snimci/ekran_1920_100_fr/uvoz.png
+fr,uvoz,ProjectImport,QComboBox,9,,Année,True,"[528, 396, 452, 29]",snimci/ekran_1920_100_fr/uvoz.png
+fr,uvoz,ProjectImport,QComboBox,10,,Mois,True,"[981, 396, 452, 29]",snimci/ekran_1920_100_fr/uvoz.png
+fr,uvoz,ProjectImport,QComboBox,11,,Température minimale (°C),True,"[1434, 396, 452, 29]",snimci/ekran_1920_100_fr/uvoz.png
+fr,uvoz,ProjectImport,QComboBox,12,,Température maximale (°C),True,"[1887, 396, 452, 29]",snimci/ekran_1920_100_fr/uvoz.png
+fr,uvoz,ProjectImport,QComboBox,13,,Température moyenne (°C),True,"[2340, 396, 452, 29]",snimci/ekran_1920_100_fr/uvoz.png
+fr,uvoz,ProjectImport,QComboBox,14,,Précipitations (mm),True,"[2793, 396, 452, 29]",snimci/ekran_1920_100_fr/uvoz.png
+fr,uvoz,ProjectImport,QComboBox,15,,Altitude (m),True,"[3246, 396, 452, 29]",snimci/ekran_1920_100_fr/uvoz.png
+fr,uvoz,ProjectImport,QComboBox,16,,Latitude (decimal degrees),True,"[3699, 396, 452, 29]",snimci/ekran_1920_100_fr/uvoz.png
+fr,uvoz,ProjectImport,QComboBox,17,,Vitesse du vent à 2 m (m/s),True,"[4152, 396, 452, 29]",snimci/ekran_1920_100_fr/uvoz.png
+fr,uvoz,ProjectImport,QComboBox,18,,Humidité relative moyenne (%),True,"[4605, 396, 452, 29]",snimci/ekran_1920_100_fr/uvoz.png
+fr,uvoz,ProjectImport,QComboBox,19,,Rayonnement solaire (MJ/㎡/day),True,"[5058, 396, 452, 29]",snimci/ekran_1920_100_fr/uvoz.png
+fr,uvoz,ProjectImport,QComboBox,20,,Rayonnement net (MJ/m²/day),True,"[5511, 396, 452, 29]",snimci/ekran_1920_100_fr/uvoz.png
+fr,uvoz,ProjectImport,QComboBox,21,,Flux de chaleur du sol (MJ/m²/day),True,"[5964, 396, 452, 29]",snimci/ekran_1920_100_fr/uvoz.png
+fr,uvoz,ProjectImport,QAbstractButton,22,,,True,"[502, 366, 26, 30]",snimci/ekran_1920_100_fr/uvoz.png
+fr,uvoz,ProjectImport,QLabel,23,,,True,"[492, 712, 992, 28]",snimci/ekran_1920_100_fr/uvoz.png
+fr,uvoz,ProjectImport,QPushButton,24,Back,Précédent,True,"[492, 746, 244, 37]",snimci/ekran_1920_100_fr/uvoz.png
+fr,uvoz,ProjectImport,QPushButton,25,Save and close,Enregistrer et fermer,True,"[742, 746, 243, 37]",snimci/ekran_1920_100_fr/uvoz.png
+fr,uvoz,ProjectImport,QPushButton,26,Save and open,Enregistrer et ouvrir,True,"[991, 746, 244, 37]",snimci/ekran_1920_100_fr/uvoz.png
+fr,uvoz,ProjectImport,QPushButton,27,Cancel,Annuler,True,"[1241, 746, 243, 37]",snimci/ekran_1920_100_fr/uvoz.png
+fr,izbor,ProjectWindow,QTabWidget,0,,,True,"[0, 52, 1920, 1028]",snimci/ekran_1920_100_fr/izbor.png
+fr,izbor,ProjectWindow,QLabel,1,,"Izgled fr  ·  Colonnes d’entrée  ·  Year, Month, Tmin, Tmax, Tmean, PRCP, z, Φ, u2, RHmean, Rs, Rn, G",True,"[11, 101, 1898, 29]",snimci/ekran_1920_100_fr/izbor.png
+fr,izbor,ProjectWindow,QLabel,2,Working data,Données de travail,True,"[11, 136, 185, 34]",snimci/ekran_1920_100_fr/izbor.png
+fr,izbor,ProjectWindow,QComboBox,3,,Données d’origine,True,"[202, 136, 1268, 34]",snimci/ekran_1920_100_fr/izbor.png
+fr,izbor,ProjectWindow,QLabel,4,Series for frequency analysis,Série pour l’analyse fréquentielle,True,"[1476, 136, 322, 34]",snimci/ekran_1920_100_fr/izbor.png
+fr,izbor,ProjectWindow,QComboBox,5,,Tmin,True,"[1804, 136, 105, 34]",snimci/ekran_1920_100_fr/izbor.png
+fr,izbor,ProjectWindow,QLabel,6,From month,Du mois,True,"[11, 176, 470, 34]",snimci/ekran_1920_100_fr/izbor.png
+fr,izbor,ProjectWindow,QComboBox,7,,2000-01,True,"[487, 176, 470, 34]",snimci/ekran_1920_100_fr/izbor.png
+fr,izbor,ProjectWindow,QLabel,8,To month,Au mois,True,"[963, 176, 470, 34]",snimci/ekran_1920_100_fr/izbor.png
+fr,izbor,ProjectWindow,QComboBox,9,,2011-12,True,"[1439, 176, 470, 34]",snimci/ekran_1920_100_fr/izbor.png
+fr,izbor,ProjectWindow,QTreeWidget,10,,,True,"[11, 216, 1898, 487]",snimci/ekran_1920_100_fr/izbor.png
+fr,izbor,ProjectWindow,QPushButton,11,Method catalog,Catalogue des méthodes,True,"[11, 709, 946, 37]",snimci/ekran_1920_100_fr/izbor.png
+fr,izbor,ProjectWindow,QPushButton,12,Edit project data,Modifier les données du projet,True,"[963, 709, 946, 37]",snimci/ekran_1920_100_fr/izbor.png
+fr,izbor,ProjectWindow,QPushButton,13,Method parameters,Paramètres de la méthode,False,"[11, 752, 946, 37]",snimci/ekran_1920_100_fr/izbor.png
+fr,izbor,ProjectWindow,QPushButton,14,Select method,Sélectionner la méthode,False,"[963, 752, 946, 37]",snimci/ekran_1920_100_fr/izbor.png
+fr,izbor,ProjectWindow,QLabel,15,Selected calculation sequence,Séquence de calcul choisie,True,"[11, 795, 1898, 29]",snimci/ekran_1920_100_fr/izbor.png
+fr,izbor,ProjectWindow,QListWidget,16,,,True,"[11, 830, 1898, 162]",snimci/ekran_1920_100_fr/izbor.png
+fr,izbor,ProjectWindow,QLabel,17,,,True,"[11, 998, 1898, 28]",snimci/ekran_1920_100_fr/izbor.png
+fr,izbor,ProjectWindow,QPushButton,18,Remove last method,Retirer la dernière méthode,False,"[11, 1032, 946, 37]",snimci/ekran_1920_100_fr/izbor.png
+fr,izbor,ProjectWindow,QPushButton,19,Calculate and save,Calculer et enregistrer,False,"[963, 1032, 946, 37]",snimci/ekran_1920_100_fr/izbor.png
+fr,uredi,DataEditor,QLabel,0,Latitude (°),Latitude (°),True,"[400, 246, 109, 46]",snimci/ekran_1920_100_fr/uredi.png
+fr,uredi,DataEditor,QLineEdit,1,,,True,"[521, 246, 979, 46]",snimci/ekran_1920_100_fr/uredi.png
+fr,uredi,DataEditor,QLabel,2,Elevation (m),Altitude (m),True,"[400, 298, 115, 46]",snimci/ekran_1920_100_fr/uredi.png
+fr,uredi,DataEditor,QLineEdit,3,,,True,"[521, 298, 979, 46]",snimci/ekran_1920_100_fr/uredi.png
+fr,uredi,DataEditor,QTableWidget,4,,,True,"[400, 350, 1100, 304]",snimci/ekran_1920_100_fr/uredi.png
+fr,uredi,DataEditor,QAbstractButton,5,,,True,"[401, 351, 37, 30]",snimci/ekran_1920_100_fr/uredi.png
+fr,uredi,DataEditor,QComboBox,6,,Déficit hydrique · Deficit mm/month,True,"[400, 661, 488, 34]",snimci/ekran_1920_100_fr/uredi.png
+fr,uredi,DataEditor,QPushButton,7,Add column,Ajouter une colonne,True,"[894, 660, 214, 37]",snimci/ekran_1920_100_fr/uredi.png
+fr,uredi,DataEditor,QPushButton,8,Add row,Ajouter une ligne,True,"[1114, 660, 184, 37]",snimci/ekran_1920_100_fr/uredi.png
+fr,uredi,DataEditor,QPushButton,9,Remove row,Supprimer la ligne,True,"[1304, 660, 196, 37]",snimci/ekran_1920_100_fr/uredi.png
+fr,uredi,DataEditor,QLabel,10,,,True,"[400, 703, 1100, 28]",snimci/ekran_1920_100_fr/uredi.png
+fr,uredi,DataEditor,QPushButton,11,Save data,Enregistrer les données,True,"[400, 737, 1100, 37]",snimci/ekran_1920_100_fr/uredi.png
+fr,koeficijenti,QDialog,QLabel,0,Soil capacity (mm),Capacité du sol (mm),True,"[661, 289, 207, 47]",snimci/ekran_1920_100_fr/koeficijenti.png
+fr,koeficijenti,QDialog,QLineEdit,1,,"100,000000",True,"[1021, 292, 202, 41]",snimci/ekran_1920_100_fr/koeficijenti.png
+fr,koeficijenti,QDialog,QLabel,2,Initial soil water (mm),Réserve initiale (mm),True,"[661, 342, 207, 47]",snimci/ekran_1920_100_fr/koeficijenti.png
+fr,koeficijenti,QDialog,QLineEdit,3,,"100,000000",True,"[1021, 345, 202, 41]",snimci/ekran_1920_100_fr/koeficijenti.png
+fr,koeficijenti,QDialog,QLabel,4,Direct runoff fraction,Fraction de ruissellement direct,True,"[661, 395, 311, 47]",snimci/ekran_1920_100_fr/koeficijenti.png
+fr,koeficijenti,QDialog,QLineEdit,5,,"0,076000",True,"[1021, 398, 202, 41]",snimci/ekran_1920_100_fr/koeficijenti.png
+fr,koeficijenti,QDialog,QLabel,6,Surplus runoff fraction,Fraction d’écoulement de l’excédent,True,"[661, 448, 351, 47]",snimci/ekran_1920_100_fr/koeficijenti.png
+fr,koeficijenti,QDialog,QLineEdit,7,,"0,750000",True,"[1021, 451, 202, 41]",snimci/ekran_1920_100_fr/koeficijenti.png
+fr,koeficijenti,QDialog,QLabel,8,Snow temperature (°C),Température de neige (°C),True,"[661, 501, 258, 47]",snimci/ekran_1920_100_fr/koeficijenti.png
+fr,koeficijenti,QDialog,QLineEdit,9,,"-10,000000",True,"[1021, 504, 202, 41]",snimci/ekran_1920_100_fr/koeficijenti.png
+fr,koeficijenti,QDialog,QLabel,10,Rain temperature (°C),Température de pluie (°C),True,"[661, 554, 252, 47]",snimci/ekran_1920_100_fr/koeficijenti.png
+fr,koeficijenti,QDialog,QLineEdit,11,,"3,300000",True,"[1021, 557, 202, 41]",snimci/ekran_1920_100_fr/koeficijenti.png
+fr,koeficijenti,QDialog,QLabel,12,Maximum melt fraction,Fraction de fonte maximale,True,"[661, 607, 270, 47]",snimci/ekran_1920_100_fr/koeficijenti.png
+fr,koeficijenti,QDialog,QLineEdit,13,,"0,500000",True,"[1021, 610, 202, 41]",snimci/ekran_1920_100_fr/koeficijenti.png
+fr,koeficijenti,QDialog,QLabel,14,,,True,"[661, 660, 579, 28]",snimci/ekran_1920_100_fr/koeficijenti.png
+fr,koeficijenti,QDialog,QPushButton,15,Apply,Appliquer,True,"[661, 694, 579, 37]",snimci/ekran_1920_100_fr/koeficijenti.png
+fr,raspodjela,QDialog,QLabel,0,Critical month,Mois critique,True,"[759, 402, 128, 47]",snimci/ekran_1920_100_fr/raspodjela.png
+fr,raspodjela,QDialog,QLineEdit,1,,8,True,"[995, 405, 130, 41]",snimci/ekran_1920_100_fr/raspodjela.png
+fr,raspodjela,QDialog,QLabel,2,Return period (years),Période de retour (ans),True,"[759, 455, 227, 47]",snimci/ekran_1920_100_fr/raspodjela.png
+fr,raspodjela,QDialog,QLineEdit,3,,10,True,"[995, 458, 130, 41]",snimci/ekran_1920_100_fr/raspodjela.png
+fr,raspodjela,QDialog,QLabel,4,Distribution,Distribution,True,"[759, 508, 117, 34]",snimci/ekran_1920_100_fr/raspodjela.png
+fr,raspodjela,QDialog,QComboBox,5,,Normale,True,"[992, 508, 150, 34]",snimci/ekran_1920_100_fr/raspodjela.png
+fr,raspodjela,QDialog,QLabel,6,,,True,"[759, 548, 383, 28]",snimci/ekran_1920_100_fr/raspodjela.png
+fr,raspodjela,QDialog,QPushButton,7,Apply,Appliquer,True,"[759, 582, 383, 37]",snimci/ekran_1920_100_fr/raspodjela.png
+fr,lanac,ProjectWindow,QTabWidget,0,,,True,"[0, 52, 1920, 1028]",snimci/ekran_1920_100_fr/lanac.png
+fr,lanac,ProjectWindow,QLabel,1,,"Izgled fr  ·  Colonnes d’entrée  ·  Year, Month, Tmin, Tmax, Tmean, PRCP, z, Φ, u2, RHmean, Rs, Rn, G, ET0, FAOPM, Deficit, MCCABE, DRO, MELT, CARRY, RO, ST, PACK, W, SURPLUS, AET, SNOW",True,"[11, 101, 1898, 29]",snimci/ekran_1920_100_fr/lanac.png
+fr,lanac,ProjectWindow,QLabel,2,Working data,Données de travail,True,"[11, 136, 185, 34]",snimci/ekran_1920_100_fr/lanac.png
+fr,lanac,ProjectWindow,QComboBox,3,,Données d’origine,True,"[202, 136, 1268, 34]",snimci/ekran_1920_100_fr/lanac.png
+fr,lanac,ProjectWindow,QLabel,4,Series for frequency analysis,Série pour l’analyse fréquentielle,True,"[1476, 136, 322, 34]",snimci/ekran_1920_100_fr/lanac.png
+fr,lanac,ProjectWindow,QComboBox,5,,Deficit,True,"[1804, 136, 105, 34]",snimci/ekran_1920_100_fr/lanac.png
+fr,lanac,ProjectWindow,QLabel,6,From month,Du mois,True,"[11, 176, 470, 34]",snimci/ekran_1920_100_fr/lanac.png
+fr,lanac,ProjectWindow,QComboBox,7,,2000-01,True,"[487, 176, 470, 34]",snimci/ekran_1920_100_fr/lanac.png
+fr,lanac,ProjectWindow,QLabel,8,To month,Au mois,True,"[963, 176, 470, 34]",snimci/ekran_1920_100_fr/lanac.png
+fr,lanac,ProjectWindow,QComboBox,9,,2011-12,True,"[1439, 176, 470, 34]",snimci/ekran_1920_100_fr/lanac.png
+fr,lanac,ProjectWindow,QTreeWidget,10,,,True,"[11, 216, 1898, 487]",snimci/ekran_1920_100_fr/lanac.png
+fr,lanac,ProjectWindow,QPushButton,11,Method catalog,Catalogue des méthodes,True,"[11, 709, 946, 37]",snimci/ekran_1920_100_fr/lanac.png
+fr,lanac,ProjectWindow,QPushButton,12,Edit project data,Modifier les données du projet,True,"[963, 709, 946, 37]",snimci/ekran_1920_100_fr/lanac.png
+fr,lanac,ProjectWindow,QPushButton,13,Method parameters,Paramètres de la méthode,True,"[11, 752, 946, 37]",snimci/ekran_1920_100_fr/lanac.png
+fr,lanac,ProjectWindow,QPushButton,14,Select method,Sélectionner la méthode,True,"[963, 752, 946, 37]",snimci/ekran_1920_100_fr/lanac.png
+fr,lanac,ProjectWindow,QLabel,15,Selected calculation sequence,Séquence de calcul choisie,True,"[11, 795, 1898, 29]",snimci/ekran_1920_100_fr/lanac.png
+fr,lanac,ProjectWindow,QListWidget,16,,,True,"[11, 830, 1898, 162]",snimci/ekran_1920_100_fr/lanac.png
+fr,lanac,ProjectWindow,QLabel,17,,,True,"[11, 998, 1898, 28]",snimci/ekran_1920_100_fr/lanac.png
+fr,lanac,ProjectWindow,QPushButton,18,Remove last method,Retirer la dernière méthode,True,"[11, 1032, 946, 37]",snimci/ekran_1920_100_fr/lanac.png
+fr,lanac,ProjectWindow,QPushButton,19,Calculate and save,Calculer et enregistrer,True,"[963, 1032, 946, 37]",snimci/ekran_1920_100_fr/lanac.png
+fr,rezultati,ProjectWindow,QTabWidget,0,,,True,"[0, 52, 1920, 1028]",snimci/ekran_1920_100_fr/rezultati.png
+fr,rezultati,ProjectWindow,QLabel,1,,Izgled fr  ·  Sintetički niz · Φ čćžšđ,True,"[11, 101, 1784, 34]",snimci/ekran_1920_100_fr/rezultati.png
+fr,rezultati,ProjectWindow,LanguagePicker,2,,Français,True,"[1801, 101, 108, 34]",snimci/ekran_1920_100_fr/rezultati.png
+fr,rezultati,ProjectWindow,QLabel,3,,"Colonnes d’entrée · Year, Month, Tmin, Tmax, Tmean, PRCP, z, Φ, u2, RHmean, Rs, Rn, G, ET0, FAOPM, Deficit, MCCABE, DRO, MELT, CARRY, RO, ST, PACK, W, SURPLUS, AET, SNOW",True,"[11, 141, 1898, 29]",snimci/ekran_1920_100_fr/rezultati.png
+fr,rezultati,ProjectWindow,QLabel,4,,,True,"[11, 176, 1898, 0]",snimci/ekran_1920_100_fr/rezultati.png
+fr,rezultati,ProjectWindow,QLabel,5,Saved results,Résultats enregistrés,True,"[11, 182, 207, 37]",snimci/ekran_1920_100_fr/rezultati.png
+fr,rezultati,ProjectWindow,QComboBox,6,,2026-12-12T18:47:31+00:00  ·  McCabe–Markstrom (2007),True,"[224, 183, 1566, 34]",snimci/ekran_1920_100_fr/rezultati.png
+fr,rezultati,ProjectWindow,QPushButton,7,Export…,Exporter…,True,"[1796, 182, 113, 37]",snimci/ekran_1920_100_fr/rezultati.png
+fr,rezultati,ProjectWindow,QLabel,8,,"McCabe–Markstrom (2007) · mm/mois · capacity=100, initial=100, direct=0.076, runoff=0.75, snow_temp=-10, rain_temp=3.3, melt=0.5 · Čadro (2019), §5.1.2.2, 15",True,"[11, 225, 1898, 29]",snimci/ekran_1920_100_fr/rezultati.png
+fr,rezultati,ProjectWindow,QTableWidget,9,,,True,"[11, 260, 1898, 809]",snimci/ekran_1920_100_fr/rezultati.png
+fr,rezultati,ProjectWindow,QAbstractButton,10,,,True,"[12, 261, 37, 30]",snimci/ekran_1920_100_fr/rezultati.png
+fr,izvoz,QFileDialog,QLabel,0,,Dossier,True,"[626, 287, 147, 48]",snimci/ekran_1920_100_fr/izvoz.png
+fr,izvoz,QFileDialog,QComboBox,1,,/var/tmp/srcletQA-a47zrg0m/ekran_1920_100_fr_eblkeahm/srclet/projects/Izgled fr,True,"[779, 287, 184, 48]",snimci/ekran_1920_100_fr/izvoz.png
+fr,izvoz,QFileDialog,QToolButton,2,,,True,"[969, 288, 46, 46]",snimci/ekran_1920_100_fr/izvoz.png
+fr,izvoz,QFileDialog,QToolButton,3,,,False,"[1021, 288, 46, 46]",snimci/ekran_1920_100_fr/izvoz.png
+fr,izvoz,QFileDialog,QToolButton,4,,,True,"[1073, 288, 46, 46]",snimci/ekran_1920_100_fr/izvoz.png
+fr,izvoz,QFileDialog,QToolButton,5,,,True,"[1125, 288, 46, 46]",snimci/ekran_1920_100_fr/izvoz.png
+fr,izvoz,QFileDialog,QToolButton,6,,,True,"[1177, 288, 46, 46]",snimci/ekran_1920_100_fr/izvoz.png
+fr,izvoz,QFileDialog,QToolButton,7,,,True,"[1229, 288, 46, 46]",snimci/ekran_1920_100_fr/izvoz.png
+fr,izvoz,QFileDialog,QLabel,8,,&Nom du fichier,True,"[626, 647, 147, 46]",snimci/ekran_1920_100_fr/izvoz.png
+fr,izvoz,QFileDialog,QLineEdit,9,,results.xlsx,True,"[779, 647, 346, 46]",snimci/ekran_1920_100_fr/izvoz.png
+fr,izvoz,QFileDialog,QPushButton,10,,&Enregistrer,True,"[1131, 647, 144, 37]",snimci/ekran_1920_100_fr/izvoz.png
+fr,izvoz,QFileDialog,QPushButton,11,,Annuler,True,"[1131, 690, 144, 37]",snimci/ekran_1920_100_fr/izvoz.png
+fr,izvoz,QFileDialog,QLabel,12,,Type de fichier,True,"[626, 701, 147, 29]",snimci/ekran_1920_100_fr/izvoz.png
+fr,izvoz,QFileDialog,QComboBox,13,,Excel (*.xlsx),True,"[779, 699, 346, 34]",snimci/ekran_1920_100_fr/izvoz.png
+fr,brisanje,QMessageBox,QLabel,0,,,True,"[830, 473, 48, 48]",snimci/ekran_1920_100_fr/brisanje.png
+fr,brisanje,QMessageBox,QLabel,1,,Supprimer le projet,True,"[897, 473, 192, 29]",snimci/ekran_1920_100_fr/brisanje.png
+fr,brisanje,QMessageBox,QPushButton,2,Yes,Oui,True,"[923, 527, 80, 37]",snimci/ekran_1920_100_fr/brisanje.png
+fr,brisanje,QMessageBox,QPushButton,3,No,Non,True,"[1009, 527, 80, 37]",snimci/ekran_1920_100_fr/brisanje.png
+fr,+potvrda-parametra,QMessageBox,QLabel,0,,,True,"[731, 443, 48, 48]",snimci/dodatni_1920_fr/potvrda-parametra.png
+fr,+potvrda-parametra,QMessageBox,QLabel,1,,Supprimer le paramètre sélectionné ?,True,"[798, 443, 370, 29]",snimci/dodatni_1920_fr/potvrda-parametra.png
+fr,+potvrda-parametra,QMessageBox,QPushButton,2,,&Oui,True,"[1002, 497, 80, 37]",snimci/dodatni_1920_fr/potvrda-parametra.png
+fr,+potvrda-parametra,QMessageBox,QPushButton,3,,&Non,True,"[1088, 497, 80, 37]",snimci/dodatni_1920_fr/potvrda-parametra.png
+fr,+primjer,QFileDialog,QLabel,0,,Dossier,True,"[625, 265, 147, 48]",snimci/dodatni_1920_fr/primjer.png
+fr,+primjer,QFileDialog,QComboBox,1,,/var/tmp/srcletQA-a47zrg0m/dodatni_1920_fr_qu847_ib/srclet,True,"[778, 265, 184, 48]",snimci/dodatni_1920_fr/primjer.png
+fr,+primjer,QFileDialog,QToolButton,2,,,False,"[968, 266, 46, 46]",snimci/dodatni_1920_fr/primjer.png
+fr,+primjer,QFileDialog,QToolButton,3,,,False,"[1020, 266, 46, 46]",snimci/dodatni_1920_fr/primjer.png
+fr,+primjer,QFileDialog,QToolButton,4,,,True,"[1072, 266, 46, 46]",snimci/dodatni_1920_fr/primjer.png
+fr,+primjer,QFileDialog,QToolButton,5,,,True,"[1124, 266, 46, 46]",snimci/dodatni_1920_fr/primjer.png
+fr,+primjer,QFileDialog,QToolButton,6,,,True,"[1176, 266, 46, 46]",snimci/dodatni_1920_fr/primjer.png
+fr,+primjer,QFileDialog,QToolButton,7,,,True,"[1228, 266, 46, 46]",snimci/dodatni_1920_fr/primjer.png
+fr,+primjer,QFileDialog,QLabel,8,,&Nom du fichier,True,"[625, 625, 147, 46]",snimci/dodatni_1920_fr/primjer.png
+fr,+primjer,QFileDialog,QLineEdit,9,,q24.csv,True,"[778, 625, 346, 46]",snimci/dodatni_1920_fr/primjer.png
+fr,+primjer,QFileDialog,QPushButton,10,,&Enregistrer,True,"[1130, 625, 144, 37]",snimci/dodatni_1920_fr/primjer.png
+fr,+primjer,QFileDialog,QPushButton,11,,Annuler,True,"[1130, 668, 144, 37]",snimci/dodatni_1920_fr/primjer.png
+fr,+primjer,QFileDialog,QLabel,12,,Type de fichier,True,"[625, 679, 147, 29]",snimci/dodatni_1920_fr/primjer.png
+fr,+primjer,QFileDialog,QComboBox,13,,CSV (*.csv),True,"[778, 677, 346, 34]",snimci/dodatni_1920_fr/primjer.png
+fr,+potvrda-metode,QMessageBox,QLabel,0,,,True,"[732, 443, 48, 48]",snimci/dodatni_1920_fr/potvrda-metode.png
+fr,+potvrda-metode,QMessageBox,QLabel,1,,Supprimer la méthode sélectionnée ?,True,"[799, 443, 367, 29]",snimci/dodatni_1920_fr/potvrda-metode.png
+fr,+potvrda-metode,QMessageBox,QPushButton,2,,&Oui,True,"[1000, 497, 80, 37]",snimci/dodatni_1920_fr/potvrda-metode.png
+fr,+potvrda-metode,QMessageBox,QPushButton,3,,&Non,True,"[1086, 497, 80, 37]",snimci/dodatni_1920_fr/potvrda-metode.png
+fr,+vanjski,QFileDialog,QLabel,0,,Dossier,True,"[636, 317, 144, 48]",snimci/dodatni_1920_fr/vanjski.png
+fr,+vanjski,QFileDialog,QComboBox,1,,/var/tmp/srcletQA-a47zrg0m/dodatni_1920_fr_qu847_ib/srclet,True,"[786, 317, 187, 48]",snimci/dodatni_1920_fr/vanjski.png
+fr,+vanjski,QFileDialog,QToolButton,2,,,False,"[979, 318, 46, 46]",snimci/dodatni_1920_fr/vanjski.png
+fr,+vanjski,QFileDialog,QToolButton,3,,,False,"[1031, 318, 46, 46]",snimci/dodatni_1920_fr/vanjski.png
+fr,+vanjski,QFileDialog,QToolButton,4,,,True,"[1083, 318, 46, 46]",snimci/dodatni_1920_fr/vanjski.png
+fr,+vanjski,QFileDialog,QToolButton,5,,,True,"[1135, 318, 46, 46]",snimci/dodatni_1920_fr/vanjski.png
+fr,+vanjski,QFileDialog,QToolButton,6,,,True,"[1187, 318, 46, 46]",snimci/dodatni_1920_fr/vanjski.png
+fr,+vanjski,QFileDialog,QToolButton,7,,,True,"[1239, 318, 46, 46]",snimci/dodatni_1920_fr/vanjski.png
+fr,+vanjski,QFileDialog,QLabel,8,,Dossier,True,"[636, 677, 144, 46]",snimci/dodatni_1920_fr/vanjski.png
+fr,+vanjski,QFileDialog,QLineEdit,9,,,True,"[786, 677, 380, 46]",snimci/dodatni_1920_fr/vanjski.png
+fr,+vanjski,QFileDialog,QPushButton,10,,Choisir,True,"[1172, 677, 113, 37]",snimci/dodatni_1920_fr/vanjski.png
+fr,+vanjski,QFileDialog,QPushButton,11,,Annuler,True,"[1172, 720, 113, 37]",snimci/dodatni_1920_fr/vanjski.png
+fr,+vanjski,QFileDialog,QLabel,12,,Type de fichier,True,"[636, 731, 144, 29]",snimci/dodatni_1920_fr/vanjski.png
+fr,+vanjski,QFileDialog,QComboBox,13,,Dossiers,True,"[786, 729, 380, 34]",snimci/dodatni_1920_fr/vanjski.png
+fr,+upozorenje,QMessageBox,QLabel,0,,,True,"[721, 458, 48, 48]",snimci/dodatni_1920_fr/upozorenje.png
+fr,+upozorenje,QMessageBox,QLabel,1,,[Errno 2] No such file or directory: '/var/tmp/srcletQA-a47zrg0m/dodatni_1920_fr_qu847_ib/srclet/prazan/data.json',True,"[788, 458, 411, 116]",snimci/dodatni_1920_fr/upozorenje.png
+fr,+upozorenje,QMessageBox,QPushButton,2,,OK,True,"[1119, 586, 80, 37]",snimci/dodatni_1920_fr/upozorenje.png
+fr,+prepisivanje,QMessageBox,QLabel,0,,,True,"[738, 435, 48, 48]",snimci/dodatni_1920_fr/prepisivanje.png
+fr,+prepisivanje,QMessageBox,QLabel,1,,"Le fichier ponavljanje.csv existe déjà
+Voulez-vous l'écraser ?",True,"[805, 435, 356, 58]",snimci/dodatni_1920_fr/prepisivanje.png
+fr,+prepisivanje,QMessageBox,QPushButton,2,,&Oui,True,"[995, 505, 80, 37]",snimci/dodatni_1920_fr/prepisivanje.png
+fr,+prepisivanje,QMessageBox,QPushButton,3,,&Non,True,"[1081, 505, 80, 37]",snimci/dodatni_1920_fr/prepisivanje.png
+fr,+meni-zatvori-0,QMenu,QMenu,0,File,,True,"[6, 52, 177, 34]",snimci/dodatni_1920_fr/meni-zatvori-0.png

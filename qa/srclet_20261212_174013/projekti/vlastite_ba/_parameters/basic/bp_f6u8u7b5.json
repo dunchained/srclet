@@ -1,0 +1,8 @@
+{
+    "name": "Year",
+    "symbol": "Y",
+    "category": "other",
+    "unit": "",
+    "description": "Ordinal number of the year for which the calculation is performed.",
+    "type": "a"
+}

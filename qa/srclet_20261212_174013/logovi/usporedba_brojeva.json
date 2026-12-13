@@ -1,0 +1,121 @@
+{
+  "osnova": "srclet_20261212_174013",
+  "po_datoteci": {
+    "reference/brojevi_dodaci.csv.gz": {
+      "sažeci": 27,
+      "polja": 17637,
+      "brojevi": 15852,
+      "provjerene_veze": 0,
+      "sha256": "b8a749f73ede61988b2f0da3c34080ec78b528216d65ef6d4ba26ac93f89a467"
+    },
+    "reference/brojevi_gui.csv.gz": {
+      "sažeci": 216,
+      "polja": 25002,
+      "brojevi": 24006,
+      "provjerene_veze": 0,
+      "sha256": "307fb80496cb67efe522ab7ef8efec8e42e585b9756e6fe431cc392befc38404"
+    },
+    "reference/brojevi_izrazi.csv.gz": {
+      "sažeci": 79,
+      "polja": 79,
+      "brojevi": 39,
+      "provjerene_veze": 0,
+      "sha256": "6cf6c6e866e6077293c8960ff0c6350623ff48409d98f68a9a165bb970fb330c"
+    },
+    "reference/brojevi_kontrole.csv.gz": {
+      "sažeci": 26,
+      "polja": 2378,
+      "brojevi": 2356,
+      "provjerene_veze": 0,
+      "sha256": "9880b3f47dcfb8ade2315f4fbdad69cd7b5c30726c5e8690d08c223298400e78"
+    },
+    "reference/brojevi_lanci.csv.gz": {
+      "sažeci": 1196,
+      "polja": 1446839,
+      "brojevi": 1294020,
+      "provjerene_veze": 0,
+      "sha256": "ec4ec5a162e7c7d6ae3aa4cddd398bc8bf7eda2c2300faaaa8a1933c87b37d23"
+    },
+    "reference/brojevi_nastavak.csv.gz": {
+      "sažeci": 1409,
+      "polja": 82063,
+      "brojevi": 75705,
+      "provjerene_veze": 0,
+      "sha256": "6d3d78716fca8d77dd8cbfe59a7f69c697db22f628c29a8e3e102a0e597b89e4"
+    },
+    "reference/brojevi_oporavak.csv.gz": {
+      "sažeci": 30,
+      "polja": 51568,
+      "brojevi": 46468,
+      "provjerene_veze": 0,
+      "sha256": "53c1b28888fde1a3543cbc9c0f7f77680a60df30acc99926c209d4829d568f5d"
+    },
+    "reference/brojevi_osnovni.csv.gz": {
+      "sažeci": 3416,
+      "polja": 424765,
+      "brojevi": 407537,
+      "provjerene_veze": 0,
+      "sha256": "f8b7e683475442d818386094c2a5c360126eec07104b2d00dfd6496e5b05ea81"
+    },
+    "reference/brojevi_parovi_gui.csv.gz": {
+      "sažeci": 480,
+      "polja": 1404480,
+      "brojevi": 1231080,
+      "provjerene_veze": 360,
+      "sha256": "c9cf7ed52bec4073ec02d3c2c1860a0770eff020c7878a441aea5ed4344a0f84"
+    },
+    "reference/brojevi_rang.csv.gz": {
+      "sažeci": 18,
+      "polja": 96,
+      "brojevi": 78,
+      "provjerene_veze": 0,
+      "sha256": "b1a017e0f6b205ac321b7d9e6ef3c6c62823980a6377b4f3f24d6ba674e19fa2"
+    },
+    "reference/brojevi_tok.csv.gz": {
+      "sažeci": 12,
+      "polja": 17469,
+      "brojevi": 15738,
+      "provjerene_veze": 0,
+      "sha256": "6fa095adf5b5ecc1212bce559408fe4d3cc313a932338dd18e659f52fb629da4"
+    },
+    "reference/brojevi_vlastite.csv.gz": {
+      "sažeci": 150,
+      "polja": 2508,
+      "brojevi": 1878,
+      "provjerene_veze": 0,
+      "sha256": "ee890446318f93f3a383a401364d7be1ee2a8910894be40171f1459f5993826f"
+    }
+  },
+  "poređenja": {
+    "srclet_20261212_192045": {
+      "sažeci": 7059,
+      "isti_detalji": 7059,
+      "iste_tabele": 12,
+      "polja_u_jednakim_tabelama": 3474884,
+      "drugačija_imena_rezultata": 933,
+      "drugačija_imena_u_napomeni": 2509,
+      "različiti_ID": [],
+      "različit_sadržaj": []
+    },
+    "srclet_20261212_200548": {
+      "sažeci": 7059,
+      "isti_detalji": 7059,
+      "iste_tabele": 12,
+      "polja_u_jednakim_tabelama": 3474884,
+      "drugačija_imena_rezultata": 933,
+      "drugačija_imena_u_napomeni": 2509,
+      "različiti_ID": [],
+      "različit_sadržaj": []
+    },
+    "srclet_20261212_210430_854175": {
+      "sažeci": 7059,
+      "isti_detalji": 7059,
+      "iste_tabele": 12,
+      "polja_u_jednakim_tabelama": 3474884,
+      "drugačija_imena_rezultata": 933,
+      "drugačija_imena_u_napomeni": 2509,
+      "različiti_ID": [],
+      "različit_sadržaj": []
+    }
+  }
+}

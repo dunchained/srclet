@@ -1,0 +1,17 @@
+# Sirovi i ponovljeni testovi ostaju u lokalnom direktoriju ovog kruga.
+# Git prati izdvojene dokaze prema popisu u izdanje/manifest.csv.
+/ponavljanje/
+/kriticni/
+/snimci/
+/projekti/
+/izvozi/
+/provjere/
+/logovi/
+/aktivacije/
+/putanje/
+/uzorak/
+/poruke/
+*.inspect.ndjson
+*.tmp
+*.new
+__pycache__/

@@ -1,0 +1,5 @@
+["2026-12-12T21:26:39.175245+01:00", "Izlaz", "ponavljanje/srclet_20261212_212639"]
+["2026-12-12T21:26:50.168653+01:00", "Zaustavljen roditelj pokretača", -15, ["2026-12-12T21:26:40+01:00 okvir", "2026-12-12T21:26:45+01:00 tok_ba"]]
+["2026-12-12T21:26:50.168964+01:00", "Aktivni potomak još drži zaključavanje", true]
+["2026-12-12T21:28:12.631831+01:00", "Nastavak", 0, ["IZLAZ ./qa/srclet_20261212_174013/ponavljanje/srclet_20261212_212639", "2026-12-12T21:27:25+01:00 tok_ba", "PASS ISO-04 True", "Grupe 2 Nedovršeno [] Statusi Counter({'PASS': 24})"]]
+["2026-12-12T21:28:12.640450+01:00", "Ishod", {"PASS": 24}, "Jedinstvenih", 24, "Tok", 21]

@@ -1,0 +1,23 @@
+﻿Grupa,Putanja,Red,Metoda,Poziv,Tumačenje
+poruke,widgets/formula_editor.py,118,show_sample,"self.values.item(i, 1).setText('' if val is None else str(val))",U aktivnom katalogu nije proslijeđen probni period. G53.
+poruke,widgets/formula_editor.py,152,handle,raise ValueError(data['error']),Dodatno provjereno u DP-*-parser. U kopiji bez biblioteke LatexSyntax ispisuje se ReferenceError.
+poruke,widgets/formula_editor.py,156,handle,raise ValueError(tr('Missing')),Dodatno provjereno u DP-*-prazno. Kopija q24 s računskim izrazom i razmakom umjesto LaTeX-a.
+poruke,widgets/formula_editor.py,196,setText,self.text.setText(value),FormulaField iz ranijih obrazaca. Nije dio aktivne putanje.
+poruke,widgets/formula_editor.py,219,edit,self.setText(dialog.definition['latex']),FormulaField iz ranijih obrazaca. Nije dio aktivne putanje.
+poruke,windows/project/calculations.py,167,choose_symbol,self.status.setText(symbol + ' · ' + tr('Save this catalog formula in the visual editor to calculate it.')),Integracijski u G53 ili dopuni DP. Projekat otvara results_only=True. Vidi trag_dodatni.csv.
+poruke,windows/project/calculations.py,274,edit_formula,self.status.setText(str(exc)),Integracijski u G53 ili dopuni DP. Projekat otvara results_only=True. Vidi trag_dodatni.csv.
+poruke,windows/project/calculations.py,291,edit_formula,self.status.setText(str(exc)),Integracijski u G53 ili dopuni DP. Projekat otvara results_only=True. Vidi trag_dodatni.csv.
+poruke,windows/project/calculations.py,308,run_method,self.status.setText(tr('Data error') + ' · ' + tr(str(exc))),Integracijski u G53 ili dopuni DP. Projekat otvara results_only=True. Vidi trag_dodatni.csv.
+kontrole,widgets/formula_editor.py,72,__init__,"form.addRow(bind(QLabel(), 'text', 'Sample month'), self.period)",U aktivnom katalogu nije proslijeđen probni period. G53.
+kontrole,widgets/formula_editor.py,72,__init__,"bind(QLabel(), 'text', 'Sample month')",U aktivnom katalogu nije proslijeđen probni period. G53.
+kontrole,widgets/formula_editor.py,72,__init__,QLabel(),U aktivnom katalogu nije proslijeđen probni period. G53.
+kontrole,widgets/formula_editor.py,184,__init__,QLineEdit(text),FormulaField iz ranijih obrazaca. Nije dio aktivne putanje.
+kontrole,widgets/formula_editor.py,186,__init__,"bind(QPushButton(), 'text', 'Edit formula…')",FormulaField iz ranijih obrazaca. Nije dio aktivne putanje.
+kontrole,widgets/formula_editor.py,186,__init__,QPushButton(),FormulaField iz ranijih obrazaca. Nije dio aktivne putanje.
+kontrole,windows/project/calculations.py,179,configure_parameters,QDoubleSpinBox(),Integracijski u G53 ili dopuni DP. Projekat otvara results_only=True. Vidi trag_dodatni.csv.
+kontrole,windows/project/calculations.py,192,configure_parameters,"self.parameter_form.addRow(bind(QLabel(), 'text', PARAMETER_LABELS.get(key, key)), box)",Integracijski u G53 ili dopuni DP. Projekat otvara results_only=True. Vidi trag_dodatni.csv.
+kontrole,windows/project/calculations.py,193,configure_parameters,"bind(QLabel(), 'text', PARAMETER_LABELS.get(key, key))",Integracijski u G53 ili dopuni DP. Projekat otvara results_only=True. Vidi trag_dodatni.csv.
+kontrole,windows/project/calculations.py,193,configure_parameters,QLabel(),Integracijski u G53 ili dopuni DP. Projekat otvara results_only=True. Vidi trag_dodatni.csv.
+veze,widgets/formula_editor.py,189,__init__,self.text.textChanged.connect(self.clear_tree),FormulaField iz ranijih obrazaca. Nije dio aktivne putanje.
+veze,widgets/formula_editor.py,190,__init__,button.clicked.connect(self.edit),FormulaField iz ranijih obrazaca. Nije dio aktivne putanje.
+veze,windows/project/calculations.py,190,configure_parameters,box.valueChanged.connect(self.refresh_method),Integracijski u G53 ili dopuni DP. Projekat otvara results_only=True. Vidi trag_dodatni.csv.

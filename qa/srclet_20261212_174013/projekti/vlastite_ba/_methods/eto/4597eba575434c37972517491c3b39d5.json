@@ -1,0 +1,44 @@
+{
+  "group": "eto",
+  "name": "QA QAET · Račun čćžšđ",
+  "symbol": "QAET",
+  "source": "Sintetički izraz · čćžšđ, été",
+  "unit": "mm",
+  "output": "ET0",
+  "latex": "Kqa * Xqa + 1",
+  "expression": [
+    "Add",
+    [
+      "Multiply",
+      "Kqa",
+      "Xqa"
+    ],
+    1
+  ],
+  "version": 1,
+  "parameters": {
+    "Kqa": 2.5
+  },
+  "state": {},
+  "prepare": "",
+  "inputs": [],
+  "id": "4597eba575434c37972517491c3b39d5",
+  "type": "a",
+  "description": "Sintetički izraz · čćžšđ, été",
+  "method_conditions": "",
+  "formula_math": [
+    "Add",
+    [
+      "Multiply",
+      "Kqa",
+      "Xqa"
+    ],
+    1
+  ],
+  "method_formula": "Kqa * Xqa + 1",
+  "basic_parameters": "Xqa",
+  "changable_parameters": "Kqa",
+  "other_methods": "",
+  "eto_methods": "",
+  "category": "other"
+}

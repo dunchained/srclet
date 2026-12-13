@@ -1,0 +1,13 @@
+Moduli 29 cwd /var/tmp/srcletQA-a47zrg0m/zastita_brisanja_metoda_ba_tc8xlho9/srclet profil /var/tmp/srcletQA-a47zrg0m/zastita_brisanja_metoda_ba_tc8xlho9/profil
+Mreža Inter-|   Receive                                                |  Transmit
+ face |bytes    packets errs drop fifo frame compressed multicast|bytes    packets errs drop fifo colls carrier compressed
+    lo:       0       0    0    0    0     0          0         0        0       0    0    0    0     0       0          0
+
+Traceback (most recent call last):
+  File "/var/tmp/srcletQA-a47zrg0m/zastita_brisanja_metoda_ba_tc8xlho9/srclet/windows/methods/catalog.py", line 569, in remove
+    self.path(self.model).unlink()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/usr/lib64/python3.14/pathlib/__init__.py", line 1042, in unlink
+    os.unlink(self)
+    ~~~~~~~~~^^^^^^
+PermissionError: [Errno 13] Permission denied: '/var/tmp/srcletQA-a47zrg0m/zastita_brisanja_metoda_ba_tc8xlho9/srclet/methods/others/4987530707e242a2b42c211188d48586.json'

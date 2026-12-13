@@ -1,0 +1,31 @@
+﻿ID,Jezik,Putanja,Znakova,Širina teksta,Min. oznaka,Min. dijalog,Širina X11 px,Centri vani,Sasvim izvan,Status,Ekran,Označen sadržaj Qt,Čelije,Maks. razlika
+PUT-putanja_1_ba-kratko,ba,kratko,74,745,745,975,1221,,,PASS,snimci/putanja_1_ba/kratko.png,snimci/putanja_1_ba/kratko-raspored.png,,
+PUT-putanja_1_ba-usko,ba,usko,163,1218,1219,1259,1576,Cancel,,FAIL,snimci/putanja_1_ba/usko.png,snimci/putanja_1_ba/usko-raspored.png,,
+PUT-putanja_1_ba-siroko,ba,siroko,163,2488,2489,2529,3163,"Save and open, Cancel","Save and open, Cancel",FAIL,snimci/putanja_1_ba/siroko.png,snimci/putanja_1_ba/siroko-raspored.png,,
+PUT-putanja_1_ba-projekat,ba,projekat,285,2883,2884,2924,3657,"Save and close, Save and open, Cancel","Save and open, Cancel",FAIL,snimci/putanja_1_ba/projekat.png,snimci/putanja_1_ba/projekat-raspored.png,,
+PUT-putanja_1_ba-tipke,ba,tipke,,,,,,,,PASS,snimci/putanja_1_ba/otvoren.png,,1872,0
+PUT-putanja_1_en-kratko,en,kratko,74,740,741,800,1027,,,PASS,snimci/putanja_1_en/kratko.png,snimci/putanja_1_en/kratko-raspored.png,,
+PUT-putanja_1_en-usko,en,usko,163,1214,1214,1254,1570,Cancel,,FAIL,snimci/putanja_1_en/usko.png,snimci/putanja_1_en/usko-raspored.png,,
+PUT-putanja_1_en-siroko,en,siroko,163,2484,2484,2524,3157,"Save and open, Cancel","Save and open, Cancel",FAIL,snimci/putanja_1_en/siroko.png,snimci/putanja_1_en/siroko-raspored.png,,
+PUT-putanja_1_en-projekat,en,projekat,285,2879,2879,2919,3651,"Save and close, Save and open, Cancel","Save and open, Cancel",FAIL,snimci/putanja_1_en/projekat.png,snimci/putanja_1_en/projekat-raspored.png,,
+PUT-putanja_1_en-tipke,en,tipke,,,,,,,,PASS,snimci/putanja_1_en/otvoren.png,,1872,0
+PUT-putanja_1_fr-kratko,fr,kratko,74,742,743,938,1175,,,PASS,snimci/putanja_1_fr/kratko.png,snimci/putanja_1_fr/kratko-raspored.png,,
+PUT-putanja_1_fr-usko,fr,usko,163,1216,1216,1256,1572,Cancel,,FAIL,snimci/putanja_1_fr/usko.png,snimci/putanja_1_fr/usko-raspored.png,,
+PUT-putanja_1_fr-siroko,fr,siroko,163,2486,2486,2526,3160,"Save and open, Cancel","Save and open, Cancel",FAIL,snimci/putanja_1_fr/siroko.png,snimci/putanja_1_fr/siroko-raspored.png,,
+PUT-putanja_1_fr-projekat,fr,projekat,285,2881,2881,2921,3653,"Save and close, Save and open, Cancel","Save and open, Cancel",FAIL,snimci/putanja_1_fr/projekat.png,snimci/putanja_1_fr/projekat-raspored.png,,
+PUT-putanja_1_fr-tipke,fr,tipke,,,,,,,,PASS,snimci/putanja_1_fr/otvoren.png,,1872,0
+PUT-putanja_2_ba-kratko,ba,kratko,74,756,757,975,1221,,,PASS,snimci/putanja_2_ba/kratko.png,snimci/putanja_2_ba/kratko-raspored.png,,
+PUT-putanja_2_ba-usko,ba,usko,163,1230,1230,1270,1590,Cancel,,FAIL,snimci/putanja_2_ba/usko.png,snimci/putanja_2_ba/usko-raspored.png,,
+PUT-putanja_2_ba-siroko,ba,siroko,163,2500,2500,2540,3177,"Save and open, Cancel","Save and open, Cancel",FAIL,snimci/putanja_2_ba/siroko.png,snimci/putanja_2_ba/siroko-raspored.png,,
+PUT-putanja_2_ba-projekat,ba,projekat,285,2895,2895,2935,3671,"Save and close, Save and open, Cancel","Save and open, Cancel",FAIL,snimci/putanja_2_ba/projekat.png,snimci/putanja_2_ba/projekat-raspored.png,,
+PUT-putanja_2_ba-tipke,ba,tipke,,,,,,,,PASS,snimci/putanja_2_ba/otvoren.png,,1872,0
+PUT-putanja_2_en-kratko,en,kratko,74,768,768,808,1027,,,PASS,snimci/putanja_2_en/kratko.png,snimci/putanja_2_en/kratko-raspored.png,,
+PUT-putanja_2_en-usko,en,usko,163,1242,1242,1282,1605,Cancel,,FAIL,snimci/putanja_2_en/usko.png,snimci/putanja_2_en/usko-raspored.png,,
+PUT-putanja_2_en-siroko,en,siroko,163,2511,2512,2552,3192,"Save and open, Cancel","Save and open, Cancel",FAIL,snimci/putanja_2_en/siroko.png,snimci/putanja_2_en/siroko-raspored.png,,
+PUT-putanja_2_en-projekat,en,projekat,285,2906,2907,2947,3686,"Save and close, Save and open, Cancel","Save and open, Cancel",FAIL,snimci/putanja_2_en/projekat.png,snimci/putanja_2_en/projekat-raspored.png,,
+PUT-putanja_2_en-tipke,en,tipke,,,,,,,,PASS,snimci/putanja_2_en/otvoren.png,,1872,0
+PUT-putanja_2_fr-kratko,fr,kratko,74,752,753,938,1175,,,PASS,snimci/putanja_2_fr/kratko.png,snimci/putanja_2_fr/kratko-raspored.png,,
+PUT-putanja_2_fr-usko,fr,usko,163,1226,1227,1267,1586,Cancel,,FAIL,snimci/putanja_2_fr/usko.png,snimci/putanja_2_fr/usko-raspored.png,,
+PUT-putanja_2_fr-siroko,fr,siroko,163,2496,2496,2536,3172,"Save and open, Cancel","Save and open, Cancel",FAIL,snimci/putanja_2_fr/siroko.png,snimci/putanja_2_fr/siroko-raspored.png,,
+PUT-putanja_2_fr-projekat,fr,projekat,285,2891,2891,2931,3666,"Save and close, Save and open, Cancel","Save and open, Cancel",FAIL,snimci/putanja_2_fr/projekat.png,snimci/putanja_2_fr/projekat-raspored.png,,
+PUT-putanja_2_fr-tipke,fr,tipke,,,,,,,,PASS,snimci/putanja_2_fr/otvoren.png,,1872,0

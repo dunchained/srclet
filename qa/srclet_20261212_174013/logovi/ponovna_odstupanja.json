@@ -1,0 +1,22 @@
+{
+  "datoteke": 12,
+  "slučajevi": 7059,
+  "sažeci_u_detaljima": 7059,
+  "broj_poređenja": 3474884,
+  "ishodi": {
+    "PASS": 3474453,
+    "FAIL": 431
+  },
+  "odstupanja_ponovo_izračunata": 3114757,
+  "ishodi_za_brojeve": {
+    "PASS": 3114604,
+    "FAIL": 153
+  },
+  "vrste": {
+    "relativno": 2350456,
+    "tekst_ili_stanje": 360127,
+    "referenca_nula": 764301,
+    "pravilno_odbijeni_razliciti_tekstovi": 412
+  },
+  "odstupanja_u_inventaru": 431
+}

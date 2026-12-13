@@ -1,0 +1,34 @@
+{
+  "group": "others",
+  "name": "QA2",
+  "symbol": "QAMOVE",
+  "source": "Sintetički izraz · čćžšđ, été",
+  "unit": "mm",
+  "output": "QAizlaz",
+  "latex": "2 * D",
+  "expression": [
+    "Multiply",
+    2,
+    "D"
+  ],
+  "version": 1,
+  "parameters": {},
+  "state": {},
+  "prepare": "",
+  "inputs": [],
+  "id": "cec21f2f1a4f416793164171712e1614",
+  "type": "a",
+  "description": "Sintetički izraz · čćžšđ, été",
+  "method_conditions": "",
+  "formula_math": [
+    "Multiply",
+    2,
+    "D"
+  ],
+  "method_formula": "2 * D",
+  "basic_parameters": "D",
+  "changable_parameters": "",
+  "other_methods": "",
+  "eto_methods": "",
+  "category": "other"
+}

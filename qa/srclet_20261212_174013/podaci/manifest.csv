@@ -1,0 +1,109 @@
+﻿Datoteka,Broj redova sa sadržajem,Svrha,Razdjelnik,Kodiranje,Decimalni znak,SHA256
+podaci/klima/suha.csv,360,"1995–2024, sintetička suha stanica, bez unaprijed zadane ET i manjka","','",utf-8,.,b42e6c545211106a6512a929dd5f6fa217ddfd31dbae2751382af8461823aa2b
+podaci/klima/planinska.csv,360,"1995–2024, sintetička planinska stanica, bez unaprijed zadane ET i manjka","','",utf-8,.,3ad18d3ab0c05da622f3cde88eb6833d0840097d9d1cd1535461c7d23810f027
+podaci/klima/kontinentalna.csv,360,"1995–2024, sintetička kontinentalna stanica, bez unaprijed zadane ET i manjka","','",utf-8,.,8ad89c28be40ae48316830109af62a648b8c5979ed26763d5e9361e628425427
+podaci/klima/stoljece.csv,1200,"100 godina, 1925–2024","','",utf-8,.,e5f109c77d31a81b36128dbab94f39a462b0900da6398d2915c69f30a9c3dd86
+podaci/ucestalost/pozitivan.csv,360,"Strogo pozitivno, 30 različitih vrijednosti po mjesecu, 2160 kombinacija","','",utf-8,.,738a5b3f573b2ef18f3bc0a54891b59486cab4b1fb658eba53172b5641928645
+podaci/ucestalost/nule.csv,30,Avgust · nule,"','",utf-8,.,0ae5f23735bc31fffd54b5dae667ca39ecb4f597a9d63c5cacaf1a0b07ce5387
+podaci/ucestalost/konstanta.csv,30,Avgust · konstanta,"','",utf-8,.,7991dbc75d29f377c6bacc2cf938b5073196975c366201a07061b135090da640
+podaci/ucestalost/veze.csv,30,Avgust · veze,"','",utf-8,.,fdde8487004570991179929551df2773462f2eaa057a4ffbd05a0233f1989b78
+podaci/ucestalost/jedan.csv,1,Avgust · jedan,"','",utf-8,.,cb6e80a2ae936a77366a8e96fc6fc1e0ff9dad920006e9d2c7e7df46d9e2c768
+podaci/ucestalost/pet.csv,5,Avgust · pet,"','",utf-8,.,0e2c37ba7bca6f3ac461289ec8cae4310833a8513786c7f172cb53123f687215
+podaci/ucestalost/nedostaje.csv,5,Avgust · nedostaje,"','",utf-8,.,c98cf4c42f26e6cc23ebcdc037c0a35c568a75975e1b469154146f008b594641
+podaci/ucestalost/ekstrem.csv,30,Avgust · ekstrem,"','",utf-8,.,19ddd59d59071ee1082c152a9e5b5ddfdac29fd21bf601b3e2e45dc873885633
+podaci/ucestalost/negativni.csv,10,Avgust · negativni,"','",utf-8,.,26c6689569bbbf2bffc07b220e3ec23b230aaa8b4b5119de9df5dc63c2a2b47d
+podaci/ucestalost/mnogo_nula.csv,10,Avgust · mnogo_nula,"','",utf-8,.,1b191211460a1076e607fc3e7b970a5c8a6b561f7041fcd83fdd85656a22d621
+podaci/ucestalost/pola_nula.csv,10,Avgust · pola_nula,"','",utf-8,.,a51681fd0f3d883e250d2e09cfb9c5ea8f0837231768c0f854b035155174b881
+podaci/trajanje/m1.csv,1,"1 mjeseci, prijelaz godine i toplotni indeks","','",utf-8,.,b165c17c6a0e5e6039ff66c78c3188c2b413b0165997227dceeffe45fcb2ec35
+podaci/trajanje/m11.csv,11,"11 mjeseci, prijelaz godine i toplotni indeks","','",utf-8,.,c8b7dcaa499ab01f65442524bcdf89faeef14e26166131cdef829ccb21652e90
+podaci/trajanje/m12.csv,12,"12 mjeseci, prijelaz godine i toplotni indeks","','",utf-8,.,71ce11dcd1bde2ee9c887531abf382e43704a0961cddbdc1b61d4ab75f87a9d3
+podaci/trajanje/m13.csv,13,"13 mjeseci, prijelaz godine i toplotni indeks","','",utf-8,.,ec6b85de232887be0b9b9898fea119854704d96e22d2139ba3ad7758709f83f4
+podaci/trajanje/m24.csv,24,"24 mjeseci, prijelaz godine i toplotni indeks","','",utf-8,.,5cef15ce17ae1b64a542f11711219eb17a1994838cd0b4d9c3cb51b7b0fe2474
+podaci/trajanje/obrnuti.csv,24,obrnuti,"','",utf-8,.,105143add9b24cc6f30b8428cf9f34cd863ff6594821339cea649b252d918ccf
+podaci/trajanje/izmijesani.csv,24,izmijesani,"','",utf-8,.,c78fe060090d0d25ed129f1c8111fb4b3b2dab8cc745925014b9efc5789c2570
+podaci/trajanje/rupa.csv,23,rupa,"','",utf-8,.,1cf8f2d049e6d451b5c62f81d9d40ea5fff493df7d13e3c5e53aaa63dcec4217
+podaci/trajanje/dupli.csv,25,dupli,"','",utf-8,.,e23def0ea0f83ce4a98c8d0da7dcefc49919650b588ec45905cce28396536538
+podaci/trajanje/druga_stanica.csv,24,druga_stanica,"','",utf-8,.,a4bfd0427085df9f1909061c2c7fb34a9752eeae1ea0165c3d12f883f3cda8b8
+podaci/formati/isti.csv,36,Isti zapisi za normalizaciju,"','",utf-8,.,65ec5f2530f527a0256832d4c8670c7ffec8ea74695d6469f6fd239b1305c2ca
+podaci/formati/isti.tsv,36,Isti zapisi za normalizaciju,'\t',utf-8,.,5fa565b5d1e28373657948d62526579872e0c7390223fd6489d26194b8e6e0cd
+podaci/formati/isti.txt,36,Isti zapisi za normalizaciju,' ',utf-8,.,cd9934c2e8ecaa1643147d7a2bafb562bb1ed7226d6c830ce1f7452cfa5895c6
+podaci/formati/tackazarez.csv,36,Isti zapisi za normalizaciju,';',utf-8,",",eb1872a57c0542639e80b86819481b941b48f84c79e2df37a92ec265a92e451a
+podaci/formati/navodnici.csv,36,Isti zapisi za normalizaciju,"','",utf-8,",",6d771592f720be777b749c64d52cad8e9f4393445ad2c5b5e8595b6723359c54
+podaci/formati/bom.csv,36,Isti zapisi za normalizaciju,"','",utf-8-sig,.,2f3f341cb670050728345a8aa46455196dedb6ac80a75125f8696d92fbccb109
+podaci/formati/cp1250.csv,36,Isti zapisi za normalizaciju,';',cp1250,.,11f94f41b61a0033695831ea91bfec43350efa91fc25ed600f37b2c66319c4a2
+podaci/formati/utf8.csv,36,Isti zapisi za normalizaciju,';',utf-8,.,9dd054f98ff483f22f5cb7d2fcb6ebd607558be8115808c2febdf96b499b93d1
+podaci/greske/prazno.csv,36,"Red 2, Tmin = ''","','",utf-8,.,4ddaf84e612f4cd8da42d67e8b013df47cfce0dee9c6ab56af1c0babe26f35ae
+podaci/greske/minus999.csv,36,"Red 2, Tmin = -999","','",utf-8,.,2efb664ea6cf1b07fdfffa6661806058f51b0b12aa2607a6bbf2b6d9d2acbf5d
+podaci/greske/nula.csv,36,"Red 2, Tmin = 0","','",utf-8,.,e727c385567c6383a3f419dfea7b247f257688a7dc84c6528b0675164030a256
+podaci/greske/nan.csv,36,"Red 2, Tmin = 'NaN'","','",utf-8,.,6a3674a2351a583e312341b0b6ffc34f195d51ec5c917632014ba6cd533fa7a9
+podaci/greske/inf.csv,36,"Red 2, Tmin = 'inf'","','",utf-8,.,cf678bef8663d7d8db55aefd35761380b051e5174c9076053757a4a4c975787e
+podaci/greske/tekst.csv,36,"Red 2, Tmin = 'greška'","','",utf-8,.,c6df7980cbc0543445540ff22aa5301f0ae22931359efaa3681bb6088c018b0f
+podaci/greske/iza25.csv,36,"Red 31, Tmin = 'greška'","','",utf-8,.,ac6125f7995c88d66da9487e99f8a2b12d0a80d1e97c5104bce8095fb5ba72c6
+podaci/greske/bez_godine.csv,36,"Red 2, Year = ''","','",utf-8,.,31d5238e4c38909f8b6ca446cae2c56a8209fa665b37b68426b58ec8e9a7f948
+podaci/greske/nulti_mjesec.csv,36,"Red 2, Month = 0","','",utf-8,.,458669ee07e06d6556543391399dc088cd9575b896a3169a8f6c70e4e6634365
+podaci/greske/trinaest.csv,36,"Red 2, Month = 13","','",utf-8,.,c7a8025193b6d63c5886a21a676f86687756da08d565594754b174c6a4777676
+podaci/greske/razlomak.csv,36,"Red 2, Month = 2.5","','",utf-8,.,c901c86103a8ae669d051d07b17756025713685d49ae45f58760ea7d1c7849dc
+podaci/greske/min_max.csv,36,"Red 2, Tmin = 66","','",utf-8,.,e6f284617be574440e5da671bd08297350d893e8acc8e6d8420d814a91226e44
+podaci/greske/vlaga100.csv,36,"Red 2, RHmean = 101","','",utf-8,.,b77928e0c58954b259d7cd77f7a23ddded51db84c6ebccf0b9c252735c30a5e7
+podaci/greske/vlaga0.csv,36,"Red 2, RHmean = -3","','",utf-8,.,ee0c12f6962114becfa3301ece77b85182718a5a2785737e12b1d0dbddffffff
+podaci/greske/neg_kisa.csv,36,"Red 2, PRCP = -1","','",utf-8,.,b03c7f59adfbbad09f75fb13f2fbe1575982786cd45945d9098637d3738e41fd
+podaci/greske/razmak_hiljade.csv,36,"Red 2, Tmin = '1 234,25'","','",utf-8,.,f4dfbf12082cdb1bb676f3e0f79de88674ae4e6d69eecdffeccc2a16a005b202
+podaci/greske/tacka_hiljade.csv,36,"Red 2, Tmin = '1.234,25'","','",utf-8,.,0e5719f4581be87d982aae4519397d400c4cc4d43ae84f9f3bcac0a307756630
+podaci/greske/mali.csv,36,"Red 2, Tmin = '0.000000013'","','",utf-8,.,3fa4b43d0d3ce66a4372f8257b9d60bc594a76a5cbc0868b57f0486d32b7a984
+podaci/greske/godina0.csv,36,"Red 2, Year = 0","','",utf-8,.,8e2e1479752d132f86dbad647b9c4ce4b6c2be28fda398719a4f55a3ef6ad933
+podaci/greske/godina10000.csv,36,"Red 2, Year = 10000","','",utf-8,.,7f152948e90cf00b1a0b4d161ab83f734b449ea8168e9ee5fda1571b16327871
+podaci/greske/minus_deficit.csv,36,"Red 2, Deficit = -2","','",utf-8,.,8f4131ee57f3bda3649946bbcd4faa8328de44b4e346a6394d260df64ccefe7b
+podaci/greske/duple_kolone.csv,36,Dva mapiranja na Tmin,"','",utf-8,.,cdd02c632e14cd84311f5a73fb0e03499cfe4fe61eeee93cdbe17fd2a5cb1bad
+podaci/greske/kratak.csv,36,Prekratak posljednji red,"','",utf-8,.,10950ba3540b6cf5ba71fbea1205f1cb50edb2ee093cd3b06ffcc1cceadd142a
+podaci/greske/dug.csv,36,Predug posljednji red,"','",utf-8,.,36044c18125f99bc3449cc2721c7963a661150061ef0d78618c0acee08849888
+podaci/greske/kriva_sirina.csv,1,Geografska širina van opsega,"','",utf-8,.,5360ad8d90988336e46fe56a1b77b6f5cf18384f5944bbb418b529b5d1b7f320
+podaci/greske/rucno.csv,1,"Ručno mapiranje vremenskih oznaka i manjka, zadnju kolonu preskočiti","','",utf-8,.,0ef4deca30858922222c8a7b0b957096105824d0abc4735b872903e83cbd1882
+podaci/greske/nepoklapanje.csv,2,ET0 i PRCP u različitim mjesecima,"','",utf-8,.,88ec041fa052331d199826b6d5106213b61336c8799beaa9b33b4fa4eee90613
+podaci/greske/prazan.csv,0,Neispravan format,—,oštećeno,—,e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+podaci/greske/neispravan.xlsx,0,Neispravan format,—,oštećeno,—,e1e960cdf513c8d7a4283b2feacf5c976b77e64c3a3ac232f2919f1c5eb735ef
+podaci/greske/bez_podataka.csv,0,Neispravan format,—,oštećeno,—,1b68f93a4a738a2f0c67f8a463406224006dac6912229dbe7ced3d734ecbe06e
+podaci/greske/navodnik.csv,0,Neispravan format,—,oštećeno,—,68c092c54b6797737fccef10ca3cdbc3fa7bd26a4e5d34559024ff694208290c
+podaci/greske/kodiranje.csv,0,Neispravan format,—,oštećeno,—,ebfddfc7ee2c3690ec4d1348e2c30c979665d22ad6e3f71424b3223a72742b74
+podaci/vlastite/unos.csv,4,"QAET, QAWB, QAHYD, QASTATE · unos","','",utf-8,.,c421359593ae27da5c69104aad93b82d1026f80ee1aeb4fc3486e4a1a485206a
+podaci/vlastite/obrnuti.csv,4,"QAET, QAWB, QAHYD, QASTATE · obrnuti","','",utf-8,.,6eb41ab32a41c9ab8f8df2d78c1018a69eb9d16823a8b7673335fa06db72bff7
+podaci/vlastite/bez_januara.csv,3,"QAET, QAWB, QAHYD, QASTATE · bez_januara","','",utf-8,.,c95b41dd7807f1b1376b4f37ea16b5e350fd9580f3bac5426dd23c04403ac78b
+podaci/vlastite/konflikt.csv,4,"QAET, QAWB, QAHYD, QASTATE · konflikt","','",utf-8,.,7062517617be4d5a146fd2325ae72ed74e13d6f9ca1c4809d2e0caff9b776c6f
+podaci/vlastite/poznati.csv,4,"QAET, QAWB, QAHYD, QASTATE · poznati","','",utf-8,.,2662d017dff78ee95f987a15863b1d93fc5c8e9a431aa233450fbd143638db4e
+podaci/kontrola/parovi.csv,3,"Dnevni parovi 1/1, 2/1, 3/4","','",utf-8,.,c00635fdde060b374a637e61d6b741bf414463836f68641dff51bdf598b77f7c
+podaci/kontrola/asimetrija.csv,3,"Dnevne razlike +1, +1, +2","','",utf-8,.,c685adb1ae7806ec0aed8fa3085b0b258e1eaca1dab8a306f144a4eb47d6e03c
+podaci/kontrola/hidro.csv,4,"Za sva četiri mjeseca q24 = 0,1 L/s/ha","','",utf-8,.,4cc3c37e76dc83137df28b6c1f57dec89beee61fdc0bb375dffc82a1af188c34
+podaci/kontrola/bangkok.csv,2,"Rekonstrukcija primjera FAO-56, primjer 17. Mart samo za G.","','",utf-8,.,c25a667e7b8820bbd4cac9ef3d864620dd375e76eec091b122b84991066dbea5
+podaci/kontrola/bilans.csv,6,"Snijeg, topljenje, suša i preliv","','",utf-8,.,7eebada74ace965c3b2ef73732588c060dac15260b8ce3a960fac00691e5fbcf
+podaci/minimalni/q24.csv,1,Samostalna metoda q24 s osnovnim postavkama,"','",utf-8,.,fa54672fd46aae5e1dd22cc16cffb08e7b2aefb81bd9dc8e2f9099ef4ccf7fdd
+podaci/minimalni/fao56.csv,1,Samostalna metoda fao56 s osnovnim postavkama,"','",utf-8,.,7d0830e1fa1c2c6071043fc2ad5e8cdf4e80677b2160715d6b53b7996d022022
+podaci/minimalni/mccabe2007.csv,1,Samostalna metoda mccabe2007 s osnovnim postavkama,"','",utf-8,.,4d338fab2c095222b6bcc8101b544a797de9da277c8e653280a43fbacfc76f6c
+podaci/minimalni/weibull_normal.csv,10,Samostalna metoda weibull_normal s osnovnim postavkama,"','",utf-8,.,21648da167d51267b8663526763d7c5665ca22c6feada5c8c7cb52885a314dcb
+podaci/minimalni/q_daily.csv,1,Samostalna metoda q_daily s osnovnim postavkama,"','",utf-8,.,f55e7907d4e6e5a2b76e46dc28b76b90298fcdd19afe576c48b4e092a203f1c5
+podaci/minimalni/hs.csv,1,Samostalna metoda hs s osnovnim postavkama,"','",utf-8,.,b919af0d3189dbff36f37434ea83a7b02c76f50f901927e76c762bf47a79fb8d
+podaci/minimalni/ahs.csv,1,Samostalna metoda ahs s osnovnim postavkama,"','",utf-8,.,7ea8121e48959c35c05ac7b94531bd06ba523a67afb608c4d0892cbab645260c
+podaci/minimalni/mae.csv,2,Samostalna metoda mae s osnovnim postavkama,"','",utf-8,.,b172897cd5e299bd76731624464062a98cf4b57ff95eff97efc30407dd54ae37
+podaci/minimalni/mbe.csv,2,Samostalna metoda mbe s osnovnim postavkama,"','",utf-8,.,b172897cd5e299bd76731624464062a98cf4b57ff95eff97efc30407dd54ae37
+podaci/minimalni/palmer.csv,1,Samostalna metoda palmer s osnovnim postavkama,"','",utf-8,.,fbbbe51b638b638c3b803949c35e76593d57e17e3dbd738496efa30492f238ab
+podaci/minimalni/rmse.csv,2,Samostalna metoda rmse s osnovnim postavkama,"','",utf-8,.,b172897cd5e299bd76731624464062a98cf4b57ff95eff97efc30407dd54ae37
+podaci/minimalni/r2.csv,2,Samostalna metoda r2 s osnovnim postavkama,"','",utf-8,.,b172897cd5e299bd76731624464062a98cf4b57ff95eff97efc30407dd54ae37
+podaci/minimalni/rs_est.csv,1,Samostalna metoda rs_est s osnovnim postavkama,"','",utf-8,.,b919af0d3189dbff36f37434ea83a7b02c76f50f901927e76c762bf47a79fb8d
+podaci/minimalni/thor.csv,1,Samostalna metoda thor s osnovnim postavkama,"','",utf-8,.,5e9df1f06eb9db4a15766bddecd7562d4fde819dd607b9584abb51783d61597e
+podaci/minimalni/thor_printed.csv,1,Samostalna metoda thor_printed s osnovnim postavkama,"','",utf-8,.,6c0936dc9565f86caf535e34adf673a674cab418cc9964ff11ac804f7e8cef1e
+podaci/minimalni/traj.csv,1,Samostalna metoda traj s osnovnim postavkama,"','",utf-8,.,b919af0d3189dbff36f37434ea83a7b02c76f50f901927e76c762bf47a79fb8d
+podaci/minimalni/atraj.csv,1,Samostalna metoda atraj s osnovnim postavkama,"','",utf-8,.,8ec915b397a96edf8befba5b4c4d509efe4ff841f26d096ce2713bc74ecbc2cb
+podaci/minimalni/turc.csv,1,Samostalna metoda turc s osnovnim postavkama,"','",utf-8,.,027e293f61c1e844caae9b7e59b5dce84289581ace157bef19498de8bc920b34
+podaci/minimalni/ea_tmin.csv,1,Samostalna metoda ea_tmin s osnovnim postavkama,"','",utf-8,.,85ab48158d45e2d7e2fa4892c67e6c3fa8f97b831b5c04b2c3b18bcdaf717748
+podaci/minimalni/sd2.csv,2,Samostalna metoda sd2 s osnovnim postavkama,"','",utf-8,.,b172897cd5e299bd76731624464062a98cf4b57ff95eff97efc30407dd54ae37
+podaci/minimalni/alley.csv,1,Samostalna metoda alley s osnovnim postavkama,"','",utf-8,.,fbbbe51b638b638c3b803949c35e76593d57e17e3dbd738496efa30492f238ab
+podaci/minimalni/dingman.csv,1,Samostalna metoda dingman s osnovnim postavkama,"','",utf-8,.,4d338fab2c095222b6bcc8101b544a797de9da277c8e653280a43fbacfc76f6c
+podaci/minimalni/thor_wb.csv,1,Samostalna metoda thor_wb s osnovnim postavkama,"','",utf-8,.,fbbbe51b638b638c3b803949c35e76593d57e17e3dbd738496efa30492f238ab
+podaci/minimalni/adamowski.csv,10,Samostalna metoda adamowski s osnovnim postavkama,"','",utf-8,.,21648da167d51267b8663526763d7c5665ca22c6feada5c8c7cb52885a314dcb
+podaci/minimalni/california.csv,10,Samostalna metoda california s osnovnim postavkama,"','",utf-8,.,21648da167d51267b8663526763d7c5665ca22c6feada5c8c7cb52885a314dcb
+podaci/minimalni/cunnane.csv,10,Samostalna metoda cunnane s osnovnim postavkama,"','",utf-8,.,21648da167d51267b8663526763d7c5665ca22c6feada5c8c7cb52885a314dcb
+podaci/minimalni/hazen.csv,10,Samostalna metoda hazen s osnovnim postavkama,"','",utf-8,.,21648da167d51267b8663526763d7c5665ca22c6feada5c8c7cb52885a314dcb
+podaci/minimalni/sevruk.csv,10,Samostalna metoda sevruk s osnovnim postavkama,"','",utf-8,.,21648da167d51267b8663526763d7c5665ca22c6feada5c8c7cb52885a314dcb
+podaci/formati/isti.xlsx,36,XLSX · provjerena matrica ćelija i listovi,—,OOXML,broj,9a3efbc57ea682ce2beadfd2f7d867472fe0f2c932dace5120e81b62100b4317
+podaci/formati/vise.xlsx,36,XLSX · provjerena matrica ćelija i listovi,—,OOXML,broj,b01eb99bf4a68dbd6f5b801f0170822ec1ba8fbd38412526cc552fceaa5b986a
+podaci/formati/stari.xlsx,37,XLSX · provjerena matrica ćelija i listovi,—,OOXML,broj,b3e09138cd52097623e5cf8d58d6c85a2f6e0d43f8ec9dbd8e92e3723b9eca89
+podaci/formati/aktivan.xlsx,1,XLSX · provjerena matrica ćelija i listovi,—,OOXML,broj,d05b753d81818154a23f45c82b2ab54934f8c5d34f1a3d0232c2c2d60e3dfe40
+podaci/projekt_legacy/data.xlsx,3,XLSX · provjerena matrica ćelija i listovi,—,OOXML,broj,9edcbb1ed997814448cb38f94807040debd1bf4539877e0815c92c74887442a3

@@ -1,0 +1,28 @@
+{
+  "grupe": {
+    "snimci": {
+      ".png": 6659,
+      ".jpg": 217
+    },
+    "ponavljanje": {
+      ".png": 19988,
+      ".jpg": 99
+    },
+    "kriticni": {
+      ".png": 457
+    },
+    "uzorak": {
+      ".png": 66
+    },
+    "poruke": {
+      ".png": 60
+    },
+    "putanje": {
+      ".png": 54
+    }
+  },
+  "ukupno": {
+    ".png": 27284,
+    ".jpg": 316
+  }
+}

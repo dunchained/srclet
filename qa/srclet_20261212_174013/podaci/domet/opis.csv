@@ -1,0 +1,9 @@
+﻿Test,Ulaz,Ključ u serije.json,Metode,Razlog,Porijeklo,SHA256
+dnevni,podaci/domet/dnevni.csv,D-1,q_daily,dailyDepth = −1 mm/dan,sintetički,004eb766336cece8a80a872c196aac47f5ea9d6540bc03d54a3ebcb5aabafe70
+para,podaci/domet/para.csv,fao-rn-ea,fao56,ea = −1 kPa,sintetički,f53c260d9ecd5485d846a0e4a0567099c9ee2af9ee0cf850c1de32cd01e6628b
+zracenje,podaci/domet/zracenje.csv,fao-zracenje,fao56,Rs = −5 MJ/m²/dan,sintetički,fee5ec8ae15f2bf8bfaf26b7d581a158634cf4773ffee2dde51b44e53e601dcc
+turc,podaci/domet/turc.csv,pogresno-turc,turc,Rs = −1 MJ/m²/dan,sintetički,c31bb5eeb449e67c308a0a89a4040a42a4f461b2d63be7dcb8cd18851edcca4c
+ra,podaci/domet/ra.csv,pogresno-hs,hs ahs traj atraj rs_est,Ra = −5 MJ/m²/dan,sintetički,68334d79b4f5ebda0ab423a33cdeaaf22af7f49d01f1e81651e722d3cb0a774c
+krs,podaci/domet/krs.csv,pogresno-ahs,ahs,kRs = −1,sintetički,39f39470fd9f9593a567edf1d4bebdf444ce6b7b054f6f89949db383020f79d6
+hladno,podaci/domet/hladno.csv,mraz-hs,hs ahs traj atraj,"Tmean = −24 °C, formula daje negativnu ET",sintetički,d4692c8a0f630dbc74db7e9200167df3ae6343d32c96401ea53f71a9274395f7
+indeks,podaci/domet/indeks.csv,pogresno-thor_printed,thor_printed,I = 0 uz Tmean = 16 °C,sintetički,28d0d039a33f85d409a315e9393e34a85a0a73b5461ebb783e1ff3ddc9b1062c

@@ -1,0 +1,392 @@
+{
+  "format_version": 1,
+  "timestamp": "2026-12-12T18:10:56+00:00",
+  "method": {
+    "id": "q24",
+    "name": "Irrigation hydromodule",
+    "symbol": "q24",
+    "unit": "L/s/ha",
+    "group": "hydro",
+    "output": "q24",
+    "parameters": {},
+    "source": "Čadro (2019), §5.1.2.3, (37)",
+    "expression": [
+      "Divide",
+      [
+        "Multiply",
+        10000,
+        "D"
+      ],
+      [
+        "Multiply",
+        86400,
+        "d"
+      ]
+    ],
+    "latex": "\\frac{\\left(10000\\cdot D\\right)}{\\left(86400\\cdot d\\right)}",
+    "version": 1,
+    "order": 0,
+    "type": "a",
+    "description": "Čadro (2019), §5.1.2.3, (37)",
+    "method_conditions": "",
+    "method_formula": "\\frac{\\left(10000\\cdot D\\right)}{\\left(86400\\cdot d\\right)}",
+    "formula_math": [
+      "Divide",
+      [
+        "Multiply",
+        10000,
+        "D"
+      ],
+      [
+        "Multiply",
+        86400,
+        "d"
+      ]
+    ],
+    "basic_parameters": "D, d",
+    "changable_parameters": "",
+    "other_methods": "",
+    "eto_methods": "",
+    "category": "other"
+  },
+  "formula_revision": "c3ba48e57f92b62a58d6f66e185f1ae6a93d0389b14931ed54253ee2f55a24dd",
+  "rows": [
+    {
+      "year": 1995,
+      "month": 1,
+      "inputs": {
+        "d": 31,
+        "D": 0.0
+      },
+      "missing": []
+    },
+    {
+      "year": 1995,
+      "month": 2,
+      "inputs": {
+        "d": 28,
+        "D": 0.0
+      },
+      "value": 0.0,
+      "missing": []
+    },
+    {
+      "year": 1995,
+      "month": 3,
+      "inputs": {
+        "d": 31,
+        "D": 0.0
+      },
+      "value": 0.0,
+      "missing": []
+    },
+    {
+      "year": 1995,
+      "month": 4,
+      "inputs": {
+        "d": 30,
+        "D": 0.0
+      },
+      "value": 0.0,
+      "missing": []
+    },
+    {
+      "year": 1995,
+      "month": 5,
+      "inputs": {
+        "d": 31,
+        "D": 0.0
+      },
+      "value": 0.0,
+      "missing": []
+    },
+    {
+      "year": 1995,
+      "month": 6,
+      "inputs": {
+        "d": 30,
+        "D": 0.0
+      },
+      "value": 0.0,
+      "missing": []
+    },
+    {
+      "year": 1995,
+      "month": 7,
+      "inputs": {
+        "d": 31,
+        "D": 0.0
+      },
+      "value": 0.0,
+      "missing": []
+    },
+    {
+      "year": 1995,
+      "month": 8,
+      "inputs": {
+        "d": 31,
+        "D": 0.0
+      },
+      "value": 0.0,
+      "missing": []
+    },
+    {
+      "year": 1995,
+      "month": 9,
+      "inputs": {
+        "d": 30,
+        "D": 0.0
+      },
+      "value": 0.0,
+      "missing": []
+    },
+    {
+      "year": 1995,
+      "month": 10,
+      "inputs": {
+        "d": 31,
+        "D": 0.0
+      },
+      "value": 0.0,
+      "missing": []
+    },
+    {
+      "year": 1995,
+      "month": 11,
+      "inputs": {
+        "d": 30,
+        "D": 0.0
+      },
+      "value": 0.0,
+      "missing": []
+    },
+    {
+      "year": 1995,
+      "month": 12,
+      "inputs": {
+        "d": 31,
+        "D": 0.0
+      },
+      "value": 0.0,
+      "missing": []
+    },
+    {
+      "year": 1996,
+      "month": 1,
+      "inputs": {
+        "d": 31,
+        "D": 0.0
+      },
+      "value": 0.0,
+      "missing": []
+    },
+    {
+      "year": 1996,
+      "month": 2,
+      "inputs": {
+        "d": 29,
+        "D": 0.0
+      },
+      "value": 0.0,
+      "missing": []
+    },
+    {
+      "year": 1996,
+      "month": 3,
+      "inputs": {
+        "d": 31,
+        "D": 0.0
+      },
+      "value": 0.0,
+      "missing": []
+    },
+    {
+      "year": 1996,
+      "month": 4,
+      "inputs": {
+        "d": 30,
+        "D": 0.0
+      },
+      "value": 0.0,
+      "missing": []
+    },
+    {
+      "year": 1996,
+      "month": 5,
+      "inputs": {
+        "d": 31,
+        "D": 0.0
+      },
+      "value": 0.0,
+      "missing": []
+    },
+    {
+      "year": 1996,
+      "month": 6,
+      "inputs": {
+        "d": 30,
+        "D": 0.0
+      },
+      "value": 0.0,
+      "missing": []
+    },
+    {
+      "year": 1996,
+      "month": 7,
+      "inputs": {
+        "d": 31,
+        "D": 77.00811912404298
+      },
+      "value": 0.2875153790473528,
+      "missing": []
+    },
+    {
+      "year": 1996,
+      "month": 8,
+      "inputs": {
+        "d": 31,
+        "D": 17.315973606815675
+      },
+      "value": 0.06465043909354717,
+      "missing": []
+    },
+    {
+      "year": 1996,
+      "month": 9,
+      "inputs": {
+        "d": 30,
+        "D": 35.12038224897336
+      },
+      "value": 0.1354953018864713,
+      "missing": []
+    },
+    {
+      "year": 1996,
+      "month": 10,
+      "inputs": {
+        "d": 31,
+        "D": 0.0
+      },
+      "value": 0.0,
+      "missing": []
+    },
+    {
+      "year": 1996,
+      "month": 11,
+      "inputs": {
+        "d": 30,
+        "D": 0.0
+      },
+      "value": 0.0,
+      "missing": []
+    },
+    {
+      "year": 1996,
+      "month": 12,
+      "inputs": {
+        "d": 31,
+        "D": 0.0
+      },
+      "value": 0.0,
+      "missing": []
+    }
+  ],
+  "input_period": [
+    "1995-01",
+    "1996-12"
+  ],
+  "input_result": "5dc100dd51a04c0f857b0b5d2e270ef6.json",
+  "station_metadata": {
+    "weather_station": "",
+    "weather_station_country": "",
+    "weather_station_latitude": "",
+    "weather_station_longitude": "",
+    "weather_station_elevation": "",
+    "project_description": "",
+    "skip_rows": "1",
+    "source_file": "m24.csv",
+    "import_columns": [
+      {
+        "header": "Year",
+        "id": "Year"
+      },
+      {
+        "header": "Month",
+        "id": "Month"
+      },
+      {
+        "header": "Tmin",
+        "id": "Tmin"
+      },
+      {
+        "header": "Tmax",
+        "id": "Tmax"
+      },
+      {
+        "header": "Tmean",
+        "id": "Tmean"
+      },
+      {
+        "header": "PRCP",
+        "id": "PRCP"
+      },
+      {
+        "header": "z",
+        "id": "z"
+      },
+      {
+        "header": "Φ",
+        "id": "Φ"
+      },
+      {
+        "header": "u2",
+        "id": "u2"
+      },
+      {
+        "header": "RHmean",
+        "id": "RHmean"
+      },
+      {
+        "header": "Rs",
+        "id": "Rs"
+      },
+      {
+        "header": "Rn",
+        "id": "Rn"
+      },
+      {
+        "header": "G",
+        "id": "G"
+      },
+      {
+        "header": "kRs",
+        "id": "kRs"
+      },
+      {
+        "header": "offset",
+        "id": "offset"
+      }
+    ],
+    "decimal": ".",
+    "delimiter": "auto",
+    "format_version": 2,
+    "columns": [
+      "Year",
+      "Month",
+      "Tmin",
+      "Tmax",
+      "Tmean",
+      "PRCP",
+      "z",
+      "Φ",
+      "u2",
+      "RHmean",
+      "Rs",
+      "Rn",
+      "G",
+      "kRs",
+      "offset"
+    ]
+  },
+  "station": ""
+}

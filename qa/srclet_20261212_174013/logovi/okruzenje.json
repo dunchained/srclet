@@ -1,0 +1,16 @@
+{
+  "sistem": "Linux-7.3.8-200.fc44.x86_64-x86_64-with-glibc2.43",
+  "python": "3.14.10 (main, Nov  9 2026, 00:00:00) [GCC 16.2.1 20261029 (Red Hat 16.2.1-3)]",
+  "os": "NAME=\"Fedora Linux\"\nVERSION=\"44 (i3)\"\nRELEASE_TYPE=stable\nID=fedora\nVERSION_ID=44\nVERSION_CODENAME=\"\"\nPRETTY_NAME=\"Fedora Linux 44 (i3)\"\nANSI_COLOR=\"0;38;2;60;110;180\"\nLOGO=fedora-logo-icon\nCPE_NAME=\"cpe:/o:fedoraproject:fedora:44\"\nDEFAULT_HOSTNAME=\"fedora\"\nHOME_URL=\"https://fedoraproject.org/\"\nDOCUMENTATION_URL=\"https://docs.fedoraproject.org/en-US/fedora/f44/\"\nSUPPORT_URL=\"https://ask.fedoraproject.org/\"\nBUG_REPORT_URL=\"https://bugzilla.redhat.com/\"\nREDHAT_BUGZILLA_PRODUCT=\"Fedora\"\nREDHAT_BUGZILLA_PRODUCT_VERSION=44\nREDHAT_SUPPORT_PRODUCT=\"Fedora\"\nREDHAT_SUPPORT_PRODUCT_VERSION=44\nSUPPORT_END=2027-05-19\nVARIANT=\"i3\"\nVARIANT_ID=i3\n",
+  "ekran": "Screen 0: minimum 8 x 8, current 2560 x 1440, maximum 16384 x 16384\nDVI-I-0 disconnected primary (normal left inverted right x axis y axis)\nDVI-I-1 disconnected (normal left inverted right x axis y axis)\nDP-0 disconnected (normal left inverted right x axis y axis)\nDP-1 disconnected (normal left inverted right x axis y axis)\nDP-2 disconnected (normal left inverted right x axis y axis)\nDP-3 connected 2560x1440+0+0 (normal left inverted right x axis y axis) 597mm x 336mm\n   2560x1440     59.95*+\n   1280x720      60.00    59.86  \n   640x480       59.94  \nVGA-1-1 disconnected (normal left inverted right x axis y axis)\nDP-1-1 disconnected (normal left inverted right x axis y axis)\nHDMI-1-1 disconnected (normal left inverted right x axis y axis)",
+  "okolina": {
+    "LANG": "C.UTF-8",
+    "LC_ALL": "C.UTF-8",
+    "XDG_SESSION_TYPE": "x11",
+    "QT_SCALE_FACTOR": null,
+    "QT_AUTO_SCREEN_SCALE_FACTOR": null
+  },
+  "libreoffice": "libreoffice-core-26.2.7.3-2.fc44.x86_64",
+  "paketi": "et_xmlfile==2.0.0\nnumpy==2.5.5\nopenpyxl==3.1.5\npandas==3.1.1\nPyQt6==6.12.1\nPyQt6-Qt6==6.12.0\nPyQt6-WebEngine==6.140.1\nPyQt6-WebEngine-Qt6==6.140.0\nPyQt6_sip==13.13.1\npython-dateutil==4.0.0\nscipy==1.18.1\ntzdata==2026.6",
+  "git": "git version 2.56.1"
+}

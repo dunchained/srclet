@@ -1,0 +1,232 @@
+﻿ID,Jezik,Prozor,Uloga,Signal,Tip,Izvornik,Prikaz,Prečica,Kartice pri aktivaciji,Broj signala,Dnevnik,Redovi dnevnika,Ishod iz komande.csv,Pridružene provjere
+A01,ba,MainWindow,glavni,triggered,QAction,Settings,Postavke,Ctrl+S,,1,logovi/signali_ba_signali.jsonl,1,PASS,UI-ba-key-Ctrl+S UI-ba-project-Ctrl+S UI-ba-text-Ctrl+S
+A01,en,MainWindow,glavni,triggered,QAction,Settings,Settings,Ctrl+S,,1,logovi/signali_en_signali.jsonl,1,PASS,UI-en-key-Ctrl+S UI-en-project-Ctrl+S UI-en-text-Ctrl+S
+A01,fr,MainWindow,glavni,triggered,QAction,Settings,Paramètres,Ctrl+S,,1,logovi/signali_fr_signali.jsonl,1,PASS,UI-fr-key-Ctrl+S UI-fr-project-Ctrl+S UI-fr-text-Ctrl+S
+A02,ba,MainWindow,glavni,triggered,QAction,Exit,Izlaz,Ctrl+Q,,1,logovi/signali_ba_signali.jsonl,94,PASS,UI-ba-key-Ctrl+Q UI-ba-project-Ctrl+Q UI-ba-text-Ctrl+Q
+A02,en,MainWindow,glavni,triggered,QAction,Exit,Exit,Ctrl+Q,,1,logovi/signali_en_signali.jsonl,94,PASS,UI-en-key-Ctrl+Q UI-en-project-Ctrl+Q UI-en-text-Ctrl+Q
+A02,fr,MainWindow,glavni,triggered,QAction,Exit,Quitter,Ctrl+Q,,1,logovi/signali_fr_signali.jsonl,94,PASS,UI-fr-key-Ctrl+Q UI-fr-project-Ctrl+Q UI-fr-text-Ctrl+Q
+A03,ba,MainWindow,glavni,triggered,QAction,New project,Novi projekat,Ctrl+N,,4,logovi/signali_ba_signali.jsonl,5 12 25 45,PASS,UI-ba-key-Ctrl+N UI-ba-project-Ctrl+N UI-ba-text-Ctrl+N
+A03,en,MainWindow,glavni,triggered,QAction,New project,New project,Ctrl+N,,4,logovi/signali_en_signali.jsonl,5 12 25 45,PASS,UI-en-key-Ctrl+N UI-en-project-Ctrl+N UI-en-text-Ctrl+N
+A03,fr,MainWindow,glavni,triggered,QAction,New project,Nouveau projet,Ctrl+N,,4,logovi/signali_fr_signali.jsonl,5 12 25 45,PASS,UI-fr-key-Ctrl+N UI-fr-project-Ctrl+N UI-fr-text-Ctrl+N
+A04,ba,MainWindow,glavni,triggered,QAction,Open existing project,Otvori postojeći projekat,Ctrl+O,,2,logovi/signali_ba_signali.jsonl,29 33,PASS,UI-ba-key-Ctrl+O UI-ba-project-Ctrl+O UI-ba-text-Ctrl+O
+A04,en,MainWindow,glavni,triggered,QAction,Open existing project,Open existing project,Ctrl+O,,2,logovi/signali_en_signali.jsonl,29 33,PASS,UI-en-key-Ctrl+O UI-en-project-Ctrl+O UI-en-text-Ctrl+O
+A04,fr,MainWindow,glavni,triggered,QAction,Open existing project,Ouvrir un projet,Ctrl+O,,2,logovi/signali_fr_signali.jsonl,29 33,PASS,UI-fr-key-Ctrl+O UI-fr-project-Ctrl+O UI-fr-text-Ctrl+O
+A05,ba,MainWindow,glavni,triggered,QAction,Basic parameters,Osnovni parametri,Ctrl+B,,1,logovi/signali_ba_signali.jsonl,50,PASS,UI-ba-key-Ctrl+B UI-ba-project-Ctrl+B UI-ba-text-Ctrl+B
+A05,en,MainWindow,glavni,triggered,QAction,Basic parameters,Basic parameters,Ctrl+B,,1,logovi/signali_en_signali.jsonl,50,PASS,UI-en-key-Ctrl+B UI-en-project-Ctrl+B UI-en-text-Ctrl+B
+A05,fr,MainWindow,glavni,triggered,QAction,Basic parameters,Paramètres de base,Ctrl+B,,1,logovi/signali_fr_signali.jsonl,50,PASS,UI-fr-key-Ctrl+B UI-fr-project-Ctrl+B UI-fr-text-Ctrl+B
+A06,ba,MainWindow,glavni,triggered,QAction,Changable parameters,Promjenjivi parametri,Ctrl+R,,1,logovi/signali_ba_signali.jsonl,55,PASS,UI-ba-key-Ctrl+R UI-ba-project-Ctrl+R UI-ba-text-Ctrl+R
+A06,en,MainWindow,glavni,triggered,QAction,Changable parameters,Adjustable parameters,Ctrl+R,,1,logovi/signali_en_signali.jsonl,55,PASS,UI-en-key-Ctrl+R UI-en-project-Ctrl+R UI-en-text-Ctrl+R
+A06,fr,MainWindow,glavni,triggered,QAction,Changable parameters,Paramètres modifiables,Ctrl+R,,1,logovi/signali_fr_signali.jsonl,55,PASS,UI-fr-key-Ctrl+R UI-fr-project-Ctrl+R UI-fr-text-Ctrl+R
+A07,ba,MainWindow,glavni,triggered,QAction,Evapotranspiration methods,Metode evapotranspiracije,Ctrl+E,,1,logovi/signali_ba_signali.jsonl,62,PASS,UI-ba-key-Ctrl+E UI-ba-project-Ctrl+E UI-ba-text-Ctrl+E CAT-ba-meni-eto
+A07,en,MainWindow,glavni,triggered,QAction,Evapotranspiration methods,Evapotranspiration methods,Ctrl+E,,1,logovi/signali_en_signali.jsonl,62,PASS,UI-en-key-Ctrl+E UI-en-project-Ctrl+E UI-en-text-Ctrl+E CAT-en-meni-eto
+A07,fr,MainWindow,glavni,triggered,QAction,Evapotranspiration methods,Méthodes d’évapotranspiration,Ctrl+E,,1,logovi/signali_fr_signali.jsonl,62,PASS,UI-fr-key-Ctrl+E UI-fr-project-Ctrl+E UI-fr-text-Ctrl+E CAT-fr-meni-eto
+A08,ba,MainWindow,glavni,triggered,QAction,Water balance methods,Metode vodnog bilansa,Ctrl+W,,1,logovi/signali_ba_signali.jsonl,60,PASS,UI-ba-key-Ctrl+W UI-ba-project-Ctrl+W UI-ba-text-Ctrl+W CAT-ba-meni-wb
+A08,en,MainWindow,glavni,triggered,QAction,Water balance methods,Water balance methods,Ctrl+W,,1,logovi/signali_en_signali.jsonl,60,PASS,UI-en-key-Ctrl+W UI-en-project-Ctrl+W UI-en-text-Ctrl+W CAT-en-meni-wb
+A08,fr,MainWindow,glavni,triggered,QAction,Water balance methods,Méthodes de bilan hydrique,Ctrl+W,,1,logovi/signali_fr_signali.jsonl,60,PASS,UI-fr-key-Ctrl+W UI-fr-project-Ctrl+W UI-fr-text-Ctrl+W CAT-fr-meni-wb
+A09,ba,MainWindow,glavni,triggered,QAction,Other methods,Ostale metode,Ctrl+T,,1,logovi/signali_ba_signali.jsonl,64,FAIL,UI-ba-key-Ctrl+T UI-ba-project-Ctrl+T UI-ba-text-Ctrl+T CAT-ba-meni-others
+A09,en,MainWindow,glavni,triggered,QAction,Other methods,Other methods,Ctrl+T,,1,logovi/signali_en_signali.jsonl,64,FAIL,UI-en-key-Ctrl+T UI-en-project-Ctrl+T UI-en-text-Ctrl+T CAT-en-meni-others
+A09,fr,MainWindow,glavni,triggered,QAction,Other methods,Autres méthodes,Ctrl+T,,1,logovi/signali_fr_signali.jsonl,64,FAIL,UI-fr-key-Ctrl+T UI-fr-project-Ctrl+T UI-fr-text-Ctrl+T CAT-fr-meni-others
+A10,ba,MainWindow,glavni,triggered,QAction,About,O programu,Ctrl+A,,1,logovi/signali_ba_signali.jsonl,3,PASS,UI-ba-key-Ctrl+A UI-ba-project-Ctrl+A UI-ba-text-Ctrl+A
+A10,en,MainWindow,glavni,triggered,QAction,About,About,Ctrl+A,,1,logovi/signali_en_signali.jsonl,3,PASS,UI-en-key-Ctrl+A UI-en-project-Ctrl+A UI-en-text-Ctrl+A
+A10,fr,MainWindow,glavni,triggered,QAction,About,À propos,Ctrl+A,,1,logovi/signali_fr_signali.jsonl,3,PASS,UI-fr-key-Ctrl+A UI-fr-project-Ctrl+A UI-fr-text-Ctrl+A
+A11,ba,MainWindow,glavni,triggered,QAction,Manual,Uputstvo,F1,,1,logovi/signali_ba_signali.jsonl,4,PASS,UI-ba-key-F1 UI-ba-project-F1 UI-ba-text-F1
+A11,en,MainWindow,glavni,triggered,QAction,Manual,Manual,F1,,1,logovi/signali_en_signali.jsonl,4,PASS,UI-en-key-F1 UI-en-project-F1 UI-en-text-F1
+A11,fr,MainWindow,glavni,triggered,QAction,Manual,Manuel,F1,,1,logovi/signali_fr_signali.jsonl,4,PASS,UI-fr-key-F1 UI-fr-project-F1 UI-fr-text-F1
+A12,ba,ProjectWindow,projekat,triggered,QAction,Close,Zatvori,Ctrl+Q,Odabir metoda | Sačuvani rezultati,3,logovi/signali_ba_signali.jsonl,24 44 49,PASS,UI-ba-project-Ctrl+Q
+A12,en,ProjectWindow,projekat,triggered,QAction,Close,Close,Ctrl+Q,Method selection | Saved results,3,logovi/signali_en_signali.jsonl,24 44 49,PASS,UI-en-project-Ctrl+Q
+A12,fr,ProjectWindow,projekat,triggered,QAction,Close,Fermer,Ctrl+Q,Résultats enregistrés | Sélection des méthodes,3,logovi/signali_fr_signali.jsonl,24 44 49,PASS,UI-fr-project-Ctrl+Q
+B01,ba,SettingsWindow,postavke,clicked,QPushButton,Close,Zatvori,,,1,logovi/signali_ba_signali.jsonl,2,PASS,TOK-ba-01 UI-ba-povratak
+B01,en,SettingsWindow,postavke,clicked,QPushButton,Close,Close,,,1,logovi/signali_en_signali.jsonl,2,PASS,TOK-en-01 UI-en-povratak
+B01,fr,SettingsWindow,postavke,clicked,QPushButton,Close,Fermer,,,1,logovi/signali_fr_signali.jsonl,2,PASS,TOK-fr-01 UI-fr-povratak
+B02,ba,ProjectImport,novi,clicked,QPushButton,Browse…,Pregledaj…,,,1,logovi/signali_ba_signali.jsonl,9,PASS,TOK-ba-02 DLG-ba-folder PR-ba-odustani-folder
+B02,en,ProjectImport,novi,clicked,QPushButton,Browse…,Browse…,,,1,logovi/signali_en_signali.jsonl,9,PASS,TOK-en-02 DLG-en-folder PR-en-odustani-folder
+B02,fr,ProjectImport,novi,clicked,QPushButton,Browse…,Parcourir…,,,1,logovi/signali_fr_signali.jsonl,9,PASS,TOK-fr-02 DLG-fr-folder PR-fr-odustani-folder
+B03,ba,ProjectImport,novi,clicked,QPushButton,Next,Dalje,,,5,logovi/signali_ba_signali.jsonl,6 10 13 26 46,FAIL,PR-ba-ime-prazno PR-ba-koordinate PR-ba-duplo-ime
+B03,en,ProjectImport,novi,clicked,QPushButton,Next,Next,,,5,logovi/signali_en_signali.jsonl,6 10 13 26 46,FAIL,PR-en-ime-prazno PR-en-koordinate PR-en-duplo-ime
+B03,fr,ProjectImport,novi,clicked,QPushButton,Next,Suivant,,,5,logovi/signali_fr_signali.jsonl,6 10 13 26 46,FAIL,PR-fr-ime-prazno PR-fr-koordinate PR-fr-duplo-ime
+B04,ba,ProjectImport,novi,clicked,QPushButton,Back,Nazad,,,1,logovi/signali_ba_signali.jsonl,8,PASS,PR-ba-nazad DLG-ba-nazad
+B04,en,ProjectImport,novi,clicked,QPushButton,Back,Back,,,1,logovi/signali_en_signali.jsonl,8,PASS,PR-en-nazad DLG-en-nazad
+B04,fr,ProjectImport,novi,clicked,QPushButton,Back,Précédent,,,1,logovi/signali_fr_signali.jsonl,8,PASS,PR-fr-nazad DLG-fr-nazad
+B05,ba,ProjectImport,novi,clicked,QPushButton,Choose data file…,Izaberi datoteku…,,,3,logovi/signali_ba_signali.jsonl,7 27 47,PASS,TOK-ba-03 PR-ba-zamjena PR-ba-otkaz-fajl
+B05,en,ProjectImport,novi,clicked,QPushButton,Choose data file…,Choose data file…,,,3,logovi/signali_en_signali.jsonl,7 27 47,PASS,TOK-en-03 PR-en-zamjena PR-en-otkaz-fajl
+B05,fr,ProjectImport,novi,clicked,QPushButton,Choose data file…,Choisir un fichier…,,,3,logovi/signali_fr_signali.jsonl,7 27 47,PASS,TOK-fr-03 PR-fr-zamjena PR-fr-otkaz-fajl
+B06,ba,ProjectImport,novi,clicked,QPushButton,Enter data manually,Ručni unos podataka,,,1,logovi/signali_ba_signali.jsonl,18,PASS,PR-ba-rucni PR-ba-odustani-rucno RUC-ba-unos
+B06,en,ProjectImport,novi,clicked,QPushButton,Enter data manually,Enter data manually,,,1,logovi/signali_en_signali.jsonl,18,PASS,PR-en-rucni PR-en-odustani-rucno RUC-en-unos
+B06,fr,ProjectImport,novi,clicked,QPushButton,Enter data manually,Saisir les données,,,1,logovi/signali_fr_signali.jsonl,18,PASS,PR-fr-rucni PR-fr-odustani-rucno RUC-fr-unos
+B07,ba,ProjectImport,novi,clicked,QPushButton,Save and close,Sačuvaj i zatvori,,,1,logovi/signali_ba_signali.jsonl,28,FAIL,PR-ba-mapiranje BAD-ba-neg_kisa PR-ba-prazan-folder
+B07,en,ProjectImport,novi,clicked,QPushButton,Save and close,Save and close,,,1,logovi/signali_en_signali.jsonl,28,FAIL,PR-en-mapiranje BAD-en-neg_kisa PR-en-prazan-folder
+B07,fr,ProjectImport,novi,clicked,QPushButton,Save and close,Enregistrer et fermer,,,1,logovi/signali_fr_signali.jsonl,28,FAIL,PR-fr-mapiranje BAD-fr-neg_kisa PR-fr-prazan-folder
+B08,ba,ProjectImport,novi,clicked,QPushButton,Save and open,Sačuvaj i otvori,,,1,logovi/signali_ba_signali.jsonl,48,PASS,TOK-ba-04 DLG-ba-bez-ulaza PR-ba-zamjena
+B08,en,ProjectImport,novi,clicked,QPushButton,Save and open,Save and open,,,1,logovi/signali_en_signali.jsonl,48,PASS,TOK-en-04 DLG-en-bez-ulaza PR-en-zamjena
+B08,fr,ProjectImport,novi,clicked,QPushButton,Save and open,Enregistrer et ouvrir,,,1,logovi/signali_fr_signali.jsonl,48,PASS,TOK-fr-04 DLG-fr-bez-ulaza PR-fr-zamjena
+B09,ba,ProjectImport,novi,clicked,QPushButton,Cancel,Odustani,,,1,logovi/signali_ba_signali.jsonl,11,PASS,PR-ba-otkaz
+B09,en,ProjectImport,novi,clicked,QPushButton,Cancel,Cancel,,,1,logovi/signali_en_signali.jsonl,11,PASS,PR-en-otkaz
+B09,fr,ProjectImport,novi,clicked,QPushButton,Cancel,Annuler,,,1,logovi/signali_fr_signali.jsonl,11,PASS,PR-fr-otkaz
+B10,ba,OpenProjectWindow,lista,clicked,QPushButton,Open selected project...,Otvori projekat,,,1,logovi/signali_ba_signali.jsonl,34,FAIL,PR-ba-dva TOK-ba-09 UI-ba-open-empty
+B10,en,OpenProjectWindow,lista,clicked,QPushButton,Open selected project...,Open selected project...,,,1,logovi/signali_en_signali.jsonl,34,FAIL,PR-en-dva TOK-en-09 UI-en-open-empty
+B10,fr,OpenProjectWindow,lista,clicked,QPushButton,Open selected project...,Ouvrir le projet,,,1,logovi/signali_fr_signali.jsonl,34,FAIL,PR-fr-dva TOK-fr-09 UI-fr-open-empty
+B11,ba,OpenProjectWindow,lista,clicked,QPushButton,Open folder…,Otvori folder…,,,1,logovi/signali_ba_signali.jsonl,30,PASS,PR-ba-vanjski PR-ba-bez-xlsx
+B11,en,OpenProjectWindow,lista,clicked,QPushButton,Open folder…,Open folder…,,,1,logovi/signali_en_signali.jsonl,30,PASS,PR-en-vanjski PR-en-bez-xlsx
+B11,fr,OpenProjectWindow,lista,clicked,QPushButton,Open folder…,Ouvrir un dossier…,,,1,logovi/signali_fr_signali.jsonl,30,PASS,PR-fr-vanjski PR-fr-bez-xlsx
+B12,ba,OpenProjectWindow,lista,clicked,QPushButton,Delete selected project...,Obriši projekat,,,1,logovi/signali_ba_signali.jsonl,31,FAIL,X11-ba-potvrda PR-ba-brisanje-B-ok SUK-ba-brisanje POT-ba-enter POT-ba-identitet POT-ba-opis
+B12,en,OpenProjectWindow,lista,clicked,QPushButton,Delete selected project...,Delete selected project...,,,1,logovi/signali_en_signali.jsonl,31,FAIL,X11-en-potvrda PR-en-brisanje-B-ok SUK-en-brisanje POT-en-enter POT-en-identitet POT-en-opis
+B12,fr,OpenProjectWindow,lista,clicked,QPushButton,Delete selected project...,Supprimer le projet,,,1,logovi/signali_fr_signali.jsonl,31,FAIL,X11-fr-potvrda PR-fr-brisanje-B-ok SUK-fr-brisanje POT-fr-enter POT-fr-identitet POT-fr-opis
+B13,ba,OpenProjectWindow,lista,clicked,QPushButton,Cancel,Odustani,,,1,logovi/signali_ba_signali.jsonl,32,PASS,UI-ba-open-empty-safe SUK-ba-lista
+B13,en,OpenProjectWindow,lista,clicked,QPushButton,Cancel,Cancel,,,1,logovi/signali_en_signali.jsonl,32,PASS,UI-en-open-empty-safe SUK-en-lista
+B13,fr,OpenProjectWindow,lista,clicked,QPushButton,Cancel,Annuler,,,1,logovi/signali_fr_signali.jsonl,32,PASS,UI-fr-open-empty-safe SUK-fr-lista
+B14,ba,DataEditor,rucni,clicked,QPushButton,Add column,Dodaj kolonu,,,1,logovi/signali_ba_signali.jsonl,14,PASS,PR-ba-rucni RUC-ba-knjiga
+B14,en,DataEditor,rucni,clicked,QPushButton,Add column,Add column,,,1,logovi/signali_en_signali.jsonl,14,PASS,PR-en-rucni RUC-en-knjiga
+B14,fr,DataEditor,rucni,clicked,QPushButton,Add column,Ajouter une colonne,,,1,logovi/signali_fr_signali.jsonl,14,PASS,PR-fr-rucni RUC-fr-knjiga
+B15,ba,DataEditor,rucni,clicked,QPushButton,Add row,Dodaj red,,,1,logovi/signali_ba_signali.jsonl,15,PASS,PR-ba-rucni RUC-ba-knjiga
+B15,en,DataEditor,rucni,clicked,QPushButton,Add row,Add row,,,1,logovi/signali_en_signali.jsonl,15,PASS,PR-en-rucni RUC-en-knjiga
+B15,fr,DataEditor,rucni,clicked,QPushButton,Add row,Ajouter une ligne,,,1,logovi/signali_fr_signali.jsonl,15,PASS,PR-fr-rucni RUC-fr-knjiga
+B16,ba,DataEditor,rucni,clicked,QPushButton,Remove row,Ukloni red,,,1,logovi/signali_ba_signali.jsonl,16,PASS,PR-ba-ukloni-red PR-ba-zadnji
+B16,en,DataEditor,rucni,clicked,QPushButton,Remove row,Remove row,,,1,logovi/signali_en_signali.jsonl,16,PASS,PR-en-ukloni-red PR-en-zadnji
+B16,fr,DataEditor,rucni,clicked,QPushButton,Remove row,Supprimer la ligne,,,1,logovi/signali_fr_signali.jsonl,16,PASS,PR-fr-ukloni-red PR-fr-zadnji
+B17,ba,DataEditor,rucni,clicked,QPushButton,Save data,Sačuvaj podatke,,,1,logovi/signali_ba_signali.jsonl,17,FAIL,PR-ba-rucni PR-ba-neispravan SUK-ba-rucno-povratak
+B17,en,DataEditor,rucni,clicked,QPushButton,Save data,Save data,,,1,logovi/signali_en_signali.jsonl,17,FAIL,PR-en-rucni PR-en-neispravan SUK-en-rucno-povratak
+B17,fr,DataEditor,rucni,clicked,QPushButton,Save data,Enregistrer les données,,,1,logovi/signali_fr_signali.jsonl,17,FAIL,PR-fr-rucni PR-fr-neispravan SUK-fr-rucno-povratak
+B18,ba,DataEditor,uredi,clicked,QPushButton,Add column,Dodaj kolonu,,,1,logovi/signali_ba_signali.jsonl,19,PASS,PR-ba-refresh PR-ba-ponovo
+B18,en,DataEditor,uredi,clicked,QPushButton,Add column,Add column,,,1,logovi/signali_en_signali.jsonl,19,PASS,PR-en-refresh PR-en-ponovo
+B18,fr,DataEditor,uredi,clicked,QPushButton,Add column,Ajouter une colonne,,,1,logovi/signali_fr_signali.jsonl,19,PASS,PR-fr-refresh PR-fr-ponovo
+B19,ba,DataEditor,uredi,clicked,QPushButton,Add row,Dodaj red,,,1,logovi/signali_ba_signali.jsonl,20,PASS,AKT-ba-dupli AKT-ba-dodaj AKT-ba-nakon
+B19,en,DataEditor,uredi,clicked,QPushButton,Add row,Add row,,,1,logovi/signali_en_signali.jsonl,20,PASS,AKT-en-dupli AKT-en-dodaj AKT-en-nakon
+B19,fr,DataEditor,uredi,clicked,QPushButton,Add row,Ajouter une ligne,,,1,logovi/signali_fr_signali.jsonl,20,PASS,AKT-fr-dupli AKT-fr-dodaj AKT-fr-nakon
+B20,ba,DataEditor,uredi,clicked,QPushButton,Remove row,Ukloni red,,,1,logovi/signali_ba_signali.jsonl,21,PASS,PR-ba-zadnji
+B20,en,DataEditor,uredi,clicked,QPushButton,Remove row,Remove row,,,1,logovi/signali_en_signali.jsonl,21,PASS,PR-en-zadnji
+B20,fr,DataEditor,uredi,clicked,QPushButton,Remove row,Supprimer la ligne,,,1,logovi/signali_fr_signali.jsonl,21,PASS,PR-fr-zadnji
+B21,ba,DataEditor,uredi,clicked,QPushButton,Save data,Sačuvaj podatke,,,1,logovi/signali_ba_signali.jsonl,22,PASS,PR-ba-ocuvano PR-ba-koordinate-uredi PR-ba-ponovo
+B21,en,DataEditor,uredi,clicked,QPushButton,Save data,Save data,,,1,logovi/signali_en_signali.jsonl,22,PASS,PR-en-ocuvano PR-en-koordinate-uredi PR-en-ponovo
+B21,fr,DataEditor,uredi,clicked,QPushButton,Save data,Enregistrer les données,,,1,logovi/signali_fr_signali.jsonl,22,PASS,PR-fr-ocuvano PR-fr-koordinate-uredi PR-fr-ponovo
+B22,ba,ProjectWindow,projekat,clicked,QPushButton,Method catalog,Katalog metoda,,Odabir metoda,1,logovi/signali_ba_signali.jsonl,36,PASS,CAT-ba-projekta-sve CAT-ba-projekta-frequency
+B22,en,ProjectWindow,projekat,clicked,QPushButton,Method catalog,Method catalog,,Method selection,1,logovi/signali_en_signali.jsonl,36,PASS,CAT-en-projekta-sve CAT-en-projekta-frequency
+B22,fr,ProjectWindow,projekat,clicked,QPushButton,Method catalog,Catalogue des méthodes,,Sélection des méthodes,1,logovi/signali_fr_signali.jsonl,36,PASS,CAT-fr-projekta-sve CAT-fr-projekta-frequency
+B23,ba,ProjectWindow,projekat,clicked,QPushButton,Edit project data,Uredi podatke projekta,,Odabir metoda,1,logovi/signali_ba_signali.jsonl,23,PASS,PR-ba-ponovo DLG-ba-input
+B23,en,ProjectWindow,projekat,clicked,QPushButton,Edit project data,Edit project data,,Method selection,1,logovi/signali_en_signali.jsonl,23,PASS,PR-en-ponovo DLG-en-input
+B23,fr,ProjectWindow,projekat,clicked,QPushButton,Edit project data,Modifier les données du projet,,Sélection des méthodes,1,logovi/signali_fr_signali.jsonl,23,PASS,PR-fr-ponovo DLG-fr-input
+B24,ba,ProjectWindow,projekat,clicked,QPushButton,Method parameters,Koeficijenti metode,,Odabir metoda,1,logovi/signali_ba_signali.jsonl,38,FAIL,SEL-ba-jedan-koef SEL-ba-opcija-izvor SEL-ba-kratko DOMGUI-ba-hs DOMGUI-ba-q_daily
+B24,en,ProjectWindow,projekat,clicked,QPushButton,Method parameters,Method parameters,,Method selection,1,logovi/signali_en_signali.jsonl,38,FAIL,SEL-en-jedan-koef SEL-en-opcija-izvor SEL-en-kratko DOMGUI-en-hs DOMGUI-en-q_daily
+B24,fr,ProjectWindow,projekat,clicked,QPushButton,Method parameters,Paramètres de la méthode,,Sélection des méthodes,1,logovi/signali_fr_signali.jsonl,38,FAIL,SEL-fr-jedan-koef SEL-fr-opcija-izvor SEL-fr-kratko DOMGUI-fr-hs DOMGUI-fr-q_daily
+B25,ba,ProjectWindow,projekat,clicked,QPushButton,Select method,Odaberi metodu,,Odabir metoda,2,logovi/signali_ba_signali.jsonl,39 41,FAIL,TOK-ba-05-fao56 TOK-ba-05-mccabe2007 TOK-ba-05-q24 SEL-ba-dvoklik PRN-ba-izbor1
+B25,en,ProjectWindow,projekat,clicked,QPushButton,Select method,Select method,,Method selection,2,logovi/signali_en_signali.jsonl,39 41,FAIL,TOK-en-05-fao56 TOK-en-05-mccabe2007 TOK-en-05-q24 SEL-en-dvoklik PRN-en-izbor1
+B25,fr,ProjectWindow,projekat,clicked,QPushButton,Select method,Sélectionner la méthode,,Sélection des méthodes,2,logovi/signali_fr_signali.jsonl,39 41,FAIL,TOK-fr-05-fao56 TOK-fr-05-mccabe2007 TOK-fr-05-q24 SEL-fr-dvoklik PRN-fr-izbor1
+B26,ba,ProjectWindow,projekat,clicked,QPushButton,Remove last method,Ukloni posljednju metodu,,Odabir metoda,1,logovi/signali_ba_signali.jsonl,40,PASS,SEL-ba-ukloni
+B26,en,ProjectWindow,projekat,clicked,QPushButton,Remove last method,Remove last method,,Method selection,1,logovi/signali_en_signali.jsonl,40,PASS,SEL-en-ukloni
+B26,fr,ProjectWindow,projekat,clicked,QPushButton,Remove last method,Retirer la dernière méthode,,Sélection des méthodes,1,logovi/signali_fr_signali.jsonl,40,PASS,SEL-fr-ukloni
+B27,ba,ProjectWindow,projekat,clicked,QPushButton,Calculate and save,Izračunaj i sačuvaj,,Odabir metoda,1,logovi/signali_ba_signali.jsonl,42,FAIL,TOK-ba-06 TOK-ba-07 NAST-ba-mijesanje KVAR-ba-lazni-izvor PRN-ba-brojevi
+B27,en,ProjectWindow,projekat,clicked,QPushButton,Calculate and save,Calculate and save,,Method selection,1,logovi/signali_en_signali.jsonl,42,FAIL,TOK-en-06 TOK-en-07 NAST-en-mijesanje KVAR-en-lazni-izvor PRN-en-brojevi
+B27,fr,ProjectWindow,projekat,clicked,QPushButton,Calculate and save,Calculer et enregistrer,,Sélection des méthodes,1,logovi/signali_fr_signali.jsonl,42,FAIL,TOK-fr-06 TOK-fr-07 NAST-fr-mijesanje KVAR-fr-lazni-izvor PRN-fr-brojevi
+B28,ba,ProjectWindow,projekat,clicked,QPushButton,Export…,Izvezi…,,Sačuvani rezultati,1,logovi/signali_ba_signali.jsonl,43,FAIL,DST-ba-da DST-ba-ne DST-ba-projekt-podaci DST-ba-projekt-rezultat
+B28,en,ProjectWindow,projekat,clicked,QPushButton,Export…,Export…,,Saved results,1,logovi/signali_en_signali.jsonl,43,FAIL,DST-en-da DST-en-ne DST-en-projekt-podaci DST-en-projekt-rezultat
+B28,fr,ProjectWindow,projekat,clicked,QPushButton,Export…,Exporter…,,Résultats enregistrés,1,logovi/signali_fr_signali.jsonl,43,FAIL,DST-fr-da DST-fr-ne DST-fr-projekt-podaci DST-fr-projekt-rezultat
+B29,ba,QDialog,opcije,clicked,QPushButton,Apply,Primijeni,,,1,logovi/signali_ba_signali.jsonl,37,FAIL,SEL-ba-N1 SEL-ba-N DOMGUI-ba-q_daily
+B29,en,QDialog,opcije,clicked,QPushButton,Apply,Apply,,,1,logovi/signali_en_signali.jsonl,37,FAIL,SEL-en-N1 SEL-en-N DOMGUI-en-q_daily
+B29,fr,QDialog,opcije,clicked,QPushButton,Apply,Appliquer,,,1,logovi/signali_fr_signali.jsonl,37,FAIL,SEL-fr-N1 SEL-fr-N DOMGUI-fr-q_daily
+B30,ba,ParameterCatalog,osnovni,clicked,QPushButton,New parameter,Novi parametar,,,1,logovi/signali_ba_signali.jsonl,51,PASS,OWN-ba-unesi-Xqa
+B30,en,ParameterCatalog,osnovni,clicked,QPushButton,New parameter,New parameter,,,1,logovi/signali_en_signali.jsonl,51,PASS,OWN-en-unesi-Xqa
+B30,fr,ParameterCatalog,osnovni,clicked,QPushButton,New parameter,Nouveau paramètre,,,1,logovi/signali_fr_signali.jsonl,51,PASS,OWN-fr-unesi-Xqa
+B31,ba,ParameterCatalog,osnovni,clicked,QPushButton,Save changes,Sačuvaj izmjene,,,1,logovi/signali_ba_signali.jsonl,52,FAIL,CATNEG-ba-uredi CATNEG-ba-bez-jedinice CATNEG-ba-sudar-metoda
+B31,en,ParameterCatalog,osnovni,clicked,QPushButton,Save changes,Save changes,,,1,logovi/signali_en_signali.jsonl,52,FAIL,CATNEG-en-uredi CATNEG-en-bez-jedinice CATNEG-en-sudar-metoda
+B31,fr,ParameterCatalog,osnovni,clicked,QPushButton,Save changes,Enregistrer les modifications,,,1,logovi/signali_fr_signali.jsonl,52,FAIL,CATNEG-fr-uredi CATNEG-fr-bez-jedinice CATNEG-fr-sudar-metoda
+B32,ba,ParameterCatalog,osnovni,clicked,QPushButton,Delete selected parameter,Obriši odabrani parametar,,,1,logovi/signali_ba_signali.jsonl,53,FAIL,CATNEG-ba-ne-brisi CATNEG-ba-brisi CATNEG-ba-zavisi-param ZBR-ba-osnovni
+B32,en,ParameterCatalog,osnovni,clicked,QPushButton,Delete selected parameter,Delete selected parameter,,,1,logovi/signali_en_signali.jsonl,53,FAIL,CATNEG-en-ne-brisi CATNEG-en-brisi CATNEG-en-zavisi-param ZBR-en-osnovni
+B32,fr,ParameterCatalog,osnovni,clicked,QPushButton,Delete selected parameter,Supprimer le paramètre sélectionné,,,1,logovi/signali_fr_signali.jsonl,53,FAIL,CATNEG-fr-ne-brisi CATNEG-fr-brisi CATNEG-fr-zavisi-param ZBR-fr-osnovni
+B33,ba,ParameterCatalog,osnovni,clicked,QPushButton,Close,Zatvori,,,1,logovi/signali_ba_signali.jsonl,54,PASS,OWN-ba-restart-Xqa
+B33,en,ParameterCatalog,osnovni,clicked,QPushButton,Close,Close,,,1,logovi/signali_en_signali.jsonl,54,PASS,OWN-en-restart-Xqa
+B33,fr,ParameterCatalog,osnovni,clicked,QPushButton,Close,Fermer,,,1,logovi/signali_fr_signali.jsonl,54,PASS,OWN-fr-restart-Xqa
+B34,ba,ParameterCatalog,promjenjivi,clicked,QPushButton,New parameter,Novi parametar,,,1,logovi/signali_ba_signali.jsonl,56,PASS,OWN-ba-unesi-Kqa
+B34,en,ParameterCatalog,promjenjivi,clicked,QPushButton,New parameter,New parameter,,,1,logovi/signali_en_signali.jsonl,56,PASS,OWN-en-unesi-Kqa
+B34,fr,ParameterCatalog,promjenjivi,clicked,QPushButton,New parameter,Nouveau paramètre,,,1,logovi/signali_fr_signali.jsonl,56,PASS,OWN-fr-unesi-Kqa
+B35,ba,ParameterCatalog,promjenjivi,clicked,QPushButton,Save changes,Sačuvaj izmjene,,,1,logovi/signali_ba_signali.jsonl,57,FAIL,CATNEG-ba-ispravka-koef CATNEG-ba-sudar-osnovni
+B35,en,ParameterCatalog,promjenjivi,clicked,QPushButton,Save changes,Save changes,,,1,logovi/signali_en_signali.jsonl,57,FAIL,CATNEG-en-ispravka-koef CATNEG-en-sudar-osnovni
+B35,fr,ParameterCatalog,promjenjivi,clicked,QPushButton,Save changes,Enregistrer les modifications,,,1,logovi/signali_fr_signali.jsonl,57,FAIL,CATNEG-fr-ispravka-koef CATNEG-fr-sudar-osnovni
+B36,ba,ParameterCatalog,promjenjivi,clicked,QPushButton,Delete selected parameter,Obriši odabrani parametar,,,1,logovi/signali_ba_signali.jsonl,58,FAIL,AKT-ba-novo AKT-ba-obrisi-koef AKT-ba-ponovo-koef ZBR-ba-koef
+B36,en,ParameterCatalog,promjenjivi,clicked,QPushButton,Delete selected parameter,Delete selected parameter,,,1,logovi/signali_en_signali.jsonl,58,FAIL,AKT-en-novo AKT-en-obrisi-koef AKT-en-ponovo-koef ZBR-en-koef
+B36,fr,ParameterCatalog,promjenjivi,clicked,QPushButton,Delete selected parameter,Supprimer le paramètre sélectionné,,,1,logovi/signali_fr_signali.jsonl,58,FAIL,AKT-fr-novo AKT-fr-obrisi-koef AKT-fr-ponovo-koef ZBR-fr-koef
+B37,ba,ParameterCatalog,promjenjivi,clicked,QPushButton,Close,Zatvori,,,1,logovi/signali_ba_signali.jsonl,59,PASS,OWN-ba-restart-Kqa
+B37,en,ParameterCatalog,promjenjivi,clicked,QPushButton,Close,Close,,,1,logovi/signali_en_signali.jsonl,59,PASS,OWN-en-restart-Kqa
+B37,fr,ParameterCatalog,promjenjivi,clicked,QPushButton,Close,Fermer,,,1,logovi/signali_fr_signali.jsonl,59,PASS,OWN-fr-restart-Kqa
+B38,ba,MethodCatalog,katalog,clicked,QPushButton,New method,Nova metoda,,Ulazni podaci,1,logovi/signali_ba_signali.jsonl,66,PASS,OWN-ba-unesi-QAET OWN-ba-unesi-QAWB
+B38,en,MethodCatalog,katalog,clicked,QPushButton,New method,New method,,Input data,1,logovi/signali_en_signali.jsonl,66,PASS,OWN-en-unesi-QAET OWN-en-unesi-QAWB
+B38,fr,MethodCatalog,katalog,clicked,QPushButton,New method,Nouvelle méthode,,Données d’entrée,1,logovi/signali_fr_signali.jsonl,66,PASS,OWN-fr-unesi-QAET OWN-fr-unesi-QAWB
+B39,ba,MethodCatalog,katalog,clicked,QPushButton,Duplicate method,Kopiraj metodu,,Koeficijenti metode,1,logovi/signali_ba_signali.jsonl,92,PASS,OWN-ba-kopija OWN-ba-kopija-restart-QACOPY
+B39,en,MethodCatalog,katalog,clicked,QPushButton,Duplicate method,Duplicate method,,Method parameters,1,logovi/signali_en_signali.jsonl,92,PASS,OWN-en-kopija OWN-en-kopija-restart-QACOPY
+B39,fr,MethodCatalog,katalog,clicked,QPushButton,Duplicate method,Dupliquer la méthode,,Paramètres de la méthode,1,logovi/signali_fr_signali.jsonl,92,PASS,OWN-fr-kopija OWN-fr-kopija-restart-QACOPY
+B40,ba,MethodCatalog,katalog,clicked,QPushButton,Delete selected method,Obriši odabranu metodu,,Koeficijenti metode,1,logovi/signali_ba_signali.jsonl,91,FAIL,CATNEG-ba-brisi-metoda CATNEG-ba-zavisi-metoda ZBR-ba-metoda
+B40,en,MethodCatalog,katalog,clicked,QPushButton,Delete selected method,Delete selected method,,Method parameters,1,logovi/signali_en_signali.jsonl,91,FAIL,CATNEG-en-brisi-metoda CATNEG-en-zavisi-metoda ZBR-en-metoda
+B40,fr,MethodCatalog,katalog,clicked,QPushButton,Delete selected method,Supprimer la méthode sélectionnée,,Paramètres de la méthode,1,logovi/signali_fr_signali.jsonl,91,FAIL,CATNEG-fr-brisi-metoda CATNEG-fr-zavisi-metoda ZBR-fr-metoda
+B41,ba,MethodCatalog,katalog,clicked,QPushButton,Edit formula…,Uredi formulu…,,Formula,1,logovi/signali_ba_signali.jsonl,76,FAIL,MATH-ba-ponovo VIS-ba-otkazi RUB-ba-formula-js
+B41,en,MethodCatalog,katalog,clicked,QPushButton,Edit formula…,Edit formula…,,Formula,1,logovi/signali_en_signali.jsonl,76,FAIL,MATH-en-ponovo VIS-en-otkazi RUB-en-formula-js
+B41,fr,MethodCatalog,katalog,clicked,QPushButton,Edit formula…,Modifier la formule…,,Formule,1,logovi/signali_fr_signali.jsonl,76,FAIL,MATH-fr-ponovo VIS-fr-otkazi RUB-fr-formula-js
+B42,ba,MethodCatalog,katalog,clicked,QPushButton,Add formula step,Dodaj korak formule,,Formula,1,logovi/signali_ba_signali.jsonl,82,PASS,MATH-ba-korak CATNEG-ba-step-repair
+B42,en,MethodCatalog,katalog,clicked,QPushButton,Add formula step,Add formula step,,Formula,1,logovi/signali_en_signali.jsonl,82,PASS,MATH-en-korak CATNEG-en-step-repair
+B42,fr,MethodCatalog,katalog,clicked,QPushButton,Add formula step,Ajouter une étape de calcul,,Formule,1,logovi/signali_fr_signali.jsonl,82,PASS,MATH-fr-korak CATNEG-fr-step-repair
+B43,ba,MethodCatalog,katalog,clicked,QPushButton,Edit step,Uredi korak,,Formula,1,logovi/signali_ba_signali.jsonl,83,FAIL,MATH-ba-korak-ponovo CATNEG-ba-step-esc AKT-ba-prazni-koraci
+B43,en,MethodCatalog,katalog,clicked,QPushButton,Edit step,Edit step,,Formula,1,logovi/signali_en_signali.jsonl,83,FAIL,MATH-en-korak-ponovo CATNEG-en-step-esc AKT-en-prazni-koraci
+B43,fr,MethodCatalog,katalog,clicked,QPushButton,Edit step,Modifier l’étape,,Formule,1,logovi/signali_fr_signali.jsonl,83,FAIL,MATH-fr-korak-ponovo CATNEG-fr-step-esc AKT-fr-prazni-koraci
+B44,ba,MethodCatalog,katalog,clicked,QPushButton,Remove row,Ukloni red,,Formula,1,logovi/signali_ba_signali.jsonl,84,FAIL,CATNEG-ba-step-remove DLG-ba-ukloni-korak AKT-ba-prazni-koraci
+B44,en,MethodCatalog,katalog,clicked,QPushButton,Remove row,Remove row,,Formula,1,logovi/signali_en_signali.jsonl,84,FAIL,CATNEG-en-step-remove DLG-en-ukloni-korak AKT-en-prazni-koraci
+B44,fr,MethodCatalog,katalog,clicked,QPushButton,Remove row,Supprimer la ligne,,Formule,1,logovi/signali_fr_signali.jsonl,84,FAIL,CATNEG-fr-step-remove DLG-fr-ukloni-korak AKT-fr-prazni-koraci
+B45,ba,MethodCatalog,katalog,clicked,QPushButton,Add row,Dodaj red,,Koeficijenti metode,1,logovi/signali_ba_signali.jsonl,85,PASS,DLG-ba-koef
+B45,en,MethodCatalog,katalog,clicked,QPushButton,Add row,Add row,,Method parameters,1,logovi/signali_en_signali.jsonl,85,PASS,DLG-en-koef
+B45,fr,MethodCatalog,katalog,clicked,QPushButton,Add row,Ajouter une ligne,,Paramètres de la méthode,1,logovi/signali_fr_signali.jsonl,85,PASS,DLG-fr-koef
+B46,ba,MethodCatalog,katalog,clicked,QPushButton,Remove row,Ukloni red,,Koeficijenti metode,1,logovi/signali_ba_signali.jsonl,86,PASS,DLG-ba-koef
+B46,en,MethodCatalog,katalog,clicked,QPushButton,Remove row,Remove row,,Method parameters,1,logovi/signali_en_signali.jsonl,86,PASS,DLG-en-koef
+B46,fr,MethodCatalog,katalog,clicked,QPushButton,Remove row,Supprimer la ligne,,Paramètres de la méthode,1,logovi/signali_fr_signali.jsonl,86,PASS,DLG-fr-koef
+B47,ba,MethodCatalog,katalog,clicked,QPushButton,Use catalog coefficient,Preuzmi koeficijent iz kataloga,,Koeficijenti metode,1,logovi/signali_ba_signali.jsonl,89,PASS,OWN-ba-preuzmi OWN-ba-restart-QAET
+B47,en,MethodCatalog,katalog,clicked,QPushButton,Use catalog coefficient,Use catalog coefficient,,Method parameters,1,logovi/signali_en_signali.jsonl,89,PASS,OWN-en-preuzmi OWN-en-restart-QAET
+B47,fr,MethodCatalog,katalog,clicked,QPushButton,Use catalog coefficient,Utiliser le coefficient du catalogue,,Paramètres de la méthode,1,logovi/signali_fr_signali.jsonl,89,PASS,OWN-fr-preuzmi OWN-fr-restart-QAET
+B48,ba,MethodCatalog,katalog,clicked,QPushButton,Add row,Dodaj red,,Prethodni mjesec,1,logovi/signali_ba_signali.jsonl,87,PASS,DLG-ba-stanje
+B48,en,MethodCatalog,katalog,clicked,QPushButton,Add row,Add row,,Previous month,1,logovi/signali_en_signali.jsonl,87,PASS,DLG-en-stanje
+B48,fr,MethodCatalog,katalog,clicked,QPushButton,Add row,Ajouter une ligne,,Mois précédent,1,logovi/signali_fr_signali.jsonl,87,PASS,DLG-fr-stanje
+B49,ba,MethodCatalog,katalog,clicked,QPushButton,Remove row,Ukloni red,,Prethodni mjesec,1,logovi/signali_ba_signali.jsonl,88,PASS,DLG-ba-stanje
+B49,en,MethodCatalog,katalog,clicked,QPushButton,Remove row,Remove row,,Previous month,1,logovi/signali_en_signali.jsonl,88,PASS,DLG-en-stanje
+B49,fr,MethodCatalog,katalog,clicked,QPushButton,Remove row,Supprimer la ligne,,Mois précédent,1,logovi/signali_fr_signali.jsonl,88,PASS,DLG-fr-stanje
+B50,ba,MethodCatalog,katalog,clicked,QPushButton,Export example data…,Izvezi primjer podataka…,,Ulazni podaci,1,logovi/signali_ba_signali.jsonl,65,FAIL,EX-ba-hs-csv EX-ba-mccabe2007-csv DLG-ba-x-primjer OBR-ba-primjer-zastita OBR-ba-primjer-oporavak OBR-ba-primjer-data.json OBR-ba-primjer-data.xlsx
+B50,en,MethodCatalog,katalog,clicked,QPushButton,Export example data…,Export example data…,,Input data,1,logovi/signali_en_signali.jsonl,65,FAIL,EX-en-hs-csv EX-en-mccabe2007-csv DLG-en-x-primjer OBR-en-primjer-zastita OBR-en-primjer-oporavak OBR-en-primjer-data.json OBR-en-primjer-data.xlsx
+B50,fr,MethodCatalog,katalog,clicked,QPushButton,Export example data…,Exporter les données d’exemple…,,Données d’entrée,1,logovi/signali_fr_signali.jsonl,65,FAIL,EX-fr-hs-csv EX-fr-mccabe2007-csv DLG-fr-x-primjer OBR-fr-primjer-zastita OBR-fr-primjer-oporavak OBR-fr-primjer-data.json OBR-fr-primjer-data.xlsx
+B51,ba,MethodCatalog,katalog,clicked,QPushButton,Save changes,Sačuvaj izmjene,,Koeficijenti metode,1,logovi/signali_ba_signali.jsonl,90,FAIL,OWN-ba-restart-QAET CATNEG-ba-redoslijed CATNEG-ba-sudar-parametar KAT2-ba-sukob MJE-ba-unos PRN-ba-upis
+B51,en,MethodCatalog,katalog,clicked,QPushButton,Save changes,Save changes,,Method parameters,1,logovi/signali_en_signali.jsonl,90,FAIL,OWN-en-restart-QAET CATNEG-en-redoslijed CATNEG-en-sudar-parametar KAT2-en-sukob MJE-en-unos PRN-en-upis
+B51,fr,MethodCatalog,katalog,clicked,QPushButton,Save changes,Enregistrer les modifications,,Paramètres de la méthode,1,logovi/signali_fr_signali.jsonl,90,FAIL,OWN-fr-restart-QAET CATNEG-fr-redoslijed CATNEG-fr-sudar-parametar KAT2-fr-sukob MJE-fr-unos PRN-fr-upis
+B52,ba,MethodCatalog,katalog,clicked,QPushButton,Close,Zatvori,,Formula | Koeficijenti metode,4,logovi/signali_ba_signali.jsonl,35 61 63 93,FAIL,DLG-ba-otkazi KAT2-ba-instance
+B52,en,MethodCatalog,katalog,clicked,QPushButton,Close,Close,,Formula | Method parameters,4,logovi/signali_en_signali.jsonl,35 61 63 93,FAIL,DLG-en-otkazi KAT2-en-instance
+B52,fr,MethodCatalog,katalog,clicked,QPushButton,Close,Fermer,,Formule | Paramètres de la méthode,4,logovi/signali_fr_signali.jsonl,35 61 63 93,FAIL,DLG-fr-otkazi KAT2-fr-instance
+B53,ba,QDialog,korak,clicked,QPushButton,Edit formula…,Uredi formulu…,,,1,logovi/signali_ba_signali.jsonl,80,PASS,MATH-ba-korak MATH-ba-korak-ponovo
+B53,en,QDialog,korak,clicked,QPushButton,Edit formula…,Edit formula…,,,1,logovi/signali_en_signali.jsonl,80,PASS,MATH-en-korak MATH-en-korak-ponovo
+B53,fr,QDialog,korak,clicked,QPushButton,Edit formula…,Modifier la formule…,,,1,logovi/signali_fr_signali.jsonl,80,PASS,MATH-fr-korak MATH-fr-korak-ponovo
+B54,ba,QDialog,korak,clicked,QCheckBox,Publish as a result,Ponudi kao rezultat,,,1,logovi/signali_ba_signali.jsonl,77,PASS,OWN-ba-stanje-stanje OWN-ba-stanje-QADOUBLE
+B54,en,QDialog,korak,clicked,QCheckBox,Publish as a result,Publish as a result,,,1,logovi/signali_en_signali.jsonl,77,PASS,OWN-en-stanje-stanje OWN-en-stanje-QADOUBLE
+B54,fr,QDialog,korak,clicked,QCheckBox,Publish as a result,Rendre disponible en sortie,,,1,logovi/signali_fr_signali.jsonl,77,PASS,OWN-fr-stanje-stanje OWN-fr-stanje-QADOUBLE
+B55,ba,QDialog,korak,clicked,QPushButton,Apply,Primijeni,,,1,logovi/signali_ba_signali.jsonl,81,PASS,CATNEG-ba-step-sym CATNEG-ba-step-txt CATNEG-ba-step-repair
+B55,en,QDialog,korak,clicked,QPushButton,Apply,Apply,,,1,logovi/signali_en_signali.jsonl,81,PASS,CATNEG-en-step-sym CATNEG-en-step-txt CATNEG-en-step-repair
+B55,fr,QDialog,korak,clicked,QPushButton,Apply,Appliquer,,,1,logovi/signali_fr_signali.jsonl,81,PASS,CATNEG-fr-step-sym CATNEG-fr-step-txt CATNEG-fr-step-repair
+B56,ba,FormulaEditor,formula,clicked,QPushButton,Insert symbol,Umetni simbol,,,1,logovi/signali_ba_signali.jsonl,67,PASS,MATH-ba-slozena MATH-ba-nedostaje
+B56,en,FormulaEditor,formula,clicked,QPushButton,Insert symbol,Insert symbol,,,1,logovi/signali_en_signali.jsonl,67,PASS,MATH-en-slozena MATH-en-nedostaje
+B56,fr,FormulaEditor,formula,clicked,QPushButton,Insert symbol,Insérer un symbole,,,1,logovi/signali_fr_signali.jsonl,67,PASS,MATH-fr-slozena MATH-fr-nedostaje
+B57,ba,FormulaEditor,formula,clicked,QPushButton,Fraction,Razlomak,,,1,logovi/signali_ba_signali.jsonl,68,PASS,MATH-ba-slozena MATH-ba-prazan-razlomak
+B57,en,FormulaEditor,formula,clicked,QPushButton,Fraction,Fraction,,,1,logovi/signali_en_signali.jsonl,68,PASS,MATH-en-slozena MATH-en-prazan-razlomak
+B57,fr,FormulaEditor,formula,clicked,QPushButton,Fraction,Fraction,,,1,logovi/signali_fr_signali.jsonl,68,PASS,MATH-fr-slozena MATH-fr-prazan-razlomak
+B58,ba,FormulaEditor,formula,clicked,QPushButton,Root,Korijen,,,1,logovi/signali_ba_signali.jsonl,69,PASS,MATH-ba-slozena MATH-ba-negativan
+B58,en,FormulaEditor,formula,clicked,QPushButton,Root,Root,,,1,logovi/signali_en_signali.jsonl,69,PASS,MATH-en-slozena MATH-en-negativan
+B58,fr,FormulaEditor,formula,clicked,QPushButton,Root,Racine,,,1,logovi/signali_fr_signali.jsonl,69,PASS,MATH-fr-slozena MATH-fr-negativan
+B59,ba,FormulaEditor,formula,clicked,QPushButton,Power,Stepen,,,1,logovi/signali_ba_signali.jsonl,70,FAIL,MATH-ba-slozena MATH-ba-nedovrsen-stepen
+B59,en,FormulaEditor,formula,clicked,QPushButton,Power,Power,,,1,logovi/signali_en_signali.jsonl,70,FAIL,MATH-en-slozena MATH-en-nedovrsen-stepen
+B59,fr,FormulaEditor,formula,clicked,QPushButton,Power,Puissance,,,1,logovi/signali_fr_signali.jsonl,70,FAIL,MATH-fr-slozena MATH-fr-nedovrsen-stepen
+B60,ba,FormulaEditor,formula,clicked,QPushButton,Subscript,Indeks,,,1,logovi/signali_ba_signali.jsonl,71,PASS,MATH-ba-indeks MATH-ba-indeks-ispravka
+B60,en,FormulaEditor,formula,clicked,QPushButton,Subscript,Subscript,,,1,logovi/signali_en_signali.jsonl,71,PASS,MATH-en-indeks MATH-en-indeks-ispravka
+B60,fr,FormulaEditor,formula,clicked,QPushButton,Subscript,Indice,,,1,logovi/signali_fr_signali.jsonl,71,PASS,MATH-fr-indeks MATH-fr-indeks-ispravka
+B61,ba,FormulaEditor,formula,clicked,QPushButton,Braces,Vitičaste zagrade,,,1,logovi/signali_ba_signali.jsonl,72,PASS,MATH-ba-viticaste
+B61,en,FormulaEditor,formula,clicked,QPushButton,Braces,Braces,,,1,logovi/signali_en_signali.jsonl,72,PASS,MATH-en-viticaste
+B61,fr,FormulaEditor,formula,clicked,QPushButton,Braces,Accolades,,,1,logovi/signali_fr_signali.jsonl,72,PASS,MATH-fr-viticaste
+B62,ba,FormulaEditor,formula,clicked,QPushButton,Cases,Uslovi,,,1,logovi/signali_ba_signali.jsonl,73,PASS,MATH-ba-grana1 MATH-ba-grana2 MATH-ba-grana3
+B62,en,FormulaEditor,formula,clicked,QPushButton,Cases,Cases,,,1,logovi/signali_en_signali.jsonl,73,PASS,MATH-en-grana1 MATH-en-grana2 MATH-en-grana3
+B62,fr,FormulaEditor,formula,clicked,QPushButton,Cases,Cas,,,1,logovi/signali_fr_signali.jsonl,73,PASS,MATH-fr-grana1 MATH-fr-grana2 MATH-fr-grana3
+B63,ba,FormulaEditor,formula,clicked,QPushButton,Test formula,Isprobaj formulu,,,2,logovi/signali_ba_signali.jsonl,74 78,FAIL,MATH-ba-slozena MATH-ba-nula MATH-ba-negativan MATH-ba-log MATH-ba-nedovrsen-stepen
+B63,en,FormulaEditor,formula,clicked,QPushButton,Test formula,Test formula,,,2,logovi/signali_en_signali.jsonl,74 78,FAIL,MATH-en-slozena MATH-en-nula MATH-en-negativan MATH-en-log MATH-en-nedovrsen-stepen
+B63,fr,FormulaEditor,formula,clicked,QPushButton,Test formula,Tester la formule,,,2,logovi/signali_fr_signali.jsonl,74 78,FAIL,MATH-fr-slozena MATH-fr-nula MATH-fr-negativan MATH-fr-log MATH-fr-nedovrsen-stepen
+B64,ba,FormulaEditor,formula,clicked,QPushButton,Apply,Primijeni,,,1,logovi/signali_ba_signali.jsonl,79,FAIL,VIS-ba-potvrda MATH-ba-sacuvaj-nedovrsen-stepen
+B64,en,FormulaEditor,formula,clicked,QPushButton,Apply,Apply,,,1,logovi/signali_en_signali.jsonl,79,FAIL,VIS-en-potvrda MATH-en-sacuvaj-nedovrsen-stepen
+B64,fr,FormulaEditor,formula,clicked,QPushButton,Apply,Appliquer,,,1,logovi/signali_fr_signali.jsonl,79,FAIL,VIS-fr-potvrda MATH-fr-sacuvaj-nedovrsen-stepen
+B65,ba,FormulaEditor,formula,clicked,QPushButton,Cancel,Odustani,,,1,logovi/signali_ba_signali.jsonl,75,PASS,VIS-ba-otkazi
+B65,en,FormulaEditor,formula,clicked,QPushButton,Cancel,Cancel,,,1,logovi/signali_en_signali.jsonl,75,PASS,VIS-en-otkazi
+B65,fr,FormulaEditor,formula,clicked,QPushButton,Cancel,Annuler,,,1,logovi/signali_fr_signali.jsonl,75,PASS,VIS-fr-otkazi

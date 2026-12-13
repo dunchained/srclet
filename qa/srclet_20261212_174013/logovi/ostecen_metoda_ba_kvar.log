@@ -1,0 +1,21 @@
+Traceback (most recent call last):
+  File "/var/tmp/srcletQA-a47zrg0m/ostecen_metoda_ba_xqwmxfkt/srclet/srclet.py", line 240, in other_methods_window
+    self.window = MethodCatalog('',self)
+                  ~~~~~~~~~~~~~^^^^^^^^^
+  File "/var/tmp/srcletQA-a47zrg0m/ostecen_metoda_ba_xqwmxfkt/srclet/windows/methods/catalog.py", line 196, in __init__
+    self.reload()
+    ~~~~~~~~~~~^^
+  File "/var/tmp/srcletQA-a47zrg0m/ostecen_metoda_ba_xqwmxfkt/srclet/windows/methods/catalog.py", line 234, in reload
+    self.items = [m for m in project_methods() if not g or m["group"] == g]
+                             ~~~~~~~~~~~~~~~^^
+  File "/var/tmp/srcletQA-a47zrg0m/ostecen_metoda_ba_xqwmxfkt/srclet/plambas/monthly_results.py", line 36, in project_methods
+    item = json.loads(path.read_text(encoding="utf-8"))
+  File "/usr/lib64/python3.14/json/__init__.py", line 352, in loads
+    return _default_decoder.decode(s)
+           ~~~~~~~~~~~~~~~~~~~~~~~^^^
+  File "/usr/lib64/python3.14/json/decoder.py", line 345, in decode
+    obj, end = self.raw_decode(s, idx=_w(s, 0).end())
+               ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib64/python3.14/json/decoder.py", line 363, in raw_decode
+    raise JSONDecodeError("Expecting value", s, err.value) from None
+json.decoder.JSONDecodeError: Expecting value: line 1 column 9 (char 8)
