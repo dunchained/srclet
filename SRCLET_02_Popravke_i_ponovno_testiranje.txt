@@ -1,0 +1,201 @@
+SRCLET • PROMPT 02
+Popravi sve potvrđene greške i ponovi kompletno testiranje
+
+Radi u lokalnom repozitoriju dunchained/srclet. Pronađi prethodni izvještaj, otkloni uzroke svih potvrđenih grešaka od P0 do P3 i ponovi cijeli korisnički i numerički test na konačnoj verziji. Ispravi i nove greške otkrivene tokom ponavljanja. Želim stvarne izmjene aplikacije, trajne regresijske testove i dokaz za svaku popravku.
+
+Ovaj zadatak daje ti ovlaštenje da mijenjaš aplikaciju, ugrađene metode, prevode, izgled, uputstvo i testove u obimu potrebnom za ispravke. Ranija uputa da samo testiraš važila je za prvi krug. Radi samostalno do završnog izvještaja. Pročitaj cijeli dokument prije početka. Na kraju je priložen kompletan protokol testiranja, pa prvi TXT nije potreban.
+
+A. PRONAĐI POLAZNO STANJE
+
+1. Prije izmjena pročitaj AGENTS.md, README.md i primjenjive lokalne upute. Zabilježi granu, HEAD, git status, postojeće lokalne izmjene i kontrolne sume relevantnih fajlova. Sačuvaj polaznu kopiju koda i ugrađenih definicija za poređenje bez privatnih projekata. Radi na trenutnom stanju, uključujući lokalne izmjene. Ne poništavaj korisnikov rad. Ne izvršavaj git reset, clean, stash, checkout, commit ili push. Ostavi ispravke u radnom direktoriju za pregled.
+2. Pronađi QA izvještaje u qa/srclet_*/ i drugim lokalnim QA direktorijima. Ako je korisnik naveo izvještaj, koristi njega. Inače izaberi posljednji završeni krug za ovaj projekat prema sadržaju, datumu i testiranoj verziji. Provjeri razlike u odnosu na trenutni kod. Uključi i dodatne nalaze iz novijeg djelimičnog kruga. Sačuvaj putanju i identitet odabranog izvještaja. Ne mijenjaj stare rezultate, podatke, snimke ni skripte.
+3. Pročitaj IZVJESTAJ.md, GRESKE.md, MATRICA_TESTOVA.csv, PRORACUNI.csv, PREVODI.csv i PONOVI.md. Pregledaj pripadajuće logove, testove, reference, snimke i izvoze. Uključi nalaze koji izostaju iz sažetka. Komande iz starih izvještaja i skripte prvo pregledaj. Usmjeri sve nove izlaze u novi direktorij.
+4. Ako je prvi krug još aktivan, ne mijenjaj kod koji se testira. Sačekaj njegov završetak i u međuvremenu pripremi izolovanu kopiju i inventar. Ako izvještaj nedostaje, provedi priloženi protokol na polaznom stanju prije popravki. Ako je nepotpun ili je kod u međuvremenu mijenjan, dopuni nedostajuće provjere i ponovi pogođene scenarije na polaznoj kopiji. Ne izmišljaj ranije rezultate. Nastavi s popravkama u istom zadatku.
+
+B. VODI EVIDENCIJU SVAKOG PROBLEMA
+
+Napravi novi direktorij qa/srclet_popravke_<datum_vrijeme>/. U njemu vodi POPRAVKE.csv i NAPREDAK.md. Svakoj izvornoj prijavi sačuvaj ID. Dodijeli stabilne ID-jeve nalazima bez oznake i novim kvarovima. Poveži duplikate sa zajedničkim uzrokom i sačuvaj sve njihove scenarije. Evidentiraj posebno FAIL, BLOCKED, NOT RUN, sumnjive prolaze, greške u prevodu, upozorenja, rušenja i numerička odstupanja. Za blokirane provjere otkloni dostupne prepreke i stvarno ih izvrši.
+
+Za svaku prijavu evidentiraj prioritet, izvor, korake, očekivano i zatečeno ponašanje, potvrđeni uzrok, promijenjene datoteke i funkcije, ID regresijskog testa, rezultat prije i poslije, lokaciju dokaza i konačni status. Razlikuj kvar aplikacije, kvar testa, grešku u referenci, nedostupno okruženje i već otklonjen problem. Za pogrešno prijavljenu grešku priloži nezavisan dokaz. Svaku promjenu prioriteta obrazloži.
+
+C. POPRAVI SVE GREŠKE
+
+Počni od gubitka ili miješanja podataka i tihih pogrešnih rezultata, zatim otkloni blokade rada, ostale funkcionalne greške i na kraju sve jezičke i vizuelne nedostatke. Prioritet određuje redoslijed. Obradi i P2 i P3.
+
+Za svaki uzrok provedi sljedeći ciklus.
+
+1. Reprodukuj kvar na polaznoj kopiji originalnim ulazom, jezikom, postavkama i redoslijedom radnji. Sačuvaj dokaz. Za povremeni kvar ponovi okidač više puta i zabilježi učestalost.
+2. Dodaj trajni regresijski test u odgovarajući dio tests/ u repozitoriju. Pokaži da na staroj verziji pada baš zbog prijavljenog problema i da prolazi na popravljenoj. Ako se vizuelna greška ne može pouzdano automatizovati, dodaj ponovljiv postupak provjere i stvarno pregledaj snimke prije i poslije.
+3. Pronađi uzrok i sve druge prozore, metode, jezike, formate i putanje koje koriste isti kod. Uradi najmanju cjelovitu ispravku u stvarnom izvornom kodu. Sačuvaj postojeće korisne funkcije, format projekata, stabilne oznake, korisničke metode i rad bez interneta. Ne uvodi nepovezani redizajn ili masovno preformatiranje.
+4. Ponovi originalni korisnički postupak, novi regresijski test, susjedne slučajeve i odgovarajuće negativne testove. Potvrdi ishod u interfejsu, na disku i u izvozu gdje je primjenjivo. Ažuriraj evidenciju prije prelaska na sljedeću grupu. Ako je kvar otkrio drugu grešku, dodaj je u isti ciklus.
+
+Ne uklanjaj kontrole, metode, provjere ili testove da bi nestao pad. Ne preskači izuzetke bez obrade, ne upisuj unaprijed poznate rezultate za konkretne primjere, ne povećavaj tolerancije radi prolaza i ne preuzimaj očekivane vrijednosti iz aplikacije. Ako je automatizacija ili nezavisna referenca pogrešna, sačuvaj izvorni dokaz, objasni grešku i ponovi ispravljenu provjeru i na polaznoj i na novoj verziji.
+
+D. POSEBNA PRAVILA ZA SRCLET
+
+- Proračuni. Za svako neslaganje pronađi prvi pogrešan međukorak, provjeri jedinice, znak, kalendarski period, ulaze i koeficijente prema nezavisnom izvoru. Poštuj dokumentovane razlike između varijanti Thornthwaitea i konvencije za MBE i sd². Ne mijenjaj naučnu konvenciju na osnovu pretpostavke. Ako se pouzdani izvori razilaze i projekat ne određuje koju varijantu koristiti, evidentiraj konkretnu dilemu, uticaj na rezultat i nastavi sav ostali posao.
+- Stari rezultati. Za izmijenjeni proračun prikaži razliku prije i poslije na istim podacima, pogođene izlaze i da li korisnik treba ponoviti stari račun. Provjeri da su sačuvani raniji rezultati i verzije formula čitljivi i nepromijenjeni. Stare projekte provjeravaj na sintetičkim kopijama. Ne prepisuj korisničke podatke ili lokalno prilagođene definicije.
+- Korisnički interfejs i prevodi. Ispravi i dinamičke poruke, dijaloge, prečice, validacije, tabele, grafikone i izvoz. Pregledaj isti prozor na ba, en i fr, uključujući promjenu jezika tokom rada. Za svaku izmjenu izgleda, teksta komandi ili toka rada u istoj izmjeni ažuriraj pogođena poglavlja u srclet/manual/ba/, srclet/manual/en/ i srclet/manual/fr/. Pomoću tools/manual_screenshots.py obnovi pogođene slike na sva tri jezika, pregledaj ih i provjeri Pomoć → Uputstvo i F1. QA dokaze čuvaj odvojeno od objavljenih slika u uputstvu.
+- Zaštita podataka. Program, testove i simulacije kvarova pokreći samo u izdvojenim kopijama trenutne verzije. Testni projekti, privremeni katalozi, postavke i sintetičke stanice ne smiju završiti u redovnom profilu ili isporučenim katalozima.
+
+E. PONOVI KOMPLETNO TESTIRANJE I ZATVORI KRUG
+
+Nakon popravki napravi svježu izolovanu kopiju stvarnog radnog stabla sa svim izmjenama, uključujući nove datoteke. Zabilježi kontrolne sume koda, definicija, prevoda, uputstva i testova. Pokreni sve postojeće i nove testove, ponovi cjelokupnu matricu prvog kruga i izvrši svih deset poglavlja priloženog protokola. Uključi ranije prolazne, preskočene, blokirane i dodatne scenarije iz izvještaja. Sačuvaj isti početni skup podataka, sjemena i nezavisne reference za poređenje. Dodaj i novi nezavisni sintetički skup s drugim zabilježenim sjemenom kako bi provjerio da rješenje radi i na nepoznatim podacima.
+
+Svaki puni prolaz smjesti u poseban poddirektorij krug_01/, krug_02/ i tako dalje. Poredi rezultate po stabilnom ID-ju, metodi, ulazu, periodu, jeziku i okruženju. Istraži svaki raniji PASS koji sada pada, nedostaje ili se preskače. Provjeri i promijenjene brojčane rezultate koji i dalje prolaze. Svaki novi kvar popravi i dodaj mu regresijski test.
+
+Ako nakon punog prolaza izmijeniš aplikaciju, ugrađene formule, interfejs, prevode, korisničko uputstvo ili testnu logiku, ponovi cijeli protokol na posljednjoj verziji. Posljednji izvještaj mora odgovarati tačno onoj verziji koju ostavljaš. Ne spajaj prolaze iz različitih verzija u jedan navodno uspješan rezultat. Ako za neki slučaj nema dostupnog načina provjere ili sigurne popravke, navedi preostalu prepreku i dovrši sve ostale provjere.
+
+F. ŠTA MI OSTAVLJAŠ
+
+U korijenu novog QA direktorija ostavi sljedeće datoteke uz sve izvještaje iz pojedinačnih krugova.
+
+- POPRAVKE.csv sa svakim početnim i naknadno otkrivenim nalazom, dokazima i konačnim statusom.
+- PRIJE_POSLIJE.csv sa svakim testom, starim i novim statusom, numeričkim razlikama gdje postoje i oznakama za nove, nestale ili neuporedive provjere.
+- ZAVRSNI_IZVJESTAJ.md na bosanskom sa sažetkom po P0–P3, pregledom uzroka i ispravki, razlikama u proračunima, posljedicama za stare projekte, rezultatima pokrivenosti, preostalim ograničenjima i putanjom posljednjeg kompletnog kruga.
+- PONOVI.md sa stvarno provjerenim komandama za puni prolaz, određeni regresijski test i nastavak nakon prekida.
+
+Prije završetka provjeri git diff, git diff --check, git status i novokreirane datoteke. Razdvoji svoje izmjene od ranijih. Provjeri da nijedan izvorni nalaz ili test nije nestao iz evidencije, da su svi navedeni dokazi dostupni i da se kontrolne sume posljednjeg kruga podudaraju s isporučenim stanjem.
+
+U terminalu mi prvo reci koliko je stvarnih grešaka potvrđeno, koliko popravljeno i ponovo provjereno, koliko novih otkriveno i koliko ostaje otvoreno. Odvojeno prikaži PASS, FAIL, BLOCKED, NOT RUN i N/A prije i poslije, broj nezavisno potvrđenih metoda, rezultat korisničkog toka na sva tri jezika, procjenu spremnosti i punu putanju završnog izvještaja. Ako postoje neprovjerene ispravke, naznači ih. Potpuni prolaz prijavi samo kad su svi primjenjivi scenariji zaista uspješno izvršeni.
+
+PRILOG • OBAVEZNI PROTOKOL ZA SVAKI PUNI KRUG
+
+1. ZAŠTITI POSTOJEĆI RAD
+
+Za ovaj prolaz koristi tačno određenu verziju programa. Tokom mjerenja sačuvaj njeno stanje. Potrebne popravke izvedi u radnom direktoriju nakon evidentiranja nalaza pa ponovi testove prema odjeljku E.
+
+Pročitaj AGENTS.md, README.md, lokalno uputstvo, tests/, pokretače i stvarni kod. Zabilježi granu, HEAD, git status, lokalne izmjene, OS, Python, Qt, WebEngine, zavisnosti, ekran i skaliranje. Testiraj trenutno radno stanje uključujući lokalne izmjene koda. Ne pretpostavljaj da odgovara udaljenoj grani.
+
+Prije prvog pokretanja, uključujući postojeće testove, napravi nezavisnu radnu kopiju aplikacije u privremenom direktoriju. Izostavi privatne projekte, stvarne korisničke podatke, .git, virtuelna okruženja i ranije QA izlaze. Nemoj koristiti tvrde linkove ili veze koje vode do originalnih podataka. Postavi čiste kopije potrebnih kataloga, postavki i primjera, prazan projects/ i izolovan korisnički profil. Provjeri odakle se moduli stvarno učitavaju i gdje pišu. SRCLET koristi i putanje relativne prema __file__ i trenutni radni direktorij. Promjena samo HOME nije dovoljna.
+
+Sve probne izmjene metoda, parametara, video_url.txt i postavki te testove brisanja, prekida i oštećenja izvodi isključivo nad potrošnim kopijama. Koristi novu kopiju za svaku grupu koja mijenja katalog. Rezultate čuvaj u direktoriju ovog kruga, izvan privremene kopije. Ne prepisuj prethodne izvještaje. Potvrdi da probni unosi nisu promijenili podatke izvan izolovanog okruženja.
+
+2. UTVRDI ŠTA STVARNO POSTOJI I POKRENI PROGRAM
+
+- Popiši sve dostupne prozore, menije, podmenije, kartice, dugmad, komande, prečice, dijaloge, opcije, poruke i stanja. Kreni od srclet.py i prati stvarne veze do windows/, widgets/, mortys/ i plambas/. Uporedi popis iz koda s kontrolama vidljivim u pokrenutom programu. Izdvoji skriveni ili stari kod i funkcije iz uputstva do kojih korisnik ne može doći.
+- Prije testiranja uporedi methods/*/*.json, katalog koji aplikacija učita, GUI, parameters/, examples/methods/ i dokumentaciju. Za svaku definiciju evidentiraj ID, grupu, varijantu, ulaze, koeficijente, izlaz, jedinicu, primjer i izvor. Prijavi i datoteke koje se tiho preskaču. Popis iz ovog prompta je minimum. Dodaj sve što pronađeš u aktuelnoj verziji.
+- Koristi raspoloživo Python okruženje ili izolovani venv prema requirements.txt. Pregledaj ./run.sh i run.bat prije pokretanja. Ne instaliraj sistemske pakete bez ovlasti. Pokreni postojeće testove naredbom python -m unittest discover -s tests -v iz aktiviranog okruženja. Sačuvaj kompletan izlaz, broj testova, preskakanja, greške i izlazni kod. Provjeri stvarno prvo i ponovno pokretanje programa te rad bez interneta nakon instalacije. Testiraj dostupne OS-ove, a nedostupne jasno označi.
+- Za GUI koristi stvarni QApplication, glavni prozor, Qt event loop, PyQt6.QtTest.QTest ili odgovarajuću desktop automatizaciju. Na Linuxu bez ekrana pokušaj Xvfb s odgovarajućom rezolucijom. Ako je dostupan samo offscreen, označi ograničenja. Odvoji test pokretača, test GUI-ja, provjeru koda i direktan test računskog modula.
+- Ulazi kroz menije. Klikni, tipkaj, koristi Tab, Shift+Tab, Enter, Esc, dvoklik, skrolanje, izbor datoteke i potvrde. Provjeri reakciju i zapis na disku. Direktan poziv funkcije, izmjena internog modela, ručno pisan JSON, simuliran dijalog ili programsko pozivanje slota ne dokazuju da je korisnik mogao završiti taj korak. Ako moraš zaobići kontrolu radi nastavka, sačuvaj originalni neuspjeh i odvojeno evidentiraj ostatak testa.
+- Za modalne dijaloge i WebEngine čekaj stvarni signal ili vidljivo stanje uz vremensko ograničenje. Bilježi stderr, Qt upozorenja, Python izuzetke, rušenja i zaglavljivanja. Izoluj rizične scenarije u zasebne procese. Ne prekidaj cijelu provjeru nakon prve greške.
+
+3. PRVI PROLAZ KAO NOVI KORISNIK
+
+Prvo uradi jedan neprekinut prolaz po korisničkom uputstvu, prije oslanjanja na interne programske prečice. Zabilježi svaki trenutak kada naziv komande, poruka, redoslijed, nedostupno dugme ili prikaz rezultata korisniku ne daje dovoljno informacija.
+
+Pokretanje → Postavke → Novi projekat → podaci o stanici → uvoz examples/methods/workflow.csv → provjera kolona → Sačuvaj i otvori → Odabir metoda → FAO-56 Penman–Monteith → McCabe–Markstrom → mjesečni manjak → hidromodul → Izračunaj i sačuvaj → pregled svakog koraka → izvoz → potpuno zatvaranje → pokretanje → otvaranje istog projekta → nastavak iz sačuvanog mjesečnog rezultata → učestalost manjka za avgust, povratni period 10 godina, Weibullovo rangiranje i normalna raspodjela → ponovni izvoz.
+
+Provjeri svaku vezu između koraka, broj mjeseci i stvarni sadržaj izvještaja. Ponovi s ručnim unosom i vlastitim metodama iz tačke 7. Ponovi glavne tokove na sva tri jezika. Ako uputstvo vodi u slijepu ulicu, opiši mjesto i probaj stvarni alternativni put.
+
+4. SAM GENERIŠI TESTNE PODATKE
+
+Napravi ponovljiv generator sa zabilježenim sjemenom, npr. 20261212. Sačuvaj generatore, ulazne datoteke i kratki opis svrhe, jedinica i poznatih očekivanja. Označi sve izmišljene podatke kao sintetičke. Nemoj ih predstavljati kao izmjerene vrijednosti stvarnih stanica.
+
+- Napravi najmanje tri različita mjesečna niza za 1995–2024, po 360 mjeseci. Obuhvati toplu suhu klimu, kontinentalnu s izraženim sezonama i hladnu planinsku sa snijegom i topljenjem. Uključi sušne i vlažne godine, ljetne maksimume, mjesece bez padavina, mraz, prelaz decembar–januar i prijestupne godine. Uskladi temperature, vlažnost, vjetar, zračenje, padavine, širinu i visinu. Koristi stvarne oznake i jedinice iz kataloga.
+- Napravi odvojene minimalne ulaze za svaku metodu. Za povezivanje metoda nemoj unaprijed dati ET0, Deficit ili drugi očekivani izlaz. Rezultat mora nastati prethodnim korakom. Zasebno uvezi poznati izlaz kao ulaz i uporedi oba puta. Zatim namjerno ponudi dvije različite vrijednosti iste veličine i provjeri koju program koristi.
+- Napravi po jedan mjesec, 11, 12 i 13 mjeseci, dvije godine, duge nizove, obrnute i izmiješane redove, izostavljen mjesec, dvije stanice s istim periodima i različitim vrijednostima, duple mjesece, konstantne nizove, sve nule, jednaka rangiranja, pojedinačne ekstreme i negativne vrijednosti tamo gdje imaju smisla.
+- Za iste validne podatke pripremi CSV, TSV, TXT i XLSX. Provjeri automatski i ručni razdjelnik, tabulator, razmak, tačku-zarez, zarez, decimalnu tačku i zarez, navodnike, UTF-8, BOM i CP1250 gdje je primjenjivo. Provjeri XLSX s više listova i stariji data_input s dva reda zaglavlja. Uporedi sve normalizovane vrijednosti između formata.
+- Napravi neispravne verzije mijenjajući po jednu stvar. Uključi prazno, -999, stvarnu nulu, NaN, beskonačnost, tekst u broju, duple kolone, različite dužine redova, nedostajuću godinu, mjesece 0 i 13, razlomljeni mjesec, neispravne koordinate, Tmin > Tmax, vlagu izvan 0–100%, negativnu padavinu, prazan ili oštećen fajl. Stavi grešku i iza prvih 25 redova pregleda. Provjeri objašnjava li poruka red i kolonu i može li korisnik ispraviti unos bez gubitka ostalih vrijednosti.
+
+5. PROZOR PO PROZOR, KOMANDA PO KOMANDA
+
+Za svaku primjenjivu radnju provjeri ispravan unos, pogrešan unos, odustajanje, zatvaranje na X, povratak, ponavljanje i stvarno stanje nakon ponovnog otvaranja. Evidentiraj kada radnja mora biti nedostupna. Provjeri fokus i prečice u kontekstu glavnog prozora, projekta i tekstualnog polja, posebno Ctrl+S, Ctrl+A, Ctrl+Q, Ctrl+N, Ctrl+O, Ctrl+B, Ctrl+R, Ctrl+E, Ctrl+W, Ctrl+T i F1.
+
+- Glavni prozor i postavke. Prazno stanje, sve stavke menija, font teksta, menija i unosa, ikone najmanje i najveće veličine, osvježavanje već otvorenih prozora, pamćenje postavki i povratak na početne vrijednosti.
+- Novi projekat. Obavezna i opcionalna polja, naziv s razmacima i čćžšđ, dugi naziv, ime koje već postoji, odabir foldera, podaci o stanici, Dalje, Nazad, promjena datoteke, preskakanje i ručno mapiranje kolona, odustajanje, obje varijante čuvanja. Pokušaj nakon ispravnog pregleda izabrati neispravan fajl. Provjeri da nisu ostali stari podaci i da je sačuvan i posljednji red.
+- Postojeći projekat. Prazna lista, prikaz opisa, otvaranje iz liste i vanjskog foldera, pogrešan folder, projekat bez jedne potrebne datoteke, otvaranje više projekata, zatvaranje jednog bez prekida drugog. Provjeri otkazivanje i potvrdu brisanja samo namjenski kreirane kopije, uključujući poslije promjene jezika. Provjeri i listu i disk.
+- Ručni unos i Uredi podatke projekta. Dodaj kolone, redove, izmijeni ćelije, ukloni red, probaj ukloniti posljednji, promijeni koordinate, snimi, ponovo otvori i uporedi data.json, data.xlsx i inputs.json. Provjeri očuvanost izvornog radnog lista, osvježavanje dostupnih metoda i šta se događa sa starim rezultatima.
+- Odabir metoda. Provjeri izvor podataka, period od/do, obrnut raspon, broj ispravnih mjeseci, slučaj kada potrebne kolone postoje ali vrijednosti nisu u istom mjesecu, dostupnost narednih metoda, izbor niza, koeficijente, dodavanje, uklanjanje zadnjeg koraka, promjenu izvora i perioda, ponovno računanje i prelazak između kartica. Provjeri da korisnik razumije zašto neka metoda nedostaje i da prethodni odabir ne utiče neprimjetno na novi.
+- Parametri i katalog. Otvori sve grupe iz glavnog menija i iz projekta. Provjeri filtere, sadržaj kartica, oznake, opise, jedinice, koeficijente, korake, prethodni mjesec, ulaze i primjere. Za svaku ugrađenu metodu za koju je ponuđen primjer klikni Izvezi primjer podataka, ponovo ga uvezi u nov projekat, pronađi tu metodu, izračunaj i provjeri rezultat. Zabilježi nedostajuće ili neupotrebljive primjere.
+- Pomoć, O programu i Uputstvo. Otvori svako poglavlje, provjeri naslov, tekst, prikaz i uvećanje slika, zatvaranje, promjenu jezika s otvorenim poglavljima i rad bez interneta. Provjeri video_url.txt s praznim, valjanim i nevaljanim sadržajem te promjenu dok je pomoć otvorena. Uporedi stvarni tok s opisanim u sva tri uputstva.
+
+6. PREVODI I VIZUELNI PREGLED NA BA, EN I FR
+
+Za svaki dostupni prozor, karticu, meni i dijalog napravi matricu bosanski (ba), engleski (en), francuski (fr). Otvori ih od početka na svakom jeziku i provjeri promjenu uživo ba → en → fr → ba, posebno usred unosa, s odabranim rezultatom, otvorenim uputstvom i iz editora formule. Pazi na gubitak vrijednosti, odabira, promjenu izraza ili dvostruko povezane događaje.
+
+- Kombinuj pregled srclet/languages/, mortys/language_morty.py i izvornog koda s čitanjem prikazanih tekstova. Obuhvati dinamičke poruke, validacije, potvrde, standardna Qt dugmad, opise pri prelasku mišem, padajuće liste, tabele, filtere datoteka, WebEngine, grafikone i izvoz. Namjerno izazovi svaku dostupnu vrstu greške i pregledaj njen tekst.
+- Traži neprevedene dijelove, miješanje jezika, pogrešnu terminologiju, gramatiku, odsječene riječi i netačne jedinice. Razlikuj legitimne stručne oznake, nazive metoda, stabilne identifikatore i korisnički tekst od propusta u prevodu. Za svaki nalaz navedi tačnu lokaciju, prikazani tekst, predloženi prevod i razlog. Provjeri dijakritiku, francuske akcente, Φ, ET₀, q₂₄, m², °C i L/s/ha.
+- Testiraj prikaz i ponovni unos brojeva s decimalnom tačkom i zarezom, grupisanjem hiljada i malim vrijednostima. Isti ispravno uneseni broj mora dati isti numerički rezultat na svim jezicima. Nazivi, opisi i formule koje je korisnik unio moraju ostati sačuvani.
+- Snimi i stvarno pregledaj prikaz svakog prozora i bitnog stanja na sva tri jezika. Koristi 1366 × 768 i 1920 × 1080, a za kritične forme i 1280 × 720 te skaliranje 125% i 150% gdje je moguće. Provjeri minimalnu veličinu, maksimiziranje, velike fontove, duge francuske natpise, preklapanje, skrolanje, čitljivost, prazne površine, odsječena dugmad i dostupnost potvrde. Provjeri stvarnu geometriju ekrana. Sama promjena širine prozora nije test DPI skaliranja.
+- Sačuvaj PNG dokaze po prozoru, stanju i jeziku, a za svaki vizuelni propust i označenu lokaciju. Ako ne možeš pregledati sliku, navedi da je samo snimljena. Ne upisuj QA slike preko slika u srclet/manual/.
+
+7. OBAVEZNO KREIRAJ NOVE PARAMETRE I METODE KROZ GUI
+
+Ovo je zaseban kriterij prihvatanja. Počni u praznom testnom projektu. Sve definicije napravi stvarnim unosom kroz Prilagodi, katalog i editor. Sačuvaj snimke popunjenih formi. Koristi jedinstvene oznake. Ako su zauzete, prilagodi ih dosljedno. Ove jednostavne formule služe samo za provjeru softvera.
+
+A. Kreiraj osnovni parametar Xqa u mm i promjenjivi koeficijent Kqa = 2 bez dimenzije. Unesi naziv i opis s dijakritikom. Preuzmi koeficijent iz kataloga u metodu. Unesi sljedeće podatke prvo ručno, zatim u drugom projektu kroz uvoz.
+
+Year,Month,Xqa,PRCP
+2023,12,20,35
+2024,1,40,30
+2024,2,30,90
+2024,3,10,0
+
+B. U grupi evapotranspiracije napravi metodu oznake QAET, izlaz ET0 u mm, formula Kqa * Xqa. Očekivano redom 40, 80, 60, 20. U grupi vodnog bilansa napravi QAWB s izlazom Deficit u mm i izrazom max(0, ET0 - PRCP). Očekivano 5, 50, 0, 20. Poveži ih s ugrađenim q₂₄, zatim napravi i vlastitu metodu QAHYD s formulom 10000 * D / (86400 * d). Oba puta očekuj približno 0,01866786141, 0,18667861410, 0 i 0,07467144564 L/s/ha. D je mjesečni manjak, a d stvarni broj dana.
+
+C. Napravi još jedan vodni bilans QASTATE s početnim stanjem Sqa = 10 mm na kartici za prethodni mjesec. Koristi korake ovim redom.
+   Aqa = Sqa + PRCP
+   Bqa = max(0, ET0 - Aqa)
+   Sqa = max(0, Aqa - ET0)
+Glavna formula je Bqa, izlaz Deficit. Objavi Aqa i Sqa kao međurezultate. Očekuj Aqa = [45, 35, 90, 30], Bqa = [0, 45, 0, 0], završno Sqa = [5, 0, 30, 10]. Provjeri redoslijed, prenos preko nove godine i početnu vrijednost nakon ponovnog računanja. Kreiraj dodatnu metodu koja koristi objavljeni međurezultat, npr. 2 * Sqa s očekivanjem [10, 0, 60, 20]. Ponovi s isključenom objavom, obrnutim redovima i izostavljenim januarom. Provjeri da nema neprimjetnog preskakanja prekinutog niza.
+
+D. Kopiraj QAET, dodijeli novu oznaku, postavi lokalni Kqa = 1,5 i provjeri ET0 = [30, 60, 45, 15]. Original mora ostati isti. Uporedi izmjenu u katalogu, izmjenu koeficijenta samo za jedan proračun i uticaj na drugi projekat. Ponovo pokreni aplikaciju i provjeri identitete, opise, koeficijente, formule, stare verzije rezultata i nove proračune.
+
+E. Kreiraj vlastitu metodu učestalosti s formulom r / (n + 1). Za pet avgustovskih vrijednosti 10, 20, 30, 40, 50 iz pet godina provjeri silazne rangove i vjerovatnoće 1/6 do 5/6. Za normalnu raspodjelu i povratni period dvije godine provjeri procjenu 30. Kreiraj i vlastitu metodu poređenja s izrazom sqrt(meanSquare), provjeri je prema nezavisnom RMSE iz tačke 8. Isprobaj svaku ponuđenu grupu i pripremu ulaza, uključujući FAO-56.
+
+F. U vizuelnom editoru formule stvarno unesi razlomak, korijen, stepen, zagrade, simbol, decimalni broj i uslov s obje grane. Testiraj unos tastaturom i dugmadima, redoslijed operacija, probne vrijednosti, Isprobaj formulu, Primijeni, otkazivanje i ponovno otvaranje. Uporedi tekst, prikaz matematike, sačuvani izraz i izračun. Ponovi s formulom pojedinačnog koraka. Provjeri promjenu iz vizuelnog u tekstualni unos i obrnuto. Operacije koje postoje samo u računskom modulu testiraj zasebno.
+
+G. Izmijeni, kopiraj, premjesti u drugu grupu, sačuvaj, odustani i obriši testne definicije. Provjeri i uređivanje isporučene metode u kopiji aplikacije. Probaj duplu i nedozvoljenu oznaku, nedostajuću jedinicu, konflikt između parametra i metode, nepoznat simbol, pogrešan redoslijed koraka, zavisnost od vlastitog izlaza bez početnog stanja, nedovršenu formulu, dijeljenje nulom, korijen negativnog broja i logaritam nule. Pokušaj obrisati parametar ili metodu koju druga metoda koristi. Provjeri objašnjenje, mogućnost oporavka i očuvanost prethodnog ispravnog zapisa. Ako nešto nije podržano, odvoji ograničenje od greške i zabilježi stvarno ponašanje.
+
+8. NEZAVISNO PROVJERI SVAKI PRORAČUN
+
+Za svaki inventarisani ID, varijantu i izlaz pripremi najmanje jedan nezavisno izračunat numerički primjer, granični slučaj i neispravan ili nepotpun ulaz gdje je primjenjivo. Izvrši svaku ugrađenu metodu i kroz stvarni GUI na odgovarajućim podacima. Zabilježi i metode koje postoje na disku, a korisnik ih ne može odabrati.
+
+U odvojenom referentnom programu nemoj uvoziti SRCLET-ove računske funkcije, pozivati njegov evaluator, čitati računsku formulu iz njegovog JSON-a kao očekivanje niti prepisivati njegov algoritam. Koristi nezavisno izvedene izraze, poznate ručne primjere, tablice, dokumentovane konvencije, disertaciju iz docs/ i izvorne reference navedene uz metode. Navedi izvor, stranicu, jednačinu, pretpostavke i jedinice. Kod nejasne ili nedostupne reference označi šta ostaje nepotvrđeno. Razdvoji grešku u implementaciji, razliku između naučnih konvencija i neslaganje u dokumentaciji.
+
+- Evapotranspiracija. FAO-56 Penman–Monteith, primjer Bangkok, obje varijante Thornthwaitea, Turc, Hargreaves–Samani, Trajković, AHS, ATRAJ i sve druge pronađene metode. Provjeri međukorake i dnevne naspram mjesečnih vrijednosti, nepotpunu godinu, trajanje dana, temperaturu, pritisak pare, zračenje, vjetar, širinu i visinu iz reda ili metapodataka. Za AHS i ATRAJ testiraj svaku stanicu iz parameters/station_coefficients.csv, nepoznatu stanicu i prednost uvezenog koeficijenta nad tabelom.
+- Bilans. Thornthwaite, Palmer s dvije zalihe, Alley, Dingman i McCabe–Markstrom. Provjeri svaki mjesec i sve dostupne izlaze, uključujući početno i završno stanje, padavine, stvarnu ET, manjak, oticaj, zadržavanje i topljenje snijega gdje pripadaju modelu. Provjeri očuvanje vode prema granicama svakog modela, bez dvostrukog brojanja unutrašnjih tokova. Uključi prazno, puno i prekoračeno skladište, sušu, nagle padavine i neispravne koeficijente.
+- Učestalost. Izvrši svih 36 kombinacija iz šest rangiranja California, Hazen, Weibull, Cunnane, Sevruk–Geiger, Adamowski i šest raspodjela normalna, lognormalna, Weibullova, gama, Gumbelova i eksponencijalna. Provjeri svaku kombinaciju i kroz izbor u GUI-ju. Numerički automatizuj svih 12 mjeseci i povratne periode 2, 5, 10, 20 i 30 godina za potpun tridesetogodišnji niz. Koristi zaseban strogo pozitivan niz s različitim vrijednostima u svakoj godini. To je najmanje 2.160 pozitivnih kombinacija prije dodatnih graničnih slučajeva. Zasebno testiraj 1, 31, tačno N i N+1 dostupnih godina te izostavljene podatke za odabrani mjesec. Provjeri rangove, smjer vjerovatnoće, kvantile, udio nula, RMSE prilagodbe, konstantne i negativne serije, manjak, oticaj i zalihu. Razlikuj Weibullovo rangiranje od Weibullove raspodjele. Za februarski manjak provjeri oba q₂₄ za 28 i 29 dana.
+- Hidromodul. Provjeri dnevni obračun s različitim vremenima rada i mjesečni q₂₄. Za examples/mliniste.csv, D = 34 mm i 31 dan očekuj 0,1269414575866 L/s/ha, odnosno 0,127 na tri decimale. Za 28, 29, 30 i 31 dan s manjkovima 24,192, 25,056, 25,920 i 26,784 mm svaki put očekuj 0,1 L/s/ha. Provjeri i isti manjak s različitim brojem dana, nulu, negativan manjak i vrijeme rada nula.
+- Pomoćni izrazi i evaluacija. Provjeri pritisak pare, zračenje, MBE, sd², RMSE, MAE i R². Za januar, februar i mart 2024. unesi FAOPM = [31, 58, 93] i EstimateET = [31, 29, 124] u mm mjesečno. Dnevni parovi su [1, 2, 3] i [1, 1, 4]. Očekuj MBE = 0, MAE = 2/3, RMSE = sqrt(2/3) i kvadrat Pearsonove korelacije = 0,75. Dodaj asimetričan primjer s nenultim MBE radi provjere predznaka i jednačina 38–39 za sd². Provjeri uparivanje po mjesecu, nedostajući par, samo jedan par, konstantan niz te rezultate iz dvije ET metode naspram direktno uvezenih parova.
+- Provjeri sve dodatne metode pronađene u lokalnom katalogu i kompatibilne veze između izlaza i narednih metoda. Automatizuj sve dozvoljene parove ET i vodnog bilansa na istim podacima. Za svaki bilans produži račun do hidromodula i učestalosti kada postoje potrebni izlazi. Uporedi račun u jednom prolazu s nastavkom preko sačuvanih rezultata.
+
+Prije poređenja odredi apsolutnu i relativnu toleranciju po vrsti proračuna i obrazloži je. Za jednostavne izraze koristi strogu preciznost, za iterativne metode provjeri konvergenciju, a za objavljene zaokružene tablice tačnost izvora. Ne širi toleranciju nakon pada radi prolaza. Odvoji punu numeričku preciznost od zaokruživanja na ekranu. Sačuvaj očekivano, dobijeno, jedinicu, apsolutno i relativno odstupanje gdje je definisano, toleranciju, period i izvor za svaki slučaj. Označi prvi korak na kojem se vrijednosti razilaze.
+
+9. SAČUVANI REZULTATI, IZVOZ I POUZDANOST
+
+- Za svaku vrstu rezultata provjeri izbor u historiji, datume, redove, međurezultate, jedinice, greške, korištene ulaze, stanicu, izvorni period, formulu, koeficijente, oznaku revizije i vezu s prethodnim korakom. Odvoji šta korisnik stvarno vidi od onoga što postoji samo u results/*.json. Provjeri može li korisnik razlikovati dva izvršenja iste metode u kratkom razmaku.
+- Prati jedan broj od izvorne ćelije, preko formule i međukoraka, do prikaza, sačuvanog zapisa, ponovnog učitavanja i izvoza. Automatizovano uporedi sve ostale redove, kolone i raspoložive izlaze. Izmijeni ulaz, koeficijent i formulu zasebno. Ponovo računaj i provjeri da je stari rezultat ostao vjerodostojan. Provjeri koji se ulazi koriste pri nastavku starog proračuna nakon izmjene podataka. Zbirni statistički rezultat ne smije se neprimjetno koristiti kao mjesečni niz.
+- Za sve vrste rezultata izvezi XLSX, CSV, TSV i TXT. Ponovo ih pročitaj nezavisnim čitačem. Provjeri broj i redoslijed zapisa, datume, nazive, simbole, nedostajuće vrijednosti, jedinice i preciznost. U XLSX provjeri tipove ćelija, posebni list grafikona, izvore serija, raspone, oznake osa, vjerovatnoće prevazilaženja i vremensku osu. Ako postoji Excel ili LibreOffice, otvori reprezentativne radne knjige i vizuelno provjeri grafikone. Pregled strukture XLSX evidentiraj posebno.
+- Probaj izvoz bez ekstenzije, s pogrešnom ekstenzijom, odustajanje, prepisivanje isključivo testnog fajla, odredište bez prava pisanja i pokušaj izvoza preko projektnog data.xlsx u potrošnoj kopiji. Provjeri da nema oštećenja ili lažne potvrde uspjeha.
+- U privremenoj kopiji provjeri oštećeni rezultat među ispravnim rezultatima, grešku upisa usred lanca, prekid procesa i ponovno pokretanje. Testiraj ostaje li djelimičan niz rezultata. Ako grešku izazoveš simulacijom upisa, označi taj test kao integracijski. Ne puni stvarni disk.
+- Uradi najmanje 20 ciklusa otvaranja, računanja, izvoza i zatvaranja, uz promjenu jezika i projekta. Testiraj brze dvostruke klikove i višestruko otvaranje kataloga. Dodaj sintetički projekat sa 100 godina mjesečnih podataka. Izmjeri vrijeme pokretanja, učitavanja, osvježavanja liste metoda, računanja, izvoza, odziv prozora i memoriju gdje je mjerljiva. Navedi stvarna vremena i okruženje.
+
+10. DOKAZI I ZAVRŠNI IZVJEŠTAJ NA BOSANSKOM
+
+Od početka vodi matricu sa stabilnim ID-jevima. Nakon svake faze upiši napredak na disk, da se rad može nastaviti poslije prekida. Kontrolnim programom uporedi inventar s izvršenim testovima. Vrati se na sve nepokrivene stavke dok postoji dostupan način provjere. Izolovano ponovi svaki pad i razdvoji grešku aplikacije od greške vlastite automatizacije. Nakon izmjene QA skripte ponovi pogođene testove. Na kraju ponovo pokreni postojeće testove u svježoj izolovanoj kopiji iste verzije.
+
+Koristi statuse PASS, FAIL, BLOCKED, NOT RUN i N/A uz obrazloženje. Opravdano odbijanje neispravnog unosa može biti PASS ako je provjereno očekivano ponašanje. Pokretanje bez rušenja nije dovoljno za PASS. Ako nema nezavisne brojčane potvrde, odvojeno prikaži uspješno izvršenje i status provjere tačnosti. Ako nisi mogao vizuelno pregledati prozor ili izvršiti radnju kroz GUI, nikada je ne označavaj kao vizuelno ili korisnički provjerenu. Nepodržanu funkciju odvoji od kvara obećane funkcije.
+
+U izlaznom direktoriju ostavi sljedeće.
+
+- IZVJESTAJ.md sa sažetkom za vlasnika aplikacije, ocjenom spremnosti za korištenje, najvećim rizicima, pokrivenošću, ograničenjima i prioritetima popravki.
+- MATRICA_TESTOVA.csv s ID-jem, prozorom ili metodom, radnjom, jezikom, scenarijem, podacima, očekivanim i stvarnim ishodom, statusom, vrstom provjere i relativnom putanjom dokaza.
+- PRORACUNI.csv s rezultatima po metodi, varijanti i periodu, nezavisnom referencom, ulazima, izlazom, jedinicom, tolerancijom i odstupanjem. Za velike serije možeš koristiti povezane dodatne datoteke.
+- PREVODI.csv s putanjom do kontrole, ključem gdje postoji, tekstom na BA, EN i FR, opisom propusta, predloženom ispravkom i snimkom.
+- GRESKE.md s jednim zapisom po problemu. Navedi ozbiljnost, učestalost, minimalan postupak ponavljanja od pokretanja aplikacije, testni fajl, očekivano, dobijeno, uticaj na korisnika, dokaz i vjerovatnu lokaciju u kodu. Odvoji potvrđeni uzrok od pretpostavke. Predloži popravku i regresijski test. Grupiraj ponovljene simptome bez gubitka povezanih ID-jeva.
+- testovi/, podaci/, reference/, snimci/, izvozi/ i logovi/ s ponovljivim skriptama, generisanim podacima, sačuvanim sintetičkim projektima, dokazima i izlazima. Dodaj PONOVI.md s tačnom komandom za cijeli paket, jedan test i nastavak prekinutog rada. Provjeri da komande rade iz nove kopije i da izvještaj ne upućuje na nestale privremene datoteke.
+
+Prioritet P0 dodijeli tihom pogrešnom proračunu, gubitku ili miješanju podataka i drugim kritičnim kvarovima. P1 je blokada ključnog toka ili ozbiljno nepouzdan rezultat. P2 je funkcionalni problem za koji postoji zaobilazan put. P3 je manji jezički ili vizuelni nedostatak. Pogrešan prevod jedinice ili komande koji mijenja značenje procijeni prema stvarnom uticaju.
+
+U izvještaju za ovaj krug odgovori na sljedeća pitanja.
+
+1. Može li korisnik od praznog projekta doći do ispravnog izvještaja i kasnije nastaviti rad?
+2. Koliko je prozora, komandi i jezičkih varijanti pronađeno, koliko provjereno i koliko je prošlo?
+3. Koliko je metoda pronađeno, koliko izvršeno kroz GUI i koliko ima nezavisno potvrđenu tačnost? Prikaži i pokrivenost 36 kombinacija učestalosti.
+4. Jesu li vlastite metode napravljene kroz GUI, povezane, sačuvane, ponovo otvorene i potvrđene na poznatim brojevima?
+5. Šta je palo, šta je ostalo neprovjereno i koje greške prvo treba ispraviti?
+6. Gdje su izvještaj, testovi, testni projekti i dokazi i kojom komandom ponavljam provjeru?
+
+Prikaži tačne brojeve s nazivnicima, odvojeno za postojeće testove, GUI, prevode, numeriku i izvoz. Ne prikrivaj blokirane scenarije zbirnim procentom. Zaključi je li aplikacija spremna, uslovno spremna ili nije spremna za testirani obim. Ako dokazi nisu dovoljni za ocjenu, reci to. Nakon provjere dokaza vrati se na odjeljke E i F. Ako je ovo bilo početno mjerenje, nastavi od odjeljka B s popravkama.
